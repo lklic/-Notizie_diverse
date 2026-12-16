@@ -33,7 +33,9 @@ def build(n):
     R = {r: load(f'{root}/work/readings/{r}/{n}.json') for r in READERS}
     R = {r: {int(l['n']): l for l in d['lines']} for r, d in R.items() if d}
     final = load(f'{root}/work/final/{n}.json'); stage = 'final'
-    if not final: final = load(f'{root}/work/consensus/merged/{n}.json'); stage = 'consensus'
+    if not final:
+        final = load(f'{root}/work/consensus/merged/{n}.json')
+        stage = 'consensus' if final and not any(l.get('status') == 'disputed' for l in final['lines']) else 'adjudication'
     if not final and R:
         r0 = [r for r in READERS if r in R][0]
         final = {'lines': [dict(l) for l in R[r0].values()], 'page_note': ''}; stage = 'reading:' + r0
@@ -76,6 +78,22 @@ def build(n):
         for w in l['words']: st[w['s']] = st.get(w['s'], 0) + 1
     return stage, st
 
+def index():
+    import datetime
+    leaves, words, agreed = {}, 0, 0
+    text_leaves = 0
+    for d in sorted(glob.glob(f'{root}/work/packets/*')):
+        n = os.path.basename(d)
+        if any(not l['fragment'] for l in json.load(open(f'{d}/lines.json'))): text_leaves += 1
+    for f in sorted(glob.glob(f'{root}/data/edition/[0-9][0-9][0-9].json')):
+        E = json.load(open(f)); ws = [w for l in E['lines'] for w in l['words']]
+        a = sum(1 for w in ws if w['s'] == 'agreed'); d = sum(1 for w in ws if w['s'] == 'doubtful')
+        leaves[E['page']] = {'stage': E['stage'], 'words': len(ws), 'agreed': a, 'doubtful': d}
+        words += len(ws); agreed += a
+    json.dump({'updated': datetime.date.today().isoformat(), 'text_leaves': text_leaves, 'words': words,
+               'agreed': agreed, 'leaves': leaves}, open(f'{root}/data/edition/index.json', 'w'), indent=0)
+
 if __name__ == '__main__':
     ns = sys.argv[1:] or sorted(os.path.basename(d) for d in glob.glob(f'{root}/work/packets/*'))
     for n in ns: print(n, build(n))
+    index()

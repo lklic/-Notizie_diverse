@@ -191,7 +191,8 @@ function stageBar() {
   ED.lines.forEach(l => l.words.forEach(w => { c[w.s] = (c[w.s] || 0) + 1; n++; }));
   const pc = k => (100 * c[k] / Math.max(1, n));
   const stage = ED.stage.startsWith('reading') ? 'first independent reading — not yet adjudicated'
-    : ED.stage === 'consensus' ? 'adjudicated consensus of two independent readers' : 'final reading';
+    : ED.stage === 'adjudication' ? 'adjudicated — a few lines still await the arbiter'
+    : ED.stage === 'consensus' ? 'settled: two blind readings, two adjudications, arbiter' : 'final: settled and reviewed with whole-book evidence';
   return `<div class="stagebar" title="${n} words">${stage}
     <span class="meter"><i style="width:${pc('agreed')}%;background:var(--teal)"></i><i style="width:${pc('adjudicated') + pc('new')}%;background:#c9a227"></i><i style="width:${pc('doubtful')}%;background:var(--crimson)"></i></span>
     ${Math.round(pc('agreed'))}% agreed · ${Math.round(pc('doubtful'))}% doubtful</div>`;

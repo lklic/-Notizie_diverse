@@ -75,3 +75,6 @@ svg.wovl .w.hot{fill:rgba(168,85,31,.20)!important; stroke:#a8551f!important; st
 .rdtab tr.htr td{color:var(--ink-faint); font-size:.85rem}
 .method-note{font-size:.88rem; color:var(--ink-soft); background:var(--parch-1); border-radius:8px; padding:10px 14px; margin:0 0 14px}
 @media (max-width:920px){ .viewer-wrap{height:62vh} .viewer-wrap #osd{position:absolute} }
+ol.method{max-width:70ch; padding-left:1.2em; margin:22px 0}
+ol.method li{margin:0 0 12px; padding-left:.3em}
+ol.method li b{color:var(--sienna); font-weight:600}
