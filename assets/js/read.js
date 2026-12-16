@@ -119,7 +119,7 @@ function hot(li, wi, ev, from) {
   document.querySelectorAll(`svg.wovl [data-l="${li}"]`).forEach(x => {
     if (x.classList.contains('ln') || +x.dataset.w === wi) x.classList.add('hot');
   });
-  document.querySelectorAll(`[data-li="${li}"]`).forEach(x => x.classList.add('hot'));
+  document.querySelectorAll(`.eline[data-li="${li}"], .il[data-li="${li}"]`).forEach(x => x.classList.add('hot'));
   document.querySelectorAll(`.wd[data-li="${li}"][data-wi="${wi}"]`).forEach(x => x.classList.add('hot'));
   if (from === 'img') {
     const tx = document.querySelector(`.wd[data-li="${li}"][data-wi="${wi}"]`);
@@ -141,12 +141,21 @@ function showTip(l, wi, ev) {
   const alts = Object.entries(w.alt || {}).map(([r, a]) =>
     `<div><span>${READER_NAMES[r] || r}</span><span>${a ? Site.esc(a) : '<i class="faint">— nothing —</i>'}</span></div>`).join('');
   const g = gloss(w.t);
+  const why = w.s !== 'agreed' ? reason(l, w.t) : '';
   tip.innerHTML = `<div class="big">${Site.esc(w.t)}</div>
     <div class="meta">line ${l.n}<span class="badge ${w.s}">${w.s}</span></div>
     ${g ? `<div class="gloss">${Site.esc(g)}</div>` : ''}
     <div class="ctx">${ctx}</div>
+    ${why ? `<div class="why"><span>why this reading</span>${Site.esc(why)}</div>` : ''}
     ${alts ? `<div class="alts"><div class="faint" style="font-size:.74rem">other reader${Object.keys(w.alt).length > 1 ? 's' : ''} saw:</div>${alts}</div>` : ''}`;
   tip.hidden = false; placeTip(ev);
+}
+function reason(l, t) {
+  const n = s => s.toLowerCase().replace(/\(\?\)/g, '').replace(/[()\[\]'’.,;:]/g, '');
+  const k = n(t); if (!k || !l.why) return '';
+  const d = l.why.find(d => n(d.c).split(/\s+/).includes(k)) || l.why.find(d => n(d.c).includes(k));
+  if (!d) return '';
+  return d.y.length > 260 ? d.y.slice(0, 257) + '…' : d.y;
 }
 function placeTip(e) {
   const tip = $('tip'); if (tip.hidden || !e) return;

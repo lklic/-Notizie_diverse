@@ -41,6 +41,15 @@ def build(n):
         final = {'lines': [dict(l) for l in R[r0].values()], 'page_note': ''}; stage = 'reading:' + r0
     if not final: return None
     F = {int(l['n']): l for l in final['lines']}
+    DEC = {}
+    for who in ('fable', 'astra'):
+        d = load(f'{root}/work/consensus/{who}/{n}.json')
+        for l in (d or {}).get('lines', []):
+            for x in l.get('decisions') or []:
+                if x.get('why') and x.get('chosen'): DEC.setdefault(int(l['n']), []).append({'c': str(x['chosen']), 'y': x['why']})
+    ar = load(f'{root}/work/debate/{n}.result.json')
+    for l in (ar or {}).get('lines', []):
+        if l.get('why'): DEC.setdefault(int(l['n']), []).insert(0, {'c': l.get('text', ''), 'y': l['why'], 'arb': 1})
     TR = load(f'{root}/work/translation/{n}.json') or {}
     TRL = {int(l['n']): l.get('en', '') for l in TR.get('lines', [])}
     htr = {l['id']: l for l in (load(f'{root}/work/htr/{n}.json') or [])}
@@ -68,6 +77,7 @@ def build(n):
                     'translation': TRL.get(L['n'], ''),
                     'readings': {**{r: R[r].get(L['n'], {}).get('text', '') for r in R},
                                  'htr': htr.get(L['id'], {}).get('text', '')},
+                    'why': DEC.get(L['n'], []),
                     'words': ws})
     doc = {'page': n, 'stage': stage, 'width': Wd, 'height': Ht, 'readers': list(R),
            'page_note': final.get('page_note', ''), 'lines': out}

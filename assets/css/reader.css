@@ -78,3 +78,5 @@ svg.wovl .w.hot{fill:rgba(168,85,31,.20)!important; stroke:#a8551f!important; st
 ol.method{max-width:70ch; padding-left:1.2em; margin:22px 0}
 ol.method li{margin:0 0 12px; padding-left:.3em}
 ol.method li b{color:var(--sienna); font-weight:600}
+.wtip .why{margin-top:7px; font-size:.82rem; color:var(--ink-soft); background:var(--parch-1); border-radius:6px; padding:6px 8px}
+.wtip .why span{display:block; font-family:var(--mono); font-size:.62rem; letter-spacing:1px; text-transform:uppercase; color:var(--sienna); margin-bottom:2px}
