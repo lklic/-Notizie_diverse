@@ -153,7 +153,7 @@
   "id": "1216-173240-d007",
   "family": "astra",
   "day": "2026-12-16",
-  "state": "running",
+  "state": "done",
   "at": 1797438760.870625,
   "retries": 0
  },
@@ -161,7 +161,7 @@
   "id": "1216-173241-5592",
   "family": "astra",
   "day": "2026-12-16",
-  "state": "running",
+  "state": "done",
   "at": 1797438762.371329,
   "retries": 0
  },
@@ -169,7 +169,7 @@
   "id": "1216-173244-c79b",
   "family": "astra",
   "day": "2026-12-16",
-  "state": "running",
+  "state": "done",
   "at": 1797438764.5179336,
   "retries": 0
  },
@@ -177,8 +177,32 @@
   "id": "1216-173920-70dd",
   "family": "opus",
   "day": "2026-12-16",
-  "state": "queued",
+  "state": "done",
   "at": 1797439160.630054,
+  "retries": 0
+ },
+ "adj-astra-001": {
+  "id": "1216-180224-e021",
+  "family": "astra",
+  "day": "2026-12-16",
+  "state": "queued",
+  "at": 1797440544.608002,
+  "retries": 0
+ },
+ "read-astra-009": {
+  "id": "1216-180227-af14",
+  "family": "astra",
+  "day": "2026-12-16",
+  "state": "queued",
+  "at": 1797440548.9599972,
+  "retries": 0
+ },
+ "read-astra-010": {
+  "id": "1216-180231-813a",
+  "family": "astra",
+  "day": "2026-12-16",
+  "state": "queued",
+  "at": 1797440552.67629,
   "retries": 0
  }
 }

@@ -378,48 +378,6 @@
   ]
  },
  {
-  "a": "Bologna",
-  "b": "Florence",
-  "count": 6,
-  "examples": [
-   {
-    "page": "023",
-    "from": "Bologna",
-    "to": "Firenze",
-    "what": "hides (cuoiame), use of Bologna",
-    "value": "lb 104"
-   },
-   {
-    "page": "033",
-    "from": "Bologna",
-    "to": "Firenze",
-    "what": "price of oro filato (per cassa)",
-    "value": "lb 14 l'achassa"
-   },
-   {
-    "page": "042",
-    "from": "Firenze",
-    "to": "Bologna",
-    "what": "weight (1 libbra di Firenze)",
-    "value": "on 11 d. 1/2"
-   },
-   {
-    "page": "044",
-    "from": "Bologna",
-    "to": "Firenze",
-    "what": "largoeba(?) / staio",
-    "value": "d. 3 ½"
-   },
-   {
-    "page": "044",
-    "from": "Bologna",
-    "to": "Firenze",
-    "what": "silver marco weight",
-    "value": "onçe 8 d. 11"
-   }
-  ]
- },
- {
   "a": "Alexandria",
   "b": "Genoa",
   "count": 6,
@@ -626,6 +584,48 @@
     "to": "Barzalona",
     "what": "weight",
     "value": "lb 300"
+   }
+  ]
+ },
+ {
+  "a": "Bologna",
+  "b": "Florence",
+  "count": 5,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Bologna",
+    "to": "Firenze",
+    "what": "hides (cuoiame), use of Bologna",
+    "value": "lb 104"
+   },
+   {
+    "page": "042",
+    "from": "Firenze",
+    "to": "Bologna",
+    "what": "weight (1 libbra di Firenze)",
+    "value": "on 11 d. 1/2"
+   },
+   {
+    "page": "044",
+    "from": "Bologna",
+    "to": "Firenze",
+    "what": "largoeba(?) / staio",
+    "value": "d. 3 ½"
+   },
+   {
+    "page": "044",
+    "from": "Bologna",
+    "to": "Firenze",
+    "what": "silver marco weight",
+    "value": "onçe 8 d. 11"
+   },
+   {
+    "page": "055",
+    "from": "Firenze",
+    "to": "Bologna",
+    "what": "exchange usance",
+    "value": "g xc̄ / g 3 vista, s'à padovese"
    }
   ]
  },
@@ -2124,20 +2124,6 @@
     "to": "Genova",
     "what": "barrel weight",
     "value": "+1¼"
-   }
-  ]
- },
- {
-  "a": "Burgundy",
-  "b": "Florence",
-  "count": 1,
-  "examples": [
-   {
-    "page": "033",
-    "from": "Burgundy",
-    "to": "Firenze",
-    "what": "price of oro filato (per doina/mazzo)",
-    "value": "s 12 ¼ la doyna; s 9 i(n) 10½ al mazzo"
    }
   ]
  },
