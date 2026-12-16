@@ -126,6 +126,48 @@
   ]
  },
  {
+  "a": "Alexandria",
+  "b": "Barcelona",
+  "count": 9,
+  "examples": [
+   {
+    "page": "019",
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "pepper: basket (sporta) of 500 ruotoli in rove",
+    "value": "rove 20 1/4 i(n) 1/3"
+   },
+   {
+    "page": "019",
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "cantaro gerui(?) in rove",
+    "value": "rove 9"
+   },
+   {
+    "page": "019",
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "cantaro forfori in rove",
+    "value": "ro(ve) 4 e lb 4"
+   },
+   {
+    "page": "019",
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "mena in ounces",
+    "value": "oncie 22"
+   },
+   {
+    "page": "019",
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "ten mene in pounds and ounces",
+    "value": "lb 18 on(ce) 9"
+   }
+  ]
+ },
+ {
   "a": "Florence",
   "b": "Pisa",
   "count": 8,
@@ -248,48 +290,6 @@
     "to": "Barcelona",
     "what": "weight (archassa oro filato 60 -> once)",
     "value": "54 once"
-   }
-  ]
- },
- {
-  "a": "Alexandria",
-  "b": "Barcelona",
-  "count": 7,
-  "examples": [
-   {
-    "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "weight/price of pepper (900 rotoli)",
-    "value": "7 ⅛ rati"
-   },
-   {
-    "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "price of a commodity",
-    "value": "9"
-   },
-   {
-    "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "weight of a commodity",
-    "value": "4 r° e 4 lib"
-   },
-   {
-    "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "weight (amena)",
-    "value": "22 onze"
-   },
-   {
-    "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "weight (adina amena)",
-    "value": "lib 18 on 9"
    }
   ]
  },
@@ -2044,6 +2044,20 @@
   ]
  },
  {
+  "a": "Alexandria",
+  "b": "Tortosa",
+  "count": 1,
+  "examples": [
+   {
+    "page": "019",
+    "from": "Tortosa",
+    "to": "Alexandria",
+    "what": "Tortosa honey per cantaro gerui",
+    "value": "10 i(n) 10 1/2"
+   }
+  ]
+ },
+ {
   "a": "Constantinople",
   "b": "Romania (Byzantine Levant)",
   "count": 1,
@@ -2124,34 +2138,6 @@
     "to": "Firenze",
     "what": "price of oro filato (per doina/mazzo)",
     "value": "s 12 ¼ la doyna; s 9 i(n) 10½ al mazzo"
-   }
-  ]
- },
- {
-  "a": "Barbary (North Africa)",
-  "b": "Bruges",
-  "count": 1,
-  "examples": [
-   {
-    "page": "035",
-    "from": "Barberia",
-    "to": "Bruggia",
-    "what": "spice cargo valuation",
-    "value": "September 1419"
-   }
-  ]
- },
- {
-  "a": "Barbary (North Africa)",
-  "b": "Venice",
-  "count": 1,
-  "examples": [
-   {
-    "page": "035",
-    "from": "Barberia",
-    "to": "Vinegia",
-    "what": "spice/cotton cargo valuation",
-    "value": "December 1419"
    }
   ]
  },

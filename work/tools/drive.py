@@ -191,3 +191,27 @@ for pri, fam, label, prompt in todo:
 if not DRY: json.dump(jobs, open(JF, 'w'), indent=1)
 subprocess.run(['python3', 'status.py'], cwd=HERE, capture_output=True)
 log('inflight', inflight, 'submitted today', sub_today, 'todo', len(todo))
+
+# ---------------------------------------------------------------- daily commit; completion -> PR
+def git(*a): return subprocess.run(['git', *a], cwd=ROOT, capture_output=True, text=True)
+if not DRY:
+    stamp = os.path.join(WORK, '.last_commit_day')
+    if (open(stamp).read().strip() if os.path.exists(stamp) else '') != today:
+        if git('rev-parse', '--abbrev-ref', 'HEAD').stdout.strip() == 'rereading-2026':
+            git('add', '-A', 'work', 'data')
+            r = git('commit', '-q', '-m', f'Re-reading progress {today}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>')
+            log('daily commit', r.returncode == 0 and 'ok' or 'nothing')
+        open(stamp, 'w').write(today)
+    ALL_FINAL = all(ex('final', f'{n}.json') and ex('translation', f'{n}.json') for n in LEAVES)
+    if ALL_FINAL and not ex('DONE'):
+        run('python3', 'build_site_data.py'); run(PY, 'build_edition.py')
+        git('add', '-A'); git('commit', '-q', '-m', 'Re-reading complete: every leaf final\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>')
+        p = git('push', '-u', 'origin', 'rereading-2026')
+        body = ('Every leaf re-read blind by Claude Fable 5.2 and GPT-6 Astra, cross-adjudicated, arbitrated and reviewed with '
+                'whole-book evidence (see work/PIPELINE.md). New reader: hover any word on the facsimile.\n\n'
+                '🤖 Generated with [Claude Code](https://claude.com/claude-code)')
+        pr = subprocess.run(['gh', 'pr', 'create', '--head', 'rereading-2026', '--title', 'New multi-model edition of the notebook',
+                             '--body', body], cwd=ROOT, capture_output=True, text=True)
+        log('DONE: push', p.returncode, 'PR', pr.stdout.strip() or pr.stderr[-300:])
+        open(os.path.join(WORK, 'DONE'), 'w').write(today + '\n' + pr.stdout)
+        subprocess.run("crontab -l | grep -v 'Notizie_diverse/work/tools/drive.sh' | grep -v 'Notizie diverse re-reading' | crontab -", shell=True)

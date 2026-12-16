@@ -1,25 +1,43 @@
 {
 "updated": "2026-12-16",
 "text_leaves": 60,
-"words": 1364,
-"agreed": 1027,
+"words": 1887,
+"agreed": 1441,
 "leaves": {
+"001": {
+"stage": "reading:fable",
+"words": 33,
+"agreed": 28,
+"doubtful": 4
+},
+"003": {
+"stage": "reading:astra",
+"words": 9,
+"agreed": 8,
+"doubtful": 1
+},
+"005": {
+"stage": "reading:astra",
+"words": 480,
+"agreed": 379,
+"doubtful": 101
+},
 "019": {
-"stage": "adjudication",
-"words": 499,
+"stage": "consensus",
+"words": 500,
 "agreed": 373,
-"doubtful": 27
+"doubtful": 26
 },
 "033": {
-"stage": "adjudication",
+"stage": "consensus",
 "words": 453,
-"agreed": 384,
-"doubtful": 10
+"agreed": 385,
+"doubtful": 9
 },
 "035": {
-"stage": "adjudication",
+"stage": "consensus",
 "words": 412,
-"agreed": 270,
+"agreed": 268,
 "doubtful": 12
 }
 }

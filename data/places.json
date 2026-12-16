@@ -103,15 +103,15 @@
   ],
   "originals": [
    "Barzalona",
-   "Barzalona / Jnbarzalona / abarzalona",
    "Barzalona / abarzalona / 'nbarzalona",
    "Barzalona / abonzalona / mbonzalona",
    "Barzalona / barzalona / bonzalona",
-   "Barzalonetta[?]"
+   "Barzalonetta[?]",
+   "Inbarçalona / barçalona"
   ],
   "roles": {
-   "pivot": 12,
-   "market": 16,
+   "pivot": 11,
+   "market": 17,
    "origin": 2,
    "mentioned": 1
   }
@@ -122,10 +122,9 @@
   "lon": 12.4964,
   "region": "Italy",
   "kind": "city",
-  "count": 26,
+  "count": 24,
   "pages": [
    "012",
-   "019",
    "023",
    "025",
    "026",
@@ -133,7 +132,6 @@
    "031",
    "033",
    "034",
-   "035",
    "037",
    "039",
    "040",
@@ -159,8 +157,8 @@
    "Romo"
   ],
   "roles": {
-   "mentioned": 5,
-   "market": 17,
+   "mentioned": 4,
+   "market": 16,
    "origin": 3,
    "pivot": 1
   }
@@ -419,8 +417,9 @@
    "argatalogma[?] / dischatalogna"
   ],
   "roles": {
-   "market": 5,
+   "market": 4,
    "origin": 9,
+   "destination": 1,
    "mentioned": 2,
    "pivot": 1
   }
@@ -505,44 +504,6 @@
   }
  },
  {
-  "name": "Venice",
-  "lat": 45.4408,
-  "lon": 12.3155,
-  "region": "Italy",
-  "kind": "city",
-  "count": 16,
-  "pages": [
-   "014",
-   "019",
-   "031",
-   "032",
-   "034",
-   "035",
-   "036",
-   "037",
-   "039",
-   "040",
-   "045",
-   "050",
-   "051",
-   "052"
-  ],
-  "originals": [
-   "Invinegia",
-   "Vinegra",
-   "avengia",
-   "avinegia",
-   "bonesia[?] / nobonesia[?]",
-   "d(i) vinegia"
-  ],
-  "roles": {
-   "market": 11,
-   "mentioned": 2,
-   "origin": 2,
-   "pivot": 1
-  }
- },
- {
   "name": "Valencia",
   "lat": 39.4699,
   "lon": -0.3763,
@@ -616,6 +577,42 @@
   }
  },
  {
+  "name": "Venice",
+  "lat": 45.4408,
+  "lon": 12.3155,
+  "region": "Italy",
+  "kind": "city",
+  "count": 14,
+  "pages": [
+   "014",
+   "031",
+   "032",
+   "034",
+   "035",
+   "036",
+   "037",
+   "039",
+   "040",
+   "045",
+   "050",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Invinegia",
+   "Vinegra",
+   "Vine|gia / Vinegia",
+   "avengia",
+   "avinegia",
+   "d(i) vinegia"
+  ],
+  "roles": {
+   "market": 11,
+   "origin": 2,
+   "mentioned": 1
+  }
+ },
+ {
   "name": "Alexandria",
   "lat": 31.2001,
   "lon": 29.9187,
@@ -623,11 +620,11 @@
   "kind": "city",
   "count": 14,
   "pages": [
-   "019",
    "021",
    "022",
    "030",
    "031",
+   "035",
    "037",
    "038",
    "039",
@@ -637,8 +634,8 @@
    "053"
   ],
   "originals": [
-   "Alessandria",
    "Alessandria d'Egitto",
+   "Ale|ssandra",
    "Alis(s)andria / nalessandria",
    "Jnalessandria",
    "alessanderno / alessandrini / alessandrino",
@@ -649,6 +646,41 @@
    "market": 6,
    "mentioned": 2,
    "pivot": 2
+  }
+ },
+ {
+  "name": "London",
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "region": "England",
+  "kind": "city",
+  "count": 12,
+  "pages": [
+   "022",
+   "025",
+   "028",
+   "029",
+   "035",
+   "040",
+   "041",
+   "042",
+   "049",
+   "050",
+   "055",
+   "056"
+  ],
+  "originals": [
+   "London[a]",
+   "Londra",
+   "elondruo",
+   "londra",
+   "ɉlondia / bondria / allabnghra"
+  ],
+  "roles": {
+   "pivot": 2,
+   "origin": 3,
+   "destination": 1,
+   "market": 6
   }
  },
  {
@@ -685,71 +717,6 @@
   }
  },
  {
-  "name": "London",
-  "lat": 51.5074,
-  "lon": -0.1278,
-  "region": "England",
-  "kind": "city",
-  "count": 11,
-  "pages": [
-   "022",
-   "025",
-   "028",
-   "029",
-   "040",
-   "041",
-   "042",
-   "049",
-   "050",
-   "055",
-   "056"
-  ],
-  "originals": [
-   "London[a]",
-   "Londra",
-   "elondruo",
-   "londra",
-   "ɉlondia / bondria / allabnghra"
-  ],
-  "roles": {
-   "pivot": 2,
-   "origin": 3,
-   "market": 6
-  }
- },
- {
-  "name": "Gaeta",
-  "lat": 41.2134,
-  "lon": 13.5713,
-  "region": "Italy",
-  "kind": "city",
-  "count": 10,
-  "pages": [
-   "014",
-   "034",
-   "035",
-   "039",
-   "041",
-   "042",
-   "043",
-   "053",
-   "055",
-   "063"
-  ],
-  "originals": [
-   "Gaeta",
-   "chaeta / ghaeta",
-   "gaeta",
-   "ghacta",
-   "ghada[s][?]",
-   "ghaeta"
-  ],
-  "roles": {
-   "market": 9,
-   "mentioned": 1
-  }
- },
- {
   "name": "Bruges",
   "lat": 51.2093,
   "lon": 3.2247,
@@ -770,14 +737,15 @@
   ],
   "originals": [
    "Bruggia",
-   "Bruggia/bengiara[?]",
    "Brugia",
    "bruggia",
    "brugiera",
-   "brugogia[?] / brugia[?]"
+   "brugogia[?] / brugia[?]",
+   "brungia / brenoggia / abrugia / abrengia"
   ],
   "roles": {
-   "market": 8,
+   "market": 7,
+   "destination": 1,
    "pivot": 2
   }
  },
@@ -845,6 +813,36 @@
   }
  },
  {
+  "name": "Gaeta",
+  "lat": 41.2134,
+  "lon": 13.5713,
+  "region": "Italy",
+  "kind": "city",
+  "count": 9,
+  "pages": [
+   "014",
+   "034",
+   "039",
+   "041",
+   "042",
+   "043",
+   "053",
+   "055",
+   "063"
+  ],
+  "originals": [
+   "Gaeta",
+   "chaeta / ghaeta",
+   "gaeta",
+   "ghacta",
+   "ghaeta"
+  ],
+  "roles": {
+   "market": 8,
+   "mentioned": 1
+  }
+ },
+ {
   "name": "Seville",
   "lat": 37.3891,
   "lon": -5.9845,
@@ -903,35 +901,6 @@
    "mentioned": 3,
    "origin": 4,
    "market": 2
-  }
- },
- {
-  "name": "Barbary (North Africa)",
-  "lat": 34.0,
-  "lon": 5.0,
-  "region": "North Africa",
-  "kind": "region",
-  "count": 8,
-  "pages": [
-   "017",
-   "024",
-   "029",
-   "031",
-   "035",
-   "042",
-   "047",
-   "048"
-  ],
-  "originals": [
-   "Barb[eria]",
-   "Barbarescha",
-   "barbaresche",
-   "barbarescho",
-   "barbaresco / barbaresca",
-   "bareb[er]i / bareo"
-  ],
-  "roles": {
-   "origin": 8
   }
  },
  {
@@ -1054,6 +1023,34 @@
   "roles": {
    "origin": 4,
    "market": 4
+  }
+ },
+ {
+  "name": "Barbary (North Africa)",
+  "lat": 34.0,
+  "lon": 5.0,
+  "region": "North Africa",
+  "kind": "region",
+  "count": 7,
+  "pages": [
+   "017",
+   "024",
+   "029",
+   "031",
+   "042",
+   "047",
+   "048"
+  ],
+  "originals": [
+   "Barbarescha",
+   "barbaresche",
+   "barbarescho",
+   "barbaresco / barbaresca",
+   "bareb[er]i / bareo",
+   "dbarbarea (Barbaria)"
+  ],
+  "roles": {
+   "origin": 7
   }
  },
  {
@@ -1226,6 +1223,58 @@
   }
  },
  {
+  "name": "Tortosa",
+  "lat": 40.8126,
+  "lon": 0.5214,
+  "region": "Catalonia",
+  "kind": "city",
+  "count": 5,
+  "pages": [
+   "008",
+   "009",
+   "017",
+   "019",
+   "031"
+  ],
+  "originals": [
+   "dtortosa",
+   "torabba d(e)lgroues",
+   "tortosa",
+   "tortosino"
+  ],
+  "roles": {
+   "market": 3,
+   "origin": 2
+  }
+ },
+ {
+  "name": "Majorca",
+  "lat": 39.5696,
+  "lon": 2.6502,
+  "region": "Balearics",
+  "kind": "island",
+  "count": 5,
+  "pages": [
+   "015",
+   "016",
+   "017",
+   "035",
+   "038"
+  ],
+  "originals": [
+   "Ma[i]olicha[?]",
+   "Maiolicha",
+   "Maiolicha / Maioria",
+   "Manolicha / amanolicha"
+  ],
+  "roles": {
+   "market": 1,
+   "pivot": 2,
+   "destination": 1,
+   "origin": 1
+  }
+ },
+ {
   "name": "Cyprus",
   "lat": 35.0,
   "lon": 33.4,
@@ -1302,55 +1351,6 @@
   }
  },
  {
-  "name": "Como",
-  "lat": 45.8081,
-  "lon": 9.0852,
-  "region": "Lombardy",
-  "kind": "city",
-  "count": 4,
-  "pages": [
-   "005",
-   "010",
-   "035",
-   "045"
-  ],
-  "originals": [
-   "chomo",
-   "chomo[?]",
-   "come",
-   "como"
-  ],
-  "roles": {
-   "origin": 2,
-   "mentioned": 1,
-   "market": 1
-  }
- },
- {
-  "name": "Tortosa",
-  "lat": 40.8126,
-  "lon": 0.5214,
-  "region": "Catalonia",
-  "kind": "city",
-  "count": 4,
-  "pages": [
-   "008",
-   "009",
-   "017",
-   "031"
-  ],
-  "originals": [
-   "dtortosa",
-   "torabba d(e)lgroues",
-   "tortosa",
-   "tortosino"
-  ],
-  "roles": {
-   "market": 3,
-   "origin": 1
-  }
- },
- {
   "name": "Cremona",
   "lat": 45.1332,
   "lon": 10.0227,
@@ -1369,31 +1369,6 @@
   ],
   "roles": {
    "market": 4
-  }
- },
- {
-  "name": "Majorca",
-  "lat": 39.5696,
-  "lon": 2.6502,
-  "region": "Balearics",
-  "kind": "island",
-  "count": 4,
-  "pages": [
-   "015",
-   "016",
-   "017",
-   "038"
-  ],
-  "originals": [
-   "Ma[i]olicha[?]",
-   "Maiolicha",
-   "Maiolicha / Maioria",
-   "Manolicha / amanolicha"
-  ],
-  "roles": {
-   "market": 1,
-   "pivot": 2,
-   "origin": 1
   }
  },
  {
@@ -1461,6 +1436,28 @@
   "roles": {
    "market": 3,
    "origin": 1
+  }
+ },
+ {
+  "name": "Como",
+  "lat": 45.8081,
+  "lon": 9.0852,
+  "region": "Lombardy",
+  "kind": "city",
+  "count": 3,
+  "pages": [
+   "005",
+   "010",
+   "045"
+  ],
+  "originals": [
+   "chomo",
+   "come",
+   "como"
+  ],
+  "roles": {
+   "origin": 2,
+   "mentioned": 1
   }
  },
  {
@@ -1662,28 +1659,6 @@
   }
  },
  {
-  "name": "Mantua",
-  "lat": 45.1564,
-  "lon": 10.7914,
-  "region": "Lombardy",
-  "kind": "city",
-  "count": 3,
-  "pages": [
-   "024",
-   "035",
-   "041"
-  ],
-  "originals": [
-   "Mantove[?]",
-   "mantova",
-   "mentova [?]"
-  ],
-  "roles": {
-   "mentioned": 1,
-   "market": 2
-  }
- },
- {
   "name": "Malta",
   "lat": 35.8997,
   "lon": 14.5146,
@@ -1871,6 +1846,26 @@
   }
  },
  {
+  "name": "Mantua",
+  "lat": 45.1564,
+  "lon": 10.7914,
+  "region": "Lombardy",
+  "kind": "city",
+  "count": 2,
+  "pages": [
+   "024",
+   "041"
+  ],
+  "originals": [
+   "mantova",
+   "mentova [?]"
+  ],
+  "roles": {
+   "mentioned": 1,
+   "market": 1
+  }
+ },
+ {
   "name": "Aleppo",
   "lat": 36.2021,
   "lon": 37.1343,
@@ -2025,22 +2020,23 @@
   }
  },
  {
-  "name": "Barbary",
-  "lat": 34.0,
-  "lon": 5.0,
-  "region": "North Africa",
-  "kind": "region",
+  "name": "Methoni (Modon)",
+  "lat": 36.8197,
+  "lon": 21.7039,
+  "region": "Aegean",
+  "kind": "city",
   "count": 2,
   "pages": [
    "035",
-   "051"
+   "059"
   ],
   "originals": [
-   "barbarini (de spçi)",
-   "baruantk[?]"
+   "Modone",
+   "amo[?]done / Modone"
   ],
   "roles": {
-   "origin": 2
+   "origin": 1,
+   "mentioned": 1
   }
  },
  {
@@ -2801,23 +2797,6 @@
   }
  },
  {
-  "name": "India",
-  "lat": 21.0,
-  "lon": 78.0,
-  "region": "India",
-  "kind": "region",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "l'ondia/l'ondra[?]"
-  ],
-  "roles": {
-   "market": 1
-  }
- },
- {
   "name": "Beirut",
   "lat": 33.8938,
   "lon": 35.5018,
@@ -2828,10 +2807,10 @@
    "035"
   ],
   "originals": [
-   "Beta[?]"
+   "Baruti"
   ],
   "roles": {
-   "market": 1
+   "origin": 1
   }
  },
  {
@@ -3481,6 +3460,23 @@
   }
  },
  {
+  "name": "Barbary",
+  "lat": 34.0,
+  "lon": 5.0,
+  "region": "North Africa",
+  "kind": "region",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "barbarini (de spçi)"
+  ],
+  "roles": {
+   "origin": 1
+  }
+ },
+ {
   "name": "Istanbul",
   "lat": 41.0082,
   "lon": 28.9784,
@@ -3560,23 +3556,6 @@
   ],
   "originals": [
    "ponente"
-  ],
-  "roles": {
-   "mentioned": 1
-  }
- },
- {
-  "name": "Methoni (Modon)",
-  "lat": 36.8197,
-  "lon": 21.7039,
-  "region": "Aegean",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "059"
-  ],
-  "originals": [
-   "amo[?]done / Modone"
   ],
   "roles": {
    "mentioned": 1

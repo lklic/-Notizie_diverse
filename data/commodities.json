@@ -32,10 +32,11 @@
  {
   "name": "wax",
   "category": "other",
-  "count": 9,
+  "count": 10,
   "pages": [
    "005",
    "015",
+   "019",
    "021",
    "022",
    "029",
@@ -45,6 +46,7 @@
    "053"
   ],
   "originals": [
+   "Ciera",
    "cera",
    "cerd(u)ra (Camslory)",
    "ciera"
@@ -112,6 +114,7 @@
    "054"
   ],
   "originals": [
+   "Zafferano",
    "afferano",
    "zaffarano",
    "zafferano",
@@ -156,10 +159,32 @@
    "053"
   ],
   "originals": [
+   "Sete / Seta",
    "seda",
    "seta",
    "seta / sete",
    "sete"
+  ]
+ },
+ {
+  "name": "copper",
+  "category": "metal",
+  "count": 8,
+  "pages": [
+   "019",
+   "022",
+   "026",
+   "031",
+   "032",
+   "035",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Rame",
+   "ame / rame",
+   "rame",
+   "rami"
   ]
  },
  {
@@ -177,6 +202,7 @@
    "050"
   ],
   "originals": [
+   "Allume",
    "allume",
    "allume / acale[?]",
    "aludi",
@@ -228,6 +254,68 @@
   ]
  },
  {
+  "name": "ginger",
+  "category": "spice",
+  "count": 7,
+  "pages": [
+   "019",
+   "021",
+   "026",
+   "031",
+   "035",
+   "038",
+   "049"
+  ],
+  "originals": [
+   "Giengiovo",
+   "gengiovo",
+   "gengiovo saunolo",
+   "ghonelyrona",
+   "giengiovi",
+   "gunghouy (gengiovi)"
+  ]
+ },
+ {
+  "name": "almonds",
+  "category": "foodstuff",
+  "count": 7,
+  "pages": [
+   "019",
+   "038",
+   "045",
+   "047",
+   "051",
+   "052",
+   "053"
+  ],
+  "originals": [
+   "Amandorle",
+   "amandoule",
+   "mandorle",
+   "mandrele",
+   "mandula"
+  ]
+ },
+ {
+  "name": "pearls",
+  "category": "other",
+  "count": 7,
+  "pages": [
+   "021",
+   "031",
+   "035",
+   "039",
+   "041",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Perle",
+   "perle",
+   "porli d(i) 300"
+  ]
+ },
+ {
   "name": "iron",
   "category": "metal",
   "count": 7,
@@ -246,6 +334,26 @@
   ]
  },
  {
+  "name": "fustians",
+  "category": "cloth",
+  "count": 7,
+  "pages": [
+   "035",
+   "037",
+   "044",
+   "045",
+   "047",
+   "048",
+   "053"
+  ],
+  "originals": [
+   "Fustani",
+   "fustani",
+   "fustanj",
+   "fustany"
+  ]
+ },
+ {
   "name": "dates",
   "category": "foodstuff",
   "count": 6,
@@ -258,10 +366,10 @@
    "047"
   ],
   "originals": [
+   "Datteri",
    "dalle",
    "datteri",
-   "dattery",
-   "dattory"
+   "dattery"
   ]
  },
  {
@@ -295,103 +403,11 @@
    "051"
   ],
   "originals": [
+   "Pepe",
    "il pepe",
    "pape / pepe",
    "paper (pepe)",
    "pepe"
-  ]
- },
- {
-  "name": "ginger",
-  "category": "spice",
-  "count": 6,
-  "pages": [
-   "019",
-   "021",
-   "026",
-   "031",
-   "038",
-   "049"
-  ],
-  "originals": [
-   "gengiovo",
-   "gengiovo saunolo",
-   "ghonelyrona",
-   "gunghouy (gengiovi)",
-   "zinghoro / zingoro",
-   "zunghero"
-  ]
- },
- {
-  "name": "pearls",
-  "category": "other",
-  "count": 6,
-  "pages": [
-   "021",
-   "031",
-   "039",
-   "041",
-   "051",
-   "052"
-  ],
-  "originals": [
-   "perle",
-   "porli d(i) 300"
-  ]
- },
- {
-  "name": "copper",
-  "category": "metal",
-  "count": 6,
-  "pages": [
-   "022",
-   "026",
-   "031",
-   "032",
-   "051",
-   "052"
-  ],
-  "originals": [
-   "ame / rame",
-   "rame",
-   "rami"
-  ]
- },
- {
-  "name": "fustians",
-  "category": "cloth",
-  "count": 6,
-  "pages": [
-   "037",
-   "044",
-   "045",
-   "047",
-   "048",
-   "053"
-  ],
-  "originals": [
-   "fustani",
-   "fustanj",
-   "fustany"
-  ]
- },
- {
-  "name": "almonds",
-  "category": "foodstuff",
-  "count": 6,
-  "pages": [
-   "038",
-   "045",
-   "047",
-   "051",
-   "052",
-   "053"
-  ],
-  "originals": [
-   "amandoule",
-   "mandorle",
-   "mandrele",
-   "mandula"
   ]
  },
  {
@@ -424,29 +440,11 @@
    "045"
   ],
   "originals": [
+   "Chotoni",
    "abonbarga / bambagia",
    "banbere / bambagia",
    "bombasi",
-   "chotonj/cotone",
    "cotone"
-  ]
- },
- {
-  "name": "cinnamon",
-  "category": "spice",
-  "count": 5,
-  "pages": [
-   "019",
-   "021",
-   "035",
-   "037",
-   "038"
-  ],
-  "originals": [
-   "chanella",
-   "channella",
-   "dachynamonta",
-   "nanomomo (canamomo)"
   ]
  },
  {
@@ -461,8 +459,44 @@
    "052"
   ],
   "originals": [
+   "Mele",
    "e mele",
    "mele"
+  ]
+ },
+ {
+  "name": "cinnamon",
+  "category": "spice",
+  "count": 5,
+  "pages": [
+   "019",
+   "021",
+   "035",
+   "037",
+   "038"
+  ],
+  "originals": [
+   "Channella",
+   "chanella",
+   "dachynamonta",
+   "nanomomo (canamomo)"
+  ]
+ },
+ {
+  "name": "sugar",
+  "category": "spice",
+  "count": 5,
+  "pages": [
+   "019",
+   "038",
+   "042",
+   "044",
+   "049"
+  ],
+  "originals": [
+   "zovronto",
+   "zucchero",
+   "zucharj"
   ]
  },
  {
@@ -519,6 +553,24 @@
   ]
  },
  {
+  "name": "wine",
+  "category": "foodstuff",
+  "count": 5,
+  "pages": [
+   "035",
+   "037",
+   "043",
+   "049",
+   "050"
+  ],
+  "originals": [
+   "Vini",
+   "vinj",
+   "vino",
+   "vono"
+  ]
+ },
+ {
   "name": "spun gold thread",
   "category": "metal",
   "count": 4,
@@ -534,22 +586,6 @@
   ]
  },
  {
-  "name": "camphor",
-  "category": "spice",
-  "count": 4,
-  "pages": [
-   "019",
-   "035",
-   "038",
-   "051"
-  ],
-  "originals": [
-   "camfora",
-   "canfora",
-   "ghanfora"
-  ]
- },
- {
   "name": "cloves",
   "category": "spice",
   "count": 4,
@@ -560,43 +596,41 @@
    "051"
   ],
   "originals": [
+   "Gherofani",
    "charofani",
-   "charofany",
-   "garofani"
+   "garofani",
+   "gharofani"
   ]
  },
  {
-  "name": "zedoary",
+  "name": "mace",
   "category": "spice",
   "count": 4,
   "pages": [
    "019",
    "035",
-   "038",
    "051"
   ],
   "originals": [
-   "zasalviga[?]",
-   "zettoaria",
-   "zettobarra",
-   "zettovaria"
+   "Macie",
+   "Macis",
+   "mace",
+   "macie"
   ]
  },
  {
-  "name": "gum",
-  "category": "other",
+  "name": "verdigris",
+  "category": "dye",
   "count": 4,
   "pages": [
-   "022",
-   "026",
-   "029",
-   "035"
+   "019",
+   "031",
+   "038",
+   "040"
   ],
   "originals": [
-   "golla / gum[?]",
-   "goma/goms",
-   "gomma",
-   "gomm̄"
+   "verdarame",
+   "verderame"
   ]
  },
  {
@@ -611,38 +645,6 @@
   ],
   "originals": [
    "formaggio"
-  ]
- },
- {
-  "name": "wine",
-  "category": "foodstuff",
-  "count": 4,
-  "pages": [
-   "037",
-   "043",
-   "049",
-   "050"
-  ],
-  "originals": [
-   "vinj",
-   "vino",
-   "vono"
-  ]
- },
- {
-  "name": "sugar",
-  "category": "spice",
-  "count": 4,
-  "pages": [
-   "038",
-   "042",
-   "044",
-   "049"
-  ],
-  "originals": [
-   "zovronto",
-   "zucchero",
-   "zucharj"
   ]
  },
  {
@@ -699,8 +701,22 @@
    "031"
   ],
   "originals": [
-   "pepe lungho",
-   "pepe lungo"
+   "pepe lungho"
+  ]
+ },
+ {
+  "name": "hazelnuts",
+  "category": "foodstuff",
+  "count": 3,
+  "pages": [
+   "019",
+   "043",
+   "047"
+  ],
+  "originals": [
+   "Avellane",
+   "nodola",
+   "novelle / nocelle"
   ]
  },
  {
@@ -713,9 +729,80 @@
    "035"
   ],
   "originals": [
-   "Jndaco",
-   "indacho",
+   "Indacho",
    "mdorso (indaco?)"
+  ]
+ },
+ {
+  "name": "lac",
+  "category": "dye",
+  "count": 3,
+  "pages": [
+   "019",
+   "031",
+   "035"
+  ],
+  "originals": [
+   "Laccha",
+   "laccha",
+   "lacha biruda"
+  ]
+ },
+ {
+  "name": "zedoary",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "019",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "zetto varia",
+   "zettoaria",
+   "zettovaria"
+  ]
+ },
+ {
+  "name": "cubebs",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "019",
+   "031",
+   "038"
+  ],
+  "originals": [
+   "chubebe",
+   "ghubebe",
+   "gubebe"
+  ]
+ },
+ {
+  "name": "cardamoms",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "019",
+   "031",
+   "038"
+  ],
+  "originals": [
+   "chardamomi"
+  ]
+ },
+ {
+  "name": "unidentified",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "019",
+   "035"
+  ],
+  "originals": [
+   "Albintoni(?)",
+   "Giechoma(?)",
+   "linadia"
   ]
  },
  {
@@ -731,6 +818,21 @@
    "scimonea",
    "shamonaza",
    "shamonoa[?]"
+  ]
+ },
+ {
+  "name": "gum",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "022",
+   "026",
+   "029"
+  ],
+  "originals": [
+   "golla / gum[?]",
+   "gomma",
+   "gomm̄"
   ]
  },
  {
@@ -791,20 +893,6 @@
   ]
  },
  {
-  "name": "verdigris",
-  "category": "dye",
-  "count": 3,
-  "pages": [
-   "031",
-   "038",
-   "040"
-  ],
-  "originals": [
-   "verdarame",
-   "verderame"
-  ]
- },
- {
   "name": "mastic",
   "category": "spice",
   "count": 3,
@@ -820,18 +908,32 @@
   ]
  },
  {
-  "name": "nutmeg",
+  "name": "camphor",
   "category": "spice",
   "count": 3,
   "pages": [
-   "031",
    "035",
+   "038",
    "051"
   ],
   "originals": [
-   "noce (mosstarde)",
-   "noce mosc[ade]",
-   "noce moschada"
+   "Chanfora",
+   "canfora",
+   "ghanfora"
+  ]
+ },
+ {
+  "name": "orpiment",
+  "category": "dye",
+  "count": 3,
+  "pages": [
+   "035",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Horpimento",
+   "orpimento"
   ]
  },
  {
@@ -915,7 +1017,7 @@
   ]
  },
  {
-  "name": "incense",
+  "name": "frankincense",
   "category": "spice",
   "count": 2,
   "pages": [
@@ -923,8 +1025,21 @@
    "035"
   ],
   "originals": [
-   "Jncenso",
+   "Incenso",
    "incenso"
+  ]
+ },
+ {
+  "name": "ivory",
+  "category": "hide-leather",
+  "count": 2,
+  "pages": [
+   "019",
+   "046"
+  ],
+  "originals": [
+   "avolio",
+   "avorio"
   ]
  },
  {
@@ -941,19 +1056,6 @@
   ]
  },
  {
-  "name": "cardamom",
-  "category": "spice",
-  "count": 2,
-  "pages": [
-   "019",
-   "051"
-  ],
-  "originals": [
-   "chardamomi",
-   "chondamomy[?]"
-  ]
- },
- {
   "name": "cassia fistula",
   "category": "spice",
   "count": 2,
@@ -962,20 +1064,8 @@
    "038"
   ],
   "originals": [
-   "chassafistola",
-   "chassia fistola"
-  ]
- },
- {
-  "name": "soap",
-  "category": "other",
-  "count": 2,
-  "pages": [
-   "019",
-   "038"
-  ],
-  "originals": [
-   "sapone"
+   "chassia fistola",
+   "chassiafistola"
   ]
  },
  {
@@ -988,6 +1078,19 @@
   ],
   "originals": [
    "spade"
+  ]
+ },
+ {
+  "name": "paper",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "020",
+   "035"
+  ],
+  "originals": [
+   "Charte",
+   "pape (paper, as packing)"
   ]
  },
  {
@@ -1134,6 +1237,19 @@
   ]
  },
  {
+  "name": "nutmeg",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "031",
+   "051"
+  ],
+  "originals": [
+   "noce (mosstarde)",
+   "noce moschada"
+  ]
+ },
+ {
   "name": "turbith",
   "category": "spice",
   "count": 2,
@@ -1143,31 +1259,6 @@
   ],
   "originals": [
    "turbiti"
-  ]
- },
- {
-  "name": "cardamoms",
-  "category": "spice",
-  "count": 2,
-  "pages": [
-   "031",
-   "038"
-  ],
-  "originals": [
-   "chardamomi"
-  ]
- },
- {
-  "name": "cubebs",
-  "category": "spice",
-  "count": 2,
-  "pages": [
-   "031",
-   "038"
-  ],
-  "originals": [
-   "ghubebe",
-   "gubebe"
   ]
  },
  {
@@ -1235,6 +1326,18 @@
   ]
  },
  {
+  "name": "ginger of all sorts",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Giengiovi d(i) tutte sorti",
+   "Zenggiovo d(i) tutte sorte"
+  ]
+ },
+ {
   "name": "raisins",
   "category": "foodstuff",
   "count": 2,
@@ -1243,7 +1346,7 @@
    "053"
   ],
   "originals": [
-   "uve passe",
+   "Uve passe",
    "zibibbo"
   ]
  },
@@ -1256,8 +1359,34 @@
    "038"
   ],
   "originals": [
-   "chappori",
-   "ghapparj"
+   "Chapperi",
+   "chappori"
+  ]
+ },
+ {
+  "name": "ducats",
+  "category": "coin",
+  "count": 2,
+  "pages": [
+   "035",
+   "044"
+  ],
+  "originals": [
+   "Duchati",
+   "duschati"
+  ]
+ },
+ {
+  "name": "ivory tusks",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "035",
+   "038"
+  ],
+  "originals": [
+   "Denti d'avorio",
+   "denti d'avorio"
   ]
  },
  {
@@ -1297,18 +1426,6 @@
   "originals": [
    "bronso",
    "bronza"
-  ]
- },
- {
-  "name": "orpiment",
-  "category": "dye",
-  "count": 2,
-  "pages": [
-   "038",
-   "051"
-  ],
-  "originals": [
-   "orpimento"
   ]
  },
  {
@@ -1361,19 +1478,6 @@
   "originals": [
    "pellame",
    "pellamj"
-  ]
- },
- {
-  "name": "hazelnuts",
-  "category": "foodstuff",
-  "count": 2,
-  "pages": [
-   "043",
-   "047"
-  ],
-  "originals": [
-   "nodola",
-   "novelle / nocelle"
   ]
  },
  {
@@ -1958,58 +2062,124 @@
   ]
  },
  {
-  "name": "cotton (raw and spun/thread)",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "019"
-  ],
-  "originals": [
-   "sotony soda / sotony filah"
-  ]
- },
- {
-  "name": "rhubarb (medicinal)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "019"
-  ],
-  "originals": [
-   "sherbebe[?]"
-  ]
- },
- {
-  "name": "yarn / worsted",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "019"
-  ],
-  "originals": [
-   "stame"
-  ]
- },
- {
-  "name": "pine-nuts / pignoni",
+  "name": "cooked honey / syrup",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "019"
   ],
   "originals": [
-   "pignoni"
+   "mele chotto"
   ]
  },
  {
-  "name": "ointment",
+  "name": "raw cotton",
   "category": "other",
   "count": 1,
   "pages": [
    "019"
   ],
   "originals": [
-   "ungonento"
+   "chotoni sodi"
+  ]
+ },
+ {
+  "name": "spun cotton",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "chotoni filati"
+  ]
+ },
+ {
+  "name": "clove stalks",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "fusti d'essi"
+  ]
+ },
+ {
+  "name": "galingale",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "ghaligha"
+  ]
+ },
+ {
+  "name": "hard soap",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "sapone sodo"
+  ]
+ },
+ {
+  "name": "cinnabar",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "cinabro"
+  ]
+ },
+ {
+  "name": "realgar",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "Risalghallo"
+  ]
+ },
+ {
+  "name": "unidentified (alquifoux?)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "achofollo"
+  ]
+ },
+ {
+  "name": "pine kernels",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "pignioni"
+  ]
+ },
+ {
+  "name": "baselards (daggers)",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "basalardi"
   ]
  },
  {
@@ -2032,17 +2202,6 @@
   ],
   "originals": [
    "ghatalognia (panni)"
-  ]
- },
- {
-  "name": "paper",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "020"
-  ],
-  "originals": [
-   "pape (paper, as packing)"
   ]
  },
  {
@@ -3465,17 +3624,6 @@
   ]
  },
  {
-  "name": "lac",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "031"
-  ],
-  "originals": [
-   "lacha biruda"
-  ]
- },
- {
   "name": "refined sugar of two/three boilings",
   "category": "foodstuff",
   "count": 1,
@@ -4290,39 +4438,6 @@
   ]
  },
  {
-  "name": "picked/selected pepper",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "pepe aguinte"
-  ]
- },
- {
-  "name": "ginger of all sorts",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "gengiovo e tutte sorti"
-  ]
- },
- {
-  "name": "fine ginger",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "gengiovo fini"
-  ]
- },
- {
   "name": "green ginger",
   "category": "spice",
   "count": 1,
@@ -4330,62 +4445,73 @@
    "035"
   ],
   "originals": [
-   "gengiovo verde"
+   "Giengiovi verdi"
   ]
  },
  {
-  "name": "mezzina ginger",
+  "name": "green ginger in … (?)",
   "category": "spice",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "gomenzina[?]"
+   "Giengiovo in na[...] verdi"
   ]
  },
  {
-  "name": "lacca/lac",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "lacha"
-  ]
- },
- {
-  "name": "brazilwood",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "verzino"
-  ]
- },
- {
-  "name": "benzoin",
+  "name": "wormseed",
   "category": "spice",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "borsamini/borsano"
+   "Semenzina"
   ]
  },
  {
-  "name": "aloe",
+  "name": "zedoary (?)",
   "category": "spice",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "aloe"
+   "Zettodaria(?)"
+  ]
+ },
+ {
+  "name": "nuts (nutmegs?)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Noci"
+  ]
+ },
+ {
+  "name": "nutmegs",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Nocie mos(chade)(?)"
+  ]
+ },
+ {
+  "name": "aloes",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Aloe"
   ]
  },
  {
@@ -4396,40 +4522,117 @@
    "035"
   ],
   "originals": [
-   "ghalingha"
+   "Ghalingha"
   ]
  },
  {
-  "name": "ivory tusks (?)",
+  "name": "brazilwood",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Verzino"
+  ]
+ },
+ {
+  "name": "small spices",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Spezie minute"
+  ]
+ },
+ {
+  "name": "satin (?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Raso(?)"
+  ]
+ },
+ {
+  "name": "bocasins (fine cotton cloth)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Bocchaccini"
+  ]
+ },
+ {
+  "name": "borax (?)",
   "category": "other",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "denti barnoro[?]"
+   "Borragio(?)"
   ]
  },
  {
-  "name": "pearl",
-  "category": "other",
+  "name": "powdered sugar",
+  "category": "foodstuff",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "perla"
+   "Polvere d(i) zucchero"
   ]
  },
  {
-  "name": "copper (?)",
-  "category": "metal",
+  "name": "cash in bezants",
+  "category": "coin",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "rame[?]"
+   "D(ana)r(i)(?) chontanti ... d(i) bisanti"
+  ]
+ },
+ {
+  "name": "kermes",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Grana"
+  ]
+ },
+ {
+  "name": "vair",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Vai"
+  ]
+ },
+ {
+  "name": "marten skins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Martore"
   ]
  },
  {
@@ -4565,6 +4768,17 @@
   ]
  },
  {
+  "name": "soap",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "sapone"
+  ]
+ },
+ {
   "name": "sulphur in tubes",
   "category": "other",
   "count": 1,
@@ -4606,17 +4820,6 @@
   ],
   "originals": [
    "robbia"
-  ]
- },
- {
-  "name": "ivory tusks",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "denti d'avorio"
   ]
  },
  {
@@ -5181,17 +5384,6 @@
   ]
  },
  {
-  "name": "ducats",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "duschati"
-  ]
- },
- {
   "name": "sterlings (coin)",
   "category": "coin",
   "count": 1,
@@ -5299,17 +5491,6 @@
   ],
   "originals": [
    "arvento / argentaria"
-  ]
- },
- {
-  "name": "ivory",
-  "category": "hide-leather",
-  "count": 1,
-  "pages": [
-   "046"
-  ],
-  "originals": [
-   "avorio"
   ]
  },
  {
@@ -5863,17 +6044,6 @@
   ]
  },
  {
-  "name": "mace",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "mace"
-  ]
- },
- {
   "name": "ginger conserve",
   "category": "spice",
   "count": 1,
@@ -5893,6 +6063,17 @@
   ],
   "originals": [
    "aloe partico"
+  ]
+ },
+ {
+  "name": "cardamom",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "chondamomy[?]"
   ]
  },
  {

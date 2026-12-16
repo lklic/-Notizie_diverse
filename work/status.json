@@ -3,16 +3,16 @@
   "lines": 6,
   "text_lines": 6,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
+  "compared": true,
   "adj_fable": false,
   "adj_astra": false,
   "merged": false,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "needs-adjudication"
  },
  "002": {
   "lines": 0,
@@ -64,7 +64,7 @@
   "text_lines": 43,
   "htr": true,
   "read_fable": false,
-  "read_astra": false,
+  "read_astra": true,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -72,7 +72,7 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "unread"
+  "stage": "reading"
  },
  "006": {
   "lines": 46,
@@ -137,7 +137,7 @@
  "010": {
   "lines": 35,
   "text_lines": 33,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -152,7 +152,7 @@
  "011": {
   "lines": 33,
   "text_lines": 30,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -167,7 +167,7 @@
  "012": {
   "lines": 31,
   "text_lines": 31,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -182,7 +182,7 @@
  "013": {
   "lines": 40,
   "text_lines": 37,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -197,7 +197,7 @@
  "014": {
   "lines": 35,
   "text_lines": 35,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -212,7 +212,7 @@
  "015": {
   "lines": 32,
   "text_lines": 31,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -227,7 +227,7 @@
  "016": {
   "lines": 37,
   "text_lines": 37,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -242,7 +242,7 @@
  "017": {
   "lines": 40,
   "text_lines": 38,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -257,7 +257,7 @@
  "018": {
   "lines": 41,
   "text_lines": 41,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -272,7 +272,7 @@
  "019": {
   "lines": 45,
   "text_lines": 41,
-  "htr": false,
+  "htr": true,
   "read_fable": true,
   "read_astra": true,
   "compared": true,
@@ -280,14 +280,14 @@
   "adj_astra": true,
   "merged": true,
   "debate": true,
-  "arbitrated": false,
+  "arbitrated": true,
   "final": false,
-  "stage": "needs-arbiter"
+  "stage": "consensus"
  },
  "020": {
   "lines": 35,
   "text_lines": 34,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -302,7 +302,7 @@
  "021": {
   "lines": 46,
   "text_lines": 44,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -317,7 +317,7 @@
  "022": {
   "lines": 38,
   "text_lines": 36,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -332,7 +332,7 @@
  "023": {
   "lines": 57,
   "text_lines": 50,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -347,7 +347,7 @@
  "024": {
   "lines": 42,
   "text_lines": 42,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -362,7 +362,7 @@
  "025": {
   "lines": 57,
   "text_lines": 56,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -377,7 +377,7 @@
  "026": {
   "lines": 64,
   "text_lines": 63,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -392,7 +392,7 @@
  "027": {
   "lines": 67,
   "text_lines": 63,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -407,7 +407,7 @@
  "028": {
   "lines": 93,
   "text_lines": 83,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -422,7 +422,7 @@
  "029": {
   "lines": 95,
   "text_lines": 95,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -437,7 +437,7 @@
  "030": {
   "lines": 42,
   "text_lines": 41,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -452,7 +452,7 @@
  "031": {
   "lines": 42,
   "text_lines": 41,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -467,7 +467,7 @@
  "032": {
   "lines": 40,
   "text_lines": 38,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -490,14 +490,14 @@
   "adj_astra": true,
   "merged": true,
   "debate": true,
-  "arbitrated": false,
+  "arbitrated": true,
   "final": false,
-  "stage": "needs-arbiter"
+  "stage": "consensus"
  },
  "034": {
   "lines": 36,
   "text_lines": 35,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -512,7 +512,7 @@
  "035": {
   "lines": 131,
   "text_lines": 124,
-  "htr": false,
+  "htr": true,
   "read_fable": true,
   "read_astra": true,
   "compared": true,
@@ -520,14 +520,14 @@
   "adj_astra": true,
   "merged": true,
   "debate": true,
-  "arbitrated": false,
+  "arbitrated": true,
   "final": false,
-  "stage": "needs-arbiter"
+  "stage": "consensus"
  },
  "036": {
   "lines": 31,
   "text_lines": 31,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -542,7 +542,7 @@
  "037": {
   "lines": 45,
   "text_lines": 44,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -557,7 +557,7 @@
  "038": {
   "lines": 39,
   "text_lines": 39,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -572,7 +572,7 @@
  "039": {
   "lines": 43,
   "text_lines": 41,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -587,7 +587,7 @@
  "040": {
   "lines": 40,
   "text_lines": 39,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -602,7 +602,7 @@
  "041": {
   "lines": 41,
   "text_lines": 39,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -617,7 +617,7 @@
  "042": {
   "lines": 41,
   "text_lines": 36,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -632,7 +632,7 @@
  "043": {
   "lines": 35,
   "text_lines": 33,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -647,7 +647,7 @@
  "044": {
   "lines": 36,
   "text_lines": 35,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -662,7 +662,7 @@
  "045": {
   "lines": 43,
   "text_lines": 42,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -677,7 +677,7 @@
  "046": {
   "lines": 41,
   "text_lines": 41,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -692,7 +692,7 @@
  "047": {
   "lines": 39,
   "text_lines": 38,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -707,7 +707,7 @@
  "048": {
   "lines": 37,
   "text_lines": 36,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -722,7 +722,7 @@
  "049": {
   "lines": 42,
   "text_lines": 41,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -737,7 +737,7 @@
  "050": {
   "lines": 37,
   "text_lines": 35,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -752,7 +752,7 @@
  "051": {
   "lines": 36,
   "text_lines": 35,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -767,7 +767,7 @@
  "052": {
   "lines": 40,
   "text_lines": 39,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -782,7 +782,7 @@
  "053": {
   "lines": 35,
   "text_lines": 34,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -797,7 +797,7 @@
  "054": {
   "lines": 41,
   "text_lines": 30,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -812,7 +812,7 @@
  "055": {
   "lines": 75,
   "text_lines": 72,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -827,7 +827,7 @@
  "056": {
   "lines": 29,
   "text_lines": 29,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -842,7 +842,7 @@
  "057": {
   "lines": 1,
   "text_lines": 0,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -857,7 +857,7 @@
  "058": {
   "lines": 43,
   "text_lines": 39,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -872,7 +872,7 @@
  "059": {
   "lines": 38,
   "text_lines": 37,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -887,7 +887,7 @@
  "060": {
   "lines": 25,
   "text_lines": 18,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -902,7 +902,7 @@
  "061": {
   "lines": 48,
   "text_lines": 39,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -917,7 +917,7 @@
  "062": {
   "lines": 33,
   "text_lines": 28,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -932,7 +932,7 @@
  "063": {
   "lines": 27,
   "text_lines": 26,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -947,7 +947,7 @@
  "064": {
   "lines": 0,
   "text_lines": 0,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -962,7 +962,7 @@
  "065": {
   "lines": 0,
   "text_lines": 0,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -977,7 +977,7 @@
  "066": {
   "lines": 0,
   "text_lines": 0,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -992,7 +992,7 @@
  "067": {
   "lines": 0,
   "text_lines": 0,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -1007,7 +1007,7 @@
  "068": {
   "lines": 8,
   "text_lines": 0,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
@@ -1022,7 +1022,7 @@
  "069": {
   "lines": 0,
   "text_lines": 0,
-  "htr": false,
+  "htr": true,
   "read_fable": false,
   "read_astra": false,
   "compared": false,
