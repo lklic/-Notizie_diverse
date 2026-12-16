@@ -1,0 +1,1994 @@
+{
+  "page": "035",
+  "adjudicator": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "17",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Numero di carta 17, cerchiato, nel margine superiore destro."
+    },
+    {
+      "n": 2,
+      "text": "+ Charicho d(i) 4 ghalee d(i) Vine",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "d(i) Vine",
+            "dlesan(?)"
+          ],
+          "chosen": "d(i) Vine",
+          "why": "Dopo la d abbreviata si distinguono l'iniziale V a doppio occhiello e i tratti di -ine; L03 comincia gia."
+        }
+      ],
+      "flag": "Intestazione continua in L03: Vine|gia."
+    },
+    {
+      "n": 3,
+      "text": "gia partite d'aprile 1419",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "gia",
+            "dria"
+          ],
+          "chosen": "gia",
+          "why": "L'iniziale ha occhiello discendente di g, seguita da i e a; manca l'asta di d richiesta da dria."
+        }
+      ],
+      "flag": "Continuazione di L02."
+    },
+    {
+      "n": 4,
+      "text": "p(er) Bruggia",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 5,
+      "text": "Pepe p° 176",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o",
+            "p°"
+          ],
+          "chosen": "p°",
+          "why": "Si vedono p con asta discendente e piccola o soprascritta; conservo p° senza sciogliere lettere assenti."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Giengiovi d(i) tutte sorti p° 234",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o",
+            "p°"
+          ],
+          "chosen": "p°",
+          "why": "Si vedono p con asta discendente e piccola o soprascritta; conservo p° senza sciogliere lettere assenti."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Channella p° 101",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o",
+            "p°"
+          ],
+          "chosen": "p°",
+          "why": "Si vedono p con asta discendente e piccola o soprascritta; conservo p° senza sciogliere lettere assenti."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Gherofani p° 33",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Gherofani p(ond)o",
+            "Gharofani p°"
+          ],
+          "chosen": "Gherofani p°",
+          "why": "Dopo h la vocale è aperta, come le e della riga, non l'ovale chiuso di a; p con o soprascritta conservato senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Semenzina p° 4",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o",
+            "p°"
+          ],
+          "chosen": "p°",
+          "why": "Si vedono p con asta discendente e piccola o soprascritta; conservo p° senza sciogliere lettere assenti."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Macis c° 8",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Macis c(holl)o",
+            "Maci(?) c°"
+          ],
+          "chosen": "Macis c°",
+          "why": "La parola termina con una s a due occhielli, non con il solo tratto di i; segue c con o soprascritta."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Uve passe c° 1",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Datteri c° 10",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Chapperi c° 1",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Zettodaria c° 4",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Zettovaria(?) c(holl)o",
+            "Zettodaria c°"
+          ],
+          "chosen": "Zettodaria c°",
+          "why": "Dopo Zetto compare una d con due occhielli, seguita dal gruppo -aria; non è il tratto basso di v. Sigla c°."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Noci c° 15",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Aloe c° 1",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ],
+      "flag": "La cifra 1 è appena oltre il riquadro; verificata nel contesto di L17."
+    },
+    {
+      "n": 17,
+      "text": "Sete fardelli 6",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 18,
+      "text": "Ghalangha c° 4",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Ghalangha c(holl)o",
+            "Ghalanga c°"
+          ],
+          "chosen": "Ghalangha c°",
+          "why": "Prima dell'ultima a si distingue l'occhiello alto con coda di h dopo g; mantengo -ngha e la sigla c°."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Verzini fasci 58",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Verzini",
+            "Verzin"
+          ],
+          "chosen": "Verzini",
+          "why": "Il gruppo finale comprende n e un ulteriore tratto di i con coda discendente; non termina alla n. Il secondo numero ha due occhielli: 58."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Spezie minute c° 126",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Laccha cholli 7",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Laccha",
+            "Cassia"
+          ],
+          "chosen": "Laccha",
+          "why": "L iniziale alta e ricurva; il gruppo interno ha due c basse e h con occhiello e coda, come Laccha in L46 e L59."
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Gurchuma(?) cholli 2",
+      "conf": 0.62,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Giechoma(?)",
+            "Gurchuma(?)"
+          ],
+          "chosen": "Gurchuma(?)",
+          "why": "G iniziale confrontabile con le altre G; seguono un gruppo breve compatibile con ur e ch con occhiello alto. Le vocali interne restano poco distinte anche nel ritaglio ampliato."
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Indacho c° 7",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Giengiovi v(er)di barili 45",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Giengiovi",
+            "Giengioli"
+          ],
+          "chosen": "Giengiovi",
+          "why": "Dopo -gio la penultima lettera ha l'occhiello e il ritorno basso della v di questa mano; la coda successiva appartiene a i, non a una l."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Fustani balle 3",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "3",
+            "2"
+          ],
+          "chosen": "3",
+          "why": "Due curve successive con strozzatura mediana e lunga coda inferiore: la stessa forma del 3 finale di 33, diversa dal 2 semplice di L22."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Chanfora c° 1",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ],
+      "flag": "La cifra 1 è fuori dal termine del riquadro; verificata nel contesto di L27."
+    },
+    {
+      "n": 27,
+      "text": "Charte ba(lle) 40",
+      "conf": 0.9,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 28,
+      "text": "p(er) Londra",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 29,
+      "text": "Pepe p° 183",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o 183",
+            "p° 182"
+          ],
+          "chosen": "p° 183",
+          "why": "La cifra finale ha due curve e strozzatura centrale, come il 3 di L25; il 2 di 52 subito sotto ha una sola curva. Conservata p°."
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "text": "Giengiovi d(i) tutte sorti p° 52",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o",
+            "p°"
+          ],
+          "chosen": "p°",
+          "why": "Si vedono p con asta discendente e piccola o soprascritta; conservo p° senza sciogliere lettere assenti."
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "text": "Chanella cholli 26",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 32,
+      "text": "Gherofani p° 25",
+      "conf": 0.86,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Gherofani p(ond)o",
+            "Ghrofani(?) p°"
+          ],
+          "chosen": "Gherofani p°",
+          "why": "Fra h e o restano due piccoli elementi, compatibili con e aperta e r contratta, come negli altri Gherofani; la sigla è p°."
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "text": "Noci",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Nome della merce; unità e quantità in L34."
+    },
+    {
+      "n": 34,
+      "text": "p° 2",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o",
+            "p°"
+          ],
+          "chosen": "p°",
+          "why": "Si vedono p con asta discendente e piccola o soprascritta; conservo p° senza sciogliere lettere assenti."
+        }
+      ],
+      "flag": "Unità e quantità di L33; p° è appena a sinistra del riquadro."
+    },
+    {
+      "n": 35,
+      "text": "Seta fardelli 1",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "La cifra 1 è oltre il riquadro; verificata nel contesto di L36."
+    },
+    {
+      "n": 36,
+      "text": "Verzino fasci 12",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 37,
+      "text": "Macis cholli 3",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Macis",
+            "Maci(?)"
+          ],
+          "chosen": "Macis",
+          "why": "La lettera finale è la s a due occhielli già presente in L10; non è una semplice i."
+        },
+        {
+          "options": [
+            "3",
+            "2"
+          ],
+          "chosen": "3",
+          "why": "Il ritaglio automatico manca la cifra: nel contesto allargato di L36/L38 si vede il 3 a due curve con coda lunga, non il 2 a curva unica."
+        }
+      ],
+      "flag": "La cifra 3 è fuori dal riquadro, visibile nelle righe contigue."
+    },
+    {
+      "n": 38,
+      "text": "Uva passa c° 36",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "text": "Giengio v(er)de c° 81",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Giengiovo",
+            "Giengio"
+          ],
+          "chosen": "Giengio",
+          "why": "La parola finisce dopo l'ovale di o; prima di v(er)de non vi è il gruppo -vo delle altre occorrenze. Non lo integro."
+        },
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "text": "Spezie minute c° 39",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "text": "Incenso c° 5",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "text": "Albintoni(?) c° 6",
+      "conf": 0.6,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        },
+        {
+          "options": [
+            "Albertoni(?)",
+            "Albertoni(?)"
+          ],
+          "chosen": "Albintoni(?)",
+          "why": "Lettura concorde Albertoni(?) non confermata: dopo Alb vedo un minimo separato seguito da un gruppo simile a n, senza una e e una r distinguibili. Propongo Albintoni(?) mantenendo il dubbio sul nome."
+        }
+      ],
+      "flag": "Lettura concorde Albertoni(?) non confermata: dopo Alb vedo un minimo separato seguito da un gruppo simile a n, senza una e e una r distinguibili. Propongo Albintoni(?) mantenendo il dubbio sul nome."
+    },
+    {
+      "n": 43,
+      "text": "61",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Quantità di L44; la numerazione dei riquadri anticipa il numero rispetto al nome della merce."
+    },
+    {
+      "n": 44,
+      "text": "Vini botti",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Quantità 61 in L43."
+    },
+    {
+      "n": 45,
+      "text": "p(er) Chadis",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Chadis",
+            "i [...]"
+          ],
+          "chosen": "Chadis",
+          "why": "Dopo p barrata, il piccolo segno iniziale è compatibile con C; seguono h con occhiello, a, d e s finale a due occhielli."
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "text": "Laccha c° 21",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "text": "Giengiovi d(i) tutte sorti c° 12",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "text": "Fustani c° 9",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "text": "Raso c° 8",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Rosoa(?) c(holl)o",
+            "Raso c°"
+          ],
+          "chosen": "Raso c°",
+          "why": "L'iniziale ripete la R di Rame; seguono una a legata, s ad occhiello basso e o finale. Non si distingue una quinta lettera."
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "text": "Charti balle 16",
+      "conf": 0.88,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 51,
+      "text": "Giengiovo v(er)de c° 1",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Giengiovo",
+            "Giengiolo"
+          ],
+          "chosen": "Giengiovo",
+          "why": "La penultima lettera ha due anse collegate e ritorno basso, come la v iniziale di venuta; non ha il semplice fusto di l."
+        },
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 52,
+      "text": "Channella c° 5",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 53,
+      "text": "Spezie minute c° 21",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 54,
+      "text": "Pepe p° 12",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o",
+            "p°"
+          ],
+          "chosen": "p°",
+          "why": "Si vedono p con asta discendente e piccola o soprascritta; conservo p° senza sciogliere lettere assenti."
+        }
+      ]
+    },
+    {
+      "n": 55,
+      "text": "Horpimento c° 5",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 56,
+      "text": "Indacho c° 11",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 57,
+      "text": "Noce c° 1",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 58,
+      "text": "p(er) Maiolicha",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Maiolicha",
+            "Maioricha(?)"
+          ],
+          "chosen": "Maiolicha",
+          "why": "Fra o e i compare un'asta alta ad occhiello, propria di l; una r resterebbe all'altezza delle lettere basse."
+        }
+      ]
+    },
+    {
+      "n": 59,
+      "text": "Laccha c° 33",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 60,
+      "text": "Pepe",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Quantità e unità in L61."
+    },
+    {
+      "n": 61,
+      "text": "p° 15",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "p(ond)o",
+            "p°"
+          ],
+          "chosen": "p°",
+          "why": "Si vedono p con asta discendente e piccola o soprascritta; conservo p° senza sciogliere lettere assenti."
+        }
+      ],
+      "flag": "Unità e quantità di Pepe, L60."
+    },
+    {
+      "n": 62,
+      "text": "Rame lb 7000",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 63,
+      "text": "Fustani balle 4",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 64,
+      "text": "Spezie minute c° 1",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 65,
+      "text": "Zafferano c° 2",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 66,
+      "text": "Gherofani c° 4",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Gherofani c(holl)o",
+            "Gharofani c°"
+          ],
+          "chosen": "Gherofani c°",
+          "why": "Dopo h è visibile una e aperta seguita da r, come in L08; il segno di unità resta c°."
+        }
+      ]
+    },
+    {
+      "n": 67,
+      "text": "Horpimento c° 3",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o 3",
+            "c° 2"
+          ],
+          "chosen": "c° 3",
+          "why": "La cifra presenta la doppia curva del 3 con raccordo mediano, a differenza del 2 di L65; mantengo la sigla c°."
+        }
+      ]
+    },
+    {
+      "n": 68,
+      "text": "Giengiovo c° 3",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Giengiovo c(holl)o 3",
+            "Giengiolo c° 2"
+          ],
+          "chosen": "Giengiovo c° 3",
+          "why": "Il gruppo finale ripete -vo di L51; il numero ha due curve, come il 3 appena sopra. Sigla c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 69,
+      "text": "Charicho d(i) [del: 4(?)] ghalee q(u)atro d(i)",
+      "conf": 0.7,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[del: 4]",
+            "[del: ...]"
+          ],
+          "chosen": "[del: 4(?)]",
+          "why": "Sotto la cancellatura sopravvive un tratto verticale con residuo superiore compatibile con 4; la massa d'inchiostro impedisce una conferma piena."
+        }
+      ],
+      "flag": "Intestazione su L69–L71. La cancellatura è conservata con identificazione congetturale del numero."
+    },
+    {
+      "n": 70,
+      "text": "Vinegia venute da Baruti",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vinegia",
+            "Vinigia"
+          ],
+          "chosen": "Vinegia",
+          "why": "Il tratto fra n e g è una piccola e aperta con raccordo orizzontale, non una sola i. A fine riga Baruti presenta un solo t riconoscibile."
+        }
+      ],
+      "flag": "Continuazione di L69; a fine riga leggo Baruti, con un solo t distinguibile, diversamente da Barutti di R1."
+    },
+    {
+      "n": 71,
+      "text": "ad dicenbre 1419",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ad(ì) d(i)",
+            "ad"
+          ],
+          "chosen": "ad",
+          "why": "Prima del mese si leggono a e d; nessun numero di giorno né ulteriore d autonoma. Il rigonfiamento nel mese non giustifica ad(ì) d(i)."
+        }
+      ],
+      "flag": "Manca il giorno del mese; non viene integrato."
+    },
+    {
+      "n": 72,
+      "text": "Pepe cholli 1200",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 73,
+      "text": "Zengiovo d(i) tutte sorte c° 2170",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Zenzovo(?)",
+            "Zengiolo"
+          ],
+          "chosen": "Zengiovo",
+          "why": "L'iniziale è Z; al centro la lettera con occhiello discendente è g, non z, e il finale ha la v ad ansa di L51/L68, non l."
+        },
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 74,
+      "text": "Spezie minute c° 469",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 75,
+      "text": "Gherofani c° 23",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Gherofani c(holl)o",
+            "Gharofani c°"
+          ],
+          "chosen": "Gherofani c°",
+          "why": "La vocale dopo h è e aperta; non presenta l'ovale di a. Il numero è 23: prima curva unica, seconda doppia."
+        }
+      ]
+    },
+    {
+      "n": 76,
+      "text": "Laccha c° 102",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 77,
+      "text": "c° 4",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ],
+      "flag": "Unità e quantità di Chanel(la), L78; ordine dei riquadri invertito."
+    },
+    {
+      "n": 78,
+      "text": "Chanel(la)",
+      "conf": 0.85,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Chanel(la)",
+            "Chanel(?)"
+          ],
+          "chosen": "Chanel(la)",
+          "why": "Dopo Chan il gruppo contratto termina con un occhiello alto e ricurvo; lo scioglimento Chanel(la) è sostenuto dalle ripetizioni per esteso nella stessa carta."
+        }
+      ],
+      "flag": "Nome abbreviato della merce; unità e quantità in L77."
+    },
+    {
+      "n": 79,
+      "text": "Verzino",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Quantità e unità in L80."
+    },
+    {
+      "n": 80,
+      "text": "c° 2",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ],
+      "flag": "Unità e quantità di Verzino, L79."
+    },
+    {
+      "n": 81,
+      "text": "Indachi c° 4",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 82,
+      "text": "Borghamini(?) c° 223",
+      "conf": 0.7,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Bochasini c(holl)o",
+            "Borghamini c°"
+          ],
+          "chosen": "Borghamini(?) c°",
+          "why": "Il finale mostra i minimi di -mini, senza un'asta o occhiello autonomo di s richiesto da -sini; il gruppo dopo Bo resta ambiguo. Confronto diretto con L97; sigla c°."
+        }
+      ]
+    },
+    {
+      "n": 83,
+      "text": "Seta c° 6",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Si vedono c e piccola o soprascritta; conservo c° senza integrare le lettere di un possibile scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 84,
+      "text": "Perle lb 19",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(ro)p(pi)(?)",
+            "lb"
+          ],
+          "chosen": "lb",
+          "why": "Il segno è una legatura orizzontale con occhielli, compatibile con lb; non presenta l'asta discendente della p visibile nella sigla di L85."
+        }
+      ],
+      "flag": "Il segno lb differisce dalla sigla di L85."
+    },
+    {
+      "n": 85,
+      "text": "Duchati tornati i(n)drieto(?) gp(?) 13",
+      "conf": 0.64,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Duchati",
+            "Turchasi(?)"
+          ],
+          "chosen": "Duchati",
+          "why": "L'iniziale a due anse attraversata da un tratto è D; il gruppo finale ha h, a e t alta con i in coda, non -chasi."
+        },
+        {
+          "options": [
+            "i(n)drieto(?) g(ro)p(pi) 13",
+            "i(n)dietro ca(pi)(?) 12"
+          ],
+          "chosen": "i(n)drieto(?) gp(?) 13",
+          "why": "Macron sopra i, quindi d e gruppo interno contratto: l'ordine -rieto rimane incerto. La sigla pare gp e resta non sciolta; la cifra finale è il 3 a doppia curva."
+        }
+      ],
+      "flag": "Restano dubbiosi l'ordine delle lettere interne di i(n)drieto e la sigla gp, lasciata senza scioglimento; 13 verificato sul confronto dei numerali."
+    },
+    {
+      "n": 86,
+      "text": "Charicho d(e)lla rota(?) d(i) Baruti d(i) Vi",
+      "conf": 0.64,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ratta(?)",
+            "rota(?)"
+          ],
+          "chosen": "rota(?)",
+          "why": "Il gruppo mostra una piccola iniziale, o rotonda, una sola asta di t e a finale; ratta richiederebbe una seconda t. L'iniziale resta dubbia."
+        }
+      ],
+      "flag": "Intestazione continua in L87: Vi|negia. Rota è una lettura grafica provvisoria, senza identificazione del tipo di nave o viaggio."
+    },
+    {
+      "n": 87,
+      "text": "negia venuta an(n)o 1419 d(i) dicenbre",
+      "conf": 0.85,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "negia",
+            "nigia"
+          ],
+          "chosen": "negia",
+          "why": "Fra n e g si vede il raccordo aperto di e; la parola continua Vi della riga precedente."
+        },
+        {
+          "options": [
+            "d(i) dicembre",
+            "dicenbre"
+          ],
+          "chosen": "d(i) dicenbre",
+          "why": "Il contesto ampliato mostra due d consecutive, la prima incrociata dalla coda della riga superiore. Nel mese i minimi prima di b sono compatibili con n, non con m."
+        }
+      ],
+      "flag": "Continuazione di L86. La coda di Baruti della riga superiore interferisce con la prima d del gruppo d(i) dicenbre."
+    },
+    {
+      "n": 88,
+      "text": "Giengiovi",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Unità e quantità in L89."
+    },
+    {
+      "n": 89,
+      "text": "c° 2",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ],
+      "flag": "Unità e quantità di Giengiovi, L88."
+    },
+    {
+      "n": 90,
+      "text": "Gherofani c° 21",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Gherofani c(holl)o",
+            "Gharofani c°(?)"
+          ],
+          "chosen": "Gherofani c°",
+          "why": "Vocale aperta e dopo h, confrontabile con L66; la variante barrata della sigla è resa con il medesimo c° della carta."
+        }
+      ]
+    },
+    {
+      "n": 91,
+      "text": "Noce mos(chade)(?) c° 103",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ],
+      "flag": "Lo scioglimento mos(chade), comune ai lettori, resta dubbio: il gruppo è fortemente contratto e sovrastato da un tratto di abbreviazione."
+    },
+    {
+      "n": 92,
+      "text": "Mace c° 13",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Macie(?) c(holl)o",
+            "Mace c°(?)"
+          ],
+          "chosen": "Mace c°",
+          "why": "Dopo Ma restano c e una e aperta prolungata; non si distingue un minimo aggiuntivo per i. Sigla barrata resa c°."
+        }
+      ]
+    },
+    {
+      "n": 93,
+      "text": "Channella c° 27",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 94,
+      "text": "Indacho",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Unità e quantità in L95."
+    },
+    {
+      "n": 95,
+      "text": "c° 18",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ],
+      "flag": "Unità e quantità di Indacho, L94."
+    },
+    {
+      "n": 96,
+      "text": "Laccha c° 40",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 97,
+      "text": "Borghamini(?) c° 13",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Bochasini c(holl)o",
+            "Borghamini c°(?)"
+          ],
+          "chosen": "Borghamini(?) c°",
+          "why": "Il finale ha il gruppo di minimi -mini, confrontabile con L82, non una s autonoma. La sequenza dopo Bo rimane incerta; sigla c°."
+        }
+      ]
+    },
+    {
+      "n": 98,
+      "text": "Spezie minute c° 109",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 99,
+      "text": "Incenso c° 5",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 100,
+      "text": "Orpimento c° 1",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 101,
+      "text": "Verzino c° 107",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 102,
+      "text": "Giengiovo in va[...]",
+      "conf": 0.53,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Giengiovo",
+            "Giengiolo"
+          ],
+          "chosen": "Giengiovo",
+          "why": "La penultima lettera ha la doppia ansa della v già vista in L51 e L68; non è una l ad asta semplice."
+        },
+        {
+          "options": [
+            "nagoj(?)",
+            "vasi(?)"
+          ],
+          "chosen": "va[...]",
+          "why": "I primi due elementi sono compatibili con va; seguono un grande occhiello discendente e una coda finale. Anche nel ritaglio ampliato non distinguo con sicurezza -si da -goj; non completo la parola."
+        }
+      ],
+      "flag": "Voce su due righe con verdi in L103; graffa e quantità comune in L104. La parola dopo in non è completata."
+    },
+    {
+      "n": 103,
+      "text": "verdi",
+      "conf": 0.84,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Seconda riga della voce L102, non una merce autonoma."
+    },
+    {
+      "n": 104,
+      "text": "c° 193",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ],
+      "flag": "Unità e quantità della voce distribuita fra L102 e L103."
+    },
+    {
+      "n": 105,
+      "text": "Allume sᵃ 663",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sa(ccha)(?)",
+            "sᵃ(?)"
+          ],
+          "chosen": "sᵃ",
+          "why": "Segno inferiore a due occhielli e a soprascritta, ripetuto in L106. Conservo le lettere visibili senza scegliere fra possibili scioglimenti dell'unità."
+        }
+      ]
+    },
+    {
+      "n": 106,
+      "text": "Chotoni sᵃ 260",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sa(ccha)(?)",
+            "sᵃ(?)"
+          ],
+          "chosen": "sᵃ",
+          "why": "Lo stesso segno a due occhielli con a soprascritta di L105; conservato senza espansione."
+        }
+      ]
+    },
+    {
+      "n": 107,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Nessun testo: solo il termine del tratto orizzontale di separazione."
+    },
+    {
+      "n": 108,
+      "text": "Charicho d(i) tre ghalee d'Ale",
+      "conf": 0.93,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Intestazione su L108–L110: Ale|ssandra."
+    },
+    {
+      "n": 109,
+      "text": "ssandra venute an(n)o sop(r)adetto",
+      "conf": 0.87,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ssandra",
+            "ssandria"
+          ],
+          "chosen": "ssandra",
+          "why": "Dopo d il breve raccordo conduce direttamente alla a finale; non distinguo una i aggiuntiva. Il nome continua Ale di L108."
+        }
+      ],
+      "flag": "Continuazione di L108."
+    },
+    {
+      "n": 110,
+      "text": "a Vinegia",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Conclusione dell'intestazione L108–L109."
+    },
+    {
+      "n": 111,
+      "text": "Pepe c° 420",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 112,
+      "text": "Giengiovi d(i) tutte sorte c° 309",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 113,
+      "text": "Channella c° 107",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 114,
+      "text": "Spezie minute c° 12",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 115,
+      "text": "Borragio c° 6",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Borragie(?) c(holl)o",
+            "Borracio(?) c°(?)"
+          ],
+          "chosen": "Borragio c°",
+          "why": "Il gruppo centrale presenta le due r basse; dopo a la lettera ha un occhiello discendente di g, non c. L'ultima lettera è un o chiuso, non e."
+        }
+      ]
+    },
+    {
+      "n": 116,
+      "text": "Incenso c° 12",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 117,
+      "text": "Indachi c° 18",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 118,
+      "text": "Denti d'avorio c° 13",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 119,
+      "text": "Polvere d(i) zuchero c° 50",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Polvere",
+            "Pelume"
+          ],
+          "chosen": "Polvere",
+          "why": "Dopo P l'ovale è o; seguono l alta e un gruppo di tratti bassi compatibile con vere, non ume. Confronto con le forme di v ed e della carta."
+        },
+        {
+          "options": [
+            "zuchero c(holl)o",
+            "struzo(?) c°(?)"
+          ],
+          "chosen": "zuchero c°",
+          "why": "Dopo d abbreviata compare z con ansa discendente, poi u, c e h con occhiello alto, seguite da ero; mancano le aste di struzo. Sigla c°."
+        }
+      ]
+    },
+    {
+      "n": 120,
+      "text": "D(ana)r(i)(?) chontanti 7020 d(i) bisanti",
+      "conf": 0.67,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "D(ana)r(i)(?)",
+            "Del(?)"
+          ],
+          "chosen": "D(ana)r(i)(?)",
+          "why": "Gruppo iniziale contratto e attraversato da tratto, con prima lettera D e secondo elemento compatibile con r abbreviativa; non leggo una sequenza piena Del. Scioglimento ancora dubbio."
+        }
+      ],
+      "flag": "Il numero è 7020: la prima cifra ha il tratto obliquo di 7 e manca il piede orizzontale del 2. Resta dubbio lo scioglimento del gruppo iniziale."
+    },
+    {
+      "n": 121,
+      "text": "+ Modone",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 122,
+      "text": "Seta fard° 68",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fard(elli)",
+            "fard(elli)"
+          ],
+          "chosen": "fard°",
+          "why": "Entrambi i lettori espandono fard(elli), ma la grafia termina con una piccola o visibile dopo d: conservo fard°."
+        }
+      ],
+      "flag": "Entrambi i lettori espandono fard(elli), ma la grafia termina con una piccola o visibile dopo d: conservo fard°."
+    },
+    {
+      "n": 123,
+      "text": "Grana c° 16",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 124,
+      "text": "Giengiovo c° 3",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Giengiovo c(holl)o",
+            "Giengiolo c°(?)"
+          ],
+          "chosen": "Giengiovo c°",
+          "why": "Il finale ripete -vo di L102; l'ansa della v non è una l. La cifra 3, oltre il riquadro, è verificata nel contesto di L123/L126."
+        }
+      ],
+      "flag": "La cifra 3 è oltre il riquadro; verificata nel contesto di L123/L126."
+    },
+    {
+      "n": 125,
+      "text": "Vai",
+      "conf": 0.93,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Nome della merce; unità e quantità in L126."
+    },
+    {
+      "n": 126,
+      "text": "c° 4",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ],
+      "flag": "Unità e quantità di Vai, L125."
+    },
+    {
+      "n": 127,
+      "text": "Martore c° 4",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Montone(?) c(holl)o",
+            "Martore c°(?)"
+          ],
+          "chosen": "Martore c°",
+          "why": "Dopo M si distinguono a, r e t alta; segue o e il breve gruppo re. Non sono presenti i minimi di -ntone."
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "text": "+ Ghorfu an(n)o sop(r)adetto",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Chorfu",
+            "Ghorfu"
+          ],
+          "chosen": "Ghorfu",
+          "why": "L'iniziale piccola chiusa con ritorno interno coincide con G di Gherofani; differisce dalle C grandi aperte di Charicho e Ciera."
+        }
+      ]
+    },
+    {
+      "n": 129,
+      "text": "Seta fard° 59",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fard(elli)",
+            "fard(elli)"
+          ],
+          "chosen": "fard°",
+          "why": "Come in L122, fard° conserva la piccola o finale che manca nello scioglimento condiviso fard(elli)."
+        }
+      ],
+      "flag": "Come in L122, fard° conserva la piccola o finale che manca nello scioglimento condiviso fard(elli)."
+    },
+    {
+      "n": 130,
+      "text": "Grana c° 15",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(holl)o",
+            "c°(?)"
+          ],
+          "chosen": "c°",
+          "why": "La sigla presenta c angolare e o con tratto superiore; è la variante barrata del segno ripetuto nella carta, resa coerentemente c° senza scioglimento."
+        }
+      ]
+    },
+    {
+      "n": 131,
+      "text": "Ciera c° 22",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Ciera c(holl)o",
+            "Cera c°(?)"
+          ],
+          "chosen": "Ciera c°",
+          "why": "Dopo la C iniziale si distingue un tratto breve di i prima della e aperta; segue ra. La sigla resta c°."
+        }
+      ]
+    }
+  ],
+  "hand_notes": "Nella carta la G può essere piccola, chiusa e con ritorno interno, mentre C è spesso grande e aperta. La h ha un occhiello alto e una coda che scende sotto la riga; la v può essere bassa e angolare oppure avere un'ansa alta e ritorno basso, come in venuta e nei singolari Giengiovo: non va confusa automaticamente con l. La s finale di Macis forma due occhielli. L'i finale spesso scende o si curva; i gruppi di minimi vanno controllati sulle ricorrenze. Il 2 ha una curva superiore semplice e piede lungo; il 3 ha una seconda curva e strozzatura mediana, talora seguito da una coda molto lunga: controllati L25, L29, L37, L67, L68, L85 e L124. La cifra 4 ha occhiello e asta inferiore; 5 ha capo aperto e coda obliqua. Si abbreviano d(i), d(e)lla, q(u)atro, v(er)de/v(er)di e an(n)o; le p di p(er) sono barrate. Le sigle c° e p° hanno piccola o, e nella terza colonna c° assume una forma angolare con o accostata e tratto soprastante. In L105–L106 il segno a due occhielli con a soprascritta è conservato sᵃ. In L122 e L129 fard termina con piccola o, resa fard°.",
+  "page_note": "Tre colonne di liste di carichi, carta manoscritta 17; 131 riquadri conservati in ordine numerico, compresi i frammenti di quantità e il riquadro senza testo L107. Le prime liste, datate aprile 1419, proseguono dalla prima alla seconda colonna con destinazioni Bruggia, Londra, Chadis e Maiolicha; seguono intestazioni di carichi del dicembre 1419 e sezioni Modone/Ghorfu. Lettori anonimi R1 e R2; in ogni decisione options è nell'ordine [R1, R2], anche quando le due opzioni coincidono per una lettura condivisa riesaminata. Esaminati tutti i 112 ritagli di disputa elencati nel confronto, i 27 riquadri senza dispute e il contesto della pagina; i ritagli insufficienti sono stati ampliati dall'immagine integrale. LEXICON usato solo come riscontro lessicale, senza imporre grafie. Notazione unica delle unità: c° e p° sono conservati come sigle, senza espanderli in c(holl)o o p(ond)o; la variante barrata della terza colonna è resa con lo stesso c°. Le forme per esteso cholli e fardelli restano per esteso; sᵃ, fard° e la sigla dubbia gp(?) restano non sciolte. Gli altri scioglimenti sicuri sono tra parentesi, senza normalizzare le grafie dei nomi. Le divergenze puramente notazionali contano come decisioni a favore di R2 e non come prova di superiorità lessicale. Tre letture condivise sono riesaminate esplicitamente: Albintoni(?) in L42 e fard° in L122/L129. Non ci sono totali contabili dichiarati da usare come controllo; le cifre sono verificate per forma e confronto interno. I dubbi residui sono marcati (?) o con lacuna parziale; la cancellatura in L69 è letta 4(?) con riserva."
+}

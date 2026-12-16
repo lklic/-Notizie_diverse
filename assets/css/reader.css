@@ -1,0 +1,77 @@
+/* ============================================================
+   Reader v2 — word-level facsimile ↔ transcription linking
+   ============================================================ */
+.rd2{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.viewer-wrap{position:relative; min-height:0}
+.viewer-wrap #osd{position:absolute; inset:0}
+.viewer-tools{position:absolute; right:12px; top:12px; justify-content:flex-end; flex-direction:column; align-items:flex-end; z-index:5; display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+.viewer-tools .seg{box-shadow:0 2px 12px rgba(0,0,0,.35)}
+.seg.small button{padding:6px 12px; font-size:.86rem}
+.legend{white-space:nowrap; background:rgba(251,246,234,.92); border-radius:999px; padding:5px 12px; font-size:.8rem; color:var(--ink-soft); box-shadow:0 2px 12px rgba(0,0,0,.3)}
+.legend .lg{display:inline-block; width:11px; height:11px; border-radius:3px; margin:0 4px 0 9px; vertical-align:-1px}
+.lg.agreed{background:rgba(31,111,107,.55)} .lg.adjudicated{background:rgba(201,162,39,.75)} .lg.doubtful{background:rgba(142,43,43,.7)}
+.hint{position:absolute; right:14px; bottom:14px; z-index:4; background:rgba(20,14,8,.66); color:#f3e7cf; font-size:.82rem;
+  padding:6px 12px; border-radius:999px; pointer-events:none; transition:opacity .6s}
+
+/* overlay */
+svg.wovl{width:100%; height:100%; overflow:visible}
+svg.wovl .w{fill:transparent; stroke:transparent; stroke-width:5; vector-effect:non-scaling-stroke; cursor:help; transition:fill .12s}
+svg.wovl .ln{fill:transparent; stroke:transparent; pointer-events:none}
+.ov-words svg.wovl .w{stroke:rgba(168,85,31,.45); stroke-width:1.2}
+.ov-certainty svg.wovl .w.agreed{fill:rgba(31,111,107,.16)}
+.ov-certainty svg.wovl .w.adjudicated{fill:rgba(201,162,39,.30)}
+.ov-certainty svg.wovl .w.new{fill:rgba(201,162,39,.30)}
+.ov-certainty svg.wovl .w.doubtful{fill:rgba(142,43,43,.30)}
+.ov-off svg.wovl{display:none}
+svg.wovl .ln.hot{fill:rgba(201,162,39,.10); stroke:rgba(168,85,31,.55); stroke-width:1.5; vector-effect:non-scaling-stroke}
+svg.wovl .w.hot{fill:rgba(168,85,31,.20)!important; stroke:#a8551f!important; stroke-width:2.2!important}
+
+/* tooltip */
+.wtip{position:fixed; z-index:100; max-width:380px; min-width:220px; pointer-events:none;
+  background:#fffaf0; border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow-lg); padding:12px 15px 11px;
+  font-size:.92rem; line-height:1.4}
+.wtip .big{font-family:var(--display); font-size:1.9rem; font-weight:600; line-height:1.05; color:var(--ink)}
+.wtip .meta{font-family:var(--mono); font-size:.68rem; letter-spacing:1.2px; text-transform:uppercase; color:var(--ink-faint); margin:4px 0 6px}
+.wtip .ctx{color:var(--ink-soft); font-size:.88rem; margin-top:6px}
+.wtip .ctx b{color:var(--sienna); font-weight:600}
+.wtip .alts{margin-top:7px; border-top:1px dashed var(--line); padding-top:6px; font-size:.84rem}
+.wtip .alts div{display:flex; gap:8px} .wtip .alts span:first-child{font-family:var(--mono); font-size:.7rem; color:var(--ink-faint); min-width:52px; padding-top:2px}
+.wtip .gloss{margin-top:6px; font-style:italic; color:var(--teal)}
+.badge{display:inline-block; font-family:var(--mono); font-size:.64rem; letter-spacing:1px; text-transform:uppercase; padding:2px 7px; border-radius:5px; color:#fff; vertical-align:2px; margin-left:6px}
+.badge.agreed{background:var(--teal)} .badge.adjudicated,.badge.new{background:#b08a17} .badge.doubtful{background:var(--crimson)}
+
+/* edition text */
+.edhead{display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+.stagebar{font-family:var(--mono); font-size:.72rem; color:var(--ink-faint); letter-spacing:.6px; margin:6px 0 14px}
+.stagebar .meter{display:inline-flex; height:8px; width:160px; border-radius:4px; overflow:hidden; vertical-align:middle; margin:0 8px; background:var(--parch-2)}
+.stagebar .meter i{display:block; height:100%}
+.edlines{font-family:var(--serif); font-size:1.12rem; line-height:1.55; counter-reset:none}
+.eline{display:grid; grid-template-columns:2.4em 1fr; gap:6px; padding:3px 6px; border-radius:6px; cursor:default}
+.eline:hover,.eline.hot{background:rgba(201,162,39,.12)}
+.eline .no{font-family:var(--mono); font-size:.7rem; color:var(--ink-faint); padding-top:.45em; text-align:right; cursor:pointer}
+.eline .no:hover{color:var(--sienna)}
+.eline.frag .tx{color:var(--ink-faint); font-size:.95rem}
+.eline .tx .wd{border-radius:3px; padding:0 1px; transition:background .1s}
+.eline .tx .wd:hover,.eline .tx .wd.hot{background:rgba(168,85,31,.22); color:var(--ink)}
+.cert .wd.adjudicated,.cert .wd.new{text-decoration:underline dotted #b08a17 1.5px; text-underline-offset:3px}
+.cert .wd.doubtful{text-decoration:underline wavy rgba(142,43,43,.8) 1px; text-underline-offset:3px}
+.eline .tx .ex{color:var(--ink-faint)}
+.eline .lnote{grid-column:2; font-size:.8rem; color:var(--ink-faint); font-style:italic; display:none}
+.eline.hot .lnote{display:block}
+
+/* interlinear */
+.il{margin:0 0 16px; border-bottom:1px solid var(--parch-2); padding-bottom:10px}
+.il .strip{width:100%; background-repeat:no-repeat; border-radius:4px; box-shadow:inset 0 0 0 1px var(--line); cursor:zoom-in}
+.il .tx{font-size:1.08rem; margin-top:4px; padding-left:4px}
+.il .no{font-family:var(--mono); font-size:.68rem; color:var(--ink-faint)}
+
+/* readers */
+.rdtab{width:100%; border-collapse:collapse; font-size:.92rem}
+.rdtab td{vertical-align:top; padding:4px 6px; border-bottom:1px solid var(--parch-2)}
+.rdtab td.who{font-family:var(--mono); font-size:.68rem; letter-spacing:.8px; text-transform:uppercase; color:var(--ink-faint); white-space:nowrap; width:5.5em}
+.rdtab tr.final td{font-weight:600}
+.rdtab tr.first td{border-top:2px solid var(--line)}
+.rdtab td .df{background:rgba(201,162,39,.35); border-radius:3px}
+.rdtab tr.htr td{color:var(--ink-faint); font-size:.85rem}
+.method-note{font-size:.88rem; color:var(--ink-soft); background:var(--parch-1); border-radius:8px; padding:10px 14px; margin:0 0 14px}
+@media (max-width:920px){ .viewer-wrap{height:62vh} .viewer-wrap #osd{position:absolute} }

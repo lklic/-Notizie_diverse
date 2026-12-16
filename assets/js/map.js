@@ -9,10 +9,15 @@ let map, PLACES = [], ROUTES = [], COMM = [], BY = {}, markers = {}, routeLines 
 
   map = L.map('map', { minZoom: 3, maxZoom: 9, scrollWheelZoom: true })
     .setView([41.5, 9], 5);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png', {
-    attribution: '&copy; OpenStreetMap, &copy; CARTO · places after the Frescobaldi notebook (c.1417–29)',
-    subdomains: 'abcd', maxZoom: 9,
-  }).addTo(map);
+  // Key-free basemap: Esri World Physical Map (relief, no modern labels or borders);
+  // shaded relief as a fallback if a tile fails.
+  const esri = svc => `https://server.arcgisonline.com/ArcGIS/rest/services/${svc}/MapServer/tile/{z}/{y}/{x}`;
+  L.tileLayer(esri('World_Physical_Map'), {
+    attribution: 'Basemap &copy; Esri, US National Park Service · places after the Frescobaldi notebook (c.1417–29)',
+    maxNativeZoom: 8, maxZoom: 9,
+    errorTileUrl: '',
+  }).on('tileerror', e => { e.tile.src = esri('World_Shaded_Relief').replace('{z}', e.coords.z).replace('{y}', e.coords.y).replace('{x}', e.coords.x); })
+    .addTo(map);
 
   drawRoutes();
   drawPlaces();

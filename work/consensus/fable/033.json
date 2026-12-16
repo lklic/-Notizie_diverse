@@ -1,0 +1,765 @@
+{
+ "page": "033",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ Di agunta(?) il chostume delle vendite e chonpere di merchatantia a Valenza",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "giunta(?) Ragionare(?)",
+      "agiunta(?) il chostume(?)"
+     ],
+     "chosen": "agunta(?) il chostume",
+     "why": "3rd word is certain: tall J + l, then ch (h with descender) + o + long s + t + u + m + e = 'Il chostume' (cf. Uzzano's 'Costume di Saona'); 'Ragionare' has no support (no g, no descender-less R). 2nd word: closed bowl (a/o) + a letter with looped head and long straight descender + exactly 4 minims + ta. The descender letter is not this scribe's usual g (bowl + short curl) and looks like a long s, so letter-by-letter 'asunta' is possible; read as a(g)gunta = aggiunta with soft g written without i (4 minims = u+n, not 5). Kept doubtful."
+    },
+    {
+     "options": [
+      "ad valenza(?)",
+      "a Valenza(?)"
+     ],
+     "chosen": "a Valenza",
+     "why": "a + tall looped v with bowl (same glyph as in 'vendite' on this line, 'genovini' l.17, 'Vignone' l.26) + a-l-e-n-z-a; the supposed d is the ascender of the v. Prices below are in barzalonesi, the money of Valencia."
+    }
+   ],
+   "flag": "First two words remain doubtful ('Di · a?unta'); a mid dot follows 'Di'."
+  },
+  {
+   "n": 2,
+   "text": "16",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Folio number in a drawn circle, top right."
+  },
+  {
+   "n": 3,
+   "text": "Oro filato di Cholognia si vende a chasse che sono matasse due grosse le quali",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "Cholognia"
+     ],
+     "chosen": "Cholognia",
+     "why": "after 'di': c + h with descender loop, then o-l-o-g + 3 minims (n+i) + a. No b (the scribe's b is a tall loop + bowl, cf. 'Bolognia' l.19). Cologne gold thread."
+    },
+    {
+     "options": [
+      "dua",
+      "due"
+     ],
+     "chosen": "due",
+     "why": "final letter is the closed e with tongue leaving at mid-height (as in 'matasse', 'grosse' beside it); final a has its tail from the base."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "pesono lb 4 1/2 o circha vale la chassa lb 14 di barzalo(nesi)",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pesano",
+      "pesono"
+     ],
+     "chosen": "pesono",
+     "why": "letter after long s is a round closed o without the right stem that this scribe's a carries (cf. 'vale', 'chassa')."
+    },
+    {
+     "options": [
+      "oncia",
+      "o circha"
+     ],
+     "chosen": "o circha",
+     "why": "o + c-i-r + ch (h with hooked descender) + a; the same word shape recurs in l.6 and l.9 ('circha l'una'), where it is undisputed. 'oncia' has no descender letter."
+    },
+    {
+     "options": [
+      "barzalo(ne)(?)",
+      "barzalo(nesi)"
+     ],
+     "chosen": "barzalo(nesi)",
+     "why": "ink has b-a-r-z-a-l-o + abbreviation flourish; expansion is editorial. The money of account of Valencia is 'lire/soldi di barzalonesi' (Pegolotti), so -(nesi)."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Oro di Bruggia si vende a dozzina di matassine s 12 in 14 la dozzina // e ongni(?)",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "brugga",
+      "Bruggia(?)"
+     ],
+     "chosen": "Bruggia",
+     "why": "b + r + u + two g (two descenders) + one minim + a: 'bruggia', the usual Tuscan form of Bruges."
+    },
+    {
+     "options": [
+      "matassina",
+      "matassine"
+     ],
+     "chosen": "matassine",
+     "why": "final closed letter with tongue from mid-height = e; plural agrees with 'dozzina di'."
+    },
+    {
+     "options": [
+      "(nothing)",
+      "//"
+     ],
+     "chosen": "//",
+     "why": "a double oblique stroke is clearly written between 'dozzina' and 'e'; kept as punctuation."
+    },
+    {
+     "options": [
+      "ogni(?)",
+      "ongni(?)"
+     ],
+     "chosen": "ongni(?)",
+     "why": "o + minims (n) + g with a flourish under it + a final tongued letter that looks more like e than i ('onge', 'ongne'); the n before g is present, so 'ongni' rather than 'ogni'. Ending doubtful."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "matasse fa uno mazzetto che pesa circha d'oncie 15 che vo(?) si vende in grosso",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "matasse",
+      "matassa"
+     ],
+     "chosen": "matasse",
+     "why": "final letter is the closed e with mid-height tongue, identical to 'matasse' in l.3; not the a of 'chassa'. (Grammar with 'ongni' is loose; the word before may hide a number.)"
+    },
+    {
+     "options": [
+      "meza oncia(?)",
+      "circha d'oncie(?)"
+     ],
+     "chosen": "circha d'oncie",
+     "why": "the first word is stroke for stroke the 'circha' of l.9 and l.4 (c-i-r + ch + a), not 'meza' (no z loop). Then d + o + 4 minims (n, c, i) + e: 'd'oncie'. The d is certain."
+    },
+    {
+     "options": [
+      "grani(?)",
+      "che no(?) si"
+     ],
+     "chosen": "che vo(?) si",
+     "why": "ch with big descender loop + a tiny e + a v-shaped letter (hooked like the v of 'vende' next to it) + o, then long s + dotted i. No g, r or a: 'grani' is excluded. 'vo' rather than 'no' by shape; sense unclear (che vo[l]si? che no' si? chi vo'?)."
+    }
+   ],
+   "flag": "Sense of 'che vo(?) si vende in grosso' unresolved; the 15 may be ounces or a count."
+  },
+  {
+   "n": 7,
+   "text": "el mazzo ch'è una chassetta lb 9 in 10 1/2 barzalo(nesi)",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "al",
+      "el"
+     ],
+     "chosen": "el",
+     "why": "first letter is an open hooked e, not the closed bowl + stem of a."
+    },
+    {
+     "options": [
+      "ch(e) è una",
+      "che una(?)"
+     ],
+     "chosen": "ch'è una",
+     "why": "ink: ch + one small e + tall looped v (the scribe's initial v/u) + n + a, i.e. 'cheuna'. Only one e is written; divided as ch'è una (parallel to 'chasse che sono' in l.3). Not 'l'ona'."
+    },
+    {
+     "options": [
+      "barzalo(ne)(?)",
+      "barzalo(nesi)"
+     ],
+     "chosen": "barzalo(nesi)",
+     "why": "as l.4."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Filo di chotone tinto in indacho matassine picchole di oncie 2 in",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di oncie",
+      "d'oncie"
+     ],
+     "chosen": "di oncie",
+     "why": "the d here carries the long looping tail that stands for 'di' everywhere on the leaf ('di chotone', 'di Cholognia') and is separated from 'oncie' by a space; contrast the plain joined d of 'd'oncie' in l.6."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "circha l'una vendesi s 5 libra",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "l una",
+      "l'una"
+     ],
+     "chosen": "l'una",
+     "why": "notation only: ink has 'luna' in one word; elision marked with an apostrophe."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "F",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Fragment: large initial F of 'Filo', belonging to line 11."
+  },
+  {
+   "n": 11,
+   "text": "ilo di chotone da veali(?) vogliono essere molto sottili e messi in su chan(n)oni",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "vogliono",
+      "voghliono"
+     ],
+     "chosen": "vogliono",
+     "why": "v-o + g (bowl with short stub) + a single tall looped l + i-o-n-o; the same g+l group as in 'sottigliezza' (l.13) and 'giglio' (l.20). There is only one ascender, so no h."
+    },
+    {
+     "options": [
+      "sotili",
+      "sottili"
+     ],
+     "chosen": "sottili",
+     "why": "two crossed t are written (not listed as a disagreement)."
+    },
+    {
+     "options": [
+      "chanoni",
+      "chan(n)oni"
+     ],
+     "chosen": "chan(n)oni",
+     "why": "a light horizontal stroke stands over -anoni; the macron is clear on 'chan(n)one' in l.12 (not listed as a disagreement)."
+    }
+   ],
+   "flag": "Unanimous 'da veli' doubted: the ink has one letter more, d-a + v + closed vowel (e or o) + a + l + long i ('veali' / 'voali'). Sense is surely 'veli' (cotton thread for veils), but the spelling is not 'veli'. Initial F is box 10."
+  },
+  {
+   "n": 12,
+   "text": "di chan(n)a e oncie una di chotone filato p(er) chan(n)one / vendesi p(er) chorso della",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "onne",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "o + 4 minims + e; in this hand c is a minim-like stroke, so n(2)+c(1)+i(1) = 'oncie' is the letter-faithful reading (cf. l.8, l.13); no abbreviation involved."
+    },
+    {
+     "options": [
+      "(nothing)",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "an oblique stroke is written after 'chan(n)one'."
+    },
+    {
+     "options": [
+      "chorsa(?)",
+      "chorso"
+     ],
+     "chosen": "chorso",
+     "why": "final letter is a round o with no tail; 'per chorso della terra'."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "terra da s 1 in s 2 barzalo(nesi) l'oncia sechondo la sottigliezza",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "barzalo(ne)(?) l onna",
+      "barzalo(nesi) l'oncia"
+     ],
+     "chosen": "barzalo(nesi) l'oncia",
+     "why": "l + o + 4 minims + a = l'oncia (as l.12); currency as l.4."
+    },
+    {
+     "options": [
+      "sottillezza",
+      "sottigliezza"
+     ],
+     "chosen": "sottigliezza",
+     "why": "after 'sotti': g (bowl with stub) + one tall looped l + i + e + zz + a. Only one ascender, so not -ll-."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "+ Apresso più leghe di ff e chome con che(?) leghe si lavora in più parti",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "e a ch(e)(?) leghe",
+      "concha(?) legha"
+     ],
+     "chosen": "con che(?) leghe",
+     "why": "disputed word: c (top stroke running into the next letter, unlike the mid-tongue e) + o + n (2 minims) + ch + final e with tongue = 'conche' = con che. The last letter is the same tongued e as in both 'leghe', not a. Second noun is 'leghe' (same final e as the first), not 'legha'. Alternative 'e anche' if the first two letters are e-a."
+    }
+   ],
+   "flag": "Second heading (cross in margin)."
+  },
+  {
+   "n": 15,
+   "text": "ff di Firenze meglio d 3 e charati 24",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "The denari sign is a doubled looped d with stroke. 'meglio' = above the par coin of l.20 (23 7/8)."
+  },
+  {
+   "n": 16,
+   "text": "",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "(empty)",
+      "15"
+     ],
+     "chosen": "(empty)",
+     "why": "box 16 (x 2691-2787) holds only the right-hand end of the fraction bar of l.17; the digits 15 and 16 lie further left, outside it. The fraction is transcribed in line 17."
+    }
+   ],
+   "flag": "Fragment box with no text of its own."
+  },
+  {
+   "n": 17,
+   "text": "Duchati di Vinegia e genovini meglio d 1 e charati 23 15/16",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Numerator 15 (not 13): second digit is the scribe's 5; value must exceed the par 23 7/8 = 23 14/16 since the coin is 'meglio'."
+  },
+  {
+   "n": 18,
+   "text": "ff",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Fragment: 'ff' opening line 19."
+  },
+  {
+   "n": 19,
+   "text": "di Pisa / di Siena / di Bolognia / di Melano / di Padua / inperiali sanza navichiello",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "(no separators)",
+      "/ between the names"
+     ],
+     "chosen": "/",
+     "why": "five oblique strokes are written, one after each town name (two listed disagreements)."
+    },
+    {
+     "options": [
+      "bologna",
+      "Bolognia /"
+     ],
+     "chosen": "Bolognia /",
+     "why": "g + 3 minims + a."
+    },
+    {
+     "options": [
+      "milano",
+      "Melano /"
+     ],
+     "chosen": "Melano /",
+     "why": "m + small looped e + l-a-n-o; Tuscan 'Melano'."
+    },
+    {
+     "options": [
+      "padua",
+      "Padova /"
+     ],
+     "chosen": "Padua /",
+     "why": "p-a + looped d + two minims + a: no separate o between d and u. The slash after it is present."
+    },
+    {
+     "options": [
+      "naviciello",
+      "navichiello"
+     ],
+     "chosen": "navichiello",
+     "why": "ch with looped ascender and descender swash is written, followed by a separate i, then e-l-l-o."
+    }
+   ],
+   "flag": "Continues the 'ff' of box 18."
+  },
+  {
+   "n": 20,
+   "text": "ff papali e ungheri del giglio pari sono di charati 23 7/8",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dal",
+      "del"
+     ],
+     "chosen": "del",
+     "why": "letter between d and l is a small hooked e, not a bowl with stem."
+    },
+    {
+     "options": [
+      "pari",
+      "nuovi"
+     ],
+     "chosen": "pari",
+     "why": "p (descender) + a + r + long i; no v/b-shaped letter and too short for 'nuovi' (cf. 'nuovi' l.25). Confirmed by the list itself: every 'meglio' coin is above 23 7/8 and every 'peggio' coin below it, so this is the par entry."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "ff ungheri / duchati romani e inperiali del navichello peggio d 3 sono di charati 23 3/4",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "(nothing)",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "oblique stroke after 'ungheri' is written."
+    },
+    {
+     "options": [
+      "naviciello",
+      "navichello"
+     ],
+     "chosen": "navichello",
+     "why": "ch is written; here e follows the h directly, without the extra i seen in l.19 (side-by-side comparison)."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "ff di Reno e di Cholognia peggio s 6 a ff sono di charati 19 1/8",
+   "conf": 0.85,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Denominator blotted; 8 is the only plausible reading."
+  },
+  {
+   "n": 23,
+   "text": "ff del chonte di Lubisse(?) peggio d 3 sono di charati 23 3/4",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "lubessa(?)",
+      "Lubisse(?)"
+     ],
+     "chosen": "Lubisse(?)",
+     "why": "l (tall loop) + u (2 minims) + b (loop + bowl) + a single minim (i, not e) + double long s + a closed tongued letter that is more e than a. Identification unknown (the b could also be the scribe's tall v)."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "ff di Ghellere Magnia bassa cioè di gliaretircha(?) peggio s 14 a ff di charati 13",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ghelleri(?) a magina(?)",
+      "Ghellere Magnia"
+     ],
+     "chosen": "Ghellere Magnia",
+     "why": "'ghellere' ends in r + tongued e (the scribe's final i is a long descender, absent here). Next word begins with the large looped M of 'Motoni' (l.29), not 'a m-': M-a-g + 3 minims + a = 'Magnia'."
+    },
+    {
+     "options": [
+      "ne(?)",
+      "cioè"
+     ],
+     "chosen": "cioè",
+     "why": "c + i (together they look like n) + o + tongued e: four letters, 'cioe'."
+    },
+    {
+     "options": [
+      "charintiza(?)",
+      "glavetircha(?)"
+     ],
+     "chosen": "gliaretircha(?)",
+     "why": "neither reading fits. After 'di': g (bowl with stub, as in 'Raghona') + tall looped l + minim (no descender, so not the h of 'gh') + a + r/u + e + crossed t + minim + r + ch (descender swash) + a. No initial ch, no z. Name unidentified; a form of Utrecht ('Autrecha') is conceivable but not legible as such."
+    }
+   ],
+   "flag": "Place name after 'cioè di' unresolved."
+  },
+  {
+   "n": 25,
+   "text": "ff di Ghellere nuovi peggio s 7 a ff sono di charati 18",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ghelleri(?)",
+      "Ghellere"
+     ],
+     "chosen": "Ghellere",
+     "why": "as l.24: final tongued e, no long i."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "ff pitetti di Vignone s 2 a ff peggio sono di charati 21 7/8",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pititti(?)",
+      "pitetti"
+     ],
+     "chosen": "pitetti",
+     "why": "between the first t and the double t stands a curved c-shaped e, not a minim."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "ff pitetti di P(ro)venza s 1 d 6 a ff peggio charati 22",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pititti(?)",
+      "pitetti"
+     ],
+     "chosen": "pitetti",
+     "why": "as l.26."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Franchi a ppiè e a chavallo e chorone vecchie peggio d 6 a ff sono di charati 23 1/2",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "a pie",
+      "a ppiè"
+     ],
+     "chosen": "a ppiè",
+     "why": "two p descenders are written ('appie'); not listed as a disagreement."
+    }
+   ],
+   "flag": "1/2 is written as a bar with one short stroke above and one below."
+  },
+  {
+   "n": 29,
+   "text": "Motoni battuti di nuovo s 1 d 8 a ff peggio charati 21 7/8",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 30,
+   "text": "ff di Raghona s 8 a ff peggio l'uno sono di charati 17 3/8",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d araghona",
+      "di Raghona"
+     ],
+     "chosen": "di Raghona",
+     "why": "after the d comes the same tall crossed capital R as in 'di Reno' (l.22), then a-g-h-o-n-a; there is no a before the R."
+    },
+    {
+     "options": [
+      "l uno",
+      "l'uno"
+     ],
+     "chosen": "l'uno",
+     "why": "notation only."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Nobili d'Inghilterra d 3 a ff [del: ...] peggio di charati 23 13/16",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d inghilterra",
+      "d'Inghilterra"
+     ],
+     "chosen": "d'Inghilterra",
+     "why": "notation only."
+    },
+    {
+     "options": [
+      "[del: ...]",
+      "(nothing)"
+     ],
+     "chosen": "[del: ...]",
+     "why": "a blotted, smeared false start of two or three strokes stands directly before 'peggio'; recorded as a deletion."
+    },
+    {
+     "options": [
+      "(fraction omitted)",
+      "13/16"
+     ],
+     "chosen": "13/16",
+     "why": "the fraction belongs to this entry: 13 over the bar, 16 below (the denominator is box 32). 23 13/16 is just under the par 23 14/16, consistent with 'peggio d 3'."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "16",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Fragment: denominator of the fraction 13/16 already given in line 31; do not count twice."
+  },
+  {
+   "n": 33,
+   "text": "Nobili di Fiandra s 1 a ff peggio charati 23 1/2",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 34,
+   "text": "Franchi d'Alonda(?) s 6 d 6 a ff peggio charati 19 1/4",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "d olanda",
+      "dalonda(?)"
+     ],
+     "chosen": "d'Alonda(?)",
+     "why": "the letters are d-a-l-o-n-d-a: the second letter has the stem of a, and o follows the l. 'Olanda' is probably meant, but the scribe did not write it; word division uncertain."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Reali di Chastiglia d 3 peggio charati 23 3/4",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No 'a ff' in this entry."
+  },
+  {
+   "n": 36,
+   "text": "Reali di Portoghallo d 6 a ff peggio charati 23 3/4",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "porto ghallo",
+      "Portoghallo"
+     ],
+     "chosen": "Portoghallo",
+     "why": "word division only; written with a small gap."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Dobbre di Spagnia s 5 a ff peggio charati 20 3/4",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "spagna",
+      "Spagnia"
+     ],
+     "chosen": "Spagnia",
+     "why": "g + 3 minims (n+i) + a."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "Dobbre di Tunizi s 6 a ff peggio charati 20",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 39,
+   "text": "Duchati d'Altoluogho s 1 a ff peggio sono di charati 23 1/4",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d altoluogho(?)",
+      "dal tolnoccho(?)"
+     ],
+     "chosen": "d'Altoluogho",
+     "why": "d-a-l-t-o + l + u (2 minims) + o + g (plain bowl) + h (looped ascender, descender swash) + o. The 'dot' after 'alto' is a stray blue speck, not ink of the text. Altoluogo (Ephesus) is in Pegolotti; ducats were struck there."
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Initial v/u is a tall looped stroke with a bowl, indistinguishable from b (vendite, Valenza, genovini, Vignone, P(ro)venza, una, ungheri). 'di' is written as d with a long looping tail; plain d + vowel = elided d'. c is a minim-like stroke, so 'oncia/oncie' reads as o + 4 minims + a/e ('onna', 'onne'). ch and gh: h has a looped ascender and a long descender swash; 'gl' is g (bowl with short stub) + one tall l with no descender (vogliono, giglio, sottigliezza). Final e is a closed bowl with a long tongue from mid-height; final a has its tail from the base; final i is a long descender (pari, nuovi, sottili, veli). 'che' is written in full (ch + small e). Capital R is a tall crossed form (Reno, Raghona); capital M has a large looped first limb (Magnia, Motoni). Numerals: 4 is the looped medieval form, 5 is a ς-shape, 7 is a hooked angle; 1/2 is a bar with one short stroke above and below (looks like 1/1); other fractions are stacked over a long bar that runs to the right. Soldi = long s with loop and foot stroke; denari = doubled looped d with stroke; lb with cross stroke; 'in' between two prices is i with tilde. Oblique strokes (/ and //) separate items. Soft g may be written without i ('agunta'?).",
+ "page_note": "Leaf 033 (folio 16). Two sections, each headed with a cross: (1) custom of sales at Valencia: gold thread of Cologne and Bruges, dyed cotton thread, cotton thread for veils, priced in barzalonesi; (2) a list of gold coins with their premium or discount per florin (meglio/peggio, in soldi and denari) and fineness in carats. The par is 23 7/8 carats (l.20); every 'meglio' coin is above it and every 'peggio' coin below it, which supports 'pari' in l.20, 15/16 in l.17 and 13/16 in l.31. Proper names are capitalised and elisions given an apostrophe (editorial); abbreviations are expanded in round brackets. Boxes 10, 16, 18 and 32 are fragments of neighbouring lines; box 16 is empty. Still doubtful: l.1 second word, l.5 last word, l.6 'vo', l.11 'veali', l.14 'con che', l.23 'Lubisse', l.24 place name, l.34 'd'Alonda'."
+}

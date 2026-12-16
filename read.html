@@ -7,28 +7,46 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/reader.css">
 </head>
-<body>
+<body class="reader-page">
 <div id="nav"></div>
 
 <div class="thumbstrip" id="thumbs"></div>
 
-<div class="reader">
-  <div id="osd"></div>
+<div class="reader rd2">
+  <div class="viewer-wrap">
+    <div id="osd"></div>
+    <div class="viewer-tools">
+      <span class="seg small" id="overlayMode" title="What to draw over the facsimile">
+        <button data-ov="off">Plain</button>
+        <button data-ov="hover" class="on">Hover</button>
+        <button data-ov="words">Words</button>
+        <button data-ov="certainty">Certainty</button>
+      </span>
+      <span class="legend" id="legend" hidden>
+        <i class="lg agreed"></i>agreed <i class="lg adjudicated"></i>adjudicated <i class="lg doubtful"></i>doubtful
+      </span>
+    </div>
+    <div class="hint" id="hint">Hover a word on the page to read it</div>
+  </div>
   <div class="txtpane">
     <div class="readerbar">
-      <button class="nbtn" id="prev" title="previous leaf">‹</button>
-      <button class="nbtn" id="next" title="next leaf">›</button>
+      <button class="nbtn" id="prev" title="previous leaf (←)">‹</button>
+      <button class="nbtn" id="next" title="next leaf (→)">›</button>
       <select id="jump"></select>
-      <span class="seg" style="margin-left:auto">
-        <button data-mode="dipl">Diplomatic</button>
-        <button data-mode="transl">English</button>
-        <button data-mode="both" class="on">Both</button>
+      <span class="seg" id="modeSeg" style="margin-left:auto">
+        <button data-mode="edition" class="on" title="Line-by-line transcription">Text</button>
+        <button data-mode="interlinear" title="Each line of the page above its transcription">Interlinear</button>
+        <button data-mode="readers" title="How each independent reader read every line">Readers</button>
+        <button data-mode="transl" title="English translation">English</button>
       </span>
     </div>
     <div class="pad" id="content"><div class="loading">loading…</div></div>
   </div>
 </div>
+
+<div id="tip" class="wtip" hidden></div>
 
 <div id="footer"></div>
 

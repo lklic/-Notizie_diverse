@@ -1,0 +1,31 @@
+# Re-reading the Frescobaldi notebook — pipeline
+
+Goal: the most accurate possible transcription of all leaves, every word located on the image.
+Everything here is reproducible from the IIIF tiles in `../iiif/`.
+
+## Stages (per leaf NNN)
+| # | Stage | Tool / worker | Output |
+|---|---|---|---|
+| 0 | Rebuild full-resolution page from IIIF tiles | `tools/stitch.py` | `full/NNN.jpg` (ignored by git) |
+| 1 | Baseline line segmentation (kraken 7, blla) + column-aware reading order | `kraken segment -bl`, `tools/crops.py` | `seg/NNN.json`, `packets/NNN/` (overview + per-line crops) |
+| 2 | Machine HTR (CATMuS-Medieval, kraken) — a weak but *independent* third reader that also gives character positions | `tools/htr.py` (run on the GPU host's CPUs) | `htr/NNN.json` |
+| 3 | Two **blind, independent** readings from line crops: Claude Fable 5.2 and GPT-6 Astra | superagents, `protocol/READER.md` | `readings/{fable,astra}/NNN.json` |
+| 4 | Word-level alignment, disagreement list, auto-zoomed crop of every disagreement | `tools/compare.py`, `tools/disputes.py`, `tools/anon.py` | `compare/NNN.{json,md,anon.md}`, `disputes/NNN/` |
+| 5 | Two **independent adjudications** (Fable, Astra), readers anonymised as R1/R2 so neither favours its own family; evidence: crops, merchant-manual lexicon & parallels | `protocol/ADJUDICATOR.md` | `consensus/{fable,astra}/NNN.json` |
+| 6 | Merge: lines where both adjudicators agree are settled; the rest go to a debate file (adjudicators anonymised as A/B) | `tools/merge_consensus.py` | `consensus/merged/NNN.json`, `debate/NNN.md` |
+| 7 | Arbiter (alternating model family per leaf) decides the remaining lines | `protocol/ARBITER.md` | `debate/NNN.result.json` → re-run stage 6 |
+| 8 | Word boxes: ink-gap detection along each baseline + HTR character cuts as anchors, monotone DP | `tools/wordboxes.py` | (inside stage 9) |
+| 9 | Site data: every word with box, certainty (agreed / adjudicated / doubtful) and rival readings | `tools/build_edition.py` | `../data/edition/NNN.json` |
+
+Later passes (after all leaves have a consensus):
+- **Hand atlas** (`reference/HAND.md`): letterforms and abbreviations of this scribe, compiled from the
+  adjudicators' `hand_notes`, with example crops of agreed words — fed back to a second reading pass.
+- **Notebook concordance**: every place, coin, unit and commodity as spelled across the whole book; outliers
+  re-checked (the same word should usually be spelled the same way by the same scribe).
+- **Numeric consistency**: coin fineness vs. "meglio/peggio" offsets, ragguagli chains (A→B→C vs A→C).
+- **Re-read low-confidence lines** with all accumulated knowledge; translation; entities for explore/map.
+
+## Budget discipline
+Readers and adjudicators run through superagents; Fable is used on the Claude seats under the balancer's
+weekly caps, Astra on the two Codex accounts. Work goes in small batches (a few leaves at a time) spread
+over days; `status.json` records each leaf's stage so any session can resume.

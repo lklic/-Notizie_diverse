@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Advance the re-reading pipeline by one small step. Safe to run repeatedly (cron, hourly).
+
+1. Deterministic stages for any leaf whose inputs are ready: compare + disputes + anon, merge, edition build.
+2. Submit new agent jobs through `sa submit`, within limits:
+     - at most MAX_INFLIGHT jobs per model family at a time,
+     - at most FABLE_PER_DAY new Fable jobs per calendar day (budget pacing over weeks),
+     - finish leaves before starting new ones (arbiter > adjudication > reading).
+State: work/jobs.json (label -> job id, submit time). Log: work/drive.log.
+Usage: drive.py [--dry] [--no-submit]
+"""
+import json, os, subprocess, sys, time, datetime, fcntl
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+WORK = os.path.join(ROOT, 'work')
+PY = os.path.expanduser('~/venvs/kraken/bin/python')   # numpy/PIL/kraken venv
+SA = os.path.expanduser('~/.local/bin/sa') if os.path.exists(os.path.expanduser('~/.local/bin/sa')) else 'sa'
+MAX_INFLIGHT = {'fable': 3, 'astra': 3}
+FABLE_PER_DAY = int(os.environ.get('FABLE_PER_DAY', 10))
+ASTRA_PER_DAY = int(os.environ.get('ASTRA_PER_DAY', 30))
+DRY = '--dry' in sys.argv; NOSUB = '--no-submit' in sys.argv
+
+def log(*a):
+    line = datetime.datetime.now().strftime('%Y-%m-%d %H:%M ') + ' '.join(str(x) for x in a)
+    print(line); open(os.path.join(WORK, 'drive.log'), 'a').write(line + '\n')
+
+def run(*cmd):
+    if DRY: log('DRY run', *cmd); return
+    r = subprocess.run(cmd, cwd=HERE, capture_output=True, text=True)
+    if r.returncode: log('FAILED', *cmd, r.stderr[-400:])
+    return r
+
+def ex(*p): return os.path.exists(os.path.join(WORK, *p))
+def mtime(*p): return os.path.getmtime(os.path.join(WORK, *p)) if ex(*p) else 0
+
+# ---------------------------------------------------------------- jobs bookkeeping
+JF = os.path.join(WORK, 'jobs.json')
+jobs = json.load(open(JF)) if os.path.exists(JF) else {}
+def job_state(jid):
+    try: return json.loads(subprocess.run([SA, 'status', jid], capture_output=True, text=True).stdout).get('status')
+    except Exception: return 'unknown'
+inflight = {'fable': 0, 'astra': 0}
+for label, j in jobs.items():
+    if j.get('state') in ('done', 'failed', 'cancelled'): continue
+    s = job_state(j['id']); j['state'] = s
+    if s in ('running', 'queued', 'waiting', 'starting', 'unknown') or (s or '').startswith('wait'):
+        inflight[j['family']] += 1
+    elif s != 'done': log('job', label, j['id'], 'ended as', s)
+today = datetime.date.today().isoformat()
+sub_today = {'fable': 0, 'astra': 0}
+for j in jobs.values():
+    if j.get('day') == today: sub_today[j['family']] += 1
+
+# ---------------------------------------------------------------- deterministic stages
+def leaves():
+    out = []
+    for n in sorted(os.listdir(os.path.join(WORK, 'packets'))):
+        L = json.load(open(os.path.join(WORK, 'packets', n, 'lines.json')))
+        if any(not l['fragment'] for l in L): out.append(n)
+    return out
+LEAVES = leaves()
+for n in LEAVES:
+    if ex('readings', 'fable', f'{n}.json') and ex('readings', 'astra', f'{n}.json'):
+        newest = max(mtime('readings', 'fable', f'{n}.json'), mtime('readings', 'astra', f'{n}.json'), mtime('htr', f'{n}.json'))
+        if mtime('compare', f'{n}.anon.md') < newest and not ex('consensus', 'fable', f'{n}.json') and not ex('consensus', 'astra', f'{n}.json'):
+            log('compare', n); run('python3', 'compare.py', n); run(PY, 'disputes.py', n); run('python3', 'anon.py', n)
+    if ex('consensus', 'fable', f'{n}.json') and ex('consensus', 'astra', f'{n}.json'):
+        newest = max(mtime('consensus', 'fable', f'{n}.json'), mtime('consensus', 'astra', f'{n}.json'), mtime('debate', f'{n}.result.json'))
+        if mtime('consensus', 'merged', f'{n}.json') < newest:
+            log('merge', n); run('python3', 'merge_consensus.py', n)
+    src = max(mtime('readings', 'fable', f'{n}.json'), mtime('readings', 'astra', f'{n}.json'), mtime('consensus', 'merged', f'{n}.json'), mtime('final', f'{n}.json'))
+    ed = os.path.join(ROOT, 'data', 'edition', f'{n}.json')
+    if src and (not os.path.exists(ed) or os.path.getmtime(ed) < src):
+        log('edition', n); run(PY, 'build_edition.py', n)
+
+# ---------------------------------------------------------------- prompts
+def p_read(n, fam):
+    if fam == 'fable':
+        return (f"Read and follow work/protocol/READER.md exactly (in {ROOT}). Your leaf is NNN={n}. Transcribe every numbered line box of "
+                f"work/packets/{n}/ by viewing the line crops (and zooming further where needed). Do NOT open anything in transcriptions/, data/, "
+                f"work/readings/, work/compare/, work/consensus/ or work/debate/: this must be an independent blind reading. Write your JSON to "
+                f"work/readings/fable/{n}.json (reader: \"fable-5.2\"). Do not modify any other file in the repository (scratch crops go in /tmp). "
+                f"Reply with the short summary the protocol asks for.")
+    return (f"Read and follow work/protocol/READER.md exactly (in {ROOT}). Your leaf is NNN={n}. Transcribe every numbered line box of "
+            f"work/packets/{n}/ by viewing the line crop images (use your image viewing tool on each LKK.jpg; crop/zoom with Python PIL into "
+            f"work/tmp-astra-{n}/ where needed, and delete that folder at the end). Do NOT open anything in transcriptions/, data/, work/readings/, "
+            f"work/compare/, work/consensus/ or work/debate/: this must be an independent blind reading. Write your JSON to work/readings/astra/{n}.json "
+            f"(reader: \"gpt-6-astra\"). Do not modify any other file. Reply with the short summary the protocol asks for.")
+
+def p_adj(n, fam):
+    common = (f"In {ROOT}: read and follow work/protocol/ADJUDICATOR.md exactly. Leaf NNN={n}. Use the anonymised comparison sheet "
+              f"work/compare/{n}.anon.md (readers R1, R2), the dispute crops listed in it, work/packets/{n}/, work/full/{n}.jpg, "
+              f"work/reference/LEXICON.md and, if present, work/reference/HAND.md. If several disagreements are only notation (e.g. expanding a "
+              f"sign vs leaving it), settle on ONE consistent notation as close to what is written as possible, and state it in page_note. "
+              f"Do not open work/readings/, work/compare/{n}.md, work/compare/*.json, transcriptions/ or data/. ")
+    if fam == 'fable':
+        return common + (f"Write your result to work/consensus/fable/{n}.json (adjudicator \"fable-5.2\") instead of the path in the protocol; "
+                         f"write no other file in the repository (scratch crops go in /tmp). Reply with the summary the protocol asks for, using R1/R2.")
+    return common + (f"Look at every dispute crop with your image tool: do not decide from the text alone. Write your result to "
+                     f"work/consensus/astra/{n}.json (adjudicator \"gpt-6-astra\") instead of the path in the protocol; scratch crops in "
+                     f"work/tmp-adj-astra-{n}/ (delete it at the end); write no other file. Reply with the summary the protocol asks for, using R1/R2.")
+
+def p_arb(n, fam):
+    return (f"In {ROOT}: read and follow work/protocol/ARBITER.md exactly. Leaf NNN={n}. The lines in dispute and all evidence are listed in "
+            f"work/debate/{n}.md. Do not open work/readings/, work/consensus/, transcriptions/ or data/ (everything you need is in the debate file, "
+            f"the crops and the images). Write work/debate/{n}.result.json (arbiter \"{'fable-5.2' if fam == 'fable' else 'gpt-6-astra'}\") and nothing "
+            f"else in the repository" + (" (scratch crops in /tmp)." if fam == 'fable' else f" (scratch crops in work/tmp-arb-{n}/, delete at the end).") +
+            " Reply with the summary the protocol asks for.")
+
+# ---------------------------------------------------------------- choose work
+todo = []   # (priority, family, label, prompt)
+for i, n in enumerate(LEAVES):
+    if ex('debate', f'{n}.md') and not ex('debate', f'{n}.result.json'):
+        fam = 'fable' if i % 2 == 0 else 'astra'
+        todo.append((0, fam, f'arb-{fam}-{n}', p_arb(n, fam)))
+    if ex('compare', f'{n}.anon.md') and ex('disputes', n):
+        for fam in ('fable', 'astra'):
+            if not ex('consensus', fam, f'{n}.json'): todo.append((1, fam, f'adj-{fam}-{n}', p_adj(n, fam)))
+    for fam in ('fable', 'astra'):
+        if not ex('readings', fam, f'{n}.json'): todo.append((2 + (0 if ex('readings', 'fable' if fam == 'astra' else 'astra', f'{n}.json') else 1), fam, f'read-{fam}-{n}', p_read(n, fam)))
+todo.sort(key=lambda t: (t[0], t[2][-3:]))
+
+cap = {'fable': FABLE_PER_DAY, 'astra': ASTRA_PER_DAY}
+for pri, fam, label, prompt in todo:
+    if NOSUB: break
+    j = jobs.get(label)
+    if j and j.get('state') not in ('failed', 'cancelled'): continue      # already submitted (running or done)
+    if inflight[fam] >= MAX_INFLIGHT[fam] or sub_today[fam] >= cap[fam]: continue
+    if fam == 'fable':
+        cmd = [SA, 'submit', '-b', 'claude', '-m', 'claude-fable-5-2', '-e', 'high', '-C', ROOT, '-l', label, '-t', '90', '-']
+    else:
+        cmd = [SA, 'submit', '-b', 'codex', '-m', 'gpt-6-astra', '-e', 'xhigh' if not label.startswith('read') else 'high', '-a', 'write', '-C', ROOT, '-l', label, '-t', '90', '-']
+    if DRY: log('DRY submit', label); inflight[fam] += 1; sub_today[fam] += 1; continue
+    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True)
+    jid = (r.stdout.strip().split() or [''])[-1]
+    if r.returncode or not jid: log('submit failed', label, r.stderr[-300:]); continue
+    jobs[label] = {'id': jid, 'family': fam, 'day': today, 'state': 'queued', 'at': time.time()}
+    inflight[fam] += 1; sub_today[fam] += 1; log('submitted', label, jid)
+
+if not DRY: json.dump(jobs, open(JF, 'w'), indent=1)
+subprocess.run(['python3', 'status.py'], cwd=HERE, capture_output=True)
+log('inflight', inflight, 'submitted today', sub_today, 'todo', len(todo))

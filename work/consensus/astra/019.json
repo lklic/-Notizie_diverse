@@ -1,0 +1,1113 @@
+{
+  "page": "019",
+  "adjudicator": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Alissandria degitto chon barzalona",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "degitto",
+            "detto"
+          ],
+          "chosen": "degitto",
+          "why": "R2: the medial g has a closed lower loop; the following paired t strokes support degitto, not detto."
+        },
+        {
+          "options": [
+            "barçalona",
+            "barzalona"
+          ],
+          "chosen": "barzalona",
+          "why": "R1: the medial sign has the descending, returning loop of z, as in zetto (L20), rather than a c with a separate cedilla."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Pepe si vende a sporte che ruotoli 500 torna a barzalona rove 20 lb(?) 21(?) 1/3",
+      "conf": 0.71,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "sporte de",
+            "sporta che"
+          ],
+          "chosen": "sporte che",
+          "why": "Combined reading: the ending of sporte is open e, as in other final e forms; the next group has the same looped ch as charicha below. Neither complete alternative fits."
+        },
+        {
+          "options": [
+            "barçalona",
+            "barzalona"
+          ],
+          "chosen": "barzalona",
+          "why": "R1: the same looped z occurs in the heading and in subsequent repetitions of this place name."
+        },
+        {
+          "options": [
+            "lb 2(?)",
+            "[del: 1/2](?) 21"
+          ],
+          "chosen": "lb(?) 21(?)",
+          "why": "The crossed sign resembles a compressed weight abbreviation, but differs from the fuller lb in L8 and L18. Both a raised 2 and a lower 1 are visible before the separate 1/3; 21 is tentative. No independent cancellation stroke is secure."
+        }
+      ],
+      "flag": "Final quantity remains uncertain: the crossed sign and vertically disposed 2/1 are not silently regularised. The separate terminal 1/3 is secure."
+    },
+    {
+      "n": 3,
+      "text": "a di spesa insino charicha in nave no(n) chontando provvigione di chonpera",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "infino",
+            "insino"
+          ],
+          "chosen": "insino",
+          "why": "R1: the tall medial letter has the uncrossed loop of long s, comparable with sporta; it lacks the transverse stroke of f in fa."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "bisanti 2 1/3 a sporta",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1/2",
+            "1/3"
+          ],
+          "chosen": "1/3",
+          "why": "R1: the denominator has the two curved lobes of 3, identical to the denominator at the end of L2. The half sign in L17 has a straight lower tick."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "L",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Detached L belongs to Lo in L6; retained as its own numbered box."
+    },
+    {
+      "n": 6,
+      "text": "o chengierui(?) d'alesandria torna in barzalona rove 9",
+      "conf": 0.69,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chengieri(?)",
+            "chamgierui(?)"
+          ],
+          "chosen": "chengierui(?)",
+          "why": "The opening reads ch followed by a small open vowel and compressed minims; the ending agrees better with gierui in L16/L26 than with -gieri. Neither reader's complete spelling is secure, and no missing cantaro letters are supplied."
+        },
+        {
+          "options": [
+            "barçalona",
+            "barzalona"
+          ],
+          "chosen": "barzalona",
+          "why": "R1: the medial descending loop matches the z in the repeated place name and in zetto."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "L",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Detached L belongs to Lo in L8; retained as its own numbered box."
+    },
+    {
+      "n": 8,
+      "text": "o q(ui)ntare forfori d'alesandria torna in barzalona ro(ve) 4 e lb 4",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "farfari",
+            "forfori"
+          ],
+          "chosen": "forfori",
+          "why": "R1: the two rounded vowels and the two tall crossed f forms support forfori; comparison with L20 confirms the repeated name."
+        },
+        {
+          "options": [
+            "barçalona r°",
+            "barzalona ro(ve)"
+          ],
+          "chosen": "barzalona ro(ve)",
+          "why": "R1: the place name has looped z; the following sign is the distinctive capital R with superscript o, expanded as ro(ve), consistent with the written rove in L6/L12."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "R2: two linked, crossed ascenders form the conventional lb abbreviation; there is no independent i. The protocol also prescribes lb for this weight sign."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "La mena fa in barzalona once 22",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "barçalona once",
+            "barzalona oncie"
+          ],
+          "chosen": "barzalona once",
+          "why": "Combined reading: z agrees with R1, but after on the crop shows c followed directly by e, without the additional minim required for oncie; once agrees with R2."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "L",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Detached L belongs to La in L11; retained as its own numbered box."
+    },
+    {
+      "n": 11,
+      "text": "a dicina(?) di mena fa lb 18 on(ce) 9 di barzalona",
+      "conf": 0.77,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "drima(?)",
+            "dicina(?)"
+          ],
+          "chosen": "dicina(?)",
+          "why": "Tentatively R1: after the looped d, the compressed short strokes can be divided as i-c-i-n, without a clear r shoulder. L23 repeats the measure, but the minim division remains uncertain."
+        },
+        {
+          "options": [
+            "a barçalona",
+            "di barzalona"
+          ],
+          "chosen": "di barzalona",
+          "why": "R1: the preposition has the looped d shape, not the single bowl of a; the place name again has the returning z descender."
+        }
+      ],
+      "flag": "The figures 18 and 9 are visible. The conversions in L9-L12 are not made exact by emending the numerals."
+    },
+    {
+      "n": 12,
+      "text": "Lo cientinaio(?) di mena fa in barzalona rove 7",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "cintinaro(?)",
+            "cientinaio(?)"
+          ],
+          "chosen": "cientinaio(?)",
+          "why": "Tentatively R1: the ending is -aio, with a low i stroke rather than an r shoulder before o. The opening minims are compressed; L24 supports the same measure but does not settle every vowel."
+        },
+        {
+          "options": [
+            "barçalona",
+            "barzalona"
+          ],
+          "chosen": "barzalona",
+          "why": "R1: the large descending, returning z is identical to the repeated place name elsewhere on the leaf."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Lo bisante vale 24 charati puolsi ragionare du(cati)(?) 1 1/4 e dan(ar)i 125 vale uno bisante",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[...] dr(?)",
+            "ragionare duc(ati)(?)"
+          ],
+          "chosen": "ragionare du(cati)(?)",
+          "why": "R1: the verb shows r-a-g-i-o-n-a-r-e, including the medial g loop. The following monetary sign has a looped d, a short u-like stroke and a raised contraction mark; duc(ati) remains tentative."
+        },
+        {
+          "options": [
+            "dr(?)",
+            "danari(?)"
+          ],
+          "chosen": "dan(ar)i",
+          "why": "R1's identification: the group has d-a-n and a raised contraction with final i, matching the money word in L14. It is longer than the proposed dr sign; the abbreviated letters are retained in notation."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "In nalessandria m(er)chatantie e dan(ar)i e tutte chose paghono x p(er) c(ent)o d'usita",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "alessandria",
+            "nalessandria"
+          ],
+          "chosen": "nalessandria",
+          "why": "R1: an additional n-shaped group is visible after the initial In and before alessandria; it is not absorbed into the preceding preposition."
+        },
+        {
+          "options": [
+            "dan(n)o(?)",
+            "danari(?)"
+          ],
+          "chosen": "dan(ar)i",
+          "why": "R1's identification: the same d-a-n plus raised contraction occurs before 125 in L13; there is no full final o supporting danno."
+        },
+        {
+          "options": [
+            "paghano",
+            "paghono"
+          ],
+          "chosen": "paghono",
+          "why": "R1: the vowel following gh has a rounded closed bowl, matching the following o, rather than the stemmed a form."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Avellane lo sacho fa ro(ve) 14 q(u)ando sono buone e sachi 7 fan(n)o alesandria 1a vendita",
+      "conf": 0.86,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "+ Ballone(?)",
+            "Avellane(?)"
+          ],
+          "chosen": "Avellane",
+          "why": "R1: the large opening is the looping capital A used in the commodity list; it is followed by looped v, e and two tall l strokes. It is not a paragraph cross plus B."
+        },
+        {
+          "options": [
+            "fan(n)o(?) fa r° 24",
+            "sacho for(?) ro(ve) 14"
+          ],
+          "chosen": "sacho fa ro(ve) 14",
+          "why": "R1 supplies sacho and 14: the word has long s followed by a and looped ch, and the numeral starts with a single hooked 1. The verb has f plus a bowl with a right stem, read fa, without an additional r; neither complete option is retained."
+        },
+        {
+          "options": [
+            "fanchi(?)",
+            "sachi"
+          ],
+          "chosen": "sachi",
+          "why": "R1: the group is long s-a-ch-i; no extra n minim or crossed initial f is visible. Compare singular sacho earlier on the same line."
+        },
+        {
+          "options": [
+            "una(?)",
+            "1a"
+          ],
+          "chosen": "1a",
+          "why": "R1: the unit numeral is a long single stroke with a small superscript a, not the fully written letters una."
+        }
+      ],
+      "flag": "The wider crop supports fa, not the extra final r in one reading; 14 and 7 are retained as written."
+    },
+    {
+      "n": 16,
+      "text": "Mele di minchinesa(?) netto di tara ro(ve) 10 di barzalo(na) p(er) 1o gierui e di q(ue)llo di tortosa ne",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "Mele"
+          ],
+          "chosen": "Mele",
+          "why": "R1: the large separate left-hand initial is M and the adjacent letters are ele, giving Mele."
+        },
+        {
+          "options": [
+            "ole(?) di m(er)chantesche(?)",
+            "minchinesa"
+          ],
+          "chosen": "minchinesa(?)",
+          "why": "Tentatively R1: the group after di has short initial minims, a looped ch, another minim sequence, e and long s. The exact place-name spelling remains doubtful; the ink does not support merchatantesche."
+        },
+        {
+          "options": [
+            "r°",
+            "ro(ve)"
+          ],
+          "chosen": "ro(ve)",
+          "why": "R1's expansion: capital R and superscript o are the same weight abbreviation as in L8 and L18."
+        },
+        {
+          "options": [
+            "a barçalo(na) ch(o) i(n) gharavi(?)",
+            "di barzalo(na) p(er) 1o gierui"
+          ],
+          "chosen": "di barzalo(na) p(er) 1o gierui",
+          "why": "R1: a looped d precedes barzalo with an overstroke; the next sign has the long returning stroke of p(er), followed by 1 with superscript o. The final g-i-e-r-u-i group recurs in L26."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "viene 10 i(n) 10 1/2 p(er)ch(e) chala piu",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Readers agree in substance. The barred i is expanded i(n); the half sign has straight numerator and denominator ticks."
+    },
+    {
+      "n": 18,
+      "text": "Indacho uno manetto(?) d'alessandria fa ro(ve) 3 lb 11 netto di chabella di barzalo(na)",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "manatto(?)",
+            "mannetto(?)"
+          ],
+          "chosen": "manetto(?)",
+          "why": "The enlarged crop supports m-a-n-e-tt-o: the vowel before the crossed t pair has an e-like loop, and there is no secure extra n. Both the exact minim count and this uncommon measure remain tentative."
+        },
+        {
+          "options": [
+            "r°",
+            "ro(ve)"
+          ],
+          "chosen": "ro(ve)",
+          "why": "R1's expansion: the capital R with raised o repeats the same weight abbreviation in L8/L16."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "R2: the linked l and b loops form the standard weight abbreviation, without a separate written i; retain the protocol's lb notation."
+        },
+        {
+          "options": [
+            "ghabella a barçalo(na)",
+            "chabella di barzalo(na)"
+          ],
+          "chosen": "chabella di barzalo(na)",
+          "why": "R1: the initial is the looped ch ligature seen in chotoni, followed by a-b-e-ll-a; the preposition before barzalo has the d loop. An overstroke marks the place-name contraction."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "+ Le m(er)chatantie ch(e) ssi pesano i(n) nalessandria",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "alessandria",
+            "nalessandria"
+          ],
+          "chosen": "nalessandria",
+          "why": "R1: after the barred i(n), an additional n is clearly written before alessandria, matching the construction in L14."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "A q(ui)ntari forfori cioe giengiovi / indacho / incenso / laccha / cinabro / zetto",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "+",
+            "A"
+          ],
+          "chosen": "A",
+          "why": "R1: the sign matches capital A in Avellane and Amandorle, with a curved lower return; the heading cross in L19 has straight intersecting strokes."
+        },
+        {
+          "options": [
+            "farfari",
+            "forfori"
+          ],
+          "chosen": "forfori",
+          "why": "R1: the repeated measure matches L8, including rounded o vowels and the paired tall f forms."
+        },
+        {
+          "options": [
+            "gengiori(?)",
+            "giengiovi"
+          ],
+          "chosen": "giengiovi",
+          "why": "R1: the word has two looped g forms, a small stroke after the first g, and an open v before final descending i, not an r."
+        },
+        {
+          "options": [
+            "lancha(?)",
+            "laccha"
+          ],
+          "chosen": "laccha",
+          "why": "R1: after l-a the low c and looped ch are tightly joined. There is no separate n minim sequence; the second looped letter matches ch in chotoni below."
+        },
+        {
+          "options": [
+            "amolo(?)",
+            "cinabro(?)"
+          ],
+          "chosen": "cinabro",
+          "why": "R1: the initial c-i join can look closed, but it is followed by n-a, a tall looped b and a short r before o. The b ascender excludes amolo."
+        },
+        {
+          "options": [
+            "getto(?)",
+            "zetto"
+          ],
+          "chosen": "zetto",
+          "why": "R1: the initial has the same returning z descender as barzalona, followed by e and two crossed t strokes. The word continues in L21."
+        }
+      ],
+      "flag": "Final zetto continues as varia at the start of L21; preserve the physical line division."
+    },
+    {
+      "n": 21,
+      "text": "varia / sandoli / chotoni sodi / chotoni filati",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "borina(?)",
+            "varia"
+          ],
+          "chosen": "varia",
+          "why": "R1: the initial looped v is followed by a-r-i-a; it lacks the b ascender and n sequence of borina. Together with L20 it gives zettovaria, split across the line break."
+        }
+      ],
+      "flag": "Initial varia completes zettovaria from L20."
+    },
+    {
+      "n": 22,
+      "text": "A mena / zafferano(?) /",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+ mina",
+            "A mena"
+          ],
+          "chosen": "A mena",
+          "why": "R1: the initial is the repeated capital A; the following m is followed by an open e before n-a, consistent with mena in L9."
+        },
+        {
+          "options": [
+            "zaffarano",
+            "zafferano /"
+          ],
+          "chosen": "zafferano(?) /",
+          "why": "Tentatively R1: the first vowel after the crossed ff is reduced and open, favouring e, but its connection with r is ambiguous. A separate terminal slash is visible in the wider line crop."
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "A dicina(?) di mena / gharofani / fusti d'essi / macie e ghaligha(?) / chubebe / pepe lungho / chardamomi /",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+ drima(?)",
+            "A dicina"
+          ],
+          "chosen": "A dicina(?)",
+          "why": "R1 for A and tentatively for dicina: after d the short compressed strokes resemble the repeated measure in L11. The small raised stroke and joined minims prevent a fully secure letter division."
+        },
+        {
+          "options": [
+            "chassi(?)",
+            "d'essi"
+          ],
+          "chosen": "d'essi",
+          "why": "R1: a compact looped d is followed by e and two long s strokes ending in i; there is no initial ch ligature or a after it."
+        },
+        {
+          "options": [
+            "mace / ghalanga",
+            "macie e ghaligha"
+          ],
+          "chosen": "macie e ghaligha(?)",
+          "why": "R1: a short i is visible between c and final e in macie; the following curved separator is an e, not a straight slash. After the blot, l-i-gh-a is more compatible with ghaligha than -langa, but the obscured beginning remains doubtful."
+        },
+        {
+          "options": [
+            "",
+            "/"
+          ],
+          "chosen": "/",
+          "why": "R1: a separate oblique stroke follows the descending final i of chardamomi."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "A cientinaio(?) di mena / chanella / seta / chassiafistola / linadia(?)",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+ Cintinaio(?)",
+            "A cientinaio"
+          ],
+          "chosen": "A cientinaio(?)",
+          "why": "R1: capital A precedes a large C, compressed short strokes, t and -inaio. The final low i has no r shoulder. L12 corroborates the measure; the exact opening vowel sequence remains tentative."
+        },
+        {
+          "options": [
+            "enadia(?)",
+            "linadia(?)"
+          ],
+          "chosen": "linadia(?)",
+          "why": "Tentatively R1: the first letter is a tall looped l, as in laccha, followed by short minims and an a-d-i-a-like sequence. The word is retained as doubtful rather than expanded into a commodity from a parallel."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "A sporte di lb(?) ruotoli cinq(ue)cento / pepe /",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+",
+            "A"
+          ],
+          "chosen": "A",
+          "why": "R1: the looping lower return matches the A at the start of the neighbouring measure entries."
+        },
+        {
+          "options": [
+            "d(?)",
+            "lb(?)"
+          ],
+          "chosen": "lb(?)",
+          "why": "Tentatively R1: the sign has crossed ascending and looped strokes like a compressed lb, rather than a lone d. It differs from the fuller lb in L8, so the identification remains doubtful."
+        }
+      ],
+      "flag": "Shared omission corrected: a separate slash after pepe is visible in the widened full-image crop."
+    },
+    {
+      "n": 26,
+      "text": "A q(ui)ntari gierui cioe zuchero / mele chotto / datteri / mele dogni sorta / Ra",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "+",
+            "A"
+          ],
+          "chosen": "A",
+          "why": "R1: the same capital A introduces each measurement class in this list."
+        },
+        {
+          "options": [
+            "gharavi(?)",
+            "gierui"
+          ],
+          "chosen": "gierui",
+          "why": "R1: the opening has a looped g, short i/e strokes and an r shoulder; there is no tall h required by gharavi. Compare the same ending in L16."
+        },
+        {
+          "options": [
+            "dogni",
+            "d'o(n)gni"
+          ],
+          "chosen": "dogni",
+          "why": "R2: the group has the written d-o-g-n-i sequence without a distinct abbreviation bar here. The overbar is present in the repetition on L27 and is treated separately."
+        }
+      ],
+      "flag": "Final Ra continues as me in L27. The stroke across chotto is consistent with the joined tt cross-stroke, not a secure deletion."
+    },
+    {
+      "n": 27,
+      "text": "me d'o(n)gni sorta / stagnio / cera / pionbo / sapone sodo / cinabro(?) / risalghallo /",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "dogni",
+            "d'o(n)gni"
+          ],
+          "chosen": "d'o(n)gni",
+          "why": "R1: a horizontal contraction stroke is visible over the beginning of ogni, unlike the unbarred version in L26; retain its expansion in parentheses."
+        },
+        {
+          "options": [
+            "stagno",
+            "stagnio"
+          ],
+          "chosen": "stagnio",
+          "why": "R1: between the n strokes and the final rounded o there is an additional short minim, supporting -gnio."
+        },
+        {
+          "options": [
+            "cera",
+            "ciera"
+          ],
+          "chosen": "cera",
+          "why": "R2: the tall open c is followed directly by the small e loop, r and a; no independent intervening i minim is visible."
+        },
+        {
+          "options": [
+            "mastico",
+            "cinabro(?)"
+          ],
+          "chosen": "cinabro(?)",
+          "why": "Tentatively R1: the final a-b-r-o sequence includes a conspicuous b ascender, excluding mastico. The initial c-i-n has run together into a minim group; compare the clearer cinabro in L20."
+        },
+        {
+          "options": [
+            "",
+            "/"
+          ],
+          "chosen": "/",
+          "why": "R1: a separate oblique separator follows risalghallo."
+        }
+      ],
+      "flag": "Initial me completes Rame from L26."
+    },
+    {
+      "n": 28,
+      "text": "verderame / achofollo(?) / pignioni / Amandorle /",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ch[...]llo",
+            "achofollo(?)"
+          ],
+          "chosen": "achofollo(?)",
+          "why": "Tentatively R1: an initial a precedes the looped ch form, then o, a crossed f and two tall l strokes near the end. The central joining strokes are heavy, so the full spelling remains doubtful."
+        },
+        {
+          "options": [
+            "pignoni",
+            "pignioni"
+          ],
+          "chosen": "pignioni",
+          "why": "R1: a short minim separates the first n from o, supporting the additional i in -gnioni."
+        },
+        {
+          "options": [
+            "mandorle",
+            "Amandorle /"
+          ],
+          "chosen": "Amandorle /",
+          "why": "R1: the first large character is the same capital A as in the measurement headings, followed by mandorle; a separate slash closes the item."
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "text": "+ Una chassa di spade da villabassilicha p(er) chatalegna(?) vuole essere",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[...]",
+            "villabassilicha"
+          ],
+          "chosen": "villabassilicha",
+          "why": "R1: the group contains v-i, paired tall ll, a looped b, paired long ss, and a final l-i-ch-a sequence. The name is supported by the letters rather than supplied from the context."
+        },
+        {
+          "options": [
+            "chatalegna",
+            "chatalongna"
+          ],
+          "chosen": "chatalegna(?)",
+          "why": "Tentatively R2: the enlarged crop has a small open vowel after l, followed immediately by g-n-a. The additional o-n sequence of chatalongna is not visible; the post-l vowel remains compressed."
+        }
+      ],
+      "flag": "L29_d2 is misplaced over vuole; the place name was checked in L29_d1 and a new wider full-image crop."
+    },
+    {
+      "n": 30,
+      "text": "30 basalardi di 3 p(er) 2",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb(?)",
+            "p(er)(?)"
+          ],
+          "chosen": "p(er)",
+          "why": "R1: a p stem has a long returning cross-stroke to its left, matching p(er) in L29 and L42; it does not have the paired l-b ascenders of the weight sign."
+        }
+      ],
+      "flag": "A brace joins this line and L32 to netti in L31. The expression di 3 p(er) 2 is transcribed without assigning it an unstated unit."
+    },
+    {
+      "n": 31,
+      "text": "netti",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Detached netti at the right of a brace applies to L30 and L32."
+    },
+    {
+      "n": 32,
+      "text": "30 basalardi grandi",
+      "conf": 0.92,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The brace connects this entry with L30 and netti in L31."
+    },
+    {
+      "n": 33,
+      "text": "25 spade la 1/2 a valle e l'altra 1/2 schienute dassi(?) d'ogni delli strette(?) chome",
+      "conf": 0.69,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "schienate da [...] delle punte chono(?)",
+            "schienute dassi(?) d'ogni delli strette(?) chome"
+          ],
+          "chosen": "schienute dassi(?) d'ogni delli strette(?) chome",
+          "why": "R1 overall: the vowel after n in schienute is an open u, repeated in L35/L37. The following words show looped d, long s strokes, the g of ogni, paired l and a long-s opening before the crossed tt. The exact letters of dassi and strette remain uncertain; the final word has the usual ch ligature and -ome."
+        }
+      ],
+      "flag": "Continues into L34; two distinct half signs are present."
+    },
+    {
+      "n": 34,
+      "text": "larghe e fforti",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e croci(?)",
+            "larghe"
+          ],
+          "chosen": "larghe",
+          "why": "R1: the long initial is l, followed by a-r and the descending, looped gh ligature, then e. It joins the continuation chome larghe; the adjacent fforti has two tall f strokes."
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "text": "80 spade chol chanale largho che ve ne sia 50 a valle 20 schienute dal chanale",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "ve"
+          ],
+          "chosen": "ve",
+          "why": "R1: the wider crop shows a separate looped v and small e between che and ne; its loop resembles b, as in the same formula on L40/L42."
+        },
+        {
+          "options": [
+            "schienate",
+            "schienute"
+          ],
+          "chosen": "schienute",
+          "why": "R1: the post-n vowel is a two-stroke open u without the closed bowl of a; the same spelling occurs in L33/L37."
+        }
+      ],
+      "flag": "Continues in L36. All four figures are image-supported: total 80, divided into 50, 20 and 10; no change of 20 to 30 is justified."
+    },
+    {
+      "n": 36,
+      "text": "in su e 10 piane e forti",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "10 piane",
+            "[..]zione(?)"
+          ],
+          "chosen": "10 piane",
+          "why": "R2: a discrete hooked 1 and rounded 0 precede p-i-a-n-e, including the p descender. The reading also makes the subdivision in L35-L36 exact: 50 + 20 + 10 = 80."
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "text": "10 spade tutte schienute sanza chanale che lla foggietta(?) sia pura",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "schienate",
+            "schienute"
+          ],
+          "chosen": "schienute",
+          "why": "R1: the open u after n matches the same word in L33 and L35."
+        },
+        {
+          "options": [
+            "chella foggietta(?)",
+            "ch(e) lla so[...]etta(?)"
+          ],
+          "chosen": "che lla foggietta(?)",
+          "why": "R2's word, with spacing made explicit: the group has a tall initial f-like stroke, o, two descending g loops and -ietta. Overlapping ink at the middle keeps foggietta tentative; it is more legible than the partial alternative."
+        },
+        {
+          "options": [
+            "piana",
+            "pura"
+          ],
+          "chosen": "pura",
+          "why": "R1: after p the crop shows an open u and r shoulder before a, without the i-a-n sequence required by piana."
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "text": "10 spade che sieno un pocho piu larghe che di 1/2 taglia",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "pezo",
+            "pocho"
+          ],
+          "chosen": "pocho",
+          "why": "R1: the central letters have the looped ch ligature with a long returning descender, followed by o; this is not the single z form in barzalona or zetto."
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "text": "33 spade che il resto fino nella chassa intera / voglionsi chonpartire allavenante",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "alla rimanente(?)",
+            "allavenante"
+          ],
+          "chosen": "allavenante",
+          "why": "R1: after the two l ascenders is a looped v, then e-n-a-n-t-e. There is no separate r-i-m opening supporting rimanente."
+        }
+      ],
+      "flag": "The initial number is 33, with two matching two-lobed 3 forms. The shared wording che il resto fino is retained without grammatical emendation."
+    },
+    {
+      "n": 40,
+      "text": "di quelle di sopra el segnio sia in sulla foggia anche(?) ve ne sia 40 spade cholle lettere / e",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "segno",
+            "segnio"
+          ],
+          "chosen": "segnio",
+          "why": "R1: after g and the n minims a further short stroke precedes final o, as in stagnio and pignioni above."
+        },
+        {
+          "options": [
+            "e(n)ch(e)(?)",
+            "/ fa che"
+          ],
+          "chosen": "anche(?)",
+          "why": "The repeated group in L40/L42 begins with a short rounded crossed stroke, followed by n-ch-e; it lacks the tall f and separate a needed for fa che. Anche is a tentative uncontracted reading, compared with the clearer anche in L41. No separate preceding slash is secure."
+        }
+      ],
+      "flag": "The group before ve ne sia remains uncertain; compare L41 and L42."
+    },
+    {
+      "n": 41,
+      "text": "il resto sanza lettere / 15 i(n) 20 spade cho filetti anche sieno netti / sop(r)atutto le spade",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ch[...]tti in ch(e)",
+            "chofiletti(?) anche"
+          ],
+          "chosen": "cho filetti anche",
+          "why": "R1's reading with word division: after the ch-o group the next letter has a tall f stroke, followed by i, a tall l and crossed tt ending in i. The next group is a-n-ch-e, also useful for comparison with L40/L42."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "text": "vogliono avere il taglio sottile / anche(?) p(er) chassa no(n) ve ne sia che spade 50 cholle foggie",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "e(n)ch(e)(?)",
+            "fa che"
+          ],
+          "chosen": "anche(?)",
+          "why": "As in L40, the initial rounded stroke and following n-ch-e favour anche; there is no f descender or distinct fa. The initial ligature remains uncertain, and no abbreviation expansion is forced."
+        },
+        {
+          "options": [
+            "foggie",
+            "fogge"
+          ],
+          "chosen": "foggie",
+          "why": "R2: two g descenders are followed by a short i minim before the terminal e; compare foggia in L40."
+        }
+      ],
+      "flag": "The same unresolved initial ligature occurs in L40; the count 50 is retained."
+    },
+    {
+      "n": 43,
+      "text": "intagliate e sieno ben forti e di quelle che non an(n)o lettere famj nel chanale una",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di",
+            "a"
+          ],
+          "chosen": "di",
+          "why": "R2: the group after e has the looped d form used in di throughout the leaf, not the single-bowled a."
+        },
+        {
+          "options": [
+            "famj",
+            "favi(?)"
+          ],
+          "chosen": "famj",
+          "why": "R2: after f-a there are the two joined arches of m and a long terminal j; a v shoulder or the extra letters of farai are absent."
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "text": "lettera chome se(?) / q · R · m · d(?) e vengha(?) digradando queste q(u)atro lettere falle",
+      "conf": 0.77,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "fa",
+            "se(?)"
+          ],
+          "chosen": "se(?)",
+          "why": "Tentatively R1: the tall initial has the shape of long s rather than the normally crossed f; the following open loop favours e over a, but the heavy ink prevents certainty."
+        },
+        {
+          "options": [
+            "o(?)",
+            "d"
+          ],
+          "chosen": "d(?)",
+          "why": "Tentatively R1: the fourth model character has an upper returning loop and a crossed lower bowl, unlike plain o. It resembles a compact, deliberately drawn d, though the sample letter is atypical."
+        },
+        {
+          "options": [
+            "lo andrà(?)",
+            "vengha(?)"
+          ],
+          "chosen": "vengha(?)",
+          "why": "Tentatively R1: the opening loop can be divided as v, followed by e-n and a looped descending gh before a. It has no clear d-r sequence of andrà; the unusually large v keeps the reading doubtful."
+        },
+        {
+          "options": [
+            "fa alle",
+            "falle"
+          ],
+          "chosen": "falle",
+          "why": "R1: f-a is immediately followed by two tall l loops and final e. There is no intervening separate a or word-space requiring fa alle."
+        }
+      ],
+      "flag": "Four model letters are separated by points; the last is a tentative d. They are examples for marking blades, not an ordinary continuous word."
+    },
+    {
+      "n": 45,
+      "text": "spade el chanale vuol essere largho e lle spade abbino la lunghezza alloro di ragione",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "vuole",
+            "vuol"
+          ],
+          "chosen": "vuol",
+          "why": "R1: only one e is visible between l and the double long s of essere; retain vuol essere rather than supply a second e."
+        },
+        {
+          "options": [
+            "e lle",
+            "alle"
+          ],
+          "chosen": "e lle",
+          "why": "R2: the small initial loop matches e elsewhere, followed by paired l ascenders; it is not the closed a form."
+        },
+        {
+          "options": [
+            "",
+            "di"
+          ],
+          "chosen": "di",
+          "why": "R1: a distinct looped d with a short attached i stroke occurs between alloro and ragione; it is not part of the r."
+        },
+        {
+          "options": [
+            "",
+            "/"
+          ],
+          "chosen": "",
+          "why": "R2: the terminal oblique stroke is joined continuously to the final e's closing flourish. It is not a separate slash like the item separators in L23-L28."
+        }
+      ],
+      "flag": "The final diagonal is treated as an attached closing flourish."
+    }
+  ],
+  "hand_notes": "Capital A has crossing upper strokes and a broad curved lower return; compare Avellane, the measure headings and Amandorle. Heading + is a plain straight-stroked cross. The ch ligature has an ascending loop and long returning descender. z has a large descending return, matching barzalona and zetto. Initial v may be looped and resemble b, notably in ve ne sia. Long s is usually an uncrossed looped ascender; f normally has a transverse stroke. Joined c/i/n and u/n minims are often ambiguous. Final i may descend like j. The weight sign is capital R with superscript o (ro(ve)); lb normally has two linked crossed ascenders. The digit 3 has two lobes (L2, L4, L18, L30, L39); the fraction 1/2 is a horizontal bar with straight ticks above and below (L17, L33, L38). Digit 4 has a loop with a descending stroke and a rightward bar. A bar over i supplies n; place-name contractions and monetary contractions are recorded with parentheses. Terminal flourishes must be distinguished from the separate oblique list dividers.",
+  "page_note": "Adjudicated from work/compare/019.anon.md only, with readers R1 and R2; each decisions.options array is ordered [R2, R1], as in that sheet. All 91 listed dispute crops were opened individually and inspected. All 45 numbered lines were reviewed using the packet overview and wider line crops made from work/full/019.jpg; difficult and misplaced regions were re-cropped and enlarged. LEXICON.md supplied secondary vocabulary context for the Alexandrian measures and commodity names; no unattested wording was supplied solely from a parallel. No HAND.md was present. The leaf has three sections: Alexandria/Barcelona conversions and charges (L1-L18), merchandise grouped by measure (L19-L28), and specifications for a chest of swords/basalardi (L29-L45). The detached initials and brace-linked fragment retain their numbered entries. There are 91 dispute decisions: 70 prefer R1, 13 prefer R2, and 8 combine the readers or give an independent reading. These counts include tentative preferences and allow prescribed abbreviation notation/word division; the individual reasons identify doubtful choices. Six lines are confirmed agreements. Temporary review crops are removed after validation."
+}

@@ -1,8 +1,16 @@
-# Large source & scratch (derivable; kept out of the published repo)
-jpeg-small/
 .crops/
+.DS_Store
+jpeg-small/
+# Large source & scratch (derivable; kept out of the published repo)
+*.log
+# OS / misc
 site-data/
 transcriptions/_prior_cursor_run/
-# OS / misc
-.DS_Store
-*.log
+work/disputes/
+work/drive.lock
+work/drive.log
+work/full/
+work/htr/
+work/packets/
+work/tmp-*/
+__pycache__/
