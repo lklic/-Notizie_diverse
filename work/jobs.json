@@ -59,7 +59,7 @@
   "id": "1216-170533-e46d",
   "family": "fable",
   "day": "2026-12-16",
-  "state": "running",
+  "state": "done",
   "at": 1797438015.5453067
  },
  "adj-astra-019": {
@@ -73,7 +73,7 @@
   "id": "1216-170533-19b8",
   "family": "fable",
   "day": "2026-12-16",
-  "state": "running",
+  "state": "done",
   "at": 1797438015.5453074
  },
  "adj-astra-035": {
@@ -87,28 +87,42 @@
   "id": "1216-172042-d558",
   "family": "fable",
   "day": "2026-12-16",
-  "state": "queued",
+  "state": "running",
   "at": 1797438042.793619
  },
  "read-astra-001": {
   "id": "1216-172042-0d32",
   "family": "astra",
   "day": "2026-12-16",
-  "state": "queued",
+  "state": "running",
   "at": 1797438042.9636564
  },
  "read-astra-003": {
   "id": "1216-172043-b0ef",
   "family": "astra",
   "day": "2026-12-16",
-  "state": "queued",
+  "state": "running",
   "at": 1797438043.1129408
  },
  "read-astra-005": {
   "id": "1216-172043-9e80",
   "family": "astra",
   "day": "2026-12-16",
-  "state": "queued",
+  "state": "running",
   "at": 1797438043.1993496
+ },
+ "arb-fable-019": {
+  "id": "1216-172121-3165",
+  "family": "fable",
+  "day": "2026-12-16",
+  "state": "queued",
+  "at": 1797438081.6939995
+ },
+ "arb-fable-035": {
+  "id": "1216-172121-c955",
+  "family": "fable",
+  "day": "2026-12-16",
+  "state": "queued",
+  "at": 1797438081.7760863
  }
 }

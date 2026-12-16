@@ -39,6 +39,8 @@ def build(n):
         final = {'lines': [dict(l) for l in R[r0].values()], 'page_note': ''}; stage = 'reading:' + r0
     if not final: return None
     F = {int(l['n']): l for l in final['lines']}
+    TR = load(f'{root}/work/translation/{n}.json') or {}
+    TRL = {int(l['n']): l.get('en', '') for l in TR.get('lines', [])}
     htr = {l['id']: l for l in (load(f'{root}/work/htr/{n}.json') or [])}
     g = W.load_gray(f'{root}/work/full/{n}.jpg')
     from PIL import Image
@@ -61,7 +63,7 @@ def build(n):
         out.append({'n': L['n'], 'bbox': L['bbox'], 'poly': simplify(L['boundary']), 'text': text,
                     'conf': f.get('conf'), 'status': f.get('status'), 'fragment': L['fragment'],
                     'note': f.get('note') or f.get('flag') or '',
-                    'translation': f.get('translation', ''),
+                    'translation': TRL.get(L['n'], ''),
                     'readings': {**{r: R[r].get(L['n'], {}).get('text', '') for r in R},
                                  'htr': htr.get(L['id'], {}).get('text', '')},
                     'words': ws})

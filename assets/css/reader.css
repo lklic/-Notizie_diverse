@@ -4,7 +4,7 @@
 .rd2{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
 .viewer-wrap{position:relative; min-height:0}
 .viewer-wrap #osd{position:absolute; inset:0}
-.viewer-tools{position:absolute; right:12px; top:12px; justify-content:flex-end; flex-direction:column; align-items:flex-end; z-index:5; display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+.viewer-tools{position:absolute; right:12px; top:12px; z-index:5; display:flex; flex-direction:column; align-items:flex-end; gap:8px}
 .viewer-tools .seg{box-shadow:0 2px 12px rgba(0,0,0,.35)}
 .seg.small button{padding:6px 12px; font-size:.86rem}
 .legend{white-space:nowrap; background:rgba(251,246,234,.92); border-radius:999px; padding:5px 12px; font-size:.8rem; color:var(--ink-soft); box-shadow:0 2px 12px rgba(0,0,0,.3)}

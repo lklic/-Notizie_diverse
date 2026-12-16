@@ -17,7 +17,18 @@ Everything here is reproducible from the IIIF tiles in `../iiif/`.
 | 8 | Word boxes: ink-gap detection along each baseline + HTR character cuts as anchors, monotone DP | `tools/wordboxes.py` | (inside stage 9) |
 | 9 | Site data: every word with box, certainty (agreed / adjudicated / doubtful) and rival readings | `tools/build_edition.py` | `../data/edition/NNN.json` |
 
-Later passes (after all leaves have a consensus):
+| 10 | Translation, glosses, entities (Opus) from the settled text | `protocol/TRANSLATOR.md` | `translation/NNN.json` |
+| 11 | Fold into the site: pages.json, glossary.json, places/routes/commodities | `tools/build_site_data.py` | `../data/*.json` |
+
+Phase 2 — automatic once every leaf is settled (driver gates on it):
+| # | Stage | Tool / worker | Output |
+|---|---|---|---|
+| 12 | Concordance of the whole settled text; rare forms near frequent ones = candidate misreadings | `tools/concordance.py` | `reference/CONCORDANCE.md` |
+| 13 | Hand atlas: letterforms, numerals, abbreviations + exemplar crops from agreed words (Fable) | `protocol/HAND.md` | `reference/HAND.md`, `reference/hand/` |
+| 14 | Review of each leaf with whole-book knowledge (the model family that did not arbitrate it) | `protocol/REVIEW.md` | `review/NNN.json` |
+| 15 | Apply review changes with conf ≥ 0.75; the rest become notes | `tools/apply_review.py` | `final/NNN.json` |
+
+Original ideas list (all now implemented above):
 - **Hand atlas** (`reference/HAND.md`): letterforms and abbreviations of this scribe, compiled from the
   adjudicators' `hand_notes`, with example crops of agreed words — fed back to a second reading pass.
 - **Notebook concordance**: every place, coin, unit and commodity as spelled across the whole book; outliers
@@ -26,6 +37,9 @@ Later passes (after all leaves have a consensus):
 - **Re-read low-confidence lines** with all accumulated knowledge; translation; entities for explore/map.
 
 ## Budget discipline
+Driver: `tools/drive.sh` (cron, every 30 min) → `tools/drive.py`. `touch work/PAUSE` stops new submissions.
+Limits per day: FABLE_PER_DAY=10, ASTRA_PER_DAY=30, OPUS_PER_DAY=16; ≤3 jobs in flight per family (2 for Opus).
+Jobs that end without their output file are retried twice. Log: `work/drive.log`; jobs: `work/jobs.json`.
 Readers and adjudicators run through superagents; Fable is used on the Claude seats under the balancer's
 weekly caps, Astra on the two Codex accounts. Work goes in small batches (a few leaves at a time) spread
 over days; `status.json` records each leaf's stage so any session can resume.

@@ -2,7 +2,7 @@
 """Build derived datasets for the website from site-data/pages.json."""
 import json, collections, re, os
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.environ.get("DATA_DIR") or os.path.dirname(os.path.abspath(__file__))
 pages = json.load(open(os.path.join(HERE, "pages.json")))
 
 # ---------------------------------------------------------------- gazetteer

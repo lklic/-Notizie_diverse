@@ -15,9 +15,10 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 WORK = os.path.join(ROOT, 'work')
 PY = os.path.expanduser('~/venvs/kraken/bin/python')   # numpy/PIL/kraken venv
 SA = os.path.expanduser('~/.local/bin/sa') if os.path.exists(os.path.expanduser('~/.local/bin/sa')) else 'sa'
-MAX_INFLIGHT = {'fable': 3, 'astra': 3}
+MAX_INFLIGHT = {'fable': 3, 'astra': 3, 'opus': 2}
 FABLE_PER_DAY = int(os.environ.get('FABLE_PER_DAY', 10))
 ASTRA_PER_DAY = int(os.environ.get('ASTRA_PER_DAY', 30))
+OPUS_PER_DAY = int(os.environ.get('OPUS_PER_DAY', 16))
 DRY = '--dry' in sys.argv; NOSUB = '--no-submit' in sys.argv
 
 def log(*a):
@@ -39,15 +40,24 @@ jobs = json.load(open(JF)) if os.path.exists(JF) else {}
 def job_state(jid):
     try: return json.loads(subprocess.run([SA, 'status', jid], capture_output=True, text=True).stdout).get('status')
     except Exception: return 'unknown'
-inflight = {'fable': 0, 'astra': 0}
+inflight = {'fable': 0, 'astra': 0, 'opus': 0}
 for label, j in jobs.items():
     if j.get('state') in ('done', 'failed', 'cancelled'): continue
     s = job_state(j['id']); j['state'] = s
     if s in ('running', 'queued', 'waiting', 'starting', 'unknown') or (s or '').startswith('wait'):
         inflight[j['family']] += 1
     elif s != 'done': log('job', label, j['id'], 'ended as', s)
+def expected(label):
+    st, leaf = label.split('-')[0], label.split('-')[-1]; fam = label.split('-')[1]
+    return {'read': ('readings', fam, f'{leaf}.json'), 'adj': ('consensus', fam, f'{leaf}.json'),
+            'arb': ('debate', f'{leaf}.result.json'), 'trans': ('translation', f'{leaf}.json'),
+            'hand': ('reference', 'HAND.md'), 'rev': ('review', f'{leaf}.json')}[st]
+for label, j in jobs.items():   # finished without output -> allow a retry (at most 2 per label)
+    if j.get('state') == 'done' and not ex(*expected(label)) and time.time() - j.get('at', 0) > 300:
+        if j.get('retries', 0) < 2:
+            log('no output from', label, j['id'], '-> retry'); j['state'] = 'failed'; j['retries'] = j.get('retries', 0) + 1
 today = datetime.date.today().isoformat()
-sub_today = {'fable': 0, 'astra': 0}
+sub_today = {'fable': 0, 'astra': 0, 'opus': 0}
 for j in jobs.values():
     if j.get('day') == today: sub_today[j['family']] += 1
 
@@ -68,10 +78,20 @@ for n in LEAVES:
         newest = max(mtime('consensus', 'fable', f'{n}.json'), mtime('consensus', 'astra', f'{n}.json'), mtime('debate', f'{n}.result.json'))
         if mtime('consensus', 'merged', f'{n}.json') < newest:
             log('merge', n); run('python3', 'merge_consensus.py', n)
-    src = max(mtime('readings', 'fable', f'{n}.json'), mtime('readings', 'astra', f'{n}.json'), mtime('consensus', 'merged', f'{n}.json'), mtime('final', f'{n}.json'))
+    src = max(mtime('readings', 'fable', f'{n}.json'), mtime('readings', 'astra', f'{n}.json'), mtime('consensus', 'merged', f'{n}.json'), mtime('final', f'{n}.json'), mtime('translation', f'{n}.json'))
     ed = os.path.join(ROOT, 'data', 'edition', f'{n}.json')
     if src and (not os.path.exists(ed) or os.path.getmtime(ed) < src):
         log('edition', n); run(PY, 'build_edition.py', n)
+
+for n in LEAVES:   # phase 2: apply review -> final
+    if ex('review', f'{n}.json') and mtime('final', f'{n}.json') < max(mtime('review', f'{n}.json'), mtime('consensus', 'merged', f'{n}.json')):
+        log('apply review', n); run('python3', 'apply_review.py', n)
+        log('edition', n); run(PY, 'build_edition.py', n)
+import glob as _g
+_tr = [os.path.getmtime(f) for f in _g.glob(os.path.join(WORK, 'translation', '*.json'))]
+_gl = os.path.join(ROOT, 'data', 'glossary.json')
+if _tr and (not os.path.exists(_gl) or os.path.getmtime(_gl) < max(_tr)):
+    log('site data'); run('python3', 'build_site_data.py')
 
 # ---------------------------------------------------------------- prompts
 def p_read(n, fam):
@@ -107,11 +127,38 @@ def p_arb(n, fam):
             f"else in the repository" + (" (scratch crops in /tmp)." if fam == 'fable' else f" (scratch crops in work/tmp-arb-{n}/, delete at the end).") +
             " Reply with the summary the protocol asks for.")
 
+def p_tr(n):
+    return (f"In {ROOT}: read and follow work/protocol/TRANSLATOR.md exactly. Leaf NNN={n}. Input work/consensus/merged/{n}.json. "
+            f"Write work/translation/{n}.json (create the folder if needed) and nothing else.")
+
+def settled(n):
+    return ex('consensus', 'merged', f'{n}.json') and (not ex('debate', f'{n}.md') or ex('debate', f'{n}.result.json')) \
+        and mtime('consensus', 'merged', f'{n}.json') >= mtime('debate', f'{n}.result.json')
+
+def p_hand():
+    return (f"In {ROOT}: read and follow work/protocol/HAND.md exactly. Write only inside work/reference/.")
+def p_rev(n, fam):
+    return (f"In {ROOT}: read and follow work/protocol/REVIEW.md exactly. Leaf NNN={n}. Write work/review/{n}.json and nothing else in the "
+            f"repository (reviewer \"{'fable-5.2' if fam == 'fable' else 'gpt-6-astra'}\"; scratch crops "
+            + ("in /tmp)." if fam == 'fable' else f"in work/tmp-rev-{n}/, delete it at the end)."))
+ALL_SETTLED = all(settled(n) for n in LEAVES)
+ALL_TRANSLATED = all(ex('translation', f'{n}.json') for n in LEAVES)
+if ALL_SETTLED and not ex('reference', 'CONCORDANCE.phase2'):
+    log('phase 2: concordance'); run('python3', 'concordance.py')
+    if not DRY: open(os.path.join(WORK, 'reference', 'CONCORDANCE.phase2'), 'w').write(today)
+
 # ---------------------------------------------------------------- choose work
 todo = []   # (priority, family, label, prompt)
+if ALL_SETTLED and not ex('reference', 'HAND.md'):
+    todo.append((0, 'fable', 'hand-fable-all', p_hand()))
 for i, n in enumerate(LEAVES):
+    if ALL_SETTLED and ALL_TRANSLATED and ex('reference', 'HAND.md') and not ex('review', f'{n}.json'):
+        fam = 'astra' if int(n) % 2 == 0 else 'fable'   # the family that did NOT arbitrate this leaf
+        todo.append((1, fam, f'rev-{fam}-{n}', p_rev(n, fam)))
+    if settled(n) and not ex('translation', f'{n}.json'):
+        todo.append((0, 'opus', f'trans-opus-{n}', p_tr(n)))
     if ex('debate', f'{n}.md') and not ex('debate', f'{n}.result.json'):
-        fam = 'fable' if i % 2 == 0 else 'astra'
+        fam = 'fable' if int(n) % 2 == 0 else 'astra'   # alternate arbiter family leaf by leaf
         todo.append((0, fam, f'arb-{fam}-{n}', p_arb(n, fam)))
     if ex('compare', f'{n}.anon.md') and ex('disputes', n):
         for fam in ('fable', 'astra'):
@@ -120,21 +167,25 @@ for i, n in enumerate(LEAVES):
         if not ex('readings', fam, f'{n}.json'): todo.append((2 + (0 if ex('readings', 'fable' if fam == 'astra' else 'astra', f'{n}.json') else 1), fam, f'read-{fam}-{n}', p_read(n, fam)))
 todo.sort(key=lambda t: (t[0], t[2][-3:]))
 
-cap = {'fable': FABLE_PER_DAY, 'astra': ASTRA_PER_DAY}
+cap = {'fable': FABLE_PER_DAY, 'astra': ASTRA_PER_DAY, 'opus': OPUS_PER_DAY}
 for pri, fam, label, prompt in todo:
     if NOSUB: break
-    j = jobs.get(label)
-    if j and j.get('state') not in ('failed', 'cancelled'): continue      # already submitted (running or done)
+    stage, leaf = label.split('-')[0], label.split('-')[-1]
+    same = [j for l, j in jobs.items() if l.split('-')[0] == stage and l.split('-')[-1] == leaf
+            and (stage != 'read' and stage != 'adj' or l.split('-')[1] == fam)]
+    if any(j.get('state') not in ('failed', 'cancelled') for j in same): continue   # already submitted (running or done)
     if inflight[fam] >= MAX_INFLIGHT[fam] or sub_today[fam] >= cap[fam]: continue
-    if fam == 'fable':
-        cmd = [SA, 'submit', '-b', 'claude', '-m', 'claude-fable-5-2', '-e', 'high', '-C', ROOT, '-l', label, '-t', '90', '-']
+    if fam == 'opus':
+        cmd = [SA, 'submit', '-b', 'claude', '-m', 'opus', '-e', 'high', '-C', ROOT, '-l', label, '-t', '60', '-']
+    elif fam == 'fable':
+        cmd = [SA, 'submit', '-b', 'claude', '-m', 'claude-fable-5-2', '-e', 'high', '-C', ROOT, '-l', label, '-t', '180' if label.startswith('hand') else '90', '-']
     else:
         cmd = [SA, 'submit', '-b', 'codex', '-m', 'gpt-6-astra', '-e', 'xhigh' if not label.startswith('read') else 'high', '-a', 'write', '-C', ROOT, '-l', label, '-t', '90', '-']
     if DRY: log('DRY submit', label); inflight[fam] += 1; sub_today[fam] += 1; continue
     r = subprocess.run(cmd, input=prompt, capture_output=True, text=True)
     jid = (r.stdout.strip().split() or [''])[-1]
     if r.returncode or not jid: log('submit failed', label, r.stderr[-300:]); continue
-    jobs[label] = {'id': jid, 'family': fam, 'day': today, 'state': 'queued', 'at': time.time()}
+    jobs[label] = {'id': jid, 'family': fam, 'day': today, 'state': 'queued', 'at': time.time(), 'retries': (jobs.get(label) or {}).get('retries', 0)}
     inflight[fam] += 1; sub_today[fam] += 1; log('submitted', label, jid)
 
 if not DRY: json.dump(jobs, open(JF, 'w'), indent=1)
