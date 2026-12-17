@@ -1,88 +1,92 @@
 {
   "page": "011",
-  "reader": "gpt-6-astra",
+  "reader": "gpt-6.3-astra",
   "lines": [
     {
       "n": 1,
       "text": "+ Vignone chon barzalona",
-      "conf": 0.96
+      "conf": 0.94
     },
     {
       "n": 2,
       "text": "5",
-      "conf": 0.92,
-      "note": "Numero di carta entro un tratto curvo; il tratto esterno non è trascritto come cifra."
+      "conf": 0.95,
+      "note": "Folio number with a large enclosing flourish and a faint short vertical trace at left."
     },
     {
       "n": 3,
-      "text": "Vignone a dua marchi j° della villa e j° della chorte Il quintale della villa",
-      "conf": 0.88
+      "text": "Vignone a due marchi 1º della villa e 1º della chorte Il quintale della villa",
+      "conf": 0.91,
+      "note": "Both marks for one have a descending stroke and raised o."
     },
     {
       "n": 4,
-      "text": "e maggiore che quello della chorte 2/5 duno",
-      "conf": 0.88
+      "text": "e maggiore che quello della chorte 2/5 duno(?)",
+      "conf": 0.88,
+      "note": "The minims following d run together."
     },
     {
       "n": 5,
-      "text": "Lo ff fiorento(?) vi vale(?) s 12 e lo francho(?) a chanbio s 15 e l ff di chamera",
-      "conf": 0.7,
-      "note": "Incerta la forma abbreviata dopo ff e la separazione vi vale; lettura dei numeri ricontrollata."
+      "text": "Lo ff chorente(?) vi vale g(ross)o(?) 12 e llo francho a chanbio g(ross)o(?) 15 e l ff di chamera",
+      "conf": 0.81,
+      "note": "The sign preceding 12 and 15 is a small low loop with raised o, repeated in 6. Possibly s rather than g."
     },
     {
       "n": 6,
-      "text": "s 14 1/2 Il grosso s 2",
-      "conf": 0.88
+      "text": "g(ross)o(?) 14 1/2 Il grosso s 2",
+      "conf": 0.86,
+      "note": "Same raised-o sign as in 5. The half has a short upright below the bar."
     },
     {
       "n": 7,
-      "text": "Le lb 98 di vignone sono quintare uno a barzalona",
-      "conf": 0.95
+      "text": "Le lb 98 di vignone sono q(ui)ntare uno a barzalona",
+      "conf": 0.96
     },
     {
       "n": 8,
-      "text": "La chan(n)a di vignone fa can(n)a 1 1/4 in barzalona",
-      "conf": 0.93
+      "text": "La chan(n)a di vignone fa can(n)a 1 1/4 In barzalona",
+      "conf": 0.94
     },
     {
       "n": 9,
-      "text": "Lo marcho della chorte e m(archo)(?) 1 in barzalo(na)(?)",
-      "conf": 0.61,
-      "note": "Sigla prima di 1 incerta: piccolo gruppo di lettere sotto un ampio tratto curvo. Anche la chiusa del toponimo è contratta."
+      "text": "Lo marcho della chorte e m(arch)o(?) 1 In barzalo(n)a(?)",
+      "conf": 0.76,
+      "note": "An overlined looped group precedes 1. The end of the place name is contracted with a long return stroke."
     },
     {
       "n": 10,
-      "text": "Vendesi a vignone tele a chorda e la chorda can(n)e 6 3/4 di vignone e la chorda",
-      "conf": 0.89
+      "text": "Vendesi a vignone tele a chorda e lla chorda e can(n)e 6 3/4 di vignone e lla chorda",
+      "conf": 0.91
     },
     {
       "n": 11,
-      "text": "vi fa in barzalona can(n)e 8 che se si misurasse darebbe da 3 p(er) c(ent)o piu",
-      "conf": 0.86
+      "text": "Si(?) fa In barzalona can(n)e 8 che se si misurasse darebbe da 3 p(er) c(ent)o piu",
+      "conf": 0.88,
+      "note": "The first letter is a crossed oval like the initial of Siena."
     },
     {
       "n": 12,
-      "text": "Anno(?) di spesa infino vendute a barzalona circha lb 5 p(er) c(ent)o",
-      "conf": 0.81,
-      "note": "Grande iniziale a sinistra; lettura Anno probabile, non completamente sicura."
+      "text": "Anno di spesa infino vendute a barzalona circha(?) di(?) 5 p(er) c(ent)o",
+      "conf": 0.79,
+      "note": "The large initial projects to the left of the box. Very faint before 5, with a descending loop just before the numeral."
     },
     {
       "n": 13,
-      "text": "f",
+      "text": "F",
       "conf": 0.99,
-      "note": "Iniziale isolata della parola fustani; il resto della parola è nel riquadro 14."
+      "note": "The initial of Fustani is split between boxes 13 and 14."
     },
     {
       "n": 14,
-      "text": "ustani bianchi di melano chomperati in vignone an(n)o di spesa infino ven",
-      "conf": 0.92,
-      "note": "Completa fustani con il riquadro 13; ven continua come duti nel riquadro 15."
+      "text": "ustani bianchi di melano chomprati In vignone an(n)o di spesa infino ven",
+      "conf": 0.94,
+      "note": "Begins with the rest of Fustani from 13. The last word continues in 15."
     },
     {
       "n": 15,
-      "text": "duti a barzalona chontando sicurta circha s(?) 3 p(er) pezza",
-      "conf": 0.82,
-      "note": "Continua venduti dalla riga 14. Sigla monetaria davanti a 3 incerta, possibile f."
+      "text": "duti a barzalona chontando sichurta(?) circha(?) s 3 p(er) pezza",
+      "conf": 0.85,
+      "note": "Completes venduti from 14. The letters after ch in sichurta are closely joined."
     },
     {
       "n": 16,
@@ -91,25 +95,25 @@
     },
     {
       "n": 17,
-      "text": "Le lb 84 di parigi fan(n)o in barzalona quintari uno",
+      "text": "Le lb 84 di parigi fan(n)o In barzalona quintari uno",
       "conf": 0.95
     },
     {
       "n": 18,
-      "text": "Pan(n)i di roano o mustiviers(?) chomperati in parigi an(n)o di spesa cholla provigione",
-      "conf": 0.67,
-      "note": "Secondo nome di provenienza molto incerto, anche dopo ingrandimento: mustiviers o mustivires."
+      "text": "Pan(n)i di reoano(?) a mis[...]s chomprati In parigi an(n)o di spesa cholla provigione",
+      "conf": 0.71,
+      "note": "Possibly roano. The following group has pale minims, a tall s and an 8-shaped final s. The word division after reoano is uncertain."
     },
     {
       "n": 19,
-      "text": "a monpolieri da 9 p(er) c(ent)o e da monpolieri e ino(?) venduti a barzalona da 8 p(er) c(ent)o in",
-      "conf": 0.83,
-      "note": "Incerto il breve gruppo fra il secondo monpolieri e venduti; potrebbe essere infino contratto."
+      "text": "a monpolieri(?) da 9 p(er) c(ent)o e da monpolieri(?) Sino venduti a barzalona da 8 p(er) c(ent)o In",
+      "conf": 0.88,
+      "note": "The minims in both instances of the place name are hard to count. Possibly a mmonpolieri and da mmonpolieri."
     },
     {
       "n": 20,
       "text": "tutto fino venduti a barzalona da 17 p(er) c(ent)o",
-      "conf": 0.95
+      "conf": 0.98
     },
     {
       "n": 21,
@@ -118,71 +122,72 @@
     },
     {
       "n": 22,
-      "text": "La seta si vende a luccha a chonpera(?) che libri due di luccha fan(n)o a choppia(?)",
-      "conf": 0.66,
-      "note": "Incerta la parola dopo il primo luccha; ultima espressione letta a choppia, forse con altro valore del primo segno."
+      "text": "La seta si vende a luccha a chompia(?) che libre due di luccha fan(n)o a choppia",
+      "conf": 0.83,
+      "note": "First group after luccha looks like chompia or chompra. The last occurrence has two clear p strokes."
     },
     {
       "n": 23,
-      "text": "Braccio j° di luccha di seta cioe(?) di lavori fa a barzalona palmi tre scharsi",
-      "conf": 0.84,
-      "note": "Il breve gruppo dopo seta è letto cioe con riserva."
+      "text": "Braccio 1º di luccha di seta cioe di lavori fa a barzalona palmi tre scharsetti(?)",
+      "conf": 0.9,
+      "note": "Final letters are compressed under the descender from the line above."
     },
     {
       "n": 24,
-      "text": "La libra 1 1/5 di luccha fa in barzalona lb una",
+      "text": "La libra 1 1/5 di luccha fa In barzalona lb una",
       "conf": 0.97
     },
     {
       "n": 25,
-      "text": "Lavori di seta da luccha charichi a piatra(?) santa a di spesa infino charichi cho(n)",
-      "conf": 0.79,
-      "note": "Toponimo letto piatra santa con riserva. La parola finale continua nel riquadro 26."
+      "text": "Lavori di seta da luccha charichi a pietra(?) santa a di spesa infino charichi cho(n)",
+      "conf": 0.86,
+      "note": "The place name could also read porta santa. The overlined cho continues in 26."
     },
     {
       "n": 26,
-      "text": "tando sensaria 3 1/2 p(er) c(ent)o",
-      "conf": 0.94,
-      "note": "Continua chontando dal riquadro 25."
+      "text": "tando sensaria(?) 3 1/2 p(er) c(ent)o",
+      "conf": 0.89,
+      "note": "Completes chontando from 25. The middle of sensaria is cramped."
     },
     {
       "n": 27,
       "text": "+ Siena chon barzalona",
-      "conf": 0.96
+      "conf": 0.98
     },
     {
       "n": 28,
-      "text": "Lo quintare della lana torna a Siena netta lb 150",
-      "conf": 0.94
+      "text": "Lo quintare della lana torna a siena netta lb 150",
+      "conf": 0.98
     },
     {
       "n": 29,
       "text": "+ Bologna chon barzalona",
-      "conf": 0.98
+      "conf": 0.99
     },
     {
       "n": 30,
-      "text": "La libra di bologna torna a barzalona once 10 1/2 e(?) 2/3 e(?) 4/5",
-      "conf": 0.65,
-      "note": "Sequenza finale di frazioni ricontrollata ma di interpretazione incerta, soprattutto i due segni letti e. Il denominatore 3 di 2/3 è anche isolato nel riquadro 31."
+      "text": "La libra di bologna torna a barzalona once 10 1/2 i(n)(?) 2/3 i(n)(?) 4/5",
+      "conf": 0.81,
+      "note": "Two short uprights with wavy superscripts separate the fractions. The denominator of 2/3 is boxed separately in 31 and included here to show the fraction."
     },
     {
       "n": 31,
       "text": "3",
-      "conf": 0.95,
-      "note": "Frammento: denominatore della frazione 2/3 della riga 30, riportata là per intero."
+      "conf": 0.99,
+      "note": "Denominator of 2/3 in box 30, split off below the rule."
     },
     {
       "n": 32,
       "text": "Braccio di bologna fa palmi 2 3/4 di barzalona",
-      "conf": 0.95
+      "conf": 0.97
     },
     {
       "n": 33,
-      "text": "Taffetta di bologna sono a barzalona grandi can(n)e 6 3/4 larghi palmi 5 1/2",
-      "conf": 0.92
+      "text": "Taffetta di bologna sono a barzalona grandi(?) can(n)e 6 3/4 larghi palmi 5 1/2",
+      "conf": 0.9,
+      "note": "The group before canne has a small final descending stroke. The last fraction has the same short denominator stroke as in 6 and 26."
     }
   ],
-  "page_note": "Cinque sezioni di ragguagli con Barzalona: Vignone, Parigi, Luccha, Siena e Bologna, separate da spazi bianchi e titoli preceduti da croce. Numero di carta in alto a destra. Mano mercantesca sostanzialmente uniforme. Riquadro 13: iniziale separata; riquadro 31: denominatore separato. Lettura indipendente dalle sole immagini del pacchetto, con ingrandimenti dei passi dubbi.",
-  "letterforms": "La ch ha spesso un lungo tratto discendente ricurvo; il segno di 4 ha occhiello e asta incrociata, distinto dal 9 con coda curva. Le mezze unità hanno denominatore molto simile a una breve asta. Canne e fanno sono spesso contratti con tratto soprascritto; alcune i finali scendono sotto il rigo."
+  "page_note": "One column with a ruled left margin, projecting initials and five cross-headed sections comparing Vignone, Parigi, Luccha, Siena and Bologna with Barzalona. Foliation at upper right. Wide blank intervals separate the sections. The two small boxes 13 and 31 belong to adjacent lines.",
+  "letterforms": "The ch ligature has a high loop and a sweeping return below the line. Final i often trails far down, especially after g, m or t. The z of barzalona has an open triangular lower loop. The 4 has a closed head and a long descending stroke, while the 5 resembles an angular s."
 }

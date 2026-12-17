@@ -1,323 +1,342 @@
 {
   "page": "035",
-  "reader": "gpt-6-astra",
+  "reader": "gpt-6.3-astra",
   "lines": [
     {
       "n": 1,
       "text": "17",
-      "conf": 0.99
+      "conf": 0.99,
+      "note": "Folio number within a curved stroke."
     },
     {
       "n": 2,
-      "text": "+ Charicho di 4 ghalee dlesan(?)",
-      "conf": 0.75,
-      "note": "Intestazione prosegue in L03; toponimo diviso fra le righe."
+      "text": "+ Charicho di 4 ghalee di vine(?)",
+      "conf": 0.85,
+      "note": "Last word continues in 3, possibly vini-."
     },
     {
       "n": 3,
-      "text": "dria partite daprile 1419",
-      "conf": 0.87
+      "text": "gia partite daprile 1419",
+      "conf": 0.91,
+      "note": "Opening completes the place name from 2."
     },
     {
       "n": 4,
       "text": "p(er) Bruggia(?)",
-      "conf": 0.7
+      "conf": 0.87,
+      "note": "Two similar looped letters after Bru-."
     },
     {
       "n": 5,
       "text": "Pepe p° 176",
-      "conf": 0.92
+      "conf": 0.99
     },
     {
       "n": 6,
       "text": "Giengiovi di tutte sorti p° 234",
-      "conf": 0.84
+      "conf": 0.9
     },
     {
       "n": 7,
       "text": "Channella p° 101",
-      "conf": 0.95
+      "conf": 0.98
     },
     {
       "n": 8,
-      "text": "Gharofani p° 33",
-      "conf": 0.93
+      "text": "Gherofani p° 33",
+      "conf": 0.94,
+      "note": "Last 3 has a long foot."
     },
     {
       "n": 9,
       "text": "Semenzina p° 4",
-      "conf": 0.9
+      "conf": 0.93
     },
     {
       "n": 10,
-      "text": "Maci(?) c° 8",
-      "conf": 0.73
+      "text": "Macis(?) c° 8",
+      "conf": 0.88
     },
     {
       "n": 11,
       "text": "Uve passe c° 1",
-      "conf": 0.92
+      "conf": 0.95
     },
     {
       "n": 12,
       "text": "Datteri c° 10",
-      "conf": 0.92
+      "conf": 0.96
     },
     {
       "n": 13,
       "text": "Chapperi c° 1",
-      "conf": 0.93
+      "conf": 0.95
     },
     {
       "n": 14,
-      "text": "Zettodaria c° 4",
-      "conf": 0.85
+      "text": "Zettodaria(?) c° 4",
+      "conf": 0.75,
+      "note": "Central loop may be d or v."
     },
     {
       "n": 15,
       "text": "Noci c° 15",
-      "conf": 0.88
+      "conf": 0.95
     },
     {
       "n": 16,
       "text": "Aloe c° 1",
-      "conf": 0.88,
-      "note": "La cifra 1 è appena oltre il termine della regola rossa."
+      "conf": 0.94,
+      "note": "1 just to right of rule."
     },
     {
       "n": 17,
-      "text": "Sete fardelli 6",
-      "conf": 0.9
+      "text": "Sete fardelli(?) 6",
+      "conf": 0.9,
+      "note": "Medial e in fardelli very compressed."
     },
     {
       "n": 18,
-      "text": "Ghalanga c° 4",
-      "conf": 0.91
+      "text": "Ghalingha(?) c° 4",
+      "conf": 0.8,
+      "note": "Possibly Ghalincha."
     },
     {
       "n": 19,
-      "text": "Verzin fasci 58",
-      "conf": 0.82
+      "text": "Verzini fasci(?) 58",
+      "conf": 0.89,
+      "note": "Final group of fasci compressed."
     },
     {
       "n": 20,
       "text": "Spezie minute c° 126",
-      "conf": 0.94
+      "conf": 0.89,
+      "note": "Ending of first word close-set."
     },
     {
       "n": 21,
-      "text": "Cassia cholli 7",
-      "conf": 0.83
+      "text": "Laccha(?) cholli 7",
+      "conf": 0.82,
+      "note": "Compare 46 and 76."
     },
     {
       "n": 22,
-      "text": "Gurchuma(?) cholli 2",
-      "conf": 0.76
+      "text": "Giechoma(?) cholli 2",
+      "conf": 0.54,
+      "note": "Gap after Gie, second group resembles choma."
     },
     {
       "n": 23,
       "text": "Indacho c° 7",
-      "conf": 0.84
+      "conf": 0.95
     },
     {
       "n": 24,
-      "text": "Giengioli verdi barili 45",
-      "conf": 0.87
+      "text": "Giangiobi(?) verdi barili 45",
+      "conf": 0.79,
+      "note": "First word may have -ov- for -ob-."
     },
     {
       "n": 25,
-      "text": "Fustani balle 2",
-      "conf": 0.87
+      "text": "Fustani balle 3",
+      "conf": 0.97
     },
     {
       "n": 26,
-      "text": "Chanfora c° 1",
-      "conf": 0.94,
-      "note": "La cifra 1 è appena fuori dal riquadro, visibile nel contesto di L27."
+      "text": "Chanfera(?) c° 1",
+      "conf": 0.83,
+      "note": "Vowel after f resembles e, possibly Chanfora. 1 beyond rule."
     },
     {
       "n": 27,
       "text": "Charte ba(lle) 40",
-      "conf": 0.9
+      "conf": 0.94
     },
     {
       "n": 28,
       "text": "p(er) Londra",
-      "conf": 0.96
+      "conf": 0.93
     },
     {
       "n": 29,
-      "text": "Pepe p° 182",
-      "conf": 0.96
+      "text": "Pepe p° 183",
+      "conf": 0.99
     },
     {
       "n": 30,
       "text": "Giengiovi di tutte sorti p° 52",
-      "conf": 0.9
+      "conf": 0.94
     },
     {
       "n": 31,
-      "text": "Chanella cholli 26",
-      "conf": 0.9
+      "text": "Chanella(?) cholli 26",
+      "conf": 0.88,
+      "note": "Small break in ink before ll."
     },
     {
       "n": 32,
-      "text": "Ghrofani(?) p° 25",
-      "conf": 0.81
+      "text": "Ghirofani(?) p° 25",
+      "conf": 0.95,
+      "note": "First vowel very compressed, possibly Gharofani."
     },
     {
       "n": 33,
       "text": "Noci",
-      "conf": 0.94,
-      "note": "Voce divisa fra L33 e L34; segno di unità p fuori dai due riquadri."
+      "conf": 0.93,
+      "note": "Quantity split off in 34."
     },
     {
       "n": 34,
       "text": "p° 2",
-      "conf": 0.93,
-      "note": "Quantità della voce L33; sigla p° appena a sinistra del riquadro."
+      "conf": 0.97,
+      "note": "End of 33, p with raised loop just left of rule."
     },
     {
       "n": 35,
       "text": "Seta fardelli 1",
-      "conf": 0.95,
-      "note": "La cifra 1 è appena fuori dal riquadro, visibile nel contesto di L36."
+      "conf": 0.94,
+      "note": "1 beyond right end of rule."
     },
     {
       "n": 36,
-      "text": "Verzino fasci 12",
-      "conf": 0.87
+      "text": "Verzino fasci(?) 12",
+      "conf": 0.91
     },
     {
       "n": 37,
-      "text": "Maci(?) cholli 2",
-      "conf": 0.82,
-      "note": "La cifra 2 è fuori dal riquadro, visibile nel contesto di L38."
+      "text": "Macis(?) cholli 3",
+      "conf": 0.89,
+      "note": "3 to right of rule, visible also above 38."
     },
     {
       "n": 38,
       "text": "Uva passa c° 36",
-      "conf": 0.9
+      "conf": 0.98
     },
     {
       "n": 39,
       "text": "Giengio verde c° 81",
-      "conf": 0.85
+      "conf": 0.89
     },
     {
       "n": 40,
       "text": "Spezie minute c° 39",
-      "conf": 0.95
+      "conf": 0.92
     },
     {
       "n": 41,
-      "text": "Incenso c° 5",
-      "conf": 0.85
+      "text": "Incenso c°(?) 5",
+      "conf": 0.88,
+      "note": "Unit resembles n with a raised loop."
     },
     {
       "n": 42,
-      "text": "Albertoni(?) c° 6",
-      "conf": 0.61
+      "text": "Albentoni(?) c° 6",
+      "conf": 0.58,
+      "note": "Uncertain minims after Alb-, possibly Albentori."
     },
     {
       "n": 43,
       "text": "61",
       "conf": 0.99,
-      "note": "Quantità della voce L44; ordine numerico dei riquadri invertito rispetto alla riga."
+      "note": "Quantity belonging to 44."
     },
     {
       "n": 44,
-      "text": "Vini botti",
-      "conf": 0.91,
-      "note": "Quantità separata in L43."
+      "text": "Vini(?) botti",
+      "conf": 0.88,
+      "note": "Quantity isolated in 43. Short high stroke above end of first word."
     },
     {
       "n": 45,
-      "text": "p(er) i [...]",
-      "conf": 0.35,
-      "note": "Intestazione poco chiara: possibile riferimento a Chali/Chadi; non sciolto."
+      "text": "p(er) i Chadis(?)",
+      "conf": 0.74,
+      "note": "May read together as Ichadis."
     },
     {
       "n": 46,
-      "text": "Laccha c° 21",
-      "conf": 0.91
+      "text": "Laccha(?) c° 21",
+      "conf": 0.88
     },
     {
       "n": 47,
       "text": "Giengiovi di tutte sorti c° 12",
-      "conf": 0.92
+      "conf": 0.94
     },
     {
       "n": 48,
       "text": "Fustani c° 9",
-      "conf": 0.91
+      "conf": 0.96
     },
     {
       "n": 49,
-      "text": "Raso c° 8",
-      "conf": 0.88
+      "text": "Boraso(?) c° 8",
+      "conf": 0.73,
+      "note": "Tall initial crosses tail of F above. Possibly Borso."
     },
     {
       "n": 50,
-      "text": "Charti balle 16",
-      "conf": 0.88
+      "text": "Charti(?) balle 16",
+      "conf": 0.9,
+      "note": "Final letter descends like i."
     },
     {
       "n": 51,
-      "text": "Giengiolo verde c° 1",
-      "conf": 0.81
+      "text": "Giengiobo(?) verde c° 1",
+      "conf": 0.9
     },
     {
       "n": 52,
       "text": "Channella c° 5",
-      "conf": 0.95
+      "conf": 0.96
     },
     {
       "n": 53,
       "text": "Spezie minute c° 21",
-      "conf": 0.95
+      "conf": 0.97
     },
     {
       "n": 54,
       "text": "Pepe p° 12",
-      "conf": 0.97
+      "conf": 0.99
     },
     {
       "n": 55,
-      "text": "Horpimento(?) c° 5",
-      "conf": 0.8
+      "text": "Horpimento c° 5",
+      "conf": 0.94
     },
     {
       "n": 56,
       "text": "Indacho c° 11",
-      "conf": 0.91
+      "conf": 0.98
     },
     {
       "n": 57,
       "text": "Noce c° 1",
-      "conf": 0.92
+      "conf": 0.91
     },
     {
       "n": 58,
-      "text": "p(er) Maioricha(?)",
-      "conf": 0.78
+      "text": "p(er) Maiolicha(?)",
+      "conf": 0.88,
+      "note": "Possible Maioricha."
     },
     {
       "n": 59,
-      "text": "Laccha c° 33",
-      "conf": 0.93
+      "text": "Laccha(?) c° 33",
+      "conf": 0.91
     },
     {
       "n": 60,
       "text": "Pepe",
       "conf": 0.99,
-      "note": "Quantità separata in L61."
+      "note": "Quantity in 61."
     },
     {
       "n": 61,
       "text": "p° 15",
-      "conf": 0.98,
-      "note": "Unità e quantità della voce L60."
+      "conf": 0.99,
+      "note": "Continuation of 60."
     },
     {
       "n": 62,
@@ -327,367 +346,388 @@
     {
       "n": 63,
       "text": "Fustani balle 4",
-      "conf": 0.95
+      "conf": 0.99
     },
     {
       "n": 64,
       "text": "Spezie minute c° 1",
-      "conf": 0.97
+      "conf": 0.98
     },
     {
       "n": 65,
       "text": "Zafferano c° 2",
-      "conf": 0.93
+      "conf": 0.97
     },
     {
       "n": 66,
-      "text": "Gharofani c° 4",
-      "conf": 0.96
+      "text": "Gherofani c° 4",
+      "conf": 0.97
     },
     {
       "n": 67,
-      "text": "Horpimento(?) c° 2",
-      "conf": 0.81
+      "text": "Horpimento c° 3",
+      "conf": 0.95
     },
     {
       "n": 68,
-      "text": "Giengiolo c° 2",
-      "conf": 0.87
-    },
-    {
-      "n": 69,
-      "text": "Charicho di [del: ...] ghalee quatro di",
-      "conf": 0.86
-    },
-    {
-      "n": 70,
-      "text": "Vinigia venute da Baruti",
+      "text": "Giengiobo(?) c° 3",
       "conf": 0.9
     },
     {
+      "n": 69,
+      "text": "Charicho di [del: 4(?)] ghalee q(u)atro(?) di",
+      "conf": 0.81,
+      "note": "Dark cancellation after di. Lighter word following ghalee has crossed q."
+    },
+    {
+      "n": 70,
+      "text": "Vinegia venute da Baruti",
+      "conf": 0.93
+    },
+    {
       "n": 71,
-      "text": "ad dicenbre 1419",
-      "conf": 0.91
+      "text": "ad(?) dicenbre(?) 1419",
+      "conf": 0.82,
+      "note": "Dark spot at beginning of month, possibly di dicembre."
     },
     {
       "n": 72,
       "text": "Pepe cholli 1200",
-      "conf": 0.98
+      "conf": 0.99
     },
     {
       "n": 73,
-      "text": "Zengiolo di tutte sorte c° 2170",
-      "conf": 0.86
+      "text": "Zengiobo(?) di tutte sorte(?) c° 2170",
+      "conf": 0.89,
+      "note": "Ink thickens over end of sorte."
     },
     {
       "n": 74,
       "text": "Spezie minute c° 469",
-      "conf": 0.96
+      "conf": 0.97
     },
     {
       "n": 75,
-      "text": "Gharofani c° 23",
-      "conf": 0.95
+      "text": "Gherofani c° 23",
+      "conf": 0.96
     },
     {
       "n": 76,
-      "text": "Laccha c° 102",
+      "text": "Laccha(?) c° 102",
       "conf": 0.91
     },
     {
       "n": 77,
       "text": "c° 4",
-      "conf": 0.98,
-      "note": "Quantità della voce L78."
+      "conf": 0.99,
+      "note": "Quantity for 78."
     },
     {
       "n": 78,
-      "text": "Chanel(?)",
-      "conf": 0.62,
-      "note": "Possibile abbreviazione di chanella; quantità separata in L77."
+      "text": "Chand(?)",
+      "conf": 0.56,
+      "note": "End resembles d, perhaps Chandi. Quantity in 77."
     },
     {
       "n": 79,
       "text": "Verzino",
-      "conf": 0.93,
-      "note": "Quantità separata in L80."
+      "conf": 0.96,
+      "note": "Quantity in 80."
     },
     {
       "n": 80,
       "text": "c° 2",
       "conf": 0.98,
-      "note": "Quantità della voce L79."
+      "note": "Continues 79."
     },
     {
       "n": 81,
       "text": "Indachi c° 4",
-      "conf": 0.93
+      "conf": 0.95
     },
     {
       "n": 82,
-      "text": "Borghamini c° 223",
-      "conf": 0.87
+      "text": "Boccharini(?) c° 223",
+      "conf": 0.83,
+      "note": "Small rising stroke amid minims. Compare 97."
     },
     {
       "n": 83,
       "text": "Seta c° 6",
-      "conf": 0.98
+      "conf": 0.99
     },
     {
       "n": 84,
-      "text": "Perle lb 19",
-      "conf": 0.9
+      "text": "Perle o(nce)(?) 19",
+      "conf": 0.77,
+      "note": "Unit is a horizontal three-loop sign, possibly lb."
     },
     {
       "n": 85,
-      "text": "Turchasi(?) tornati i(n)dietro ca(pi)(?) 12",
-      "conf": 0.63
+      "text": "Duchati tornati i(n) drieto(?) [...] 13",
+      "conf": 0.59,
+      "note": "After the barred i the lettering is tight, possibly i(n) dereto. Mark before 13 resembles a small loop joined to p with a superscript stroke."
     },
     {
       "n": 86,
       "text": "Charicho della rota(?) di Baruti di Vi",
-      "conf": 0.74,
-      "note": "Intestazione continua in L87; 'rota' potrebbe essere 'vota' o 'mota'."
+      "conf": 0.69,
+      "note": "Tight letters after double l, possibly della mota or della muta. Last word continues in 87."
     },
     {
       "n": 87,
-      "text": "nigia venuta an(n)o 1419 dicenbre",
-      "conf": 0.88
+      "text": "negia venuta an(n)o 1419 di dicenbre(?)",
+      "conf": 0.89,
+      "note": "Completes Vinegia from 86. Final letters against page edge."
     },
     {
       "n": 88,
       "text": "Giengiovi",
-      "conf": 0.91,
-      "note": "Quantità separata in L89."
+      "conf": 0.93,
+      "note": "Quantity in 89."
     },
     {
       "n": 89,
-      "text": "c°(?) 2",
-      "conf": 0.7,
-      "note": "Quantità della voce L88; sigla di unità con tratto superiore."
+      "text": "co 2",
+      "conf": 0.91,
+      "note": "End of 88. Bar over co, possibly c(h)o(lli)."
     },
     {
       "n": 90,
-      "text": "Gharofani c°(?) 21",
-      "conf": 0.85
+      "text": "Gherofani co 21",
+      "conf": 0.95
     },
     {
       "n": 91,
-      "text": "Noce mos(chade)(?) c°(?) 103",
-      "conf": 0.79
+      "text": "Noce mo(scade)(?) co 103",
+      "conf": 0.81,
+      "note": "Loop and long stroke over mo."
     },
     {
       "n": 92,
-      "text": "Mace c°(?) 13",
-      "conf": 0.86
+      "text": "Mace(?) co 13",
+      "conf": 0.88,
+      "note": "Possibly Macie."
     },
     {
       "n": 93,
-      "text": "Channella c°(?) 27",
-      "conf": 0.86
+      "text": "Channella co 27",
+      "conf": 0.96
     },
     {
       "n": 94,
       "text": "Indacho",
-      "conf": 0.96,
-      "note": "Quantità separata in L95."
+      "conf": 0.98,
+      "note": "Quantity in 95."
     },
     {
       "n": 95,
-      "text": "c°(?) 18",
-      "conf": 0.83,
-      "note": "Quantità della voce L94."
+      "text": "co 18",
+      "conf": 0.96,
+      "note": "End of 94."
     },
     {
       "n": 96,
-      "text": "Laccha c°(?) 40",
-      "conf": 0.85
+      "text": "Laccha(?) co 40",
+      "conf": 0.9
     },
     {
       "n": 97,
-      "text": "Borghamini c°(?) 13",
-      "conf": 0.83
+      "text": "Bocchamini(?) co 13",
+      "conf": 0.84,
+      "note": "The descending stroke above h belongs to 96. Compare 82, possibly Boccharini."
     },
     {
       "n": 98,
-      "text": "Spezie minute c°(?) 109",
-      "conf": 0.9
+      "text": "Spezie minute co 109",
+      "conf": 0.96
     },
     {
       "n": 99,
-      "text": "Incenso c°(?) 5",
-      "conf": 0.87
+      "text": "Incenso co 5",
+      "conf": 0.95
     },
     {
       "n": 100,
-      "text": "Orpimento c°(?) 1",
-      "conf": 0.9
+      "text": "Orpimento co 1",
+      "conf": 0.92,
+      "note": "Small enclosed stroke in initial O."
     },
     {
       "n": 101,
-      "text": "Verzino c°(?) 107",
-      "conf": 0.9
+      "text": "Verzino co 107",
+      "conf": 0.96
     },
     {
       "n": 102,
-      "text": "Giengiolo in vasi(?)",
-      "conf": 0.72,
-      "note": "Voce prosegue in L103; quantità separata in L104."
+      "text": "Giengiobo In nagia(?)",
+      "conf": 0.59,
+      "note": "Last word has a large loop below the line, possibly vagia. Continues in 103–104."
     },
     {
       "n": 103,
-      "text": "verdi",
-      "conf": 0.89,
-      "note": "Continuazione della voce L102 su seconda riga."
+      "text": "verdi(?)",
+      "conf": 0.83,
+      "note": "Indented continuation under Giengiobo in 102, quantity in 104."
     },
     {
       "n": 104,
-      "text": "c°(?) 193",
-      "conf": 0.86,
-      "note": "Quantità della voce L102–L103."
+      "text": "co 193",
+      "conf": 0.94,
+      "note": "Quantity for 102–103."
     },
     {
       "n": 105,
-      "text": "Allume sᵃ(?) 663",
-      "conf": 0.82
+      "text": "Allume s(acch)a(?) 663",
+      "conf": 0.86,
+      "note": "S with raised a, possibly a different unit."
     },
     {
       "n": 106,
-      "text": "Chotoni sᵃ(?) 260",
-      "conf": 0.84
+      "text": "Chotoni s(acch)a(?) 260",
+      "conf": 0.87,
+      "note": "As in 105, s with raised a."
     },
     {
       "n": 107,
       "text": "",
-      "conf": 0.99,
-      "note": "Nessun testo: breve tratto della linea orizzontale di separazione."
+      "conf": 1,
+      "note": "No text, left end of horizontal divider."
     },
     {
       "n": 108,
       "text": "Charicho di tre ghalee dale",
-      "conf": 0.88,
-      "note": "Intestazione continua nei riquadri L109–L110; parola finale divisa."
+      "conf": 0.95,
+      "note": "Last word continues in 109."
     },
     {
       "n": 109,
-      "text": "ssandria venute an(n)o sopradetto",
-      "conf": 0.88
+      "text": "ssendria venute an(n)o sopraditto(?)",
+      "conf": 0.92,
+      "note": "Completes dalessendria from 108. Possibly sopradetto."
     },
     {
       "n": 110,
       "text": "a Vinegia",
-      "conf": 0.94
+      "conf": 0.96
     },
     {
       "n": 111,
-      "text": "Pepe c°(?) 420",
-      "conf": 0.91
+      "text": "Pepe co 420",
+      "conf": 0.97
     },
     {
       "n": 112,
-      "text": "Giengiovi di tutte sorte c°(?) 309",
-      "conf": 0.88
+      "text": "Giengiovi di tutte sorte co 309",
+      "conf": 0.95
     },
     {
       "n": 113,
-      "text": "Channella c°(?) 107",
-      "conf": 0.93
+      "text": "Channella co 107",
+      "conf": 0.95
     },
     {
       "n": 114,
-      "text": "Spezie minute c°(?) 12",
-      "conf": 0.93
+      "text": "Spezie minute co 12",
+      "conf": 0.97
     },
     {
       "n": 115,
-      "text": "Borracio(?) c°(?) 6",
-      "conf": 0.78
+      "text": "Borragio(?) co 6",
+      "conf": 0.79,
+      "note": "Two closely linked strokes before a, then a looped g."
     },
     {
       "n": 116,
-      "text": "Incenso c°(?) 12",
-      "conf": 0.9
+      "text": "Incenso co 12",
+      "conf": 0.95
     },
     {
       "n": 117,
-      "text": "Indachi c°(?) 18",
-      "conf": 0.93
+      "text": "Indachi co 18",
+      "conf": 0.96
     },
     {
       "n": 118,
-      "text": "Denti davorio c°(?) 13",
-      "conf": 0.92
+      "text": "Denti davorio(?) co 13",
+      "conf": 0.89,
+      "note": "Initial of second word touches descending h from above."
     },
     {
       "n": 119,
-      "text": "Pelume di struzo(?) c°(?) 50",
-      "conf": 0.78
+      "text": "Polvere di zucchero(?) co 50",
+      "conf": 0.89,
+      "note": "Middle of second word compressed, possibly zuchero."
     },
     {
       "n": 120,
-      "text": "Del(?) chontanti 7020(?) di bisanti",
-      "conf": 0.68,
-      "note": "Prima parola e prima cifra del numero meno sicure; possibile 2020."
+      "text": "D(uchat)i(?) chontanti 7020 di bisanti(?)",
+      "conf": 0.7,
+      "note": "First group looks like two connected d forms, possibly del. 7 has a bent stem."
     },
     {
       "n": 121,
       "text": "+ Modone",
-      "conf": 0.95
+      "conf": 0.98
     },
     {
       "n": 122,
-      "text": "Seta fard(elli) 68",
-      "conf": 0.93
+      "text": "Seta fard(elli)(?) 68",
+      "conf": 0.87,
+      "note": "Abbreviation after fard has a small loop."
     },
     {
       "n": 123,
-      "text": "Grana c°(?) 16",
-      "conf": 0.94
+      "text": "Grana co 16",
+      "conf": 0.95
     },
     {
       "n": 124,
-      "text": "Giengiolo c°(?) 3",
-      "conf": 0.88,
-      "note": "La cifra 3 è appena fuori dal riquadro, visibile nel contesto di L123 e L126."
+      "text": "Giengiobo co 3",
+      "conf": 0.91,
+      "note": "3 to right of rule, visible in 123 and 126."
     },
     {
       "n": 125,
-      "text": "Vai",
-      "conf": 0.87,
-      "note": "Quantità separata in L126."
+      "text": "Vai(?)",
+      "conf": 0.89,
+      "note": "Final stroke and high accent. Quantity in 126."
     },
     {
       "n": 126,
-      "text": "c°(?) 4",
-      "conf": 0.9,
-      "note": "Quantità della voce L125."
+      "text": "co 4",
+      "conf": 0.97,
+      "note": "End of 125."
     },
     {
       "n": 127,
-      "text": "Martore c°(?) 4",
-      "conf": 0.88
+      "text": "Martore co 4",
+      "conf": 0.93
     },
     {
       "n": 128,
-      "text": "+ Ghorfu an(n)o sopradetto",
-      "conf": 0.88
+      "text": "+ Ghorfu(?) an(n)o sopradetto",
+      "conf": 0.92,
+      "note": "First letter like G in Grana."
     },
     {
       "n": 129,
-      "text": "Seta fard(elli) 59",
-      "conf": 0.92
+      "text": "Seta fard(elli)(?) 59",
+      "conf": 0.88,
+      "note": "Same abbreviation as 122."
     },
     {
       "n": 130,
-      "text": "Grana c°(?) 15",
-      "conf": 0.92
+      "text": "Grana co 15",
+      "conf": 0.96
     },
     {
       "n": 131,
-      "text": "Cera c°(?) 22",
-      "conf": 0.83
+      "text": "Ciera co 22",
+      "conf": 0.9,
+      "note": "Second 2 runs into a long horizontal stroke."
     }
   ],
-  "page_note": "Lettura indipendente dei 131 ritagli numerati, con controllo dell'overview e ingrandimenti dei passi dubbi. Pagina di carichi mercantili disposta in tre colonne, con elenchi di merci e quantità e intestazioni di destinazioni o provenienze; date 1419. Diverse voci hanno nome e quantità in riquadri separati, talvolta numerati in ordine inverso: rapporti indicati nelle note. L107 è solo una porzione della linea divisoria. Le sigle p° e c° delle prime due colonne sono conservate senza scioglimento; nella terza la sigla con svolazzo superiore è resa provvisoriamente c°(?) e rimane incerta. Sᵃ(?) in L105–106 è una diversa sigla con a soprascritta, non sciolta. Alcune cifre appena fuori dai riquadri sono state lette nei ritagli contigui e incluse nella rispettiva voce, segnalandolo.",
-  "letterforms": "La h ha spesso un occhiello superiore e un lungo tratto discendente, anche in channella, charte e indacho. La i finale può scendere molto sotto la riga. La z di verzino presenta un'ansa inferiore. Il 4 è chiuso e attraversato da un tratto orizzontale; il 2 termina spesso con una lunga coda a destra, distinguibile dal 3 con due curve. La s iniziale può avere due occhielli, simili a un 6 o a un 8."
+  "page_note": "Folio 17. Three columns separated by vertical rules. Cargo lists with indented destinations, dates and horizontal lines separating sections. Short pen strokes lead from goods to quantities. The first two columns use p° and c° with a raised loop, here left unexpanded. In the right column co represents a barred pair of letters, possibly c(h)o(lli) or ro(toli). The overbar sometimes joins the loop. The quantity in 43 precedes its label in 44, as does 77 for 78.",
+  "letterforms": "The h after C or G descends in a long open curve. Final i often drops below the line. The 4 has a closed loop and crossing stroke. A final 3 has two bends and often a long foot, while 2 has one bend."
 }

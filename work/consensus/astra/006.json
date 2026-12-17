@@ -1,0 +1,1074 @@
+{
+  "page": "006",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "La siva(?) da ro(ve) 400 chomunali e anchora in chatalogna pigliale(?) chome ditto e",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Castroa(?)",
+            "La snia(?)"
+          ],
+          "chosen": "La siva(?)",
+          "why": "The open L with a long foot recurs in 5 and 17. After long s the dip, high angle and little loop look like iv in chattive (12, 17). No crossed t."
+        },
+        {
+          "options": [
+            "comchorca(?)",
+            "e anchora(?)"
+          ],
+          "chosen": "e anchora",
+          "why": "Open e with its high exit, then an, the descending ch ligature, o, short forked r and a. Compare the separate e at the right edge."
+        },
+        {
+          "options": [
+            "pero vale",
+            "pigliale(?)"
+          ],
+          "chosen": "pigliale(?)",
+          "why": "After p and a minim a low loop leads into a tall l, then a short i and ale. Compare the compressed gli in 15. No distinct second word or v."
+        },
+        {
+          "options": [
+            "detto",
+            "ditto"
+          ],
+          "chosen": "ditto",
+          "why": "A single narrow minim intervenes between the looped d and the paired cross-strokes. There is no open e like the one at line end."
+        }
+      ],
+      "flag": "The last e leads into di sopra in 2."
+    },
+    {
+      "n": 2,
+      "text": "di sopra pesono a ro(ve) a di porto a panischola [del: sacc(?)] s 3 i(n) s 3 1/2 saccho di ro(ve) 5 1/2",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "pesano",
+            "pesono"
+          ],
+          "chosen": "pesono",
+          "why": "After long s the round vowel joins a two-stroke n and final o, as in sono (10). Compare the extra downstroke in 22."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "After the p bowl there is a second oval with a right leg, then three strokes for ni before long s. Compare the free a just before p and lani in 6."
+        },
+        {
+          "options": [
+            "[del: sono(?)]",
+            "[del: son(?)]"
+          ],
+          "chosen": "[del: sacc(?)]",
+          "why": "Through the bar I see long s, a dark bowl and three short feet, like the start of saccho farther right. The last foot has no clear o. A false start is possible."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Rusello a da ro(ve) 800 buone peso a ro(ve) a di porto s 3 1/2 saccho fino a panischola",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The p loop touches a flatter bowl with a distinct downstroke. Three more minims precede the hooked s as in 2."
+        }
+      ],
+      "flag": "The first vowel after R is open. The final oval in peso is closed, unlike the tailed a in pesa (28)."
+    },
+    {
+      "n": 4,
+      "text": "Magraniera(?)",
+      "conf": 0.62,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Magraniera(?)",
+            "Mageomiera(?)"
+          ],
+          "chosen": "Magraniera(?)",
+          "why": "After g the small hooked turn resembles r in Fredisi. The next bowl with its leg leaves n and a ticked i before era. The join at gr is thick."
+        }
+      ],
+      "flag": "First of four names at left. The bracket assigns the text in 6 and 8 to 4, 5, 7 and 9."
+    },
+    {
+      "n": 5,
+      "text": "La ppola",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Lappola",
+            "La ppola(?)"
+          ],
+          "chosen": "La ppola",
+          "why": "An open L, a, two adjacent p shafts, round o and la. I separate the article as in La mata (17) and keep both p strokes."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "da ro(ve) 600 i(n) 700 lani chomunali pesono a ro(ve) a ro(ve) [del: a di spe] a",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lani",
+            "lane(?)"
+          ],
+          "chosen": "lani",
+          "why": "The last stroke drops well below the line and hooks back, like final i in chomunali alongside. The e of lane (32) stays on the line."
+        },
+        {
+          "options": [
+            "pesano",
+            "pesono"
+          ],
+          "chosen": "pesono",
+          "why": "The o after s stands clear of the two strokes of n. Both vowels have the same closed outline."
+        },
+        {
+          "options": [
+            "[del: a dispe]",
+            "[del: a di spe(?)]"
+          ],
+          "chosen": "[del: a di spe]",
+          "why": "The bar crosses a, the loop of d, long s, a low p and an open e. The restart in 8 identifies the break before spe."
+        }
+      ],
+      "flag": "Two consecutive weight signs. The isolated final a joins nno at the start of the right-hand continuation in 8."
+    },
+    {
+      "n": 7,
+      "text": "Fredisi(?)",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Fredesi(?)",
+            "Fredisi(?)"
+          ],
+          "chosen": "Fredisi(?)",
+          "why": "The double-looped d exits through one low stroke into long s. There is no second open cup like the e after r. A short i follows s."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "nno di spesa fino a panischola di porto s 5 i(n) 6 saccho",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The distinct break before long s exposes the leg of a and three further strokes for ni. Compare the four strokes after the oval in lani above."
+        }
+      ],
+      "flag": "Continues 6, completing a | nno."
+    },
+    {
+      "n": 9,
+      "text": "Il boschiera(?)",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Ilboschiara(?)",
+            "Il boschiera(?)"
+          ],
+          "chosen": "Il boschiera(?)",
+          "why": "The large looped I resembles the one in 19. After ch there is a short i, an open e and the low turn of r before tailed a, as in the end of 4."
+        }
+      ],
+      "flag": "Last name in the first bracket. The initial projects left of the numbered box."
+    },
+    {
+      "n": 10,
+      "text": "Choraniano(?) da ro(ve) 650 sono chattibe(?) lani pesono a ro(ve) e di spesa di porto fino",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Choramiano(?)",
+            "Choromiano(?)"
+          ],
+          "chosen": "Choraniano(?)",
+          "why": "After the first or I count a bowl and four downstrokes ending in a marked i. Taking the first as the leg of a leaves ni as in 6. The alternative division omi is possible."
+        },
+        {
+          "options": [
+            "chattiva lani pesano",
+            "chattive lane(?) pesono"
+          ],
+          "chosen": "chattibe(?) lani pesono",
+          "why": "Two superposed loops before high-exit e suggest b as in 36. The stroke ending lani descends as in 6. The vowel and n in pesono match sono earlier here."
+        },
+        {
+          "options": [
+            "a",
+            "e"
+          ],
+          "chosen": "e",
+          "why": "An open cup with a high connector to d, like e in 14. Compare the closed bowl and descending right leg of a before the weight sign."
+        }
+      ],
+      "flag": "Both readers have v in the adjective. I see a small upper loop and a closed lower one, unlike the pointed v in 12. The bracket links this entry with 11."
+    },
+    {
+      "n": 11,
+      "text": "Penarogia a panischola s 7 i(n) 8 saccho di ro(ve) 5 1/2 saccho",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The first vowel after p has the leg of the a in Penarogia, then ni runs into s. The o of sono above has no such leg."
+        }
+      ],
+      "flag": "Penarogia is the second name at left. The text to the right of the bracket continues fino from 10."
+    },
+    {
+      "n": 12,
+      "text": "Morella da ro(ve) 1000 di chattive e chomunali di piu(?) p(er)sone chattive p(er)sone no(n) ne",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chattiva",
+            "chattive"
+          ],
+          "chosen": "chattive",
+          "why": "The narrow terminal cup sends its stroke out from the top, just as in the second chattive and both instances of p(er)sone on this line."
+        }
+      ],
+      "flag": "The last minim of piu falls unusually far below its neighbours. Both p signs before sone have a returning stroke across the shaft."
+    },
+    {
+      "n": 13,
+      "text": "chonperare(?) se no(n) truovi altrove a di spesa fino a panischola s 4 il saccho",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "sanza(?) tenorj(?) altrova(?)",
+            "se no(n) truovi altrove"
+          ],
+          "chosen": "se no(n) truovi altrove",
+          "why": "The large return over no is the nasal bar of 12. Crossed t, hooked r, uo and a descending final i fit truovi. Altrove ends with a high horizontal e."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The bowl has a separate right leg, followed by three short strokes ending just short of s, as in 8."
+        }
+      ],
+      "flag": "The vowel after p in chonperare is tight and the last letters are retraced."
+    },
+    {
+      "n": 14,
+      "text": "e pesano a saccho a saccho",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "pesano",
+            "pesono"
+          ],
+          "chosen": "pesano",
+          "why": "The bowl after s carries a downstroke before the two of n. The same three feet occur before ch in each saccho. Compare the shorter sono in 10."
+        }
+      ],
+      "flag": "Both occurrences of a saccho are written out."
+    },
+    {
+      "n": 15,
+      "text": "Forchaglio(?) da ro(ve) 200 chomunali a di porto a panischola s 5 saccho",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The stem after the small oval and the three short strokes of ni are distinct before the detached, looped s."
+        }
+      ],
+      "flag": "The probable g is a low loop before li, with very little descent."
+    },
+    {
+      "n": 16,
+      "text": "Zitora(?) a da ro(ve) 400 buone lani pesano a ro(ve) a di spesa s 5 saccho fino a panischola",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Zitora(?)",
+            "Zitorio(?)"
+          ],
+          "chosen": "Zitora(?)",
+          "why": "The crossed initial has a lower loop. After ito the r hooks directly into an a with a long exit, leaving no separate i there."
+        },
+        {
+          "options": [
+            "lani pesano",
+            "lane(?) pesono"
+          ],
+          "chosen": "lani pesano",
+          "why": "The last stroke of lani hooks down below the line, unlike e in buone. After s I count the a leg and two strokes of n, as in 14."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The small adjacent bowls are p and the start of a. Its downstroke and the following ni are distinct before the tall s."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "La mata a poche lani e chattive no(n) te ne inpacciare(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Lamata",
+            "La mata"
+          ],
+          "chosen": "La mata",
+          "why": "The separate capital and joined a plus following consonant are laid out like La ppola in 5. I separate the article in both."
+        },
+        {
+          "options": [
+            "lani",
+            "lane(?)"
+          ],
+          "chosen": "lani",
+          "why": "After an the final minim bends down without the open cup or horizontal tail of e in poche. Compare 16 immediately above."
+        },
+        {
+          "options": [
+            "inpaniare",
+            "inpacciare(?)"
+          ],
+          "chosen": "inpacciare(?)",
+          "why": "The strokes after pa match the two short c strokes in saccho followed by a ticked i. The same warning recurs in 19. The joins also allow ni."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Mirabello ro(ve) 200 // tronino(?) ro(ve) 300 / chattive lane di spesa fino a panischola",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "tronino(?)",
+            "Tronno(?)"
+          ],
+          "chosen": "tronino(?)",
+          "why": "The initial is the low crossed t. Between the two o shapes I count a pair of feet, a taller single stroke and another pair. The last join is compressed."
+        },
+        {
+          "options": [
+            "chattiva lana",
+            "chattive lane"
+          ],
+          "chosen": "chattive lane",
+          "why": "Both words have the upper exit of e, especially clear against the lower outward sweep of the a in spesa. Compare lane in 32."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The oval after p continues down into the first of four strokes before s, as in the better spaced example in 8."
+        }
+      ],
+      "flag": "The double slash separates two quantities. A single slash introduces the description shared by the two places."
+    },
+    {
+      "n": 19,
+      "text": "di porto s 6 i(n) 7 saccho non te ne inpacciare(?)",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "inpaniare",
+            "inpacciare(?)"
+          ],
+          "chosen": "inpacciare(?)",
+          "why": "The low closely spaced pair between a and the marked i resembles cc in saccho here. The repeated phrase in 17 supports this reading, though n is graphically possible."
+        }
+      ],
+      "flag": "The large looped initial of inpacciare contrasts with the row of small minims in 17. Here non has its final n in full."
+    },
+    {
+      "n": 20,
+      "text": "Portello ro(ve) 150 chattive pesono a ro(ve) a di porto s 6 saccho a panischola di ro(ve) 5 1/2",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "pesano",
+            "pesono"
+          ],
+          "chosen": "pesono",
+          "why": "The vowel after s is a completely detached o, with a clear gap before the two strokes of n. Compare 6."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The bowl and leg of the vowel after p repeat the preceding a. The following ni ends before the separate s."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Chastello forte ro(ve) 300 chomunali lani pesano a ro(ve) a di porto s 6 saccho a panischola",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fforte",
+            "forto(?)"
+          ],
+          "chosen": "forte",
+          "why": "A single looped shaft has one crossbar, like F in 7 and f in 22. The final letter has the extended upper exit of e, unlike the free round o of Chastello."
+        },
+        {
+          "options": [
+            "lani pesano",
+            "lane(?) pesono"
+          ],
+          "chosen": "lani pesano",
+          "why": "The last minim of lani drops with a rightward foot like the final i of chomunali. In pesano the extra leg after the bowl is clear against pesono above."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The first vowel and following strokes echo ani in lani on this line. The last i here turns up to meet s."
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Villa francha ro(ve) 200 chomunali pesano a rove a di porto s 6 saccho a panischola",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "pesano",
+            "pesono"
+          ],
+          "chosen": "pesano",
+          "why": "There is a full downstroke on the right of the oval before n, as in 21. Compare the an of francha."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "Four downstrokes follow the bowl before long s. I take the first with the bowl, as in francha."
+        }
+      ],
+      "flag": "The f has one folded stem like forte in 21. The weight after pesano is written out here and in 23."
+    },
+    {
+      "n": 23,
+      "text": "Salibiemso(?) da ro(ve) 500 assai buone pesano a rove a di porto fino a panischola s 4 saccho di ro(ve) 5 1/2",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Salibiemso(?)",
+            "Salbuenso(?)"
+          ],
+          "chosen": "Salibiemso(?)",
+          "why": "After l there is a separate short peak before the double loop of b. I read i, a small open e and three close strokes before long s. The last group could be en."
+        },
+        {
+          "options": [
+            "pesano",
+            "pesono"
+          ],
+          "chosen": "pesano",
+          "why": "In the dark join below the s loop I see a bowl with a leg, then two more feet before o. Compare the shorter on of buone just to the left."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The wider view shows the complete word. The first short stroke hugs the vowel bowl and leaves three for ni, as in 22."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Chatinda(?) da ro(ve) 300 buone tosansi a piana pesansi a ro(ve) a di porto a panischola s 3 saccho",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "tosansi",
+            "tosonsi"
+          ],
+          "chosen": "tosansi",
+          "why": "The oval after long s has a right leg followed by two short strokes before the second s. The earlier o lacks this leg."
+        },
+        {
+          "options": [
+            "piana(?) pesansi",
+            "piano(?) pesonsi"
+          ],
+          "chosen": "piana pesansi",
+          "why": "The last vowel of piana has a raised right side and a low trailing stroke. Between the two s shafts in pesansi the three feet match an in piana and tosansi."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The post-p vowel has the same extra downstroke before n as the first a of piana. A final short minim leads up into s."
+        }
+      ],
+      "flag": "The three short strokes between t and d in the name can be divided in or iu."
+    },
+    {
+      "n": 25,
+      "text": "Arens(?) da ro(ve) 300 assai buone pesano a ro(ve) a di porto fino a panischola s 5 i(n) 5 1/2 saccho",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Ad Ares(?)",
+            "Arens(?)"
+          ],
+          "chosen": "Arens(?)",
+          "why": "A crossed A, then a single tall R with the hooked shoulder of 3 and a return below. I see an open e, two minims and round s, with no second A."
+        },
+        {
+          "options": [
+            "pesano",
+            "pesono"
+          ],
+          "chosen": "pesano",
+          "why": "The oval after s runs down into a separate foot before n. The on of buone to the left lacks that foot."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The oval after p has a thick right-hand leg, then ni ending clear of the s shaft. Compare the line above."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Benizzale(?) da ro(ve) 200 chattive a di porto fino a panischola s 4 saccho",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Benizale(?)",
+            "Benassale(?)"
+          ],
+          "chosen": "Benizzale(?)",
+          "why": "After Be and three short strokes come two linked descenders with triangular returns like the foot of Z in 16. The tall parallel ascenders of ss in assai are absent. The two returns may form one sign."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The first downstroke belongs to the preceding bowl. The remaining ni ends in a short upright just before the separate long s."
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "text": "Chaliom(?) ro(ve) 200 chattive a di porto a panischola s 4 saccho di ro(ve) 5 1/2 saccho",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Chaliai(?)",
+            "Chalom(?)"
+          ],
+          "chosen": "Chaliom(?)",
+          "why": "The l exits through one small peak before a closed bowl. Three short strokes follow, the last continuing down to the b of Vistabella. The division of this group is insecure."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The low leg of a and three close strokes before s resemble the ani of 21. The o after ch is open and has no leg."
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "text": "Vistabella ro(ve) 600 chomunali pesa a saccho a di porto a panischola s 5 saccho e",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "In the full line the place precedes s 5. The vowel bowl joins a dark foot, with three more strokes up to long s as in 27."
+        }
+      ],
+      "flag": "The supplied detail falls on the price. The final e links the alternative in 29."
+    },
+    {
+      "n": 29,
+      "text": "chi lla volesse a orpesa s 4 saccho di ro(ve) 5 1/2 saccho",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ore(?) pesa",
+            "orpesa(?)"
+          ],
+          "chosen": "orpesa",
+          "why": "Round o followed by the short fork of r directly into the p shaft. There is only one e, after p. The phrase parallels a panischola before the first price in 28."
+        }
+      ],
+      "flag": "The looped d and descending stroke before the weight correspond to di in the other sack specifications."
+    },
+    {
+      "n": 30,
+      "text": "Bomfachos(?) ro(ve) 150 buone pesa a ro(ve) a di porto fino a panischola s 4 1/2 saccho",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Bomfarchos(?)",
+            "Bomforchos(?)"
+          ],
+          "chosen": "Bomfachos(?)",
+          "why": "The crossbar of f leads into a bowl with the falling leg of a. The next short stroke forms the approach to looped h as in chovo (45). I cannot isolate a forked r as in 15."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The leg drops from the right of the first vowel bowl before the three strokes of ni. Compare the preceding independent a."
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "text": "Albochacero(?) ro(ve) 600 chomunali pesa a saccho a di porto s 3 saccho a panischola",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Albochaniro(?)",
+            "Albochacero(?)"
+          ],
+          "chosen": "Albochacero(?)",
+          "why": "After cha a low hooked stroke runs into a more open cup, then a short shoulder before the final round vowel. I favour cer, although the strokes coalesce at the top."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "After p the oval has a leg followed by two n strokes and a final i joined to long s. Compare the word below."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "text": "A ttenoi(?) ro(ve) 200 buone lane pesa a ro(ve) a di porto s 3 saccho a panischola",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "A ttenoj(?)",
+            "Attenoi(?)"
+          ],
+          "chosen": "A ttenoi(?)",
+          "why": "The foot of A stops short of the paired crossed t strokes, unlike the A joined to l above. After e are two feet, o and a ticked descending i. I follow R1 on the division and transcribe the final stroke as i."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "P and the vowel touch, but the vowel has a clear low right stroke before ni, matching the first a of lane followed by n."
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "text": "Cierto ro(ve) 200 triste pesano a ro(ve) a di [del: s(?)] porto fino a panischola s 3 saccho",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "pesano",
+            "pesono"
+          ],
+          "chosen": "pesano",
+          "why": "The vowel after long s has a right leg followed by two feet and the final o. The count matches 22."
+        },
+        {
+          "options": [
+            "",
+            "[del: s(?)]"
+          ],
+          "chosen": "[del: s(?)]",
+          "why": "An inked-out tall stroke with a thin lower return precedes the intact loop of p. It has the height and slant of the s in di spesa (10)."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The flattened bowl and its first leg precede three further strokes ending at the s shaft, as on 32."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "text": "Sa(n) matteo ro(ve) 200 chattive e chonsuma(n)si(?) nella terra",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "Both transcriptions give chonsumasi when expanded. I count two strokes for u and three for m already present. The bar returns from the second long s across a and the end of m, probably supplying n as in the written -ansi of 24. A separate bar runs back from the o of matteo."
+    },
+    {
+      "n": 35,
+      "text": "A les choves ro(ve) 400 assai chattive pesa a saccho a di spesa fino a panischola s 3 saccho",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "las chavas(?)",
+            "les choves(?)"
+          ],
+          "chosen": "les choves",
+          "why": "The two vowels before s are open cups with upper exits. The vowel immediately after ch is a closed oval, followed by two short strokes. The last s is round."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "After p the oval has a distinct leg like the a of spesa. Three low strokes take it up to long s."
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "text": "Villa nuoba(?) ro(ve) 550 buone pesa a ro(ve) a di porto s 3 saccho fino a panischola",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The vowel after p has the low right stroke of a before the ni group. The o of fino immediately to the left has no such stroke."
+        }
+      ],
+      "flag": "Both read nuova. The penultimate letter has two loops like the b of buone on this line and the doubtful b in 10. A looped v remains possible. The blot touches the soldi sign, leaving 3 clear."
+    },
+    {
+      "n": 37,
+      "text": "Bachol(?) ro(ve) 200 assai buone pesa a saccho a di porto s 3 1/2 saccho a panischola",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The p loop is followed by a bowl and four short strokes in all before s. Compare the same ani in 36."
+        }
+      ],
+      "flag": "Both give Barchol. After B the open bowl with a descending right stroke leads directly into the short c and looped h as in 30. I cannot separate an r. The first vowel could be e."
+    },
+    {
+      "n": 38,
+      "text": "Chabanes(?) ro(ve) 250 chattive a di porto fino a panischola s 3 1/2 saccho di ro(ve) 5 1/2 saccho",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The first vowel after p has a leg, leaving three short strokes for ni. Compare the detached o of fino just before it."
+        }
+      ],
+      "flag": "Two open vowels abut the b of the name. The blot touches the first saccho. The crossed halves following 3 and 5 are both clear."
+    },
+    {
+      "n": 39,
+      "text": "Villa formosa ro(ve) 250 chattive pesa a saccho a di porto s 4 saccho a panischola",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "foremosa(?)",
+            "formosa"
+          ],
+          "chosen": "formosa",
+          "why": "The short hooked r joins the three strokes of m directly. The same group starts 44 after fo at the end of 43."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "There is a distinct stroke down the right of the first vowel bowl before ni, as in 38. The last o of saccho has a simple outline."
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "text": "A ballancho terra biancho poche lane e chattive",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ballancho(?)",
+            "barblancho(?)"
+          ],
+          "chosen": "ballancho",
+          "why": "After ba the two narrow ascenders are joined like ll in Villa (39). Neither a separate r nor a lower b loop intervenes."
+        }
+      ],
+      "flag": "Both words ending in cho have a closed round o after the descending h. The last letter of terra has a separate leg and tail."
+    },
+    {
+      "n": 41,
+      "text": "Alla poballa(?) tornese a poche lane e chattive",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "pobella",
+            "poballa(?)"
+          ],
+          "chosen": "poballa(?)",
+          "why": "The small triangular bowl before ll closes against a right leg, like the final a. In Mirabello (18) and Vistabella (28) the corresponding e is open below the outgoing stroke."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "text": "Ordeleri(?) ro(ve) 200 assai buone a di porto fino a panischola s 6 saccho",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Oredalarj(?)",
+            "Oedelavi(?)"
+          ],
+          "chosen": "Ordeleri(?)",
+          "why": "Between the detached O and looped d there is just one low fork like r in 15. The vowels on either side of l have open lower curves. A fork like the r in porto precedes the long final i."
+        },
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The oval after p and its attached foot resemble the preceding a. The three following minims end with an upstroke to long s."
+        }
+      ],
+      "flag": "The name is pale over a stain. The long final stroke reaches the initial after Villa below."
+    },
+    {
+      "n": 43,
+      "text": "Villa Sonsemes(?) ro(ve) 300 chattive a[...]o no(n) tanto q(u)ante quella di villa [del: fo] fo",
+      "conf": 0.69,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "donsemas(?)",
+            "Bonsemes(?)"
+          ],
+          "chosen": "Sonsemes(?)",
+          "why": "The small crossed double loop with a left lead-in matches S in 23 and 34. Compare the tall stem of B in 37 and the broad d in di villa. After long s I see an open cup, three close strokes, another cup and round s."
+        },
+        {
+          "options": [
+            "apomo(?)",
+            "ma(?) no(n)(?)"
+          ],
+          "chosen": "a[...]o no(n)",
+          "why": "An a with a right leg leads into a deep backward sweep and o. The sweep lacks a clear p shaft and the group has too few strokes for ma. Two short strokes and an o with a high return give no(n), as in 17."
+        },
+        {
+          "options": [
+            "quanto",
+            "q(u)ante(?)"
+          ],
+          "chosen": "q(u)ante",
+          "why": "The crossed q runs straight into a, unlike the q followed by visible u in quella. The final letter has a high horizontal exit, unlike the closed o of tanto."
+        }
+      ],
+      "flag": "The first fo is struck out. The rewritten fo continues into rmosa in 44."
+    },
+    {
+      "n": 44,
+      "text": "rmosa a di porto s 2 1/2 saccho fino a panischola",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "panischola",
+            "ponischola"
+          ],
+          "chosen": "panischola",
+          "why": "The oval after p has a leg and three more short downstrokes before long s. Compare the corresponding entry in 39."
+        }
+      ],
+      "flag": "The opening rmosa completes the second fo in 43."
+    },
+    {
+      "n": 45,
+      "text": "Villa del chovo del termine d alborassi(?) che p(r)esso [del: a termischa(?) a bonissime lane(?)]",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "erchovo(?)",
+            "chovo(?)"
+          ],
+          "chosen": "chovo",
+          "why": "The tall loop completes del as in del termine. The short approach to the descending h matches ch in 30. There is no intervening e or forked r. Two round vowels enclose the short v."
+        },
+        {
+          "options": [
+            "terminischa(?)",
+            "termi[...]scha(?)"
+          ],
+          "chosen": "termischa(?)",
+          "why": "After ter I see four strokes ending in a marked i, then long s and looped ch. The extra three strokes of ni after the marked i of termini in 46 have no clear counterpart under the deletion."
+        },
+        {
+          "options": [
+            "d(?)",
+            ""
+          ],
+          "chosen": "",
+          "why": "The rising cancellation runs through this last loop and out to the right. There is no separate pair of joined bowls like those of d in del."
+        }
+      ],
+      "flag": "The join between d and al is thick. The p before esso has a leftward stroke across the shaft. The cancellation obscures most of the last word, repeated in 46."
+    },
+    {
+      "n": 46,
+      "text": "a termini di chonscha a bonissime lane",
+      "conf": 0.91,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Replaces the cancelled clause in 45. The rounded vowel after ch is slightly open above. Two short strokes precede long s and a second distinct ch."
+    }
+  ],
+  "hand_notes": "The crossed A has a long lower sweep. C has an interior spur, L a long open foot. S can have a separate lead-in crossing two loops (23, 34, 43). Long s is looped above and hooked below. A folded shaft with a single crossbar can be one f (7, 15, 21, 22). In ch the approach to h is often a single low stroke. The looped h sweeps down to the left. The short forked r contrasts with the open cup of e, whose exit often runs horizontally from the top. An a has a right leg that can run straight into n. The four short strokes after the first vowel bowl of panischola divide as the leg of a, n and i, as in lani. Compare the two strokes after the oval in sono (10) with three in the an of pesano (22). Final i sometimes descends with a hook (6, 10, 16), while e in lane has a high exit (32, 40, 41). A nasal stroke can turn back from o, as in no(n) and Sa(n) matteo. The two forms of the weight sign have a tall or short r and a raised o. Full rove follows pesano in 22 and 23.",
+  "page_note": "Wool quantities, quality, weighing and carriage. The first bracket groups 4, 5, 7 and 9 with the text in 6 and 8 (a | nno). The second joins 10 and 11. The two quantities in 18 share the following description. The rewritten fo in 43 continues as rmosa in 44. Line 46 replaces the cancelled phrase in 45. I retain the numbered boxes and the slashes in 18. I use ro(ve) for either abbreviated weight sign, rove where written in full, i(n) for the barred upright between amounts, s for soldi, 1/2 for the crossed half and e for the conjunction sign. Parentheses supply letters, including those in p(er), p(r) and q(u). I transcribe long final i in words as i and separate articles and prepositions even when joined, retaining doubled consonants. I keep both lani and lane, pesono and pesano where the strokes differ. Each decision lists R1 first and R2 second. An empty option means no separate text. Flags record doubts about shared readings and the arrangement of the text."
+}

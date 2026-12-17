@@ -50,8 +50,8 @@
     "page": "005",
     "from": "Florence",
     "to": "Barcelona",
-    "what": "price of Florentine cloth 'della pesa', in rotoli",
-    "value": "ro 17⅞"
+    "what": "length of a Florentine cloth",
+    "value": "ca(nne) 17 7/8"
    },
    {
     "page": "012",
@@ -939,34 +939,6 @@
  },
  {
   "a": "Barcelona",
-  "b": "Milan",
-  "count": 3,
-  "examples": [
-   {
-    "page": "005",
-    "from": "Milan",
-    "to": "Barcelona",
-    "what": "price of Milanese yarn (usani/cremgi), in rotoli",
-    "value": "ro 19½"
-   },
-   {
-    "page": "005",
-    "from": "Milan",
-    "to": "Barcelona",
-    "what": "price of new usani yarn, in rotoli",
-    "value": "ro(b)mi 18½"
-   },
-   {
-    "page": "005",
-    "from": "Milan",
-    "to": "Barcelona",
-    "what": "price of Milanese cloth, in rotoli",
-    "value": "ro(b)mi 15"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
   "b": "Perpignan",
   "count": 3,
   "examples": [
@@ -1382,6 +1354,27 @@
     "to": "Messina",
     "what": "weight: cantaro of wool (schatch)",
     "value": "n° 79⅓"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Milan",
+  "count": 2,
+  "examples": [
+   {
+    "page": "005",
+    "from": "Milan",
+    "to": "Barcelona",
+    "what": "length of a white Milanese fustian",
+    "value": "ca(nne) 19 1/4"
+   },
+   {
+    "page": "005",
+    "from": "Milan(?)",
+    "to": "Barcelona",
+    "what": "length of a black fustian",
+    "value": "can(n)e 18 1/2"
    }
   ]
  },
@@ -1891,29 +1884,29 @@
  },
  {
   "a": "Barcelona",
-  "b": "Como",
+  "b": "Montivilliers",
   "count": 1,
   "examples": [
    {
     "page": "005",
-    "from": "Como",
+    "from": "Montivilliers",
     "to": "Barcelona",
-    "what": "price of Como muslin(?), in rotoli",
-    "value": "ro(b)mi 7½"
+    "what": "length of a Montivilliers cloth",
+    "value": "can(n)e 7 1/2"
    }
   ]
  },
  {
   "a": "Barcelona",
-  "b": "Brescia",
+  "b": "Brussels",
   "count": 1,
   "examples": [
    {
     "page": "005",
-    "from": "Brescia",
+    "from": "Brussels(?)",
     "to": "Barcelona",
-    "what": "price of Brescia(?) goods, in rotoli",
-    "value": "ro 15 / ro 20"
+    "what": "length of lesser / large Brussels(?) cloths",
+    "value": "can(n)e 15 / can(ne) 20"
    }
   ]
  },

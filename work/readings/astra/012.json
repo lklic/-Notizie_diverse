@@ -1,6 +1,6 @@
 {
   "page": "012",
-  "reader": "gpt-6-astra",
+  "reader": "gpt-6.3-astra",
   "lines": [
     {
       "n": 1,
@@ -9,45 +9,44 @@
     },
     {
       "n": 2,
-      "text": "Channe 100 di chanovacci di saona sono i(n) barzalona channe 190 grosse e suole chostare",
-      "conf": 0.86,
-      "note": "The large opening C and following hanne form one word. Numeral 190 checked in enlargement."
+      "text": "Channe 100 di chanovacci di saona sono i(n) barzalona can(n)e 190 grosse e suole chostare",
+      "conf": 0.93,
+      "note": "The large C with an inner stroke recurs before h in 7 and 11. The 9 has a long returning tail."
     },
     {
       "n": 3,
-      "text": "delle larghe ff(?) 15 e strette ff(?) 12 in Saona il c(ento) delle channe(?)",
-      "conf": 0.75,
-      "note": "Currency sign has two looped uprights; ff or lb. Final words and abbreviated hundred remain uncertain."
+      "text": "delle larghe ff 15 e strette ff 12 in Saona il c(ento) delle chan(n)e",
+      "conf": 0.94
     },
     {
       "n": 4,
-      "text": "Lo chentinaio di saona ch(e) x rubbi fa q(ui)nt(al)i 1 2/3 di genova(?) e quali x rubbi so",
-      "conf": 0.77,
-      "note": "The last word continues as no in box 5. Place after the fraction appears genova; not expanded to barzalona. Both x read as Roman numerals."
+      "text": "Lo centinaro(?) di saona che x rubbi sie quint(ali)(?) 1 2/3 di genova / e quali x rubbi so",
+      "conf": 0.78,
+      "note": "The unit before 1 2/3 is contracted. Both signs before rubbi look like x. The final so continues in 5."
     },
     {
       "n": 5,
-      "text": "no dozz(ine)(?) 7 1/2 di barzalona e a questo p(eso) si chonpera chanape e filato e la stoppa",
-      "conf": 0.81,
-      "note": "Begins with continuation of sono from box 4. Abbreviated unit before 7 1/2 uncertain."
+      "text": "no do[...]o 7 1/2 di barzalona / e a questo c(ento) si chonpera chanape e l filato e la stoppa",
+      "conf": 0.76,
+      "note": "The pale unit before 7 1/2 ends in a raised o. The first no completes sono in 4."
     },
     {
       "n": 6,
-      "text": "e simile chose e laltro cent(inaio)(?) di saona e quasi quanto quello di b(arzalona)(?) ch(e) va meno di 3 1/2 p(er) c(ento)",
-      "conf": 0.68,
-      "note": "Abbreviations after laltro and quello are difficult; enlarged twice. The latter is a very short form with a superscript letter. Numeral could also be 2 1/2."
+      "text": "e simile chose / e l altro centt(o)(?) di saona e quasi q(u)anto quello di g(enov)a(?) ch[...] meno di 3 1/2 p(er) c(ento)",
+      "conf": 0.73,
+      "note": "The contraction after quello and the faint word following it are difficult. Possibly che ve or chene."
     },
     {
       "n": 7,
-      "text": "I chanovacci di palte(?) fanno la pezza channe 2 3/4(?) di barzalona sono larghi palmi 3 1/4",
-      "conf": 0.75,
-      "note": "Word after di and whole-number part of 2 3/4 uncertain; possible 3 3/4. Fractions checked at larger scale."
+      "text": "Chanovacci di palce(?) fan(n)o la pezza can(n)e 3 3/4 di barzalona sono larghi palmi 3 1/4",
+      "conf": 0.85,
+      "note": "The word after di may be palte. The first whole number has the hooked foot of the 3 in line 4."
     },
     {
       "n": 8,
-      "text": "La chan(n)a di saona fa in barzalona channe 2 1/5(?) in verga(?)",
-      "conf": 0.78,
-      "note": "Whole-number part could be 3; final word appears verga but is not secure."
+      "text": "La chan(n)a di saona fa in barzalona chan(n)e 3 1/5 in circha(?)",
+      "conf": 0.88,
+      "note": "The first strokes of the final word run together."
     },
     {
       "n": 9,
@@ -56,135 +55,129 @@
     },
     {
       "n": 10,
-      "text": "Pelle chaprine on(n)e dispesa in pisa insino vendute chontando nolo e no(n) sichurta da 10 1/2 p(er) c(ento)",
-      "conf": 0.86,
-      "note": "Final rate checked in enlargement; the zero is open and resembles paired minims."
+      "text": "Pelle(?) agnine an(n)o di spesa in pisa insino vendute chontando nolo e no(n) sichurta da 10 1/2 p(er) c(ento)",
+      "conf": 0.92,
+      "note": "The ending of the first word could be i."
     },
     {
       "n": 11,
-      "text": "I chuoia p(er) lo detto modo one dispesa insino vendute no(n) chontando sichurta ora(?)",
-      "conf": 0.85,
-      "note": "Last short word appears ora. Opening I is separate from chuoia."
+      "text": "Chuoia p(er) lo detto modo ano di spesa insino vendute no(n) chontando sichurta / ana(?)",
+      "conf": 0.88,
+      "note": "Small, lighter letters after the slash at far right."
     },
     {
       "n": 12,
-      "text": "nolo si s x [...] p(er) q(ui)nt(al)e e ff(?) 1 1/5 di pisa il quintone della lona",
-      "conf": 0.61,
-      "note": "Short contracted form after s x unreadable; perhaps an indication of money. Currency sign before 1 1/5 also uncertain. The final phrase is della lona, repeated in boxes 15 and 21."
+      "text": "nolo si s x a[...]o p(er) q(ui)nt(ale)(?) // ff(?) 1 1/5 di peso il quintar della lana",
+      "conf": 0.76,
+      "note": "A suspension mark spans the letters between x and per. The reading of the second f is less clear here than in 3."
     },
     {
       "n": 13,
-      "text": "Biaccha poi ch(e) e chomperata a pisa a dispesa insino [del: [...] s 5(?)] a barzalona s 5",
-      "conf": 0.82,
-      "note": "Heavy horizontal cancellation after insino. The cancelled words cannot be recovered securely, but its final amount resembles s 5."
+      "text": "Biaccha(?) poi che chonperata a pisa a di spesa insino [del: a qui(?) s 5] a barzalona s 5",
+      "conf": 0.81,
+      "note": "Biancha also possible. A heavy horizontal stroke obscures the words before the first s 5."
     },
     {
       "n": 14,
-      "text": "i(n) 5 1/2 al barile e di nolo s 2 i(n) 2 1/2 il barile in tutto messa s(?) 8 a dispesa sino a barz(alona)",
-      "conf": 0.8,
-      "note": "Final place is contracted. Total 8 is clear, but its currency sign differs somewhat from the preceding s signs."
+      "text": "i(n) 5 1/2 al barile e di nolo s 2 i(n) 2 1/2 il barile in tutto meno di s 8 a di spesa sino a barzalo(na)(?)",
+      "conf": 0.88,
+      "note": "The first range begins at the right of 13. The place name at the end is compressed under a long stroke."
     },
     {
       "n": 15,
-      "text": "Il quintone della lona torna in pisa ch(e) e peso di firenze lb 140 i(n) 142 netta",
-      "conf": 0.94,
-      "note": "Both weights checked against the repeated entry in box 21."
+      "text": "Il quintar della lana torna in pisa che l peso(?) di firenze lb 140 i(n) 142 netta",
+      "conf": 0.88,
+      "note": "The phrase after pisa is tightly joined. The same range occurs in 21."
     },
     {
       "n": 16,
-      "text": "Pan(n)i chadi(?) da(n)charichi(?) in nave venduti a pisa",
-      "conf": 0.65,
-      "note": "Second word appears chadi, perhaps a contracted cloth designation; not silently expanded. The following connected word appears dancharichi."
+      "text": "Pan(n)i chadis(?) da charichi(?) in nave venduti a pisa",
+      "conf": 0.73,
+      "note": "Compare the cloth name in 24 and the strokes of charicha in 17."
     },
     {
       "n": 17,
-      "text": "Riso chomperato a valenza torna la charicha di valenza in pisa lb 375(?)",
-      "conf": 0.84,
-      "note": "Final number enlarged twice: 375 preferred, 275 possible because of the shape of the first digit."
+      "text": "Riso chonperato a valenza torna la charicha di balenza(?) in pisa lb 375",
+      "conf": 0.91,
+      "note": "The second place name seems to have a looped b where the first has v."
     },
     {
       "n": 18,
       "text": "+ firenze chon barzalona",
-      "conf": 0.99
+      "conf": 0.98
     },
     {
       "n": 19,
       "text": "Braccio uno di lavoro di firenze torna in barzalona palmi tre",
-      "conf": 0.97
+      "conf": 0.94
     },
     {
       "n": 20,
       "text": "Le libre 1 1/5 di firenze torna a barzalona lb una",
-      "conf": 0.97,
-      "note": "Fraction 1/5 checked in enlargement."
+      "conf": 0.97
     },
     {
       "n": 21,
-      "text": "Lo quintone della lona torna in firenze netta lb 140 i(n) 142 chosi(?) detto(?) unoncia(?)",
-      "conf": 0.77,
-      "note": "Final three connected words uncertain despite enlargement; last may instead be unaue/unave. Weight figures are clear."
+      "text": "Lo quintar della lana torna in firenze netta lb 140 i(n) 142 chosi di tornare(?)",
+      "conf": 0.87,
+      "note": "The final group could read tonnare. The 4 has a short downstroke and a cross stroke."
     },
     {
       "n": 22,
-      "text": "Le libre 100 di maioricha torna a firenze lb 125 di grana ch(e) a dispesa da chari",
-      "conf": 0.87,
-      "note": "Final chari continues as cha in box 23. Place spelling could be maioricha or maiorcha."
+      "text": "Le libre 100 di maiolicha torna a firenze lb 125 di grana che a di spesa da chari",
+      "conf": 0.92,
+      "note": "The word charicha continues into 23."
     },
     {
       "n": 23,
-      "text": "cha a maioricha venduta a firenze chon p(ro)vigione e nolo e no(n) sichurta da 9 1/2 p(er) c(ento)",
-      "conf": 0.91,
-      "note": "Begins with the continuation of charicha from box 22."
+      "text": "cha a maiolicha venduta a firenze chon provisione e nolo e no(n) sichurta da 9 1/2 p(er) c(ento)",
+      "conf": 0.94,
+      "note": "Opening cha completes chari in 22."
     },
     {
       "n": 24,
-      "text": "Pan(n)i chadi(?) on(n)e dispesa insino venduti a firenze cho nolo e provigione",
-      "conf": 0.85,
-      "note": "Same difficult cloth designation as box 16. The manuscript separates cho and nolo only weakly."
+      "text": "Pan(n)i chadis(?) an(n)o di spesa insino venduti a firenze cho nolo e provisione",
+      "conf": 0.9,
+      "note": "The cloth name recurs in 16 with a round final s."
     },
     {
       "n": 25,
-      "text": "e no(n) sichurta ne torna(?) ff(?) 2 1/2 p(er) pan(n)o",
-      "conf": 0.79,
-      "note": "Connected words after sichurta may be ne torna; currency sign read ff tentatively."
+      "text": "e no(n) sichurta ne tara(?) ff 2 1/2 p(er) pan(n)o",
+      "conf": 0.89
     },
     {
       "n": 26,
-      "text": "Cere on(n)e dispesa insino vendute in firenze cho nolo e p(ro)vigione e no(n) sichurta",
-      "conf": 0.92,
-      "note": "Opening commodity appears Cere, with final e, retained rather than normalized."
+      "text": "Lane an(n)o di spesa insino vendute in firenze cho nolo / e p(r)ovisione / e no(n) sichurta",
+      "conf": 0.94
     },
     {
       "n": 27,
-      "text": "ff(?) due di firenze il quintone",
-      "conf": 0.87,
-      "note": "Opening money sign has two slender looped uprights; ff preferred, lb possible."
+      "text": "ff due di firenze il quintare",
+      "conf": 0.96
     },
     {
       "n": 28,
-      "text": "Seta dalmeria chomperata a valenza a dispesa insino charicha in nave",
-      "conf": 0.94,
-      "note": "Place/commodity spelling dalmeria retained as seen."
+      "text": "Seta dalmeria(?) chonperata a valenza a di spesa insino charicha in nave",
+      "conf": 0.91,
+      "note": "The minims of the place name after Seta are crowded."
     },
     {
       "n": 29,
-      "text": "cholla p(ro)vigione di 1 p(er) c(ento) d(?) 14 p(er) libra e a firenze a dispesa insino venduta",
-      "conf": 0.8,
-      "note": "Currency/unit immediately before 14 is heavily joined and uncertain. Commission numeral is 1 with a small raised circle."
+      "text": "cholla p(r)ovigione(?) di 1º p(er) c(ento) di s(?) 14 p(er) libra / e a firenze a di spesa insino venduta",
+      "conf": 0.74,
+      "note": "The loop after cholla resembles the one in 26 but could also be pp. The sign following di before 14 has a long tail."
     },
     {
       "n": 30,
-      "text": "chon provigione di 1 p(er) c(ento) no(n) chontando sichurta da 7 1/2 p(er) c(ento) e libre 100 in",
-      "conf": 0.95,
-      "note": "Sentence continues in box 31. Rate 7 1/2 checked in enlarged crop."
+      "text": "chon provigione di 1º p(er) c(ento) no(n) chontando sichurta da 7 1/2 p(er) c(ento) // e libre 100 in",
+      "conf": 0.94
     },
     {
       "n": 31,
       "text": "valenza sono in firenze lb 105 1/2 nette",
-      "conf": 0.96,
-      "note": "Final weight 105 1/2 checked in enlarged crop."
+      "conf": 0.97
     }
   ],
-  "page_note": "Single-column leaf, three sections headed Saona chon barzalona, pisa chon barzalona, and firenze chon barzalona. Thirty-one numbered boxes, including the three headings; no empty boxes. Entries concern measures, weights, goods, freight and other charges. A heavy deletion occurs in box 13. Only the packet overview, line coordinates and all 31 individual line crops were consulted; difficult readings were enlarged from those crops.",
-  "letterforms": "Final i often descends below the baseline; ch commonly has a looped ascender and long lower return. The n/m sequences are tightly joined. A small superscript circle accompanies several numerical abbreviations. The half-fraction denominator is a short near-vertical stroke. Money signs with paired looped uprights remain ambiguous in several entries."
+  "page_note": "One column in three spaced groups. Crosses introduce the headings for Saona, Pisa and Firenze with Barzalona at 1, 9 and 18. The same hand appears throughout. A cancellation occurs within 13. The short lines 25 and 27 continue the preceding entries.",
+  "letterforms": "Large initial C has an inward stroke before h. The h often loops back below the preceding letter, and final i often descends. A hooked 3 contrasts with a low, trailing 2. The 4 has a rightward bar and the 9 a long curved tail. Two short vertical strokes separated by a horizontal bar represent a half."
 }

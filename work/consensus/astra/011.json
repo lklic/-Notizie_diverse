@@ -1,0 +1,607 @@
+{
+  "page": "011",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Vignione chon barzalona",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vignone",
+            "Vignione"
+          ],
+          "chosen": "Vignione",
+          "why": "Three downstrokes intervene between the looped g and o. The n after o has only two."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "5",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "5",
+            "15"
+          ],
+          "chosen": "5",
+          "why": "The angular 5 matches the 5 of 15 in L5. The enclosing sweep passes under it. The short pale trace at left lacks the height and ink of a separate 1."
+        }
+      ],
+      "flag": "Folio mark at upper right."
+    },
+    {
+      "n": 3,
+      "text": "Vignione a due marchi j° della villa e j° della chorte Il quintale della villa",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vignone",
+            "Vignione"
+          ],
+          "chosen": "Vignione",
+          "why": "The large initial V stands clear of the following i. After g there are three minims for ni, as in the heading."
+        },
+        {
+          "options": [
+            "1º",
+            "j°"
+          ],
+          "chosen": "j°",
+          "why": "Just beyond marchi the shaft drops well below the writing and hooks left against the double l below. A small o sits above it."
+        },
+        {
+          "options": [
+            "1º",
+            "j°"
+          ],
+          "chosen": "j°",
+          "why": "After e the same long j has a separate left foot and raised o. Compare L23 and the much shorter Arabic 1 in L8."
+        }
+      ],
+      "flag": "The q with a long plain descender, the t and the looped l in quintale are clear despite the preceding marchi."
+    },
+    {
+      "n": 4,
+      "text": "e maggiore che quello della chorte 2/5 d'oncia(?)",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "duno(?)",
+            "d'una(?)"
+          ],
+          "chosen": "d'oncia(?)",
+          "why": "The three joined loops begin do as at the end of chontando in L15. Four short strokes follow the o, matching nci in oncie in L30. The final oval with a trailing stroke favours a, though its closure is ambiguous."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Lo ff chorrente vi vale g(ross)o 12 e llo francho a chanbio g(ross)o 15 e l ff di chamera",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ff",
+            "ff(iorino)"
+          ],
+          "chosen": "ff",
+          "why": "Two descending shafts with a shared crossbar and separate heads make ff. The next word has two successive r strokes before ente."
+        },
+        {
+          "options": [
+            "g(ross)o(?)",
+            "g(rossi)"
+          ],
+          "chosen": "g(ross)o",
+          "why": "A low curled sign carries a separate raised o. The explicit grosso in L6 supplies the expansion and the soldi sign there is tall and crossed."
+        },
+        {
+          "options": [
+            "chanbio g(ross)o(?)",
+            "chambio g(rossi)"
+          ],
+          "chosen": "chanbio g(ross)o",
+          "why": "After the right stroke of a there are two minims before the tall b, one fewer than in chamera. The low sign and raised o recur before 15."
+        },
+        {
+          "options": [
+            "e l ff",
+            "el ff(iorino)"
+          ],
+          "chosen": "e l ff",
+          "why": "One tall l links e to the double f. I divide the conjunction as in e llo earlier in this line and e lla in L10."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "g(ross)o 14 1/2 Il grosso s 2",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(ross)o(?)",
+            "g(rossi)"
+          ],
+          "chosen": "g(ross)o",
+          "why": "The sign has the same low loop, sweeping arm and high o as both units in L5. Il grosso follows the amount. The looped 4 also occurs in 84 in L17."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Le lb 98 di Vignione sono q(u)intare uno a barzalona",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "A horizontal stroke crosses both tall loops. This is the weight abbreviation transcribed lb even with the medial minim."
+        },
+        {
+          "options": [
+            "di vignone",
+            "d'Avignione"
+          ],
+          "chosen": "di Vignione",
+          "why": "The low exit from d joins the high loop of V as it joins b in di bolognia in L30. There is no separate a. Three minims follow g."
+        }
+      ],
+      "flag": "The crossed q is followed by three minims before t and the final e has a long exit stroke."
+    },
+    {
+      "n": 8,
+      "text": "La chan(n)a di Vignione fa can(n)a 1 1/4 In barzalona",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di vignone",
+            "d'Avignione"
+          ],
+          "chosen": "di Vignione",
+          "why": "The low turn for i after d is particularly clear. The looped V and detached i before g match L14, with three minims for ni after g."
+        }
+      ],
+      "flag": "Only the first measure has a looped h. Both have a nasal mark and a final a."
+    },
+    {
+      "n": 9,
+      "text": "Lo marcho della chorte e m(arch)o(?) 1 In barzalo(na)",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "m(arch)o(?)",
+            "on(cie)(?)"
+          ],
+          "chosen": "m(arch)o(?)",
+          "why": "The bar returns under short humps ending in a distinct o. The similar weights for the two marchi in LEXICON §§2.2 and 5.2 support m(arch)o. The first strokes merge."
+        }
+      ],
+      "flag": "The last visible vowel after l is an open o as in bolognia in L30. A long hooked bar above the end of the name indicates contraction."
+    },
+    {
+      "n": 10,
+      "text": "Vendesi a Vignione tele a chorda e lla chorda e can(n)e 6 3/4 di Vignione e lla chorda",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "vignone",
+            "Vignione"
+          ],
+          "chosen": "Vignione",
+          "why": "A distinct a leads into a high looped V, then i, g and three minims before o. The same loop opens vale in L5."
+        },
+        {
+          "options": [
+            "di vignone",
+            "d'Avignione"
+          ],
+          "chosen": "di Vignione",
+          "why": "After the fraction the low stroke of di runs straight into that same V. The first occurrence shows how a separate a would look. Both have -gnio-."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Si fa In barzalona can(n)e 8 che se si misurasse Sarebbe da 3 p(er) c(ent)o piu",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Si(?)",
+            "ei(?)"
+          ],
+          "chosen": "Si",
+          "why": "The round initial has a horizontal stroke projecting to the left as in Siena in L27 and Sino in L19. A single i leads into the crossbar of fa."
+        }
+      ],
+      "flag": "Both readers give darebbe. I read Sarebbe. Its barred oval has the same left entry as Si and Sino. The d of da immediately following has a separate lower loop and an upper bow reaching to the left."
+    },
+    {
+      "n": 12,
+      "text": "Anno di spesa insino vendute a barzalona circha di(?) 5 p(er) c(ent)o",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "infino",
+            "insino"
+          ],
+          "chosen": "insino",
+          "why": "The tall loop has a hooked foot and no stroke crossing it to the following i. Its shape matches the long s of spesa and insino in L14."
+        }
+      ],
+      "flag": "The large A starts outside the box. Faint circha matches L15. The double loop before 5 looks like d with a descending final i, though the two strokes coalesce."
+    },
+    {
+      "n": 13,
+      "text": "F",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The box catches the left loop of the large initial belonging to ustani in L14."
+    },
+    {
+      "n": 14,
+      "text": "ustani bianchi di melano chonperati In Vignione an(n)o di spesa insino ven",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chomprati",
+            "chonperati"
+          ],
+          "chosen": "chonperati",
+          "why": "Two minims join o to p. The open e and short r between p and a recur in L18 and in chonpera in L22."
+        },
+        {
+          "options": [
+            "vignone",
+            "Avignione"
+          ],
+          "chosen": "Vignione",
+          "why": "The downstroke of In returns straight to the looped V of L10. No a intervenes. The three humps following g give ni."
+        },
+        {
+          "options": [
+            "infino",
+            "insino"
+          ],
+          "chosen": "insino",
+          "why": "The looped shaft has the same uncrossed return and hooked foot as each s of spesa. The i starts separately to its right."
+        }
+      ],
+      "flag": "L13 supplies F. The final ven continues as duti in L15."
+    },
+    {
+      "n": 15,
+      "text": "duti a barzalona chontando sichurta circha s 3 p(er) pezza",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes venduti from L14. The h sweeps back below the u in sichurta. The clearly inked circha matches the pale group in L12."
+    },
+    {
+      "n": 16,
+      "text": "+ parigi chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 17,
+      "text": "Le lb 84 di parigi fan(n)o In barzalona q(u)intari uno",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The cross-stroke links l and b over a low medial stroke, as in L7. The looped 4 has a rightward bar, unlike the 9 of 98."
+        },
+        {
+          "options": [
+            "fan(n)o",
+            "son(n)o"
+          ],
+          "chosen": "fan(n)o",
+          "why": "The horizontal bar crosses the tall shaft and continues into the a, exactly as in fa in L23. The nasal stroke lies over no. Compare the unbarred sono in L7."
+        }
+      ],
+      "flag": "The crossed q has a looped return. The long final stroke of q(u)intari descends like the last i in parigi."
+    },
+    {
+      "n": 18,
+      "text": "Pan(n)i di roano a(?) must[...]s chonperati In parigi an(n)o di spesa cholla provigione",
+      "conf": 0.7,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "reoano(?) a mis[...]s chomprati",
+            "Roamo(?) o Munstreviers(?) chonperati"
+          ],
+          "chosen": "roano a(?) must[...]s chonperati",
+          "why": "The forked r leads to o and the same -ano as melano in L14. A pale oval and six short strokes could give a plus mu. The dark st resembles that in ustani, but the strokes up to the round final s resist division. The two minims before p and open e after it match chonperati in L14."
+        }
+      ],
+      "flag": "The division after roano is tentative. The pale initial could also be o. The ink does not establish a second place name."
+    },
+    {
+      "n": 19,
+      "text": "a monpolieri da 9 p(er) c(ent)o e da monpolieri Sino venduti a barzalona da 8 p(er) c(ent)o In",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Sino",
+            "enno(?)"
+          ],
+          "chosen": "Sino",
+          "why": "The left bar and oval repeat the S of Si and Siena. They lead into three minims for in and a final open o. The following venduti also parallels L20."
+        }
+      ],
+      "flag": "Both monpolieri groups have a single m before o and a long final i. In continues with tutto in L20."
+    },
+    {
+      "n": 20,
+      "text": "tutto fino venduti a barzalona da 17 p(er) c(ent)o",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fino",
+            "sono"
+          ],
+          "chosen": "fino",
+          "why": "A strong crossbar runs through f into a single minim, then n and o. Compare the open unbarred s and round first o of sono in L33."
+        }
+      ],
+      "flag": "The total 17 equals the two charges of 9 and 8 in L19."
+    },
+    {
+      "n": 21,
+      "text": "+ Luccha chon barzalona",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 22,
+      "text": "La seta si vende a luccha a chonpera che libre due di luccha fan(n)o a choppia",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chompia(?)",
+            "chonpera(?)"
+          ],
+          "chosen": "chonpera",
+          "why": "The first occurrence has two minims after o, a single p descender and the same open e and r as chonperati in L14 and L18. The final choppia has two unmistakable p descenders."
+        },
+        {
+          "options": [
+            "fan(n)o",
+            "son(n)o"
+          ],
+          "chosen": "fan(n)o",
+          "why": "A bar crosses the first upright and runs into a. The nasal stroke and final o duplicate fan(n)o in L17."
+        }
+      ],
+      "flag": "The two-pound unit agrees with coppia in LEXICON §2.4. I keep the distinct chonpera and choppia as written."
+    },
+    {
+      "n": 23,
+      "text": "Braccio j° di luccha di seta cioe di lavori fa a barzalona palmi tre scharsetti",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1º",
+            "j°"
+          ],
+          "chosen": "j°",
+          "why": "The stroke has the long hooked foot of both j forms in L3 and a small raised o. The 1 in L24 is a short upright."
+        }
+      ],
+      "flag": "In scharsetti the second long s is followed by an open e, two short crossed t stems and a falling i. The two longer shafts above belong to choppia in L22."
+    },
+    {
+      "n": 24,
+      "text": "La libra 1 1/5 di luccha fa In barzalona lb una",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The abbreviation is crossed over both ascenders, as in L7. The word at the start has an additional written ra. The denominator matches 5 in L4."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Lavori di seta da luccha charichi a pietra(?) santa a di spesa infino charichi cho(n)",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "infino",
+            "insino"
+          ],
+          "chosen": "infino",
+          "why": "Here a continuous bar passes through the long shaft into a marked i, as in fino in L20. In L12 and L14 the following i begins clear of the long s."
+        }
+      ],
+      "flag": "Both charichi groups show the forked r and two looped h forms. In pietra the p is followed by a separate i and a cramped vowel that could be a. The overlined cho continues in L26."
+    },
+    {
+      "n": 26,
+      "text": "tando senseria 3 1/2 p(er) c(ent)o",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sensaria(?)",
+            "senseria"
+          ],
+          "chosen": "senseria",
+          "why": "The small open stroke after the second long s matches the e after the first. The final a has a fully closed eye."
+        }
+      ],
+      "flag": "Completes chontando from L25."
+    },
+    {
+      "n": 27,
+      "text": "+ Siena chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 28,
+      "text": "Lo q(u)intare della lana torna a siena netta lb 150",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The same crossed pair of ascenders precedes the clear 150. The low stroke between them is part of the conventional lb sign."
+        }
+      ],
+      "flag": "The descender of q is crossed by a long loop as in L17. Here the last letter is e."
+    },
+    {
+      "n": 29,
+      "text": "+ Bolognia chon barzalona",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Bologna",
+            "Bolognia"
+          ],
+          "chosen": "Bolognia",
+          "why": "After the lower loop of g come three short downstrokes before the separately formed a, just as in the three entries below."
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "text": "La libra di bolognia torna a barzalona oncie 10 1/2 i(n) 2/3 i(n) 4/5",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bologna",
+            "Bolognia"
+          ],
+          "chosen": "bolognia",
+          "why": "The three connected humps between g and the closed a match -gnia in the heading."
+        },
+        {
+          "options": [
+            "once",
+            "oncie"
+          ],
+          "chosen": "oncie",
+          "why": "Between the isolated oval o and the open final e there are four short downstrokes for n, c and i. Compare the same sequence after do in L4."
+        }
+      ],
+      "flag": "Both separators are single uprights with wavy nasal strokes. The fraction 2/3 includes the denominator also boxed as L31."
+    },
+    {
+      "n": 31,
+      "text": "3",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Lower figure of 2/3 in L30, repeated here only to preserve the numbered fragment."
+    },
+    {
+      "n": 32,
+      "text": "Braccio di bolognia fa palmi 2 3/4 di barzalona",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bologna",
+            "Bolognia"
+          ],
+          "chosen": "bolognia",
+          "why": "The line crop shows a g with a closed lower loop followed by three minims, the third rising from a pronounced trough into the final a."
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "text": "Taffetta di bolognia sono a barzalona grandi(?) can(n)e 6 3/4 larghi palmi 5 1/2",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "bologna",
+            "Bolognia"
+          ],
+          "chosen": "bolognia",
+          "why": "Again the three close strokes following the looped g are complete before the final a and its long exit stroke."
+        },
+        {
+          "options": [
+            "grandi(?)",
+            "gio[...]"
+          ],
+          "chosen": "grandi(?)",
+          "why": "The wider view shows g, the short r of Braccio in L32, an oval with a right stroke and two minims for n. The cramped final loop and falling stroke resemble di before 5 in L12."
+        }
+      ]
+    }
+  ],
+  "hand_notes": "The looped V of vale in L5 recurs in Vignione after a, di and In. After g, ni has three minims in both Vignione and Bolognia. The rounded S of Siena has a bar entering from the left, also seen in Si, Sarebbe and Sino. Long s often has a looped head and a hooked foot. In f a bar crosses the stem into the next letter. Compare sono with fan(n)o and insino with infino. The ligature st has a long left shaft and a short right stroke joined at the top in ustani. The r can have a forked shoulder as in marchi or a short hook as in libra. Final i often falls below the line. The numeral 4 has a loop and a rightward bar, while 9 has a long curving tail. A half has just a short tick below the fraction bar.",
+  "page_note": "Five groups headed by a cross pair Vignione, parigi, Luccha, Siena and Bolognia with barzalona. The folio mark is at upper right. L13 supplies the initial of L14. L31 repeats the denominator already included in L30 and has no separate numerical value. I use j° for the long hooked one with raised o and 1 for the short Arabic numeral. I retain ff for the double florin sign, lb for crossed lib and s for soldi. I keep the visible raised o in g(ross)o and p(er) c(ent)o. A crossed q before three minims gives q(u)intare or q(u)intari. A nasal stroke supplies (n). Capitals follow conspicuously enlarged or distinct forms. The apostrophe in d'oncia marks the proposed word division. Each pair of options is in R1, R2 order."
+}

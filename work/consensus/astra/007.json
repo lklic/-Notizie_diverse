@@ -1,0 +1,1799 @@
+{
+  "page": "007",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "3(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "c"
+          ],
+          "chosen": "",
+          "why": "The large arc sweeps under the entire zigzag numeral and past it, more like a framing stroke than a separate c."
+        }
+      ],
+      "flag": "Upper right foliation, separate from the text."
+    },
+    {
+      "n": 2,
+      "text": "Chastiglione / buorona(?) / villa reale / nebole(?) / vexi(?) / almenara / bellaghuarda(?) /",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "buorona(?)",
+            "buoriana(?)"
+          ],
+          "chosen": "buorona(?)",
+          "why": "After buo the short shoulder leads into a closed o, without a distinct i before it. The shoulder itself could be n."
+        },
+        {
+          "options": [
+            "nechole(?)",
+            "nubole(?)"
+          ],
+          "chosen": "nebole(?)",
+          "why": "An open e follows the initial humps. The tall loop closes into a small lower bowl as in b of buone, without an h descender."
+        },
+        {
+          "options": [
+            "veci(?)",
+            "xicxi(?)"
+          ],
+          "chosen": "vexi(?)",
+          "why": "The first sweep resembles v in villa, then an open e. The last linked strokes have a dipping final i, but the medial consonant is indistinct."
+        }
+      ],
+      "flag": "The second name could also have n after buo. In the last name the two tall l loops and the gh group are clearer than the opening vowel."
+    },
+    {
+      "n": 3,
+      "text": "morvedre / la valle d uio(?) / artana / sono chattive lane e grosse e tinose(?) / ton",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "morvedre(?)",
+            "morvedro"
+          ],
+          "chosen": "morvedre",
+          "why": "The small final eye has two exits, an upper horizontal and a lower lip, as in grosse. Compare the closed o of sono."
+        },
+        {
+          "options": [
+            "d uio(?)",
+            "duxo"
+          ],
+          "chosen": "d uio(?)",
+          "why": "After the looped d a short run of minims ends in a ticked stroke before o. The oblique tick is detached, with no clear x crossing."
+        },
+        {
+          "options": [
+            "tinose(?)",
+            "timose(?)"
+          ],
+          "chosen": "tinose(?)",
+          "why": "After the crossed t I count one short downstroke and two joined strokes before the open o. There is little room for a third in the nasal."
+        }
+      ],
+      "flag": "ton continues in L04."
+    },
+    {
+      "n": 4,
+      "text": "delle a d(i) 5 d aprile an(n)o d(i) porto poste a mare d 12 saccho(?) se non(n)e(?) gra(n)de richiesta nella tina(?)",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ad",
+            "a s"
+          ],
+          "chosen": "a d(i)",
+          "why": "The second graph has the two eyes of d and a descending tail. Together with 5 and the following month this gives a date."
+        },
+        {
+          "options": [
+            "d aprile(?)",
+            "dozzile(?)"
+          ],
+          "chosen": "d aprile",
+          "why": "A looped d and low a precede the long returning p stroke, then a short shoulder, tall l and open e. No pair of z tails."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The doubled loop with a low returning stroke before 12 recurs before 14 in L12. It differs from the upright soldi sign in L09."
+        },
+        {
+          "options": [
+            "sancho(?) si mo[...]",
+            "sacho(?) sinon(n)e(?)"
+          ],
+          "chosen": "saccho(?) se non(n)e(?)",
+          "why": "After long s and a there are two short teeth before looped h, clearer at L12. I tentatively read cc, also possible nc. The next tall s has a small open vowel, then n-o-n-e with a nasal bar."
+        },
+        {
+          "options": [
+            "richispa(?)",
+            "richiesta"
+          ],
+          "chosen": "richiesta",
+          "why": "The long tail is that of h. The second descending stroke rises directly to a short cross stroke and final a, as in the st of poste."
+        },
+        {
+          "options": [
+            "tina",
+            "tona(?)"
+          ],
+          "chosen": "tina(?)",
+          "why": "The narrow open stroke after t and two low teeth favour ina. The group is shorter than erra in terra on L34 and L44, though tera is also possible."
+        }
+      ],
+      "flag": "delle completes ton|delle. The 5 has the open head and falling leg of the middle digit in L16."
+    },
+    {
+      "n": 5,
+      "text": "Orivola / lachantaria(?) / chartagena / nola / murza / e tutte quelle circhusta(n)ze(?)",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "larchantaria(?)",
+            "lachantaria(?)"
+          ],
+          "chosen": "lachantaria(?)",
+          "why": "The low foot of a runs into the short entry of ch. I cannot isolate another r shoulder there. The run after t is less clear."
+        },
+        {
+          "options": [
+            "chartagena",
+            "chartagenia(?)"
+          ],
+          "chosen": "chartagena",
+          "why": "The return from g runs straight into e, then the two teeth of n and a, like L08. No separate i after n."
+        },
+        {
+          "options": [
+            "murza",
+            "murxa"
+          ],
+          "chosen": "murza",
+          "why": "A narrow loop drops well below the line and returns to a as in valenza in L07."
+        },
+        {
+          "options": [
+            "tutte quelle richista(n)za(?)",
+            "tutta quella circhusta(n)za(?)"
+          ],
+          "chosen": "tutte quelle circhusta(n)ze(?)",
+          "why": "The last graphs of tutte and quelle have high outgoing strokes like the e of lane. The final group repeats L43, with a nasal bar over a here. The last vowel is less open than in L43."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "sono assai buone lani d(i) pelo ma chorte e bianchastrine e chi chonpera",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "Upper exit and small lower lip on the last eye, as in lane L03."
+        },
+        {
+          "options": [
+            "bianchastrine(?)",
+            "bianchastrina(?)"
+          ],
+          "chosen": "bianchastrine",
+          "why": "A tick above i, two teeth for n and a long upper exit on e. Compare the end of termine L41."
+        },
+        {
+          "options": [
+            "chi ne",
+            "ch(e) si"
+          ],
+          "chosen": "chi",
+          "why": "The return from h rises to a single low stroke before the ch of chonpera. There is neither a separate ne group nor the high loop of long s."
+        }
+      ],
+      "flag": "The last minim of lani descends as in L30."
+    },
+    {
+      "n": 7,
+      "text": "si vuole torre a rrove(?) d(i) valenza e francho d(i) passaggi e poste a charta",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "reame(?)",
+            "rrova(?)"
+          ],
+          "chosen": "rrove(?)",
+          "why": "Two low shoulders lead into a round o and shallow v, comparable to rova in L09. The high finishing line suggests e, as in L42."
+        }
+      ],
+      "flag": "charta continues in L08."
+    },
+    {
+      "n": 8,
+      "text": "gena / quella del rengnio d(i) murza o p(er) ella(?) duelle(?) non pagha dritto d(i)",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "gena",
+            "genia"
+          ],
+          "chosen": "gena",
+          "why": "The g return joins an open e, a single n group and final a, matching the end of chartagena in L05."
+        },
+        {
+          "options": [
+            "di",
+            "del"
+          ],
+          "chosen": "del",
+          "why": "Between the looped d and the low r is a tall separate l loop."
+        },
+        {
+          "options": [
+            "murza opella(?) di",
+            "murxa"
+          ],
+          "chosen": "murza o p(er) ella(?)",
+          "why": "The tail in murza is the z of L05. I separate a small oval and a descending p with a sweeping return like p(er) in L09, then e and two tall l loops. The division is doubtful."
+        },
+        {
+          "options": [
+            "",
+            "duella(?)"
+          ],
+          "chosen": "duelle(?)",
+          "why": "The next group starts with a looped d, two low strokes and an open e before ll. The last letter has an upper exit. I see no independent q stem."
+        },
+        {
+          "options": [
+            "diritto",
+            "dritto"
+          ],
+          "chosen": "dritto",
+          "why": "The upstroke of d leads into the high entry of r without a distinct intervening i. Then one minim, tt and closed o."
+        }
+      ],
+      "flag": "gena completes charta|gena. The two middle disputes overlap in the alignment. The break after murza is clear, but the division and sense of o p(er) ella duelle remain insecure."
+    },
+    {
+      "n": 9,
+      "text": "chastella ma ban(n)o a noli(?) poi a valenza p(er) mare e an(n)o d(i) spesa s 4 p(er) rova",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "an[...] abano(?) a moli(?)",
+            "ma van(n)o anch(e)(?)"
+          ],
+          "chosen": "ma ban(n)o a noli(?)",
+          "why": "The first loop with a sweeping return matches the M of Mora L24. The tall double bowl is b as in buone, with a bar on ano. After a the strokes resemble nol of nola L05 with a dipping i."
+        },
+        {
+          "options": [
+            "co(m)o",
+            "an(n)o"
+          ],
+          "chosen": "e an(n)o",
+          "why": "The small open e has a long link to a low oval and barred no, the same group as an(n)o L04."
+        },
+        {
+          "options": [
+            "lb",
+            "s"
+          ],
+          "chosen": "s",
+          "why": "A tall narrow double bow with a long left foot precedes the open 4. The same sign precedes 2 in L45."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "+ termini d(i) Ruovelo(?) e r° d(i) termini",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Ruovelo(?)",
+            "tieruolo(?)"
+          ],
+          "chosen": "Ruovelo(?)",
+          "why": "The high bent stroke with a small step at the right matches the R of Rubielos in L23. A round o, high sweeping v and small open e precede lo. The spelling differs from teruolo below."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Bent stem and long foot with a separate small circle above. No following letters on the baseline."
+        }
+      ],
+      "flag": "Centred heading with an initial cross."
+    },
+    {
+      "n": 11,
+      "text": "La vontosa(?) r° 300 buone ma ttenghono lappole a d(i) porto fino a valenza",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "La vontosa(?) ro(ve)",
+            "Laventosa(?) r°"
+          ],
+          "chosen": "La vontosa(?) r°",
+          "why": "A detached tall L, a and high v run into a closed oval before ntosa. The vowel may be e. The unit is a stem with o above."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "The last eye has a double right edge and an upper horizontal exit, as in buone L06."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "The d has a long thin descending exit, identical to the separate preposition at L12 before teruolo. The parallel phrase in L27 supports d(i) porto."
+        }
+      ],
+      "flag": "I retain the two t strokes sharing one crossbar after ma. The freight runs on into L12."
+    },
+    {
+      "n": 12,
+      "text": "d 14 saccho(?) e r° d(i) teruolo",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "Broad paired loops and a leftward sweep as before 12 in L04. The 4 has the same open cross stroke as L09."
+        },
+        {
+          "options": [
+            "sancho(?)",
+            "sacho(?)"
+          ],
+          "chosen": "saccho(?)",
+          "why": "Between the foot of a and the loop of h are two compressed teeth, more than in simple ch. They may stand for cc or nc. The same unit is struck out below."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The o sits above the extended horizontal foot of r."
+        }
+      ],
+      "flag": "Continuation of L11."
+    },
+    {
+      "n": 13,
+      "text": "Santo aghostino r° 200 buone a d(i) porto a valenza d 14 [del: saccho(?)] r°",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Small o raised above a forked stem before 200."
+        },
+        {
+          "options": [
+            "buone ad",
+            "buona a di"
+          ],
+          "chosen": "buone a d(i)",
+          "why": "The final eye has a high exit. The next a and looped d join with a low returning stroke into porto, as at L11."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "Paired low loops before 14 match the denari of L12."
+        },
+        {
+          "options": [
+            "sancho(?)] ro(va)",
+            "sacho] r°"
+          ],
+          "chosen": "[del: saccho(?)] r°",
+          "why": "Under the cancellation a curved s head, several teeth and the loop and tail of h survive as in L12. A fresh r with raised o follows."
+        }
+      ],
+      "flag": "First of two cancellations replacing the word after 14 with r°."
+    },
+    {
+      "n": 14,
+      "text": "El toro r° 200 buone d(i) r° d(i) tieruolo(?) a d(i) porto a valenza d 14 [del: saccho(?)] r°",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "El toro ro(ve)",
+            "Eltoro r°"
+          ],
+          "chosen": "El toro r°",
+          "why": "The crossed initial rises to a looped l, then a distinct crossed t opens toro. The following sign has a raised o."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "Open lower edge below a long high exit, as in L11."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The same superscript circle appears between two looped d forms."
+        },
+        {
+          "options": [
+            "teruolo(?) ad",
+            "tieruolo a di"
+          ],
+          "chosen": "tieruolo(?) a d(i)",
+          "why": "There is a short downstroke between t and the next eye. A high loop crowds the r. The following a and d join directly to porto as in L13."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The small looped d before the repeated 14 is plainer here than in L13."
+        },
+        {
+          "options": [
+            "sancho(?)] ro(va)",
+            "sacho] r°"
+          ],
+          "chosen": "[del: saccho(?)] r°",
+          "why": "The strike leaves an initial long s and the looped h with a hooked tail legible. The replacement repeats the raised o of L13."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Mazzanera r° 1000 buone e d(i) r(ove)(?) t(e)r(uol)o(?) a d(i) porto a valenza d 14 r°",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Mazzanera(?) ro(ve)",
+            "Manzanera r°"
+          ],
+          "chosen": "Mazzanera r°",
+          "why": "Two successive z loops drop below the line after Ma, unlike the low n further on. The raised o is clear before 1000."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "The small loop is open at lower right and prolonged at the top as in L14."
+        },
+        {
+          "options": [
+            "diritti(?) ad",
+            "d(i) r° t(e)r(uol)o(?) a di"
+          ],
+          "chosen": "d(i) r(ove)(?) t(e)r(uol)o(?) a d(i)",
+          "why": "The final stroke is a slanting loop on a horizontal bar, repeated in L16–18. The intervening low strokes after d could stand for the measure, but there is no distinct raised o here."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The looped and tailed d precedes a 1 joined at the foot to 4, as in L14."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Low fork with a detached circular head after 14."
+        }
+      ],
+      "flag": "The 1 of 1000 runs into the first of three ovals."
+    },
+    {
+      "n": 16,
+      "text": "Archos r° 150 chomune r° d(i) t(e)r(uol)o a d(i) porto a valenza d 16 r°",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The raised open ring belongs to the low r before 150."
+        },
+        {
+          "options": [
+            "ro(ve) d(ett)e(?) ad",
+            "r° d(i) t(e)r(uol)o a di"
+          ],
+          "chosen": "r° d(i) t(e)r(uol)o a d(i)",
+          "why": "After r° a separate looped d precedes crossed t, short r and a loop with a diagonal return. Compare the full measure in L14 and the same contraction in L27. A fresh a and d introduce porto."
+        },
+        {
+          "options": [
+            "s 16 ro(va)",
+            "d 14 r°"
+          ],
+          "chosen": "d 16 r°",
+          "why": "The sign matches d of L12. A separate 1 is followed by a tall curved stroke with a low bowl identical to 6 directly below. The 4 above has a horizontal cross stroke. A raised o closes the unit."
+        }
+      ],
+      "flag": "Both L16 and L17 give 150 and a freight of d 16."
+    },
+    {
+      "n": 17,
+      "text": "Torigias(?) r° 150 chomune r° d(i) t(e)r(uol)o a d(i) porto a valenza d 16 r°",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Raised o above the short curving stroke, as on the preceding line."
+        },
+        {
+          "options": [
+            "ro(ve) d(ett)e(?) ad",
+            "r° d(i) t(e)r(uol)o a di"
+          ],
+          "chosen": "r° d(i) t(e)r(uol)o a d(i)",
+          "why": "The low unit sign and the d followed by a barred group and final slashed loop duplicate L16. A separate a precedes the d of porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The looped sign and both digits repeat L16, including the high arch and rounded foot of 6."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The small ring floats over the right end of the foot."
+        }
+      ],
+      "flag": "The cross-shaped T is followed by o and a compressed group around the descending g. The number of short strokes beside it is doubtful."
+    },
+    {
+      "n": 18,
+      "text": "Chamerona(?) r° 300 buone r° d(i) t(e)r(uol)o a d(i) p(ort)o a v(alenz)a d 18 r° // chastielfabbro(?) r° 250 chattive a d(i) p(ort)o a v(alenz)a d 18 r°",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Chamerona(?) ro(ve)",
+            "Chamarena r°"
+          ],
+          "chosen": "Chamerona(?) r°",
+          "why": "After the m the first vowel is open and the one after the shoulder is a closed oval. The low r has a separate raised ring."
+        },
+        {
+          "options": [
+            "ro(ve) d(ett)e(?) ad",
+            "r° d(i) t(e)r(uol)o a d(i)"
+          ],
+          "chosen": "r° d(i) t(e)r(uol)o a d(i)",
+          "why": "The short group between r° and the next a repeats the distinct d, crossed t, low tooth and slashed loop of L16–17."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "Paired loops and leftward tail before the first 18, visible farther right than the crop centre."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Raised ring on the small fork immediately before the paired slashes."
+        },
+        {
+          "options": [
+            "chastiel fabbio(?) ro(ve)",
+            "chastielfabbro(?) r°"
+          ],
+          "chosen": "chastielfabbro(?) r°",
+          "why": "After the tall f there are two looped b stems and a low shoulder before o. The shoulder could also be i. The superscript circle belongs to the unit."
+        },
+        {
+          "options": [
+            "ad",
+            "a d(i)"
+          ],
+          "chosen": "a d(i)",
+          "why": "A small a and a double-looped d lead into the p with a raised o. The sequence repeats the first entry."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "Same looped monetary sign as in the other entry, again followed by 18."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "A raised circle over a short r closes the second entry."
+        }
+      ],
+      "flag": "Two entries with a double dividing stroke. The raised final letter over v lacks the long z loop of the full valenza."
+    },
+    {
+      "n": 19,
+      "text": "Savone(?) r° 1000 chomunali a d(i) p(ort)o a v(alenz)a d 14 r° // la pobla(?) d(i) valdivra(?) 800 r° buone",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Sarione(?) ro(ve)",
+            "Sabone(?) r°"
+          ],
+          "chosen": "Savone(?) r°",
+          "why": "The single high loop with a small right bowl after Sa matches the v at the start of valdivra on this line. It could also be b. I cannot separate ri. The o of the unit is raised."
+        },
+        {
+          "options": [
+            "ad",
+            "a d(i)"
+          ],
+          "chosen": "a d(i)",
+          "why": "The a, looped d and descending p with raised o repeat both groups on L18."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The two low eyes and upturned end before 14 recur at L12."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Raised ring over r immediately before the double slash."
+        },
+        {
+          "options": [
+            "la polla",
+            "Lapobla(?)"
+          ],
+          "chosen": "la pobla(?)",
+          "why": "After po the first tall loop has a smaller lower compartment, like b in the line above. The next tall loop has the flatter foot of l."
+        },
+        {
+          "options": [
+            "valdivra(?)",
+            "valvera(?)"
+          ],
+          "chosen": "valdivra(?)",
+          "why": "After val there is a second high loop with a low connecting stroke before the final shoulder and a. The middle could be shorter than div."
+        },
+        {
+          "options": [
+            "ro(ve) buone",
+            "r° buona"
+          ],
+          "chosen": "r° buone",
+          "why": "The sign follows 800 here. The last eye has the open foot and top exit of e, despite the thickened finish."
+        }
+      ],
+      "flag": "The second of two entries continues on L20."
+    },
+    {
+      "n": 20,
+      "text": "il vend(i)tore cchattivo a d(i) porto a valenza d 15 r°",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "m(?)"
+          ],
+          "chosen": "c",
+          "why": "There are two short teeth before looped h, one more than in chattivo below. I read an extra c joined to chattivo, comparable to the teeth in saccho L12."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "A and looped d join the p of porto in the same way as L15."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The crossed loop before 15 matches L22. The open 5 has a descending leg unlike 6 at L16."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Small o raised over the bent r after 15."
+        }
+      ],
+      "flag": "Continuation of L19. Both readers give venditore. The d meets t directly here and in L21, so the i is supplied."
+    },
+    {
+      "n": 21,
+      "text": "Lo formigho ghusano(?) | r° 400 buone lane e chattivo vend(i)tore a d(i) spesa d(i)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Lo formigho ghusano(?) ro(ve)",
+            "Leformiche di ghiusano | r°"
+          ],
+          "chosen": "Lo formigho ghusano(?) | r°",
+          "why": "The first and last vowels are round. The g has a small lower loop before h in both names. Before long s I see a looped gh and two low strokes, with no separate d as in L22. A vertical rule and r with raised o follow."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "The looped d before spesa matches the preposition before spesa at L09 and the final d on this line."
+        }
+      ],
+      "flag": "The vertical stroke groups the two places at left. The right side continues with porto on L22."
+    },
+    {
+      "n": 22,
+      "text": "Lo formigho d(i) sopra | porto a valenza d 15 r° chonperando dallui chon buona pena(?)",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Lo formigho",
+            "Leformiche"
+          ],
+          "chosen": "Lo formigho",
+          "why": "The compact round o after L repeats the o after f. A small loop precedes the tall h, which returns to a closed o, like L21."
+        },
+        {
+          "options": [
+            "",
+            "|"
+          ],
+          "chosen": "|",
+          "why": "The visible near-vertical rule separates sopra from porto and extends up into L21."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "Looped monetary sign with low return, followed by the same 15 as in L20."
+        },
+        {
+          "options": [
+            "ro(va) chomperando da llui(?)",
+            "r° chonperando dallui(?)"
+          ],
+          "chosen": "r° chonperando dallui",
+          "why": "Raised o before ch, two short strokes between the o and descending p as in chonpera L06. After da two l loops and a final descending i form a single run."
+        }
+      ],
+      "flag": "Read the right side after spesa d(i) in L21. The low teeth in the final word favour pena, with no clear mark through p."
+    },
+    {
+      "n": 23,
+      "text": "Rubielos(?) r° 1500 no(n) molta buona lana",
+      "conf": 0.93,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "A separate small circle sits above the long horizontal foot. The following 1, open 5 and two zeros are distinct."
+        }
+      ],
+      "flag": "The letters between the b loop and final double-bowed s are compressed, especially the vowel beside l."
+    },
+    {
+      "n": 24,
+      "text": "Mora a chattive lane r° d(i) teruolo a d(i) porto a valenza d 14 r°",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve) …",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "A short r and high circle stand alone. The following space is blank, without numeral or loss."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "The loop of d is joined on the right to the p, as in L20. Compare the separate d before teruolo."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The tailed double loop precedes a 1 and cross-stroked 4, matching L12."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The ring stands above the short hooked r at the end."
+        }
+      ],
+      "flag": "No quantity is written between the first r° and d(i) teruolo."
+    },
+    {
+      "n": 25,
+      "text": "Linas(?) r° 500 chattive grosse e funghose a d(i) porto a panischola s 2 r° e a chastiglione d 18 r°",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Linas(?) ro(ve)",
+            "Linars(?) r°"
+          ],
+          "chosen": "Linas(?) r°",
+          "why": "The large looped initial is crossed by a stroke from above. After three short strokes a runs straight into a double-bowed s with no clear r. A high o follows the forked sign."
+        },
+        {
+          "options": [
+            "funghose ad",
+            "tinghose(?) a di"
+          ],
+          "chosen": "funghose a d(i)",
+          "why": "The hooked head rises above the cross stroke, as in f of fino, unlike the straight t of tinose. Low teeth precede a descending g and looped h. The usual pair a and d opens the freight."
+        },
+        {
+          "options": [
+            "lb",
+            "s"
+          ],
+          "chosen": "s",
+          "why": "Tall stem with two bows and a long left foot, like L09. The contrast with the denari for the other destination on this very line is clear."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Raised o over a short fork immediately after 2."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "Low looped d with a leftward sweep before 18, unlike the tall sign before 2."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Short r and a dark raised dot in the position of o after 18."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Porto d(i) mo(n)chalbona(?) r° 400 chattivissime a r° e r° d(i) valenza a d(i) porto a chastiglione d 15 r°",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The high circle above the long foot is clear before 400."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The low a is followed by a forked r with a raised circle."
+        },
+        {
+          "options": [
+            "ro(ve)(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "An open e leads to a second identical stem and raised circle, both visible before d."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "A and looped d lead into the long p, as in L25. The same looped d stands before valenza."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "Low returning loop as before 18 above. A single downstroke and open-headed 5 follow."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The final fork carries a high ring as in L25."
+        }
+      ],
+      "flag": "Both readers’ mo(n)chalbona is plausible. The bar is clear over mo, but the vowel after ch is open and the two tall loops touch. Both medial unit signs are present."
+    },
+    {
+      "n": 27,
+      "text": "Moschueruole(?) r° 200 tra buone e triste r° d(i) t(e)r(uol)o d(i) porto a panischola d 20 r°",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Moschuerola(?) ro(ve)",
+            "Moschueruola r°"
+          ],
+          "chosen": "Moschueruole(?) r°",
+          "why": "An extra bowed stroke precedes the round o. After tall l the last eye has the high exit of e. The middle vowels are tightly linked. A raised o marks the unit."
+        },
+        {
+          "options": [
+            "ro(ve) d(ett)e(?)",
+            "r° d(i) t(e)r(uol)o"
+          ],
+          "chosen": "r° d(i) t(e)r(uol)o",
+          "why": "The unit and the following separate d, crossed t, short tooth and slashed loop repeat L16–18. The next d goes straight into porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The looped d before 20 has the long oblique return of L26."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Distinct raised o above a short fork at the right."
+        }
+      ],
+      "flag": "No a is visible before d(i) porto here."
+    },
+    {
+      "n": 28,
+      "text": "Chatalavolia(?) r° 500 chattive r° d(i) valenza a d(i) porto poste a mare d 18 i(n) 20 r°",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Chatalavolia(?) ro(ve)",
+            "Chatalanolia(?) r°"
+          ],
+          "chosen": "Chatalavolia(?) r°",
+          "why": "The stroke between the two tall loops arches directly into a low oval, like the v of valenza later on the line. An n is possible. The raised circle touches the stem of the unit."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The cleaner second fork has a detached raised o before d(i) valenza."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "The a and d are joined to p as in L26. L27 shows the same d and p without a."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The low double loop and oblique tail match the denari of L26. The range starts with an upright 1 and double-bowed 8."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "A raised o over r follows the open zero of 20."
+        }
+      ],
+      "flag": "One minim with a curved nasal mark separates 18 and 20, as in L30."
+    },
+    {
+      "n": 29,
+      "text": "Mirabello a poche lane e chattive r° d(i) valenza a d(i) porto a mare d",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Small high oval beside the fork, as in L28."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "A low a and a high double-looped d lead into p, matching L28."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The final low double loop has a tail sweeping to the left, the same d as before 18 just above."
+        }
+      ],
+      "flag": "The line stops at the monetary sign. No figure follows it."
+    },
+    {
+      "n": 30,
+      "text": "Furtaneri(?) r° 1200 assai chomune lani r° d(i) valenza a d(i) porto a panischola d 20 i(n) 22 r°",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Small raised ring before 1200. The hooked 2 is followed by two distinct ovals."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "A detached ring over a short r follows the long final stroke of lani."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "The d after a matches the one immediately before valenza and runs into p."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The low d with a returning stroke precedes 20. After barred i there are two joined 2 hooks, unlike the round zero of 20."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The final taller r has a separate o high over its horizontal foot."
+        }
+      ],
+      "flag": "I retain Furtaneri with doubt. The crossed F and t and the long final i are clear, but the number of minims after ta is less secure. The ending of lani matches L06."
+    },
+    {
+      "n": 31,
+      "text": "Tronnona(?) / bordona(?) / villaluencha(?) r° 1000 d(i) piu p(er)sone chattivissime lane e r°",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "villaluencha(?) ro(ve)",
+            "villaluengha(?) r°"
+          ],
+          "chosen": "villaluencha(?) r°",
+          "why": "After the third l there are closely joined low strokes and a single long return from h. I see no separate lower g bowl as in funghose. The raised o and long foot are clear."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Raised oval over the long r foot at the margin, like the unit before 1000."
+        }
+      ],
+      "flag": "The opening cross works as T as at L17. The central strokes of Tronnona and the vowel beside d in bordona are crowded. The last r° is qualified on L32."
+    },
+    {
+      "n": 32,
+      "text": "d(i) valenza a d(i) porto fino a panischola d 18 r°",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "The d in the a-d-p group matches the first d of this line."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "Broad low loops with a long leftward tail before 18 match L28."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Small fork and raised ring following 18."
+        }
+      ],
+      "flag": "Continuation of L31."
+    },
+    {
+      "n": 33,
+      "text": "Edalvach(?) r° 500 buone r° d(i) valenza a d(i) porto a panischola d 18 r°",
+      "conf": 0.81,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Exalvari(?) ro(ve)",
+            "Edalbiars(?) r°"
+          ],
+          "chosen": "Edalvach(?) r°",
+          "why": "The crossed initial matches E in El toro. The next letter has two d lobes. After tall l comes a low arch, then a and a short tooth leading into a loop with a descending tail like final ch in L35. The middle remains obscure. The unit has a raised o."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "In the wider line the longer form of r with a raised circle follows buone."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "The d is a small figure eight after a, with the usual rising join into porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The looped d has a broad sweep returning towards 18. Compare L32 just above."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Distinct raised circle over the low r at the end."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "text": "Mirametto(?) / villaroggia r° 400 chattive e piene d(i) terra r° d(i) v(alenz)a a d(i) p(ort)o a panischola d 18 r°",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Mirametto(?)",
+            "Miranbetto(?)"
+          ],
+          "chosen": "Mirametto(?)",
+          "why": "The group after Mira stays at minim height until the paired t strokes. There is no tall b as in Mirabello. A short shoulder may intervene before tt."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Forked stem and raised ring before the open 4 and two zeros."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Immediately after terra the short stem carries an o, just before the contracted place name."
+        },
+        {
+          "options": [
+            "ad",
+            "a d(i)"
+          ],
+          "chosen": "a d(i)",
+          "why": "A small a and looped d precede the descending p with raised o, as on L18."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The low looped sign with long foot repeats L33, again before 18."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The last sign has a high, partially filled circle."
+        }
+      ],
+      "flag": "Both descending g loops of villaroggia are distinct. The form above v is the raised a of L18–19."
+    },
+    {
+      "n": 35,
+      "text": "Champos / fonniglof(?) / asuarch(?) / a mischiata(?) da r° 1000 buone a d(i) porto fino a panis",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Champos",
+            "Chanpos"
+          ],
+          "chosen": "Champos",
+          "why": "A longer run of low teeth between a and descending p than in chanpo on L41 supports m here."
+        },
+        {
+          "options": [
+            "fonnichof(?)",
+            "formichos(?)"
+          ],
+          "chosen": "fonniglof(?)",
+          "why": "Five compressed teeth follow fo. A small descending loop like g is followed by a tall loop returning on the line like l. The last stem is crossed and hooked just like the first f. The middle is very uncertain."
+        },
+        {
+          "options": [
+            "asivarich(?)",
+            "asuarch(?)"
+          ],
+          "chosen": "asuarch(?)",
+          "why": "Two short strokes between long s and the small oval favour u. A low shoulder and a looped h with a hooked tail close the word."
+        },
+        {
+          "options": [
+            "",
+            "amischiata(?) dov(?) r° 1000 buona"
+          ],
+          "chosen": "",
+          "why": "The alignment splits on a. Only one group with a tall s and descending h follows the slash. It is included with the quantity in the next decision."
+        },
+        {
+          "options": [
+            "mischiata(?) da ro(ve) 1000 buone ad",
+            "di"
+          ],
+          "chosen": "mischiata(?) da r° 1000 buone a d(i)",
+          "why": "After initial a the teeth lead to sch and a separate i before ata. The d and small oval lead into the tall r with raised o. Three ovals follow 1, and buone has a high e exit. The next a and d introduce porto."
+        }
+      ],
+      "flag": "The last two disputes share an alignment at a. I take a mischiata as one run of ink with uncertain word division. The final panis continues on L36."
+    },
+    {
+      "n": 36,
+      "text": "chola s 2 r° // e r° d(i) teruolo e tutte sono della valle d(i) suarcha(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "s"
+          ],
+          "chosen": "s",
+          "why": "Tall double bow crossed low with a long left foot before 2, the same freight sign as L25."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The little o sits over the bent foot after 2 and before the double slash."
+        },
+        {
+          "options": [
+            "ro(ve)(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "After the open e the same high o is detached from the low double stroke, immediately before d(i) teruolo."
+        },
+        {
+          "options": [
+            "siarcha(?)",
+            "suarcha(?)"
+          ],
+          "chosen": "suarcha(?)",
+          "why": "After the long s two low strokes precede a. They could also form n. The next shoulder leads into ch with a sweeping tail."
+        }
+      ],
+      "flag": "chola completes panis|chola. A dark patch obscures part of teruolo between the arched stroke and lo."
+    },
+    {
+      "n": 37,
+      "text": "Chalmues(?) r° 300 buone / serach(?) r° 150 buone / montaghuto r° 300 buone / aquilara(?)",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Chalmes(?) ro(ve)",
+            "Chalmues(?) r°"
+          ],
+          "chosen": "Chalmues(?) r°",
+          "why": "After the isolated l loop I count three short stems and a further pair before the small final group and double-bowed s. The next sign has the raised o."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "The end has a clear lower lip beneath the high stroke, as in buone L33."
+        },
+        {
+          "options": [
+            "serans(?) ro(ve)",
+            "sarais(?) r°"
+          ],
+          "chosen": "serach(?) r°",
+          "why": "The vowel after long s is open. The final tooth and loop have a descending hooked tail much like ch in suarcha above. I cannot make out the two bowls of final s. The measure sign is separate."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "Even with pooling at the end the exit is high and horizontal as in the other two buone on this line."
+        },
+        {
+          "options": [
+            "montaghuto ro(ve)",
+            "monteaghuto r°"
+          ],
+          "chosen": "montaghuto r°",
+          "why": "The cross of t runs directly over the small a before gh. In contrast, monte in L41 ends with an open e before a space. The ring stands above r."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "There is a clear double lip on the last vowel, the upper one extending to the right."
+        },
+        {
+          "options": [
+            "aquilara(?)",
+            "aquilaria(?)"
+          ],
+          "chosen": "aquilara(?)",
+          "why": "The low r shoulder after the l and a joins the last a. No additional upright for i is distinct."
+        }
+      ],
+      "flag": "The fourth place has its quantity on L38."
+    },
+    {
+      "n": 38,
+      "text": "r° 250 buone / alpobo r° 500 chomunali / ebnos(?) r° 400 buone / alinpozzoli(?) r° 700 chomu",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The first r has a raised o. The following digit has a hooked head and horizontal foot like the 2 in L40, joined to 5. I read 250."
+        },
+        {
+          "options": [
+            "al pobo ro(ve)",
+            "alpobo r°"
+          ],
+          "chosen": "alpobo r°",
+          "why": "The l foot joins directly to the entry stroke of p. There is a larger gap before the r with raised o."
+        },
+        {
+          "options": [
+            "abros(?) ro(ve)",
+            "elnes(?) r°"
+          ],
+          "chosen": "ebnos(?) r°",
+          "why": "An open initial curve rises to a tall loop with a lower bowl, as in the b of alpobo. Two short strokes and an open oval precede double-bowed s. The ring on r is separate."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "The upper exit projects over a lower lip, matching the first buone on this line."
+        },
+        {
+          "options": [
+            "alimpozzoli(?) ro(ve)",
+            "alinpozzoli(?) r°"
+          ],
+          "chosen": "alinpozzoli(?) r°",
+          "why": "A single short downstroke after l and two further teeth before the p loop favour in. Two successive z tails and a final dipping i are visible. The following r has a raised o."
+        }
+      ],
+      "flag": "The first quantity belongs to aquilara. The last word is split chomu|nali with L39."
+    },
+    {
+      "n": 39,
+      "text": "nali / fabalurrio(?) r° 700 bonissime / qualva(?) r° 800 buone / sarole(?) r° 300 buone /",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Raised ring on the short fork before the angular 7 and two zeros."
+        },
+        {
+          "options": [
+            "gualva(?) ro(ve)",
+            "qualva(?) r°"
+          ],
+          "chosen": "qualva(?) r°",
+          "why": "The initial has a single descending shaft with a short upturn as in aquilara. The g of aghuto has a lower loop. The very low strokes around l are less certain. A raised o follows."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "The open final curve and high exit repeat the first buone of L38."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "Short fork with raised o before the clear double bend of 3."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "The last eye opens to the right with a higher projecting stroke, like the e of bonissime."
+        }
+      ],
+      "flag": "nali completes chomu|nali. In fabalurrio the tick over i is clear but the preceding run may contain fewer r strokes. Both readers give sarola. I favour sarole because the last stroke emerges high from an open curve."
+    },
+    {
+      "n": 40,
+      "text": "vilalda(?) r° 200 buone / gudira(?) r° 400 chomunali / vald(i)lines(?) r° 500 chomunali",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Vil alda(?) ro(ve)",
+            "vilalda(?) r°"
+          ],
+          "chosen": "vilalda(?) r°",
+          "why": "A short pen lift after vil, then a linked al and a double-looped letter before final a. This may also be b. The raised o is clear. The numeral begins with the horizontal hook of 2."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "The e has an upper exit and a lower lip, very clear before the slash."
+        },
+        {
+          "options": [
+            "gudira(?) ro(ve)",
+            "andrina(?) r°"
+          ],
+          "chosen": "gudira(?) r°",
+          "why": "The initial descends into a small closed loop, as in g of aghuto, with two teeth before d. The strokes after d could also be ina. A separate fork and ring precede 400."
+        },
+        {
+          "options": [
+            "valdelines(?) ro(ve)",
+            "valdalinars(?) r°"
+          ],
+          "chosen": "vald(i)lines(?) r°",
+          "why": "I see val, a looped d immediately touching a second tall l, then a short i, n, open e and long s. I cannot isolate a full vowel after d or a separate r. The long unit sign has a raised o."
+        }
+      ],
+      "flag": "Three entries conclude the series counted on L41. In the last name the expansion of d is uncertain."
+    },
+    {
+      "n": 41,
+      "text": "Sono tutti li sopradetti 13 luoghi del chanpo d(i) monte aghuto nel termine d(i) teruolo",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The 1 and angular 3 agree with the thirteen places begun on L37–40, four on L37 and three on each following line. The final strokes are visible across the stain."
+    },
+    {
+      "n": 42,
+      "text": "e rove d(i) teruolo chosta d(i) porto fino a penischola s 2 i(n) 3 r° e in tutte dette",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "rove",
+            "rova"
+          ],
+          "chosen": "rove",
+          "why": "The last eye has a long upper stroke and a short lower lip, unlike the low terminal a of rova L09."
+        },
+        {
+          "options": [
+            "penischola lb",
+            "panischola s"
+          ],
+          "chosen": "penischola s",
+          "why": "The vowel after p is an open cup with a high connecting stroke, unlike the closed a in panischola L32. The monetary sign is the tall, low-crossed double bow of L25 and L45."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The figure after barred i is the angular 3 of L41, followed by a low r with a detached circle."
+        },
+        {
+          "options": [
+            "tutte dette",
+            "tutta detta"
+          ],
+          "chosen": "tutte dette",
+          "why": "Both final letters have a short lower stroke and a high extension from the tt bar, as in tutte L36. The next line also ends its first word in e."
+        }
+      ],
+      "flag": "The rate is a range, with a single barred i between 2 and 3. The sentence continues in L43."
+    },
+    {
+      "n": 43,
+      "text": "circhustanze sono buone lane e buone p(er)sone da ffare cholloro",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "richistanze(?)",
+            "circhustanza"
+          ],
+          "chosen": "circhustanze",
+          "why": "A short initial tooth, tightly linked shoulders and looped ch precede two low u strokes and tall st. This repeats L05, here with n written out and a clear upper exit on the e after z."
+        }
+      ],
+      "flag": "Continues tutte dette from L42. Both tall f strokes and the pair of l loops remain visible at the stain."
+    },
+    {
+      "n": 44,
+      "text": "Cundreolla(?) r° 400 tiene un pocho d(i) terra p(er) altro e buona e r° d(i) teruolo a d(i)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Cindriella(?) ro(ve)",
+            "Cundreolla(?) r°"
+          ],
+          "chosen": "Cundreolla(?) r°",
+          "why": "The barred open C matches L37. Four low strokes lead into a large d. Between the shoulder and ll a small eye could be e or o. A short unit sign with a high circle precedes 400."
+        },
+        {
+          "options": [
+            "ro(ve)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "After the open e the short fork with raised ring is visible against the edge of the stain."
+        },
+        {
+          "options": [
+            "taruolo(?) ad",
+            "teruolo a d(i)"
+          ],
+          "chosen": "teruolo a d(i)",
+          "why": "The first vowel after t is open, closer to teruolo L42 than a. The final d has the same two loops as the preposition before terra, with porto following below."
+        }
+      ],
+      "flag": "The freight continues on L45."
+    },
+    {
+      "n": 45,
+      "text": "porto fino a valenza s 2 r°",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "s"
+          ],
+          "chosen": "s",
+          "why": "The narrow double bow and long leftward lower stroke before 2 duplicate the soldi of L25, L36 and L42."
+        },
+        {
+          "options": [
+            "ro(va)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "The last circle is raised above a distinct short r."
+        }
+      ],
+      "flag": "Continuation of L44 and end of the leaf."
+    }
+  ],
+  "hand_notes": "A tall looped h comes down below the line, often returning far to the left. A preceding c may be just a tooth. Compare chattivo in L21 with the longer onset in L20. A looped v sometimes resembles b, especially in valenza. Final i often dips below the line, as in lani (L06, L30). The high exit and short lower lip of final e in buone contrast with the low trailing a of buona in L23 and L44. A cross can be a T before a name (L17, L31). Large C often has a short internal upright (L02, L35, L44). The short forked r and the taller r with a long foot both take a raised o. Compare the full rova in L09 and rove in L42. Denari have low paired loops with a sweeping return. Soldi have a narrow upright double bow and a low left foot. Compare both on L25. The 1 can join the next digit. The 4 has a transverse exit, 5 an open head and falling leg, 6 a high arc and low bowl (L15–17).",
+  "page_note": "Upper-right folio mark, then wool districts, qualities and freight rates. A centred cross and heading in L10 introduce a list. A vertical rule links the places at left in L21–22 to one description at right. The thirteen places in L37–40 share the statement in L41–43. No quantity is supplied in the space on L24 or after d in L29. I retain / and // as dividers and | for the grouping rule. I use r° for either shape of r with a raised o, without inferring singular or plural. Full rova and rove keep their endings. The doubtful low strokes in L15 lack a visible superscript, so r(ove)(?) is a conjectural expansion there. Standalone prepositional d is d(i), including a d(i) porto, and the monetary signs are d and s. I use p(er) for the returning abbreviation, p(ort)o and v(alenz)a for the raised finals, i(n) for a barred minim, and e for the conjunction signs. Options follow R1 then R2 in sheet order, one decision per crop. The comparisons at L08 and L35 divide continuous phrases differently. Uncertain names reflect the strokes on this leaf, without regularising them to modern place names."
+}

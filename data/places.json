@@ -55,10 +55,10 @@
    "Firenze / Jnfirenze / dfirenze"
   ],
   "roles": {
-   "mentioned": 5,
+   "origin": 6,
    "market": 17,
-   "origin": 5,
-   "pivot": 11
+   "pivot": 11,
+   "mentioned": 4
   }
  },
  {
@@ -110,8 +110,8 @@
    "Inbarçalona / barçalona"
   ],
   "roles": {
-   "pivot": 11,
-   "market": 17,
+   "market": 18,
+   "pivot": 10,
    "origin": 2,
    "mentioned": 1
   }
@@ -122,9 +122,8 @@
   "lon": 10.4017,
   "region": "Tuscany",
   "kind": "city",
-  "count": 24,
+  "count": 23,
   "pages": [
-   "006",
    "012",
    "018",
    "021",
@@ -154,13 +153,13 @@
    "Jnpisa",
    "Pisa",
    "Pisa[na] / porto Pisano",
-   "aPisa",
-   "apisa / Jnpisa / pisano"
+   "apisa / Jnpisa / pisano",
+   "di pisa[?]"
   ],
   "roles": {
-   "pivot": 6,
    "market": 9,
    "mentioned": 7,
+   "pivot": 5,
    "origin": 2
   }
  },
@@ -211,49 +210,6 @@
   }
  },
  {
-  "name": "Avignon",
-  "lat": 43.9493,
-  "lon": 4.8055,
-  "region": "Provence",
-  "kind": "city",
-  "count": 22,
-  "pages": [
-   "005",
-   "011",
-   "024",
-   "025",
-   "027",
-   "033",
-   "036",
-   "037",
-   "039",
-   "040",
-   "041",
-   "042",
-   "044",
-   "045",
-   "046",
-   "052",
-   "054",
-   "055",
-   "056"
-  ],
-  "originals": [
-   "Avignona",
-   "Avignone",
-   "In[a]vignone",
-   "Vignia",
-   "Vignone",
-   "abigione"
-  ],
-  "roles": {
-   "market": 19,
-   "origin": 1,
-   "mentioned": 1,
-   "pivot": 1
-  }
- },
- {
   "name": "Bologna",
   "lat": 44.4949,
   "lon": 11.3426,
@@ -295,6 +251,48 @@
    "market": 13,
    "origin": 4,
    "pivot": 2
+  }
+ },
+ {
+  "name": "Avignon",
+  "lat": 43.9493,
+  "lon": 4.8055,
+  "region": "Provence",
+  "kind": "city",
+  "count": 21,
+  "pages": [
+   "011",
+   "024",
+   "025",
+   "027",
+   "033",
+   "036",
+   "037",
+   "039",
+   "040",
+   "041",
+   "042",
+   "044",
+   "045",
+   "046",
+   "052",
+   "054",
+   "055",
+   "056"
+  ],
+  "originals": [
+   "Avignona",
+   "Avignone",
+   "In[a]vignone",
+   "Vignia",
+   "Vignone",
+   "abigione"
+  ],
+  "roles": {
+   "market": 18,
+   "origin": 1,
+   "mentioned": 1,
+   "pivot": 1
   }
  },
  {
@@ -372,9 +370,9 @@
    "Inmelano",
    "Melano",
    "damelano (oçorne)",
-   "dmelano",
    "i(n)nolano",
-   "melanese / melanesi"
+   "melanese / melanesi",
+   "melanesi"
   ],
   "roles": {
    "origin": 4,
@@ -410,16 +408,16 @@
   "originals": [
    "Calonza",
    "Chatalogna",
-   "Chatalognia",
-   "Jn Catalogna / dghatalogma",
    "achalca",
-   "argatalogma[?] / dischatalogna"
+   "argatalogma[?] / dischatalogna",
+   "chalonh",
+   "chatalameschi"
   ],
   "roles": {
-   "market": 4,
-   "origin": 9,
+   "mentioned": 4,
+   "origin": 8,
    "destination": 1,
-   "mentioned": 2,
+   "market": 3,
    "pivot": 1
   }
  },
@@ -463,6 +461,44 @@
   }
  },
  {
+  "name": "Valencia",
+  "lat": 39.4699,
+  "lon": -0.3763,
+  "region": "Spain",
+  "kind": "city",
+  "count": 16,
+  "pages": [
+   "005",
+   "007",
+   "008",
+   "009",
+   "014",
+   "018",
+   "024",
+   "033",
+   "040",
+   "041",
+   "042",
+   "053",
+   "055",
+   "056"
+  ],
+  "originals": [
+   "Balanza",
+   "Valanza",
+   "Valenza",
+   "Valenza / dbalenza",
+   "Vall(e)nza / Valenza",
+   "avalanza / d'balanza / a balanza / avalinza"
+  ],
+  "roles": {
+   "mentioned": 1,
+   "pivot": 2,
+   "market": 12,
+   "origin": 1
+  }
+ },
+ {
   "name": "Montpellier",
   "lat": 43.6108,
   "lon": 3.8767,
@@ -500,42 +536,6 @@
    "mentioned": 2,
    "origin": 1,
    "pivot": 2
-  }
- },
- {
-  "name": "Valencia",
-  "lat": 39.4699,
-  "lon": -0.3763,
-  "region": "Spain",
-  "kind": "city",
-  "count": 15,
-  "pages": [
-   "007",
-   "008",
-   "009",
-   "014",
-   "018",
-   "024",
-   "033",
-   "040",
-   "041",
-   "042",
-   "053",
-   "055",
-   "056"
-  ],
-  "originals": [
-   "Balanza",
-   "Valanza",
-   "Valenza",
-   "Valenza / dbalenza",
-   "Vall(e)nza / Valenza",
-   "avalanza / d'balanza / a balanza / avalinza"
-  ],
-  "roles": {
-   "pivot": 2,
-   "market": 12,
-   "origin": 1
   }
  },
  {
@@ -1359,6 +1359,28 @@
   }
  },
  {
+  "name": "Brussels",
+  "lat": 50.8503,
+  "lon": 4.3517,
+  "region": "Low Countries",
+  "kind": "city",
+  "count": 4,
+  "pages": [
+   "005",
+   "049",
+   "050",
+   "051"
+  ],
+  "originals": [
+   "borsella",
+   "borselle",
+   "brusella"
+  ],
+  "roles": {
+   "origin": 4
+  }
+ },
+ {
   "name": "Castile",
   "lat": 41.0,
   "lon": -4.5,
@@ -1471,47 +1493,49 @@
   }
  },
  {
-  "name": "Como",
-  "lat": 45.8081,
-  "lon": 9.0852,
-  "region": "Lombardy",
+  "name": "Arles",
+  "lat": 43.6766,
+  "lon": 4.6278,
+  "region": "Provence",
   "kind": "city",
   "count": 3,
   "pages": [
    "005",
-   "010",
-   "045"
+   "023",
+   "038"
   ],
   "originals": [
-   "chomo",
-   "come",
-   "como"
+   "d'arbi[?]",
+   "darli",
+   "dorli"
   ],
   "roles": {
-   "origin": 2,
-   "mentioned": 1
+   "mentioned": 1,
+   "market": 1,
+   "origin": 1
   }
  },
  {
-  "name": "Brescia",
-  "lat": 45.5416,
-  "lon": 10.2118,
-  "region": "Lombardy",
+  "name": "Aigues-Mortes",
+  "lat": 43.5667,
+  "lon": 4.1917,
+  "region": "Provence",
   "kind": "city",
   "count": 3,
   "pages": [
    "005",
-   "040",
-   "045"
+   "023",
+   "024"
   ],
   "originals": [
-   "abriestia",
-   "bre(t)ella",
-   "brescia"
+   "dachuramoeta [?]",
+   "daghuamorta",
+   "dasgnomonta"
   ],
   "roles": {
-   "origin": 2,
-   "market": 1
+   "mentioned": 1,
+   "market": 1,
+   "origin": 1
   }
  },
  {
@@ -1691,23 +1715,60 @@
   }
  },
  {
-  "name": "Brussels",
-  "lat": 50.8503,
-  "lon": 4.3517,
+  "name": "Malines (Mechelen)",
+  "lat": 51.0259,
+  "lon": 4.4776,
   "region": "Low Countries",
   "kind": "city",
-  "count": 3,
+  "count": 2,
   "pages": [
-   "049",
-   "050",
-   "051"
+   "005",
+   "050"
   ],
   "originals": [
-   "borsella",
-   "brusella"
+   "mellina"
   ],
   "roles": {
-   "origin": 3
+   "origin": 2
+  }
+ },
+ {
+  "name": "Montivilliers",
+  "lat": 49.546,
+  "lon": 0.19,
+  "region": "France",
+  "kind": "city",
+  "count": 2,
+  "pages": [
+   "005",
+   "049"
+  ],
+  "originals": [
+   "monsuvolany",
+   "mostivolieri"
+  ],
+  "roles": {
+   "origin": 2
+  }
+ },
+ {
+  "name": "Como",
+  "lat": 45.8081,
+  "lon": 9.0852,
+  "region": "Lombardy",
+  "kind": "city",
+  "count": 2,
+  "pages": [
+   "010",
+   "045"
+  ],
+  "originals": [
+   "chomo",
+   "come"
+  ],
+  "roles": {
+   "mentioned": 1,
+   "origin": 1
   }
  },
  {
@@ -1788,46 +1849,6 @@
   "roles": {
    "origin": 1,
    "mentioned": 1
-  }
- },
- {
-  "name": "Arles",
-  "lat": 43.6766,
-  "lon": 4.6278,
-  "region": "Provence",
-  "kind": "city",
-  "count": 2,
-  "pages": [
-   "023",
-   "038"
-  ],
-  "originals": [
-   "d'arbi[?]",
-   "dorli"
-  ],
-  "roles": {
-   "market": 1,
-   "origin": 1
-  }
- },
- {
-  "name": "Aigues-Mortes",
-  "lat": 43.5667,
-  "lon": 4.1917,
-  "region": "Provence",
-  "kind": "city",
-  "count": 2,
-  "pages": [
-   "023",
-   "024"
-  ],
-  "originals": [
-   "dachuramoeta [?]",
-   "dasgnomonta"
-  ],
-  "roles": {
-   "market": 1,
-   "origin": 1
   }
  },
  {
@@ -2062,6 +2083,26 @@
   "roles": {
    "origin": 1,
    "market": 1
+  }
+ },
+ {
+  "name": "Brescia",
+  "lat": 45.5416,
+  "lon": 10.2118,
+  "region": "Lombardy",
+  "kind": "city",
+  "count": 2,
+  "pages": [
+   "040",
+   "045"
+  ],
+  "originals": [
+   "abriestia",
+   "brescia"
+  ],
+  "roles": {
+   "market": 1,
+   "origin": 1
   }
  },
  {
@@ -3279,23 +3320,6 @@
   }
  },
  {
-  "name": "Montivilliers",
-  "lat": 49.546,
-  "lon": 0.19,
-  "region": "France",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "049"
-  ],
-  "originals": [
-   "monsuvolany"
-  ],
-  "roles": {
-   "origin": 1
-  }
- },
- {
   "name": "Chartres",
   "lat": 48.4439,
   "lon": 1.4893,
@@ -3341,23 +3365,6 @@
   ],
   "originals": [
    "dranco"
-  ],
-  "roles": {
-   "origin": 1
-  }
- },
- {
-  "name": "Malines (Mechelen)",
-  "lat": 51.0259,
-  "lon": 4.4776,
-  "region": "Low Countries",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "050"
-  ],
-  "originals": [
-   "mellina"
   ],
   "roles": {
    "origin": 1

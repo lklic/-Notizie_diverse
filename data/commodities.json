@@ -2,10 +2,9 @@
  {
   "name": "wool",
   "category": "wool",
-  "count": 15,
+  "count": 14,
   "pages": [
    "005",
-   "006",
    "007",
    "008",
    "009",
@@ -26,30 +25,7 @@
    "lana",
    "lana / dilana",
    "lana / lane",
-   "lana / lany / lane"
-  ]
- },
- {
-  "name": "wax",
-  "category": "other",
-  "count": 10,
-  "pages": [
-   "005",
-   "015",
-   "019",
-   "021",
-   "022",
-   "029",
-   "034",
-   "035",
-   "038",
-   "053"
-  ],
-  "originals": [
-   "Ciera",
-   "cera",
-   "cerd(u)ra (Camslory)",
-   "ciera"
+   "lane"
   ]
  },
  {
@@ -74,6 +50,27 @@
    "panny / panni",
    "pany (panni)",
    "pany / panni"
+  ]
+ },
+ {
+  "name": "wax",
+  "category": "other",
+  "count": 9,
+  "pages": [
+   "015",
+   "019",
+   "021",
+   "022",
+   "029",
+   "034",
+   "035",
+   "038",
+   "053"
+  ],
+  "originals": [
+   "Ciera",
+   "cera",
+   "ciera"
   ]
  },
  {
@@ -119,29 +116,6 @@
    "zaffarano",
    "zafferano",
    "zafrana / azafrana"
-  ]
- },
- {
-  "name": "silver",
-  "category": "metal",
-  "count": 8,
-  "pages": [
-   "005",
-   "010",
-   "034",
-   "037",
-   "041",
-   "044",
-   "045",
-   "059"
-  ],
-  "originals": [
-   "a(r)gent[i]",
-   "arie(n)to",
-   "ariento",
-   "ariento / arigento",
-   "arvento (ariento)",
-   "c[ar]g[i]nta (argento?)"
   ]
  },
  {
@@ -231,6 +205,27 @@
    "spezerie",
    "spezie / spazie",
    "spezierie"
+  ]
+ },
+ {
+  "name": "silver",
+  "category": "metal",
+  "count": 7,
+  "pages": [
+   "010",
+   "034",
+   "037",
+   "041",
+   "044",
+   "045",
+   "059"
+  ],
+  "originals": [
+   "arie(n)to",
+   "ariento",
+   "ariento / arigento",
+   "arvento (ariento)",
+   "c[ar]g[i]nta (argento?)"
   ]
  },
  {
@@ -354,25 +349,6 @@
   ]
  },
  {
-  "name": "dates",
-  "category": "foodstuff",
-  "count": 6,
-  "pages": [
-   "005",
-   "019",
-   "032",
-   "035",
-   "038",
-   "047"
-  ],
-  "originals": [
-   "Datteri",
-   "dalle",
-   "datteri",
-   "dattery"
-  ]
- },
- {
   "name": "salt",
   "category": "other",
   "count": 6,
@@ -479,6 +455,23 @@
    "zovronto",
    "zucchero",
    "zucharj"
+  ]
+ },
+ {
+  "name": "dates",
+  "category": "foodstuff",
+  "count": 5,
+  "pages": [
+   "019",
+   "032",
+   "035",
+   "038",
+   "047"
+  ],
+  "originals": [
+   "Datteri",
+   "datteri",
+   "dattery"
   ]
  },
  {
@@ -659,6 +652,21 @@
   ],
   "originals": [
    "formaggio"
+  ]
+ },
+ {
+  "name": "florentine cloths",
+  "category": "cloth",
+  "count": 3,
+  "pages": [
+   "005",
+   "021",
+   "052"
+  ],
+  "originals": [
+   "p(ann)i fiorentini",
+   "pa(n)ni fiorentini",
+   "panni di firenza"
   ]
  },
  {
@@ -1120,19 +1128,6 @@
   ]
  },
  {
-  "name": "florentine cloths",
-  "category": "cloth",
-  "count": 2,
-  "pages": [
-   "021",
-   "052"
-  ],
-  "originals": [
-   "p(ann)i fiorentini",
-   "panni di firenza"
-  ]
- },
- {
   "name": "barley",
   "category": "foodstuff",
   "count": 2,
@@ -1558,179 +1553,124 @@
   ]
  },
  {
-  "name": "maroba goods (unidentified)",
-  "category": "other",
+  "name": "wools",
+  "category": "wool",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "Maroba"
+   "lane / lani"
   ]
  },
  {
-  "name": "coarse coral",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "oreola grossa"
-  ]
- },
- {
-  "name": "yarn/skeins of milan (cloth goods)",
+  "name": "white milanese fustians",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "us(a)ni / cremgi (dmelano)"
+   "fustani bianchi di melano"
   ]
  },
  {
-  "name": "muslin(?) of como",
+  "name": "black fustians",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "moshelovi a como"
+   "fustani neri"
   ]
  },
  {
-  "name": "florentine cloth 'della pesa'",
+  "name": "malines cloths",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "fioren(t)ini dholla pesa"
+   "pa(n)ni di mellina"
   ]
  },
  {
-  "name": "alfadilla (drug/spice, unidentified)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "alfadilla"
-  ]
- },
- {
-  "name": "zedoary(?)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "esheonna / cetovaro[?]"
-  ]
- },
- {
-  "name": "camlet",
+  "name": "wervik(?) cloths",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "amsherlot"
+   "pa(n)ni di vervi(?)"
   ]
  },
  {
-  "name": "galls (gallnuts)",
-  "category": "dye",
+  "name": "courtrai cloths",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "galsy / galle"
+   "choltrao"
   ]
  },
  {
-  "name": "agroma (unidentified)",
+  "name": "lier cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "005"
+  ],
+  "originals": [
+   "pa(n)ni di lirre"
+  ]
+ },
+ {
+  "name": "montivilliers cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "005"
+  ],
+  "originals": [
+   "pa(n)ni mostivolieri"
+  ]
+ },
+ {
+  "name": "brussels(?) cloths, lesser and large",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "005"
+  ],
+  "originals": [
+   "Pan(n)i borselle"
+  ]
+ },
+ {
+  "name": "spicery (spices and drugs)",
   "category": "spice",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "agroma"
+   "spezieria"
   ]
  },
  {
-  "name": "caghera (unidentified)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "caghera"
-  ]
- },
- {
-  "name": "harmeto (unidentified)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "h(a)rmeto"
-  ]
- },
- {
-  "name": "cerch (unidentified)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "cerch"
-  ]
- },
- {
-  "name": "godorolo (unidentified)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "godorsolo"
-  ]
- },
- {
-  "name": "cumin(?)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "cromle (gangolo)"
-  ]
- },
- {
-  "name": "medium-grade wool",
+  "name": "wool(s)",
   "category": "wool",
   "count": 1,
   "pages": [
    "006"
   ],
   "originals": [
-   "sommonali"
+   "lani / lane"
   ]
  },
  {

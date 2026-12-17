@@ -1,333 +1,350 @@
 {
   "page": "009",
-  "reader": "gpt-6-astra",
+  "reader": "gpt-6.3-astra",
   "lines": [
     {
       "n": 1,
-      "text": "+ del chanpo darocha",
-      "conf": 0.86
+      "text": "+ del chanpo darocha(?)",
+      "conf": 0.84,
+      "note": "The vowel between d and r is very compressed, possibly drocha. Compare 5, 10–11, 18 and 22."
     },
     {
       "n": 2,
-      "text": "7(?)",
-      "conf": 0.55,
-      "note": "Numero di carta isolato entro un fregio; forma ad occhiello, possibile 9."
+      "text": "9",
+      "conf": 0.96,
+      "note": "Folio numeral within a long curved flourish."
     },
     {
       "n": 3,
-      "text": "+ isido(?) / bona / aregirno(?) / choruantori(?) / chessa(?) / voormos(?) / lespeantos(?) / agomza(?) / or",
-      "conf": 0.48,
-      "note": "Serie di toponimi; ultima voce forse prosegue nel riquadro seguente."
+      "text": "Visiedo(?) / bona / arguente(?) / chorvarton(?) / chossa / rommoni(?) / lespeontes(?) / e choniza(?) / or(?)",
+      "conf": 0.52,
+      "note": "Large detached V before isiedo. The third name may read arguento. The two letters after the final slash may run on into 4."
     },
     {
       "n": 4,
-      "text": "chonna(?) / choutros(?) / Josa / la matta / los cholmos(?) / parinchando(?) / nella serra del chanpo",
-      "conf": 0.62
+      "text": "chonna(?) / chortes / Josa / la matta / los cholmos / panchardo(?) / nella serra del chanpo",
+      "conf": 0.77,
+      "note": "The last name could also read panchrudo. The phrase continues in 5."
     },
     {
       "n": 5,
-      "text": "darocha sono chomunali lane",
+      "text": "darocha(?) sono chomunali lane",
       "conf": 0.86,
-      "note": "Continua la frase della riga 4."
+      "note": "Possibly di rocha. The last two letters of chomunali are joined and descend."
     },
     {
       "n": 6,
-      "text": "+ ischota(?) / delischos(?) / monol(?) / monfort / periafetta(?) / munes(?) / font ditos(?) / alafonsi(?)",
-      "conf": 0.56
+      "text": "Muschata(?) / delischos(?) / morol / monfort / perafetta / munes / font ditos(?) / alafonsi(?) /",
+      "conf": 0.65,
+      "note": "The two detached strokes at left appear to form an initial M. The letter following font is inked over."
     },
     {
       "n": 7,
-      "text": "olafezi(?) / pelos(?) / monfa(?) / penaroggia(?) / oboni / ovrini(?) / blesa / martsen(?) / las chuevas(?) di",
-      "conf": 0.57
+      "text": "olarfezi(?) / pelop(?) / monsa(?) / penaroggia(?) / obonj / ovenj(?) / blese(?) / mart son(?) / las chuevas(?) di",
+      "conf": 0.57,
+      "note": "The ending after mart could be son or som. The last di is tight against the edge and leads into 8."
     },
     {
       "n": 8,
-      "text": "chastiglia(?) / montalban duno e daltro / chastello di cherbes(?) / alfanbras(?) / la rombla(?)",
-      "conf": 0.68,
-      "note": "Il primo nome completa las chuevas di della riga 7."
+      "text": "chastiglia / montalban duno e daltro / chastello di charbes(?) / asinbruj(?) / carombla /",
+      "conf": 0.76,
+      "note": "The penultimate name has a tall s and a series of low joined strokes. Also possible asenbrij."
     },
     {
       "n": 9,
-      "text": "ponte arudo(?) / meschit / valda choibos(?) / breangrna(?) / cammolo(?) / orobios(?) / dalucena(?)",
-      "conf": 0.49
+      "text": "parte(?) arido(?) / meschit / valda(?) choibos(?) / buengna(?) / d[...]olo / orobios / saluera(?) /",
+      "conf": 0.57,
+      "note": "First pair possibly porte arido. The name between buengna and orobios has a dark initial with a cross stroke."
     },
     {
       "n": 10,
-      "text": "tutti questi luoghi sono maglona(?) alla serra / e parte sono nel chanpo d",
-      "conf": 0.76,
-      "note": "Ultima d isolata: nome spezzato fra 10 e 11. Lettura molto incerta di maglona."
+      "text": "tutti qu(e)sti luoghi sono maghona(?) alla serra / e parte sono nel chanpo d",
+      "conf": 0.84,
+      "note": "The word after sono looks like maghona. The final d continues with rocha in 11."
     },
     {
       "n": 11,
-      "text": "arocha(?) e an(n)o buone lane",
-      "conf": 0.8,
-      "note": "Continua il nome darocha, spezzato fra i riquadri 10 e 11; attacco poco chiaro."
+      "text": "rocha e an(n)o buone lane",
+      "conf": 0.95,
+      "note": "Continuation of 10. A bar spans the middle of anno."
     },
     {
       "n": 12,
-      "text": "fontes(?) / sentet(?) / chontalonbos(?) / latorna(?) / tornos / valle sa(n)marti / charchomo(?)",
-      "conf": 0.58,
-      "note": "La grande iniziale f ha un tratto isolato nel riquadro 13; parola trascritta qui per intero."
+      "text": "ontes / sentet / chantalonbos(?) / latorna / tornos / valle sa(n) marti / charchomo(?) /",
+      "conf": 0.81,
+      "note": "The initial f of fontes is in box 13. The end of the last name could also be -onno."
     },
     {
       "n": 13,
-      "text": "",
-      "conf": 0.95,
-      "note": "Frammento della grande iniziale f della riga 12; nessun testo autonomo."
+      "text": "f",
+      "conf": 0.99,
+      "note": "Large looping initial of fontes, split from box 12."
     },
     {
       "n": 14,
-      "text": "villafiancha(?) / luge(?) / vielle(?) / Jurevella(?) / ondria(?) / torregnes(?) / elpou / chaminreal(?)",
-      "conf": 0.53
+      "text": "villafrancha / ligro(?) / vello / juverella(?) / ambria(?) / torregno(?) / el pou(?) / chamin real /",
+      "conf": 0.71,
+      "note": "The second name has a loop below the line. The final strokes of pou look like a w."
     },
     {
       "n": 15,
-      "text": "forenos(?) / e lorca(?) / gualba(?) / los chonteros(?) di valdefoneto(?) / sori(?) del puerto / fonelas(?)",
-      "conf": 0.54
+      "text": "forens(?) / clara / ghualba(?) / los chontes di val di santo(?) / sonj(?) del puerto / foruelas(?) /",
+      "conf": 0.68,
+      "note": "The pair after val could read di sarto. The final name has a large looped f."
     },
     {
       "n": 16,
-      "text": "tinpros(?) / ridala(?) / gualrubino(?) / fuset / chalperdes(?) / toralba(?) delguero(?) / orios",
-      "conf": 0.51
+      "text": "tustos(?) / sedala(?) / ghualebins(?) / fuset / chalpenes(?) / torabba / de lagrueres(?) / orrios(?) /",
+      "conf": 0.59,
+      "note": "The first name may read tustos or tustas. The loops in torabba resemble bb or lb. The group after de is faint."
     },
     {
       "n": 17,
-      "text": "font / palomar / churebes(?) / burebonghena(?) / [del: b[...]] benet(?) rba(?) / mainches(?)",
-      "conf": 0.52,
-      "note": "Parola cancellata con un tratto spesso; dopo la cancellatura si distingue benet rba, forse un solo toponimo."
+      "text": "font / palomar / chuebes(?) / burebanghana(?) / [del: l[...]ch[...]] bernet(?) riba / maiches /",
+      "conf": 0.68,
+      "note": "A heavy horizontal stroke obscures nearly all of the name before bernet riba. The fourth name may read burbanghana."
     },
     {
       "n": 18,
       "text": "+ Sono tutti luoghi dellalda(?) di darocha e sono tutte bonissime lane",
-      "conf": 0.86,
-      "note": "dellalda potrebbe essere dellaldea; non integro la vocale dubbia."
+      "conf": 0.88,
+      "note": "The middle group looks like dellalda or delle alda. The second d of di darocha is clear."
     },
     {
       "n": 19,
       "text": "+",
-      "conf": 0.99,
-      "note": "Segno di paragrafo isolato, riferito alla lista della riga 20."
+      "conf": 0.76,
+      "note": "Curved X-like marginal sign before the line in box 20. It may be an initial."
     },
     {
       "n": 20,
-      "text": "vlalua(?) / agutonta(?) / cholabnos(?) / barachona(?) / vincho(?) / noreos(?) / agudos(?) / alrama / fonti",
-      "conf": 0.51
+      "text": "olalia(?) / e chutanta(?) / choladnos(?) / barchana(?) / luncho / noros / ochodos / aluema(?) / fonte",
+      "conf": 0.61,
+      "note": "The second place may read chutonta. The last word joins fria in 21."
     },
     {
       "n": 21,
-      "text": "faro / beracha(?) / alcholad(?) / di perasorva(?) / sonmarti(?) di doalchonate(?) / Sono del chanpo",
-      "conf": 0.57
+      "text": "fria / lecha(?) / alcholad(?) / di pena sarva(?) / sa(n) marti di valcho(n)ate(?) / Sono del chanpo",
+      "conf": 0.68,
+      "note": "Continuation of fonte from 20. A small raised arc is visible over cho. The last phrase continues in 22."
     },
     {
       "n": 22,
-      "text": "di sorcha(?) sono tutte buone lane e aviene(?) delle vantaggiate(?)",
-      "conf": 0.75
+      "text": "di rocha sono tutte buone lane e anene(?) delle vantaggiate(?)",
+      "conf": 0.81,
+      "note": "The faint word after e could be amene. The last word has two looped descenders."
     },
     {
       "n": 23,
-      "text": "Quinto(?) / ombel / fonte di gallo(?) / o / di salino(?) / borgia / Sono luoghi di ribiera",
-      "conf": 0.7
+      "text": "Burito(?) / ambel / fonte di sallo / o / de salues(?) / borgia / Sono luoghi di ribiera",
+      "conf": 0.79,
+      "note": "The large detached initial looks like B. The following letters could also read urto."
     },
     {
       "n": 24,
-      "text": "roe(?) pesso(?) arreio(?) e non sono si buone chome di serra",
-      "conf": 0.68,
-      "note": "Prime tre parole molto dubbie; la frase continua la riga 23."
+      "text": "ioe(?) p(r)esso a rrio(?) e non sono si buone chome di serra",
+      "conf": 0.82,
+      "note": "The opening looks like ioe or roe. A return stroke crosses the p of pesso."
     },
     {
       "n": 25,
-      "text": "Cetrarao(?) / monte negre / villabella / charamone(?) / nonuqua(?) / gualchonovios(?) / fonbonc(?)",
-      "conf": 0.51,
-      "note": "Grande C iniziale separata dal resto della prima parola."
+      "text": "Cetareas(?) / monte negre / villabella / charamone(?) / novara(?) / ghuaschonsias(?) / fonbona(?) /",
+      "conf": 0.65,
+      "note": "First name has an isolated C. There is a blot in the middle of the name after charamone."
     },
     {
       "n": 26,
-      "text": "nel chanpo di chaligante(?) sono lani(?) chomuni e no(n) molte buone",
-      "conf": 0.78
+      "text": "nel chanpo di chaligante(?) sono lani chomuni e no(n) molte buone",
+      "conf": 0.83,
+      "note": "The end of the place name is pale. The first letter of sono looks like a long s with a small attached o."
     },
     {
       "n": 27,
-      "text": "+ pula / origna(?) / ferara(?) / lamora(?)   vesa / anodim(?) / chousa(?) / choutros(?)",
-      "conf": 0.59,
-      "note": "Il riquadro attraversa tre colonne: sinistra pula/origna; centro ferara/lamora; destra vesa/anodim/chousa/choutros. Lo spazio prima di vesa rende la separazione fra colonne."
+      "text": "Epila / oregna(?) ferara(?) / lomana(?) / vesa(?) / anadon(?) / chousa(?) / chortes /",
+      "conf": 0.69,
+      "note": "One box covers the first row of all three columns. The middle begins with ferara and the right with vesa. Two names in the middle have heavy ink."
     },
     {
       "n": 28,
-      "text": "+ elformoni(?) / chorba(?)",
-      "conf": 0.57,
-      "note": "Colonna sinistra."
+      "text": "Elforman(?) / chorba /",
+      "conf": 0.65,
+      "note": "Left column of row 2, split across 28–30. The detached initial could also be A."
     },
     {
       "n": 29,
-      "text": "merchatal(?) / chastrelieto(?)",
-      "conf": 0.62,
-      "note": "Colonna centrale."
+      "text": "merchatal(?) / chasteletes /",
+      "conf": 0.78,
+      "note": "Middle column of row 2, split across 28–30. The first name may read merchetal."
     },
     {
       "n": 30,
-      "text": "monba(?) / mannola(?) / alinnes(?)",
-      "conf": 0.53,
-      "note": "Colonna destra."
+      "text": "monba / marmola(?) / alimes(?) /",
+      "conf": 0.72,
+      "note": "Right column of row 2, split across 28–30. The middle name fades toward the end."
     },
     {
       "n": 31,
-      "text": "Longros(?) / chevarina(?)",
-      "conf": 0.56,
-      "note": "Colonna sinistra."
+      "text": "Longras / charearina(?)",
+      "conf": 0.72,
+      "note": "Left column of row 3, split across 31–33. The low strokes after char are hard to separate."
     },
     {
       "n": 32,
-      "text": "+ gielore(?) / los pines(?)",
-      "conf": 0.55,
-      "note": "Colonna centrale."
+      "text": "e Jblor(?) / lochumes(?) /",
+      "conf": 0.54,
+      "note": "Middle column of row 3, split across 31–33. The first three forms may belong together as ejblor."
     },
     {
       "n": 33,
-      "text": "monte forte / valdenos(?) / fonta",
-      "conf": 0.72,
-      "note": "Colonna destra; fonta potrebbe continuare con il primo frammento di 36."
+      "text": "monte forte / val de nes(?) / santa",
+      "conf": 0.82,
+      "note": "Right column of row 3, split across 31–33. Santa appears to continue in 36."
     },
     {
       "n": 34,
-      "text": "Rodono(?) / pennacha(?)",
-      "conf": 0.58,
-      "note": "Colonna sinistra."
+      "text": "Rodano / panicha(?)",
+      "conf": 0.8,
+      "note": "Left column of row 4, split across 34–36. The name following Rodano may read pannicha."
     },
     {
       "n": 35,
-      "text": "Santa asa(?) di no(n)cheros(?)",
-      "conf": 0.57,
-      "note": "Colonna centrale; segno abbreviativo sopra no."
+      "text": "Santa asa(?) di no(n)cheres(?) /",
+      "conf": 0.59,
+      "note": "Middle column of row 4, split across 34–36. A short bar stands over no. The first letter of asa is heavily inked."
     },
     {
       "n": 36,
-      "text": "mirs(?) / nogueros(?) / lonlone(?)",
-      "conf": 0.51,
-      "note": "Colonna destra; primo frammento forse completa fonta della riga 33."
+      "text": "meris(?) / noghares / lombrere(?) /",
+      "conf": 0.66,
+      "note": "Right column of row 4, split across 34–36. The opening strokes may continue santa in 33. The third name could be lombere."
     },
     {
       "n": 37,
-      "text": "+ el munistero(?) della serra",
-      "conf": 0.8,
-      "note": "Colonna sinistra."
+      "text": "El munistero(?) della serra",
+      "conf": 0.86,
+      "note": "Left column of row 5, split across 37–39. The first vowel after m is a series of short strokes."
     },
     {
       "n": 38,
-      "text": "los chuels(?) / mesquita",
-      "conf": 0.73,
-      "note": "Colonna centrale."
+      "text": "Loschos(?) / mesquita /",
+      "conf": 0.85,
+      "note": "Middle column of row 5, split across 37–39. The vowel between ch and the tall final s is open."
     },
     {
       "n": 39,
-      "text": "loisma(?) / villadelgi(?) / villoreala(?)",
-      "conf": 0.54,
-      "note": "Colonna destra."
+      "text": "lo isma(?) / villa delzi(?) / villareale /",
+      "conf": 0.7,
+      "note": "Right column of row 5, split across 37–39. The first group may be a single name, loisma."
     },
     {
       "n": 40,
       "text": "Morella / e davel(?)",
-      "conf": 0.7,
-      "note": "Colonna sinistra; segmentazione della seconda voce dubbia."
+      "conf": 0.77,
+      "note": "Left column of row 6, split across 40–42. The first letter after e resembles a looped d or capital s."
     },
     {
       "n": 41,
-      "text": "para fitta / alchoberes(?)",
-      "conf": 0.7,
-      "note": "Colonna centrale."
+      "text": "Pera fitta / alchoberes(?) /",
+      "conf": 0.8,
+      "note": "Middle column of row 6, split across 40–42. The ending of the second name could also be -ers."
     },
     {
       "n": 42,
-      "text": "marmor(?) / torromilla(?) / finoquimas(?)",
-      "conf": 0.53,
-      "note": "Colonna destra."
+      "text": "marmur(?) / toramilla(?) / fino guinins(?) /",
+      "conf": 0.55,
+      "note": "Right column of row 6, split across 40–42. The last name has a faint beginning and a long run of minims before the final s."
     },
     {
       "n": 43,
-      "text": "Vistabella / alondies(?)",
-      "conf": 0.71,
-      "note": "Colonna sinistra."
+      "text": "Vistabella / alandien(?)",
+      "conf": 0.76,
+      "note": "Left column of row 7, split across 43–45. The second name could also end in -ier."
     },
     {
       "n": 44,
-      "text": "lorequirrola(?) / el mamon(?)",
-      "conf": 0.53,
-      "note": "Colonna centrale."
+      "text": "larquirola(?) / almanar(?) /",
+      "conf": 0.69,
+      "note": "Middle column of row 7, split across 43–45. The first name could read larquiuola."
     },
     {
       "n": 45,
-      "text": "ridelerguero(?) / Santo e Juro(?) di",
+      "text": "ribaleggio(?) / Santo e Jus(?) di",
       "conf": 0.57,
-      "note": "Colonna destra; frase o toponimo prosegue nella riga 48."
+      "note": "Right column of row 7, split across 43–45. Two small loops descend in the first name, possibly ribalegogio. The last di leads into 48."
     },
     {
       "n": 46,
-      "text": "Chosos(?) / delaodecs(?)",
-      "conf": 0.51,
-      "note": "Colonna sinistra; possibile Chodos per il primo nome."
+      "text": "Chosos(?) / de laodees(?)",
+      "conf": 0.58,
+      "note": "Left column of row 8, split across 46–48. Both long letters look like s. Also possible de laodecs."
     },
     {
       "n": 47,
-      "text": "chous(?) / mones(?) / elbis(?)",
-      "conf": 0.59,
-      "note": "Colonna centrale."
+      "text": "Chos(?) / mones / albes(?) /",
+      "conf": 0.73,
+      "note": "Middle column of row 8, split across 46–48. All three names end with a long s."
     },
     {
       "n": 48,
-      "text": "la fima(?) fararola(?)",
-      "conf": 0.5,
-      "note": "Colonna destra; continua la riga 45."
+      "text": "llasina(?) ferarola(?)",
+      "conf": 0.61,
+      "note": "Right column of row 8, split across 46–48. Two tall loops follow di in 45. The strokes after f are quite pale."
     },
     {
       "n": 49,
-      "text": "+ Sono in somoncha(?)   + Sono molt(o) buoni luoghi e buone lane",
-      "conf": 0.79,
-      "note": "Due note distinte nello stesso riquadro: la prima sotto la colonna sinistra; la seconda sotto le altre due colonne. La prima chiusa resta dubbia."
+      "text": "+ Sono in chomarcha + Sono moti(?) buoni luoghi e buone lane",
+      "conf": 0.91,
+      "note": "One box contains two separate closing notes, the first under the left column and the second under the other two. No clear l in moti."
     },
     {
       "n": 50,
-      "text": "[...] russa(?) / modesos(?) / chodes(?) / valnasel(?) / channas(?) / vios(?) / chenales(?) / rovilos(?) / magrit(?)",
-      "conf": 0.5,
-      "note": "Attacco con grande iniziale e tratto discendente, non risolto."
+      "text": "Jn Arussa(?) / modesos(?) / chodes / valvasil(?) / charras(?) / vues / chemeles(?) / rovilos / mazaret(?) /",
+      "conf": 0.64,
+      "note": "The opening may be one name. There is a second high initial after Jn. The two middle strokes of valvasil are closely joined."
     },
     {
       "n": 51,
-      "text": "Duelo(?) / moranso(?) / andro(?) / lamia(?) / luson / arganto(?) / la rota / la ruba / lantinsela(?)",
-      "conf": 0.56
+      "text": "Siruoles(?) / maranso(?) / Judes / lamia / luson / anguita / larata / la riba / cortesola(?) /",
+      "conf": 0.76,
+      "note": "The opening looks like S with a horizontal stroke, as in Sono. The name after it ends in a long s and o."
     },
     {
       "n": 52,
-      "text": "blanes / out arualt(?) / ribo ronda / sirachosa(?) / argalio(?) / egura(?) / f[...]nores",
-      "conf": 0.48,
-      "note": "Ultimo toponimo non risolto; incerta anche la separazione out arualt."
+      "text": "blanch(?) / ort arnalt(?) / ribo ronda / serachosa(?) / anchalio(?) / Yruera(?) / s[...]chuares /",
+      "conf": 0.55,
+      "note": "The letter after blan has a straight descender. The two names at the right are especially difficult, with an X-like initial and several intersecting loops."
     },
     {
       "n": 53,
-      "text": "chomalro(?) / falsa chalba(?) / chencho(?) rododo(?) / vtor(?) / domados(?) / choutro(?) / losomignos(?)",
-      "conf": 0.53
+      "text": "chanales / salsa chorba / chanpo rododo / utor / domados(?) / chortes / los anchos(?) /",
+      "conf": 0.77,
+      "note": "No clear n before the last d of rododo. The group after los may read amchos."
     },
     {
       "n": 54,
-      "text": "satto do(?) / villarroyo(?) / salnoge(?) / padella / tortonda / fomono(?) madea(?) / Somcho(?)",
-      "conf": 0.54
+      "text": "sotto dos / villareggio / salmaze(?) / padilla / tortonda / fomaro(?) mudea(?) / Sancha(?) /",
+      "conf": 0.75,
+      "note": "The two groups before the last slash are pale and separated by a gap. The end may read sancho."
     },
     {
       "n": 55,
-      "text": "arbussuelo(?) / almilare(?) del chotto(?) / medina / architondo(?) / carnell(?) // Sono fine",
-      "conf": 0.63,
-      "note": "Dopo la doppia barra comincia una frase che continua nella riga 56."
+      "text": "arbussuolo(?) / almular(?) del ghatto(?) / medina / achutamcho(?) / rambill(?) // Sono fine",
+      "conf": 0.66,
+      "note": "The beginning of del is retraced. The group before the double slash has two tall final loops. The comment continues in 56."
     },
     {
       "n": 56,
-      "text": "lani e del termine(?) darcelona(?)",
-      "conf": 0.62,
-      "note": "Continua Sono fine della riga 55; lettura e segmentazione delle ultime parole dubbie."
+      "text": "lani e del t(e)rmine(?) da medina",
+      "conf": 0.81,
+      "note": "Continuation of Sono fine in 55. A small dot occurs just after the t. The last group may also read damedina."
     },
     {
       "n": 57,
-      "text": "+ Sono tutti buoni luoghi e di buone lani sono del chanpo della mancha e della sierra(?)",
-      "conf": 0.87
+      "text": "+ Sono tutti buoni luoghi e di(?) buone lani sono del chanpo della mancha(?) e della serra /",
+      "conf": 0.9,
+      "note": "The group before buone is small and closely joined. The ink in mancha is faint."
     }
   ],
-  "page_note": "Elenchi di località e giudizi sulla qualità delle lane. Titolo in alto, numero di carta nel margine superiore destro. Testo inizialmente a piena larghezza; dal riquadro 27 al 48 tre colonne, delimitate e raccolte con tratti verticali. Il riquadro 49 comprende due note conclusive distinte. Da 50 riprende la lista a piena larghezza; 57 è una nota finale separata da spazio. I frammenti 13 e 19 sono rispettivamente parte di una iniziale e un segno di paragrafo. Lettura indipendente condotta sulle immagini; molte grafie dei toponimi rimangono incerte.",
-  "letterforms": "La legatura ch presenta spesso un ampio occhiello e un tratto discendente; non equivale necessariamente a g. La s lunga è alta e stretta; la s finale può avere forma ad occhiello. La i finale può scendere sotto il rigo. Le iniziali l e f hanno ampi svolazzi. Tratti orizzontali prolungano molte lettere finali senza costituire cancellature."
+  "page_note": "Heading at the top and a separate folio number at upper right. Slash-separated lists of places alternate with remarks on wool quality. The middle list has three columns divided by two vertical strokes. Box 27 spans all three, boxes 28–48 run across the rows, and 49 contains two closing comments. A full-width list follows, with a separate final line after a gap. Many place names have uncertain internal vowels and consonants. I kept the slash marks and recorded the detached initial of 12 separately in 13.",
+  "letterforms": "The ch ligature has a high loop and a long returning stroke below the line. Initial m can have a deep leftward tail. Final s alternates between a round double loop and a long descending stroke. The first letter of a place name often stands alone to the left of the ruling."
 }

@@ -6,13 +6,13 @@
   "read_fable": true,
   "read_astra": true,
   "compared": true,
-  "adj_fable": false,
+  "adj_fable": true,
   "adj_astra": true,
-  "merged": false,
+  "merged": true,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "adjudicating"
+  "stage": "consensus"
  },
  "002": {
   "lines": 0,
@@ -33,16 +33,16 @@
   "lines": 2,
   "text_lines": 1,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
-  "adj_fable": false,
-  "adj_astra": false,
-  "merged": false,
+  "compared": true,
+  "adj_fable": true,
+  "adj_astra": true,
+  "merged": true,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "consensus"
  },
  "004": {
   "lines": 0,
@@ -63,106 +63,106 @@
   "lines": 46,
   "text_lines": 43,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
+  "compared": true,
   "adj_fable": false,
-  "adj_astra": false,
+  "adj_astra": true,
   "merged": false,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "adjudicating"
  },
  "006": {
   "lines": 46,
   "text_lines": 46,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
+  "compared": true,
   "adj_fable": false,
-  "adj_astra": false,
+  "adj_astra": true,
   "merged": false,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "adjudicating"
  },
  "007": {
   "lines": 45,
   "text_lines": 44,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
+  "compared": true,
   "adj_fable": false,
-  "adj_astra": false,
+  "adj_astra": true,
   "merged": false,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "adjudicating"
  },
  "008": {
   "lines": 39,
   "text_lines": 39,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
+  "compared": true,
   "adj_fable": false,
-  "adj_astra": false,
+  "adj_astra": true,
   "merged": false,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "adjudicating"
  },
  "009": {
   "lines": 57,
   "text_lines": 54,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
+  "compared": true,
   "adj_fable": false,
-  "adj_astra": false,
+  "adj_astra": true,
   "merged": false,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "adjudicating"
  },
  "010": {
   "lines": 35,
   "text_lines": 33,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
+  "compared": true,
   "adj_fable": false,
-  "adj_astra": false,
+  "adj_astra": true,
   "merged": false,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "adjudicating"
  },
  "011": {
   "lines": 33,
   "text_lines": 30,
   "htr": true,
-  "read_fable": false,
+  "read_fable": true,
   "read_astra": true,
-  "compared": false,
+  "compared": true,
   "adj_fable": false,
-  "adj_astra": false,
+  "adj_astra": true,
   "merged": false,
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "adjudicating"
  },
  "012": {
   "lines": 31,
@@ -259,7 +259,7 @@
   "text_lines": 41,
   "htr": true,
   "read_fable": false,
-  "read_astra": true,
+  "read_astra": false,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -267,7 +267,7 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "unread"
  },
  "019": {
   "lines": 45,
@@ -276,20 +276,20 @@
   "read_fable": true,
   "read_astra": true,
   "compared": true,
-  "adj_fable": true,
+  "adj_fable": false,
   "adj_astra": true,
-  "merged": true,
-  "debate": true,
-  "arbitrated": true,
+  "merged": false,
+  "debate": false,
+  "arbitrated": false,
   "final": false,
-  "stage": "consensus"
+  "stage": "adjudicating"
  },
  "020": {
   "lines": 35,
   "text_lines": 34,
   "htr": true,
   "read_fable": false,
-  "read_astra": true,
+  "read_astra": false,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -297,14 +297,14 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "unread"
  },
  "021": {
   "lines": 46,
   "text_lines": 44,
   "htr": true,
   "read_fable": false,
-  "read_astra": true,
+  "read_astra": false,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -312,14 +312,14 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "unread"
  },
  "022": {
   "lines": 38,
   "text_lines": 36,
   "htr": true,
   "read_fable": false,
-  "read_astra": true,
+  "read_astra": false,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -327,14 +327,14 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "unread"
  },
  "023": {
   "lines": 57,
   "text_lines": 50,
   "htr": true,
   "read_fable": false,
-  "read_astra": true,
+  "read_astra": false,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -342,14 +342,14 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "unread"
  },
  "024": {
   "lines": 42,
   "text_lines": 42,
   "htr": true,
   "read_fable": false,
-  "read_astra": true,
+  "read_astra": false,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -357,14 +357,14 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "unread"
  },
  "025": {
   "lines": 57,
   "text_lines": 56,
   "htr": true,
   "read_fable": false,
-  "read_astra": true,
+  "read_astra": false,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -372,14 +372,14 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "unread"
  },
  "026": {
   "lines": 64,
   "text_lines": 63,
   "htr": true,
   "read_fable": false,
-  "read_astra": true,
+  "read_astra": false,
   "compared": false,
   "adj_fable": false,
   "adj_astra": false,
@@ -387,7 +387,7 @@
   "debate": false,
   "arbitrated": false,
   "final": false,
-  "stage": "reading"
+  "stage": "unread"
  },
  "027": {
   "lines": 67,
@@ -486,13 +486,13 @@
   "read_fable": true,
   "read_astra": true,
   "compared": true,
-  "adj_fable": true,
+  "adj_fable": false,
   "adj_astra": true,
-  "merged": true,
-  "debate": true,
-  "arbitrated": true,
+  "merged": false,
+  "debate": false,
+  "arbitrated": false,
   "final": false,
-  "stage": "consensus"
+  "stage": "adjudicating"
  },
  "034": {
   "lines": 36,
@@ -516,13 +516,13 @@
   "read_fable": true,
   "read_astra": true,
   "compared": true,
-  "adj_fable": true,
+  "adj_fable": false,
   "adj_astra": true,
-  "merged": true,
-  "debate": true,
-  "arbitrated": true,
+  "merged": false,
+  "debate": false,
+  "arbitrated": false,
   "final": false,
-  "stage": "consensus"
+  "stage": "adjudicating"
  },
  "036": {
   "lines": 31,
