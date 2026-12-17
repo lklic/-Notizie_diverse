@@ -9,7 +9,7 @@ Everything here is reproducible from the IIIF tiles in `../iiif/`.
 | 0 | Rebuild full-resolution page from IIIF tiles | `tools/stitch.py` | `full/NNN.jpg` (ignored by git) |
 | 1 | Baseline line segmentation (kraken 7, blla) + column-aware reading order | `kraken segment -bl`, `tools/crops.py` | `seg/NNN.json`, `packets/NNN/` (overview + per-line crops) |
 | 2 | Machine HTR (CATMuS-Medieval, kraken) — a weak but *independent* third reader that also gives character positions | `tools/htr.py` (run on the GPU host's CPUs) | `htr/NNN.json` |
-| 3 | Two **blind, independent** readings from line crops: Claude Fable 5.2 and GPT-6 Astra | superagents, `protocol/READER.md` | `readings/{fable,astra}/NNN.json` |
+| 3 | Two **blind, independent** readings from line crops: Claude Fable 5.2 and GPT-6.3 Astra | superagents, `protocol/READER.md` | `readings/{fable,astra}/NNN.json` |
 | 4 | Word-level alignment, disagreement list, auto-zoomed crop of every disagreement | `tools/compare.py`, `tools/disputes.py`, `tools/anon.py` | `compare/NNN.{json,md,anon.md}`, `disputes/NNN/` |
 | 5 | Two **independent adjudications** (Fable, Astra), readers anonymised as R1/R2 so neither favours its own family; evidence: crops, merchant-manual lexicon & parallels | `protocol/ADJUDICATOR.md` | `consensus/{fable,astra}/NNN.json` |
 | 6 | Merge: lines where both adjudicators agree are settled; the rest go to a debate file (adjudicators anonymised as A/B) | `tools/merge_consensus.py` | `consensus/merged/NNN.json`, `debate/NNN.md` |
@@ -43,3 +43,6 @@ Jobs that end without their output file are retried twice. Log: `work/drive.log`
 Readers and adjudicators run through superagents; Fable is used on the Claude seats under the balancer's
 weekly caps, Astra on the two Codex accounts. Work goes in small batches (a few leaves at a time) spread
 over days; `status.json` records each leaf's stage so any session can resume.
+
+## Model change (2026-12-17)
+Astra work was first run on `gpt-6-astra` because the older Codex CLI (0.163) did not list `gpt-6.3-astra`. After the CLI was updated to 0.178, every Astra reading and everything derived from it (both adjudications, debates, merges, translations) was moved to `work/archive/gpt-6-astra/` and redone with `gpt-6.3-astra`. The Fable readings were kept: they were made blind, without seeing the Astra output.

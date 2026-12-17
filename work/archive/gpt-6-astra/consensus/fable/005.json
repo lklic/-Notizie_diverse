@@ -1,0 +1,1493 @@
+{
+ "page": "005",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "2",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "folio number 2 inside an open loop, top right"
+  },
+  {
+   "n": 2,
+   "text": "Apresso sara scritto o(n)ni usanza di pesi di piu terre e altre chostume che",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "+"
+     ],
+     "chosen": "",
+     "why": "the X-like sign is this scribe's capital A (same sign opens 'Alchanare' in l.44 and 'Alissandria' on leaf 019); what follows is 'presso', so the sign is the A of Apresso, not a paragraph mark"
+    },
+    {
+     "options": [
+      "ri[...]",
+      "o(n)ni usanza(?)"
+     ],
+     "chosen": "o(n)ni usanza",
+     "why": "o with a dot/stroke above, then five minims (n-i-u), long s, a-n-z-a with looped z: 'o(n)ni usanza'; the standard heading formula"
+    },
+    {
+     "options": [
+      "dogni",
+      "di piu"
+     ],
+     "chosen": "di piu",
+     "why": "looped d (= di) + p with descender + i-u ending in a tailed stroke; no g"
+    },
+    {
+     "options": [
+      "chosine(?)",
+      "chostume"
+     ],
+     "chosen": "chostume",
+     "why": "ch-o-long s-t-u-m-e, same word as 'chostuma' in l.4; final 'che' is written out (c-h-e)"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "fragment box at the paper edge, no writing"
+  },
+  {
+   "n": 4,
+   "text": "i(n) merchatantia si chostuma e chome luna si chonfa e truova chon altra",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "usare(?) luna",
+      "e chome l una"
+     ],
+     "chosen": "e chome luna",
+     "why": "2-shaped 'e' sign followed by c-h-o-m-e; then l-u-n-a written as one word (elision left joined, see page_note)"
+    },
+    {
+     "options": [
+      "tenuta(?) chonaltra",
+      "truova chon altra"
+     ],
+     "chosen": "truova chon altra",
+     "why": "t-r-u-o + tall looped v + a; 'torna' is excluded by the tall v before the final a; chon altra divided as two words"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "La charicha in barzalona e q(uintali) 3 e lo q(uintale) e 4 rove e lla rova e lb 26 di barzalona",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ch[...]cha",
+      "charicha"
+     ],
+     "chosen": "charicha",
+     "why": "c-h-a-r-i-ch-a, the same word as in ll.7, 21, 22"
+    },
+    {
+     "options": [
+      "barçalona",
+      "barzalona"
+     ],
+     "chosen": "barzalona",
+     "why": "notation: the letter is the scribe's z with looped descender, written z on this leaf (as on leaf 019), not c-cedilla"
+    },
+    {
+     "options": [
+      "d(?) 2 al d(?)",
+      "q(uintali) 3 e lo q(uintale)"
+     ],
+     "chosen": "q(uintali) 3 e lo q(uintale)",
+     "why": "q with crossed descender twice; the numeral is the two-lobed 3 (the 2 of '26' on this line is the plain wave); carica = 3 quintali = 12 rove of 26 lb is the Barcelona system"
+    },
+    {
+     "options": [
+      "torna allaroba",
+      "rove e lla rova e"
+     ],
+     "chosen": "rove e lla rova e",
+     "why": "r-o-u-e with small u/v, then e-ll-a r-o + tall looped v + a, then e before the lb sign; the tall b-like letter is this scribe's v (cf. truova l.4), and 'rove' is spelt with plain u here and in l.8"
+    },
+    {
+     "options": [
+      "barçalona",
+      "barzalona"
+     ],
+     "chosen": "barzalona",
+     "why": "notation: the letter is the scribe's z with looped descender, written z on this leaf (as on leaf 019), not c-cedilla"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Lo marcho e oncie 8 e loncia e 16 argienti",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "o + four minims (n-c-i) + closed-bowl e with long tongue; c is a plain minim in this hand"
+    },
+    {
+     "options": [
+      "loncia",
+      "l oncia"
+     ],
+     "chosen": "loncia",
+     "why": "notation only: written as one word, elision left joined"
+    },
+    {
+     "options": [
+      "arghenti(?)",
+      "argienti"
+     ],
+     "chosen": "argienti",
+     "why": "a + two-part r + g + i-e-n-t-i; no h (no tail under the line); = Catalan argenços, 16 to the ounce"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "La rova grossa nelna(?) peso p(er) se son(n)o rove 1 1/4 di charicha e fa rove una",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Laroba",
+      "La rova"
+     ],
+     "chosen": "La rova",
+     "why": "large initial L + a, then r-o + tall v + a; tall looped letter = v (see l.5)"
+    },
+    {
+     "options": [
+      "nel no(stro)(?)",
+      "nelna(?)"
+     ],
+     "chosen": "nelna(?)",
+     "why": "n-e + looped l + n(or u)-a with no abbreviation mark; the letters are fairly clear but the word is not understood (sense perhaps 'non a peso per se')"
+    },
+    {
+     "options": [
+      "[...]",
+      "p(er) se"
+     ],
+     "chosen": "p(er) se",
+     "why": "p with looped cross-stroke + long s + e"
+    },
+    {
+     "options": [
+      "robe",
+      "rove"
+     ],
+     "chosen": "rove",
+     "why": "same word as 'rove' in ll.5 and 8"
+    },
+    {
+     "options": [
+      "ch[...]cha",
+      "charicha e"
+     ],
+     "chosen": "charicha e",
+     "why": "d(i) + charicha; before 'fa' a round e with a bar run into the cross-stroke of f"
+    },
+    {
+     "options": [
+      "robe",
+      "rova"
+     ],
+     "chosen": "rove",
+     "why": "r-o + tall v + the closed bowl with mid-height tongue = e, identical to 'rove' before 1 1/4 on the same line and unlike the a of 'fa' and 'una' beside it; grammar would want 'rova', the ink says 'rove'"
+    }
+   ],
+   "flag": "'fa rove una / grossa': the scribe wrote the plural before 'una'; continues in l.8"
+  },
+  {
+   "n": 8,
+   "text": "grossa e tali rove si vende la lana e fassi noli",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "tal robe",
+      "tali rove"
+     ],
+     "chosen": "tali rove",
+     "why": "t-a-l + tailed final i; r-o-u-e with small u (unambiguous v/u, not b)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "F",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "detached large initial F of l.10 (Fustani)"
+  },
+  {
+   "n": 10,
+   "text": "ustani bianchi di melano debbo(no) ess(ere) in barzalona longezza can(ne) 19 1/4",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di br(accia)(?) 45(?)",
+      "debbo(no) ess(ere)"
+     ],
+     "chosen": "debbo(no) ess(ere)",
+     "why": "d-e-b-b + open o with a long suspension dash, then e + double long s with a stroke through; no numeral here; the same 'debbo(no)' recurs in l.11"
+    },
+    {
+     "options": [
+      "barçalona largheçça(?)",
+      "barzalona longezza(?)"
+     ],
+     "chosen": "barzalona longezza",
+     "why": "L-o-n-g-e-zz-a: no h (no tail), round o after L; a piece measured in canne is a length"
+    }
+   ],
+   "flag": "UNANIMOUS READING CORRECTED: both readers give 19 1/2, but under the fraction bar stands the looped 4, identical to the 1/4 of l.7; the 1/2 of this hand is tick-bar-tick (ll.11, 13, 14). Read 19 1/4."
+  },
+  {
+   "n": 11,
+   "text": "Fustani neri debbo(no) tornare in detto luogho can(n)e 18 1/2",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di br(accia)(?) tornano",
+      "debbo(no) tornare"
+     ],
+     "chosen": "debbo(no) tornare",
+     "why": "same d-e-b-b-o + dash as in l.10; t-o-r-n-a-r-e with final e run on as a filler dash"
+    },
+    {
+     "options": [
+      "ditto",
+      "detto"
+     ],
+     "chosen": "detto",
+     "why": "the letter after d has the hook of e, not a plain minim"
+    },
+    {
+     "options": [
+      "1/2",
+      "1/4"
+     ],
+     "chosen": "1/2",
+     "why": "tick above the bar and a short straight tick below: the 1/2 form; no looped 4 under the bar (contrast ll.7 and 10)"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Pan(n)i di mellina can(n)e 15 e simile pan(n)i di vervi e choltrao tornano i(n) barzalo(na)",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "simile",
+      "bru[..]lle"
+     ],
+     "chosen": "simile",
+     "why": "the large letter is the crossed round S of 'Salsadella' (l.29), not B; then five minims (i-m-i), one tall l and e: S-i-m-i-l-e; no long s and no double l for 'bruselle'"
+    },
+    {
+     "options": [
+      "bruggia(?)",
+      "vervi(?)"
+     ],
+     "chosen": "vervi",
+     "why": "tall v + e + r + two minims + i with a tailed final stroke; no g descenders; 'panni di vervi' (Wervik) with Courtrai is the expected pairing"
+    },
+    {
+     "options": [
+      "choltrai",
+      "choltrao"
+     ],
+     "chosen": "choltrao",
+     "why": "the last letter is a closed round o, not the tailed final i"
+    },
+    {
+     "options": [
+      "barçalo(na)",
+      "barzalo(na)"
+     ],
+     "chosen": "barzalo(na)",
+     "why": "notation: the letter is the scribe's z with looped descender, written z on this leaf (as on leaf 019), not c-cedilla"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Pan(n)i di lirre tornano in detto luogho can(n)e 13 i(n) 13 1/2",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lira",
+      "lirre"
+     ],
+     "chosen": "lirre",
+     "why": "l-i + two r strokes + e with long tongue (Lier)"
+    },
+    {
+     "options": [
+      "ditto",
+      "detto"
+     ],
+     "chosen": "detto",
+     "why": "hooked e after d, as in l.11"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Pan(n)i mostivolieri tirano(?) can(n)e 7 1/2",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ci anno(?)",
+      "truoano(?)"
+     ],
+     "chosen": "tirano(?)",
+     "why": "short t + i + r + a (bowl and stem look like 'oo') + n + o; no ascender or u for 'truovano', and 'tirano' is the technical verb for the length a cloth measures; R2 gave it as an alternative"
+    },
+    {
+     "options": [
+      "1/2",
+      "1/4"
+     ],
+     "chosen": "1/2",
+     "why": "tick-bar-tick, same form as in ll.11 and 13; no 4 under the bar"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Pan(n)i borselle minori can(n)e 15 de grandi can(ne) 20",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "brusselle",
+      "borselle"
+     ],
+     "chosen": "borselle",
+     "why": "B-o-r-long s-e-ll-e: the o stands before the r, one s only"
+    },
+    {
+     "options": [
+      "de grandi",
+      "di grana"
+     ],
+     "chosen": "de grandi",
+     "why": "d with an e hook, then g-r-a-n + uncial d with looped ascender + tailed i; answers 'minori' (small ones 15, large ones 20)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Pan(n)i fiorentini cholla perse(?) torna i(n) detto luogho di barzalo(na) can(ne) 17 7/8",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cholle porse(?)",
+      "cholla perse(?)"
+     ],
+     "chosen": "cholla perse(?)",
+     "why": "cholla ends in a with base tail; then p + three minim strokes + long s + e: no round o, so not 'porse'; 'perse' (alt. 'purse', 'pinse') remains unexplained"
+    },
+    {
+     "options": [
+      "ditto",
+      "detto"
+     ],
+     "chosen": "detto",
+     "why": "hooked e after d"
+    },
+    {
+     "options": [
+      "barçalo(na)",
+      "barzalo(na)"
+     ],
+     "chosen": "barzalo(na)",
+     "why": "notation: the letter is the scribe's z with looped descender, written z on this leaf (as on leaf 019), not c-cedilla"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Passaggi di rodano prima albaro(n)(?) alla mota e a sangilio p(er) ciaschuno chorpo",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "allavio(?) allameta(?) casonglio(?)",
+      "allario(?) alla mota e a sangilio"
+     ],
+     "chosen": "albaro(n)(?) alla mota e a sangilio",
+     "why": "second and third places as R2: a-ll-a m-o-t-a, then e a + long s-a-n-g-i-l-i-o (same word opens l.19). First place is my own reading: a-l + a second tall letter with a bowl (b) + a-r-o with a stroke above = albaro(n), Albaron, the toll of the Petit Rhone that precedes La Motte and Saint-Gilles"
+    },
+    {
+     "options": [
+      "charpo(?)",
+      "chorpo(?)"
+     ],
+     "chosen": "chorpo",
+     "why": "ch + closed o + r + p + o, identical in l.19"
+    }
+   ],
+   "flag": "continues in l.18; 'chorpo' is clear as letters in both ll.17 and 19 but its sense (a load?) is not established"
+  },
+  {
+   "n": 18,
+   "text": "Grande o piccholo g(r)o(ssi) — d 4",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "some",
+      "grande"
+     ],
+     "chosen": "Grande",
+     "why": "6-shaped G (as in Ghodarole l.46) + r-a-n-d-e and a filler dash"
+    },
+    {
+     "options": [
+      "quintalo(?) s —",
+      "piccholo g(r)o(ssi)"
+     ],
+     "chosen": "piccholo g(r)o(ssi) —",
+     "why": "o p-i-cc-h-o-l-o; then the g with superscript o; a dash stands in the place of the number of grossi (kept, as R1 saw it)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "+ sangilio p(er) ciaschuno chorpo di spezieria g(r)o(ssi) 2",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "fornolio(?)",
+      "Sangilio"
+     ],
+     "chosen": "sangilio",
+     "why": "long s-a-n + sigma g + i-l-i-o, letter for letter the word of l.17"
+    },
+    {
+     "options": [
+      "speçierie s",
+      "spezieria g(r)o(ssi)"
+     ],
+     "chosen": "spezieria g(r)o(ssi)",
+     "why": "final a with base tail; sigma-shaped g with superscript o = g(r)o(ssi), the toll unit; not the soldi sign of ll.27-45"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "+ taraschona chostale di 4 q(ui)ntali dentrata e uscita g(r)o(ssi) 2 d 4",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dentrata",
+      "d intrata"
+     ],
+     "chosen": "dentrata",
+     "why": "d-e-n-t-r-a-t-a, vowel e; written as one word"
+    },
+    {
+     "options": [
+      "",
+      "d"
+     ],
+     "chosen": "",
+     "why": "after 'e' stands the tall heart-shaped initial v/u of 'uscita', not an uncial d"
+    },
+    {
+     "options": [
+      "s",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "g(r)o(ssi)",
+     "why": "sigma-shaped g with superscript o = g(r)o(ssi), the toll unit; not the soldi sign of ll.27-45"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "+ belchaire p(er) charicha di 4 q(ui)ntali g(r)o(ssi) 1 d 6",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "s",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "g(r)o(ssi)",
+     "why": "sigma-shaped g with superscript o = g(r)o(ssi), the toll unit; not the soldi sign of ll.27-45"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "+ darli p(er) charicha di 3 q(ui)ntali g(r)o(ssi) 3",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "s",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "g(r)o(ssi)",
+     "why": "sigma-shaped g with superscript o = g(r)o(ssi), the toll unit; not the soldi sign of ll.27-45"
+    }
+   ],
+   "flag": "both numerals are the two-lobed 3; a filler dash follows the last 3 (no denari)"
+  },
+  {
+   "n": 23,
+   "text": "+ daghuamorta chosi di poisso(?) chosi di passo chome dentrata e uscita d 2 p(er) lb",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "dagua morta(?)",
+      "d aghuamorta"
+     ],
+     "chosen": "daghuamorta",
+     "why": "d-a-g-h-u-a-m-o-r-t-a with gh and two-part r, one word (Aigues-Mortes)"
+    },
+    {
+     "options": [
+      "poso(?)",
+      "poisso(?)"
+     ],
+     "chosen": "poisso(?)",
+     "why": "p-o + one minim + double long s + o; an extra minim against 'posso/poso' (sense probably 'di posa', goods that stop, against 'di passo')"
+    },
+    {
+     "options": [
+      "dentrata",
+      "d entrata"
+     ],
+     "chosen": "dentrata",
+     "why": "notation only: written as one word"
+    },
+    {
+     "options": [
+      "",
+      "d"
+     ],
+     "chosen": "",
+     "why": "tall initial v/u of 'uscita' directly after 'e', as in l.20"
+    },
+    {
+     "options": [
+      "d",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "d",
+     "why": "looped d with descending stroke, the denari sign of l.20 ('d 4'), not the sigma g with superscript o"
+    },
+    {
+     "options": [
+      "lb(?)",
+      "c(haricha)"
+     ],
+     "chosen": "lb",
+     "why": "tall looped l + b bowl crossed by a long stroke = lb; '2 denari per lira' is an ad valorem duty, where a charge per carica would use the charicha of ll.21-22 written out"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "Lane di sa matteo di buo(n) luoghi e belle lani e in chomi(n)ciaremo alle lani di",
+   "conf": 0.72,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sanmatteo",
+      "sa matteo"
+     ],
+     "chosen": "sa matteo",
+     "why": "long s-a then m (three minims) a-tt-e-o: no n and no macron here (the macron is present in l.25)"
+    },
+    {
+     "options": [
+      "lani(?)",
+      "lane"
+     ],
+     "chosen": "lani",
+     "why": "ends in the dotted, tailed final i, unlike the e with tongue of the opening 'Lane'"
+    },
+    {
+     "options": [
+      "chomi(n)ciamento",
+      "chom(un)e(?) vanno(?)"
+     ],
+     "chosen": "chomi(n)ciaremo",
+     "why": "cho + m-i with macron + c-i-a-r-e-m-o: one word, no t, ending -remo; with the preceding 'in' = inchominciaremo, 'we shall begin with the wools of'"
+    },
+    {
+     "options": [
+      "lani",
+      "lane"
+     ],
+     "chosen": "lani",
+     "why": "tailed final i again"
+    }
+   ],
+   "flag": "'in chomi(n)ciaremo' is one verb written in two parts; sentence continues in l.25"
+  },
+  {
+   "n": 25,
+   "text": "Clerziana(?) / Laguana(?) e sa(n) matteo di barzalona",
+   "conf": 0.42,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "perpiana(?)",
+      "Clergiana(?)"
+     ],
+     "chosen": "Clerziana(?)",
+     "why": "two tall letters (C-l or C-h) + e-r + a letter with the looped descender of the z of 'barzalona' + i-a-n-a; not p-e-r-p; place not identified, and not the same letters as 'Cierviera' in l.26"
+    },
+    {
+     "options": [
+      "largiana(?)",
+      "Laguana(?)"
+     ],
+     "chosen": "Laguana(?)",
+     "why": "L-a + descender letter (g or z) + two minims + a-n-a; no r; 'Lagnana'/'Lazuana' equally possible, 'Lagiana' (l.37) would have one minim only"
+    },
+    {
+     "options": [
+      "barçalona",
+      "barzalona"
+     ],
+     "chosen": "barzalona",
+     "why": "notation: the letter is the scribe's z with looped descender, written z on this leaf (as on leaf 019), not c-cedilla"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Cierviera sono le migliori a da ro(ve) 400 pesa a(?) 2 ro(ve) ed a di spesa del sa",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Cervuna(?)",
+      "Cierviana"
+     ],
+     "chosen": "Cierviera",
+     "why": "round C + i-e-r + tall v + i + open e + r + a: the letter before the last is a single r stroke, not n, and the vowel before it is an open e, not a closed a; = Cervera (del Maestre), with Tuscan -iera; same spelling in l.34"
+    },
+    {
+     "options": [
+      "ada lb(?)",
+      "a da r(ove)"
+     ],
+     "chosen": "a da ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "",
+      "di(?) 2 r(ove) ed"
+     ],
+     "chosen": "a(?) 2 ro(ve) ed",
+     "why": "alpha-shaped glyph before 2: read 'a' with R1 on the parallel of 'pesa a ro(ve) 2' in ll.28-29, but the form is unusual; then 2, r with superscript o, 'ed'"
+    },
+    {
+     "options": [
+      "2 lb(?) e da",
+      ""
+     ],
+     "chosen": "a di spesa",
+     "why": "'ed a di spesa': e-d, a, looped d (= di), spesa, as R2"
+    },
+    {
+     "options": [
+      "di sa-",
+      "del sa"
+     ],
+     "chosen": "del sa",
+     "why": "d-e-l + s-a; the word is completed by 'cho' in l.27"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "cho insino a panischola s 1 i(n) s 1 d 3",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "insino apanis(ch)ola(?) f",
+      "infino a panischola s"
+     ],
+     "chosen": "insino a panischola s",
+     "why": "the tall letter has no cross-stroke (contrast the f of 'fino' in l.28): insino, as on leaf 019; p-a-n-i-long s-ch-o-l-a written in full (Peniscola); preposition a separated, no (?) needed; soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    },
+    {
+     "options": [
+      "",
+      "i(n)"
+     ],
+     "chosen": "i(n)",
+     "why": "i under an arc between the two sums, the usual 'in' of a price range"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Challa(?) a da ro(ve) 300 buona pesa a ro(ve) 2 a di spesa s 2 sacho di porto fino a panischola",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Cigalle(?) ada lb(?)",
+      "Challa(?) a da r(ove)"
+     ],
+     "chosen": "Challa(?) a da ro(ve)",
+     "why": "round C (its inner stroke belongs to the capital, as in l.26) + h with tail + a-ll-a; the vowel after h is a closed a, which speaks against 'Chulla' (Culla); the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "ar(robe)(?)",
+      "a r(ove)"
+     ],
+     "chosen": "a ro(ve)",
+     "why": "a + small r with superscript o"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    },
+    {
+     "options": [
+      "apanis(ch)ola(?)",
+      "a panischola"
+     ],
+     "chosen": "a panischola",
+     "why": "p-a-n-i-long s-ch-o-l-a written in full (Peniscola); preposition a separated, no (?) needed"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Salsadella a da ro(ve) 700 buone pesa a ro(ve) 2 e di spesa s 2 sacho di porto fino a panischola",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ada lb(?)",
+      "a da r(ove)"
+     ],
+     "chosen": "a da ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the closed bowl with a horizontal dash from mid-height, identical to the endings of 'chattivissime lane' (l.41, plural certain); the true -a of l.28 'buona' has a short down-turned tail"
+    },
+    {
+     "options": [
+      "ar(robe)(?)",
+      "a r(ove)"
+     ],
+     "chosen": "a ro(ve)",
+     "why": "a + small r with superscript o"
+    },
+    {
+     "options": [
+      "",
+      "a"
+     ],
+     "chosen": "",
+     "why": "e + looped d (= di) + spesa: no separate a between them (contrast 'a di spesa' in l.28)"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    },
+    {
+     "options": [
+      "saccho(?)",
+      "sache(?)"
+     ],
+     "chosen": "sacho",
+     "why": "round S-a + one c minim + h with tail + o: a single c (the second minim is the stem of a), and the final vowel is o as in l.28"
+    },
+    {
+     "options": [
+      "apanis(ch)ola(?)",
+      "a panischola"
+     ],
+     "chosen": "a panischola",
+     "why": "p-a-n-i-long s-ch-o-l-a written in full (Peniscola); preposition a separated, no (?) needed"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Las chovins(?)",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Leschovins(?)",
+      "Las choevins(?)"
+     ],
+     "chosen": "Las chovins(?)",
+     "why": "second letter is a closed a (Las); after 'cho' a v-like letter, about five minims and a round final s; the minims cannot be resolved (chovins / chovenis); probably Les Coves"
+    }
+   ],
+   "flag": "left-column name joined by a brace with box 32 to the note in box 31"
+  },
+  {
+   "n": 31,
+   "text": "di piano sono buone lani",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "digiono(?)",
+      "di piano"
+     ],
+     "chosen": "di piano",
+     "why": "looped d + p with descender + i + a (bowl and detached stem) + n-o"
+    },
+    {
+     "options": [
+      "buone lani(?)",
+      "buona lane"
+     ],
+     "chosen": "buone lani",
+     "why": "e with mid-height tongue after 'sono'; lani with tailed final i"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "Laguana(?)",
+   "conf": 0.35,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Lacena(?)",
+      "Laguana(?)"
+     ],
+     "chosen": "Laguana(?)",
+     "why": "L with long foot + a + a bowl-and-descender letter (g, not c) + minims + a-n-a; apparently the second name of l.25; minims unclear (Lagnana / Lagiena also possible)"
+    }
+   ],
+   "flag": "left-column name under box 30, same brace"
+  },
+  {
+   "n": 33,
+   "text": "Panischola da ro(ve) 200 tenghono un pocho di terra pesa a ro(ve) 2 e chostumolle(?)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "lb(?)",
+      "r(ove)"
+     ],
+     "chosen": "ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "un pocho",
+      "li(?) poche(?)"
+     ],
+     "chosen": "un pocho",
+     "why": "tall heart-shaped initial u + n; p-o-ch-o with closed final o"
+    },
+    {
+     "options": [
+      "terra",
+      "stana(?)"
+     ],
+     "chosen": "terra",
+     "why": "looped d (= di) + t-e-rr-a; wool that 'holds a little earth'"
+    },
+    {
+     "options": [
+      "ar(robe)(?)",
+      "a r(ove)"
+     ],
+     "chosen": "a ro(ve)",
+     "why": "a + small r with superscript o"
+    },
+    {
+     "options": [
+      "molle(?)",
+      "m[..]olla"
+     ],
+     "chosen": "chostumolle(?)",
+     "why": "after 'cho' one long s joined to six minims (t-u-m) + o-ll-e with e-dash: one word 'chostumolle' rather than 'chosi' + a second word (no dotted i after the s, unlike 'chosi' in l.23); the verb 'chostumare' is in the heading (l.4)"
+    }
+   ],
+   "flag": "continues in l.34: 'e chostumolle(?) vendere chome q(ue)lla di cierviera'"
+  },
+  {
+   "n": 34,
+   "text": "vendere chome q(ue)lla di cierviera",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vendere",
+      "vendiva(?)"
+     ],
+     "chosen": "vendere",
+     "why": "v-e-n-d-e-r-e with filler dash"
+    },
+    {
+     "options": [
+      "quelle",
+      "q(ue)lla"
+     ],
+     "chosen": "q(ue)lla",
+     "why": "q with stroke + ll + a with base tail"
+    },
+    {
+     "options": [
+      "cervuna(?)",
+      "cierviana"
+     ],
+     "chosen": "cierviera",
+     "why": "c-i-e-r-v-i-e-r-a, the name of l.26: open e and single r stroke before the final a"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Banicharlot(?) da ro(ve) 150 chattivissime a di porto a panischola d 8 sacho",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Bancharlet(?)",
+      "Benicharlot(?)"
+     ],
+     "chosen": "Banicharlot(?)",
+     "why": "tall hooked B + a closed bowl (a rather than e) + three minims + ch-a-r-l-o-t: ending -lot with closed o (R2); whether the three minims are n-i or the stem of a + n cannot be settled; Benicarlo"
+    },
+    {
+     "options": [
+      "lb(?)",
+      "r(ove)"
+     ],
+     "chosen": "ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "sottilissime",
+      "chattivissima"
+     ],
+     "chosen": "chattivissime",
+     "why": "begins with c + h with tail, then a-tt-i-v-i-ss-i-m: chattiv-, not sottil-; the ending is the e with mid-height dash, as in l.41"
+    },
+    {
+     "options": [
+      "apanis(ch)ola(?)",
+      "a panischola"
+     ],
+     "chosen": "a panischola",
+     "why": "p-a-n-i-long s-ch-o-l-a written in full (Peniscola); preposition a separated, no (?) needed"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "Chalig(?) da ro(ve) 300 buone pesa a rova a di porto a panischola d 12 i(n) 15 sacho",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Cigali(?)",
+      "Chalig(?)"
+     ],
+     "chosen": "Chalig(?)",
+     "why": "round C + h with tail + a-l-i + a final descender letter (g, or a second tailed i); Calig"
+    },
+    {
+     "options": [
+      "lb(?)",
+      "r(ove)"
+     ],
+     "chosen": "ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the closed bowl with a horizontal dash from mid-height, identical to the endings of 'chattivissime lane' (l.41, plural certain); the true -a of l.28 'buona' has a short down-turned tail"
+    },
+    {
+     "options": [
+      "aroba",
+      "a rova(?)"
+     ],
+     "chosen": "a rova",
+     "why": "a, then r + blotted o + tall v + a written out, with a long approach stroke over the v; no numeral"
+    },
+    {
+     "options": [
+      "apanis(ch)ola(?)",
+      "a panischola"
+     ],
+     "chosen": "a panischola",
+     "why": "p-a-n-i-long s-ch-o-l-a written in full (Peniscola); preposition a separated, no (?) needed"
+    },
+    {
+     "options": [
+      "saccho(?)",
+      "sache(?)"
+     ],
+     "chosen": "sacho",
+     "why": "single c, final o (see l.29)"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "La giana da ro(ve) 250 buone pesa a ro(ve) 2 i(n) 2 di porto a panischola s 1 1/2 i(n) s 2 sacho",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "La giana(?)",
+      "Lagiana"
+     ],
+     "chosen": "La giana",
+     "why": "L-a-g-i-a-n-a, all letters clear (La Jana); article divided from the name as in 'La charicha', 'La rova'"
+    },
+    {
+     "options": [
+      "lb(?)",
+      "r(ove)"
+     ],
+     "chosen": "ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the closed bowl with a horizontal dash from mid-height, identical to the endings of 'chattivissime lane' (l.41, plural certain); the true -a of l.28 'buona' has a short down-turned tail"
+    },
+    {
+     "options": [
+      "ar(robe)(?)",
+      "a r(ove)"
+     ],
+     "chosen": "a ro(ve)",
+     "why": "a + small r with superscript o"
+    },
+    {
+     "options": [
+      "apanis(ch)ola(?) f",
+      "a panischola s"
+     ],
+     "chosen": "a panischola s",
+     "why": "p-a-n-i-long s-ch-o-l-a written in full (Peniscola); preposition a separated, no (?) needed; soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    }
+   ],
+   "flag": "'2 i(n) 2' is what is written; a fraction after the second 2 may have been omitted by the scribe"
+  },
+  {
+   "n": 38,
+   "text": "Treaghiera(?) da ro(ve) 300 chattive pesa a ro(ve) di porto s 2 sacho di ro(ve) 5 1/2 sacho",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Traghiera(?)",
+      "Treaghera(?)"
+     ],
+     "chosen": "Treaghiera(?)",
+     "why": "cross-shaped T + r-e-a-g-h, then three strokes i-e-r before the final a: -ea- as R2, -iera as R1; Traiguera"
+    },
+    {
+     "options": [
+      "lb(?)",
+      "r(ove)"
+     ],
+     "chosen": "ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "sottile",
+      "chattiva"
+     ],
+     "chosen": "chattive",
+     "why": "ch-a-tt-i + tall v: chattiv-, not sottil-; ending is the e with mid-height dash"
+    },
+    {
+     "options": [
+      "ar(robe)(?)",
+      "a r(ove)"
+     ],
+     "chosen": "a ro(ve)",
+     "why": "a + small r with superscript o; no numeral follows"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    },
+    {
+     "options": [
+      "lb(?)",
+      "r(ove)"
+     ],
+     "chosen": "ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    }
+   ],
+   "flag": "no number after 'pesa a ro(ve)'"
+  },
+  {
+   "n": 39,
+   "text": "Channeto da ro(ve) 150 chomunali pesa a ro(ve) di porto s 1 1/2 i(n) s 2 sacho a panischola",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Ci sa(n)mito(?)",
+      "Channeto(?)"
+     ],
+     "chosen": "Channeto",
+     "why": "round C + h with long tail + a + four minims (nn) + e-t-o; the 'sa' of R1 is the h with its tail; Canet"
+    },
+    {
+     "options": [
+      "lb(?)",
+      "r(ove)"
+     ],
+     "chosen": "ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "sommarche(?)",
+      "chomunali"
+     ],
+     "chosen": "chomunali",
+     "why": "ch-o-m-u-n-a-l + tailed i"
+    },
+    {
+     "options": [
+      "al lb(?)",
+      "a r(ove)"
+     ],
+     "chosen": "a ro(ve)",
+     "why": "a + capital R with superscript o"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    },
+    {
+     "options": [
+      "apanis(ch)ola(?)",
+      "a panischola"
+     ],
+     "chosen": "a panischola",
+     "why": "p-a-n-i-long s-ch-o-l-a written in full (Peniscola); preposition a separated, no (?) needed"
+    }
+   ],
+   "flag": "no number after 'pesa a ro(ve)'"
+  },
+  {
+   "n": 40,
+   "text": "Cierth(?) a da ro(ve) 150 chattive e grosse lani",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Cireh(?) ada lb(?)",
+      "Cierth(?) a da r(ove)"
+     ],
+     "chosen": "Cierth(?) a da ro(ve)",
+     "why": "round C + i-e-r + one short stroke + a tall barred letter with descender (t+h, or c+h: 'Cierch'); Xert/Chert; the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "sottile",
+      "chattiva"
+     ],
+     "chosen": "chattive",
+     "why": "chattiv- as in l.38; ending e with mid-height dash"
+    },
+    {
+     "options": [
+      "lani(?)",
+      "lana"
+     ],
+     "chosen": "lani",
+     "why": "tailed final i, as in ll.24 and 31"
+    }
+   ],
+   "flag": "both readers give 'grossa'; the ending is the same e-with-dash as 'chattive' beside it and agrees with plural 'lani': read 'grosse'"
+  },
+  {
+   "n": 41,
+   "text": "Uld(i)chone da ro(ve) 500 sono chattivissime lane vendesi al peso di valenza(?) p(er)che",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Vedifone(?)",
+      "Uldichone(?)"
+     ],
+     "chosen": "Uld(i)chone",
+     "why": "V-shaped capital U + l + uncial d + ch + o-n-e: no vowel is written between d and ch, so the i is given as an expansion; Ulldecona"
+    },
+    {
+     "options": [
+      "lb(?)",
+      "r(ove)"
+     ],
+     "chosen": "ro(ve)",
+     "why": "the sign is a capital or small R/r with superscript o (not the crossed lb sign of l.5); 4 rove = 1 quintale in l.5; written ro(ve) as on leaf 019"
+    },
+    {
+     "options": [
+      "sottilissime",
+      "chattivissime"
+     ],
+     "chosen": "chattivissime",
+     "why": "ch + a-tt-i-v-i-ss-i-m-e"
+    },
+    {
+     "options": [
+      "valença",
+      "balanza(?)"
+     ],
+     "chosen": "valenza(?)",
+     "why": "tall v/b + a-l + a small vowel (e or a) + n-z-a; 'peso di valenza' (the weight of Valencia) fits the sense, but the second vowel is not secure"
+    }
+   ],
+   "flag": "first of four left-column names (41, 42, 44, 46) joined by a bracket to the text of boxes 41, 43, 45"
+  },
+  {
+   "n": 42,
+   "text": "Lamentaoha(?)",
+   "conf": 0.35,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "La mantacha(?)",
+      "Lamentaoha(?)"
+     ],
+     "chosen": "Lamentaoha(?)",
+     "why": "L-a + three minims + e + three minims + t-a + a round letter + a tall looped letter without tail + a; no c+h with tail for '-acha'; unidentified (Les Ventalles, 'Laventalha', is possible if the first minims are v-e-n)"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "text": "sono in chatalognia a pinchola(?) ro(ve)(?) e sono franche di chatalognia",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chatalogna",
+      "chatalognia"
+     ],
+     "chosen": "chatalognia",
+     "why": "g-n-i-a with dotted i"
+    },
+    {
+     "options": [
+      "pinçola(?) lb(?) e",
+      "panichola(?) r(ove)(?) ch(e)"
+     ],
+     "chosen": "pinchola(?) ro(ve)(?) e",
+     "why": "p + three minims (i-n) + ch with tail + o-l-a: no a after p and no long s, so neither 'panichola' nor a c-cedilla; Panischola is probably meant; then R with superscript o (function unclear here) and the 2-shaped 'e' sign, not ch(e)"
+    },
+    {
+     "options": [
+      "franchi",
+      "franche(?)"
+     ],
+     "chosen": "franche",
+     "why": "f-r-a-n-ch + e with mid-height dash"
+    },
+    {
+     "options": [
+      "chatalogna",
+      "chatalognia"
+     ],
+     "chosen": "chatalognia",
+     "why": "g-n-i-a"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "text": "Alchanare(?)",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Alesomare(?)",
+      "+ Erchanara(?)"
+     ],
+     "chosen": "Alchanare(?)",
+     "why": "the X-like sign is the capital A (as in l.2), not a cross: A-l-ch (c + h with tail) + a-n + blotted a + r + e with dash; Alcanar"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "text": "a di spesa di porto fino a panischola s 2 1/2 i(n) s 3 sacho",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "apanis(ch)ola(?) f",
+      "a panischola s"
+     ],
+     "chosen": "a panischola s",
+     "why": "p-a-n-i-long s-ch-o-l-a written in full (Peniscola); preposition a separated, no (?) needed; soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "soldi sign (long s with loop and foot stroke, the same sign that stands before d(enari) in l.27), not f(iorini)"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "text": "Ghodarole(?)",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Chodarole(?)",
+      "Ghodarole(?)"
+     ],
+     "chosen": "Ghodarole(?)",
+     "why": "the initial is the 6-shaped G of 'Grande' (l.18), not the round C with inner stroke of ll.26-40; h with tail, o-d-a, then a sigma-like glyph and r before o-l-e (one stroke more than 'darole': 'Ghodagrole'?); Godall"
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Capital A is an X-shaped sign with a long foot (Apresso l.2, Alchanare l.44): do not read it as a cross. Capital C is a round letter with an inner stroke (Cierviera, Challa, Chalig, Channeto, Cierth); capital G is 6/sigma-shaped (Grande, Ghodarole); capital S is a round crossed letter (Salsadella, and 'Simile' in mid-line, l.12); T is a tall cross with a long bar (Treaghiera). Medial and initial v is often a tall looped letter identical to b (truova, rova, uscita, un, vervi, valenza); the same word is also spelt with plain u (rove ll.5, 8), which settles rova against roba. Final e is a closed bowl with a horizontal dash from mid-height (buone, chattive, grosse, franche, lane); final a has a short down-turned tail or a dash from the foot of its stem (buona l.28, pesa, panischola); final i is a tailed, sometimes dotted descender (lani, tali, grandi, chomunali). a is bowl + stem; in 'sacho' the stem and the single c give two minims before h, which is not 'saccho'. ch = hooked c + h with a tail swinging under the line. g before i is a small sigma (sangilio, La giana), before h it has the full bowl (luogho, daghuamorta); z has a looped descender (barzalona, longezza, spezieria, valenza). Numerals: 2 is a single wave, 3 is two-lobed with a tail, 4 a looped cross, 5 a hooked flag, 7 an angle. Fractions: 1/2 = tick, bar, tick; 1/4 = stroke, bar, looped 4 (ll.7 and 10); 7/8 written out over a long bar. Signs: q with crossed descender = q(uintali)/q(ui)ntali; R or r with superscript o = ro(ve); crossed l-b = lb; sigma g with superscript o = g(r)o(ssi); long s with loop and foot = s(oldi); looped d with descending stroke = d(enari); i under an arc = i(n) between two prices; looped d alone = di; 2-shaped sign or barred round e = e; debbo + dash = debbo(no); ess + stroke = ess(ere).",
+ "page_note": "Folio 2 (recto?), one hand. Heading (ll.2, 4), then four sections: (1) weights of Barcelona (ll.5-8); (2) lengths in canne of fustians and northern and Florentine cloths at Barcelona (ll.9-16); (3) tolls of the lower Rhone, in grossi and denari, from Albaron(?), La Motte and Saint-Gilles to Tarascon, Beaucaire, Arles and Aigues-Mortes (ll.17-23); (4) wools of San Matteo by place of the Maestrat and the Ebro border (ll.24-46), each with yield in rove, quality, weight of the sack(?) and cost of carriage per sack to Peniscola. Boxes 9, 18, 25, 27, 34 are parts of neighbouring entries; 30-32 and 41-46 are names bracketed to a shared note. NOTATION settled for this leaf (many of the 130 disputes were notation only): z for the z-glyph (barzalona, never c-cedilla); ro(ve) for R/r with superscript o (R1's lb(?) and ar(robe) are the same sign); s for the soldi sign of ll.27-45 (R1's f) and g(r)o(ssi) for the g with superscript o of ll.18-22 (R1's s); q(uintali) for the bare q sign and q(ui)ntali where n-t-a-l-i follows; sacho with one c and final o; panischola written in full with the preposition divided (a panischola); elisions left joined as written, no apostrophe (luna, loncia, dentrata, daghuamorta), but prepositions and articles divided from the next word (chon altra, alla mota, La giana); can(n)e where c-a-n-e stands under a macron, can(ne) for the short form; large initials given as capitals, everything else lower case, including place names; a dash is transcribed only where it fills the place of a number (l.18). Corrections against both readers: l.10 is 19 1/4, not 19 1/2; l.40 'grosse'. Readings of my own: albaro(n) l.17, tirano l.14, chomi(n)ciaremo l.24, Cierviera ll.26 and 34, chostumolle l.33, Alchanare l.44. Still doubtful: nelna l.7, perse l.16, albaro(n) l.17, poisso l.23, the two names of l.25 and that of l.32, Challa l.28, Las chovins l.30, chostumolle l.33, Banicharlot l.35, Chalig l.36, Treaghiera l.38, Cierth l.40, valenza l.41, Lamentaoha l.42, pinchola ro(ve) l.43, Alchanare l.44, Ghodarole l.46, tirano l.14, a(?) l.26."
+}

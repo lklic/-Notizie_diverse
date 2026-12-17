@@ -98,7 +98,7 @@ const Site = (() => {
         <p style="max-width:46ch">A merchant's reference book of the Frescobaldi family of Florence
         (c.&nbsp;1417–1429): commodities, weights, measures, values and the <em>ragguagli</em> that
         bound the marketplaces of the Mediterranean and Europe into one trading world.</p>
-        <small>Transcription re-read line by line (2026) by two independent AI readers — Claude Fable&nbsp;5.2 and GPT-6 Astra —
+        <small>Transcription re-read line by line (2026) by two independent AI readers — Claude Fable&nbsp;5.2 and GPT-6.3 Astra —
         with anonymised cross-adjudication against the ink; every word is linked to the facsimile. See <a href="about.html">About</a> for the method and its limits.</small>
       </div>
       <div>

@@ -1,0 +1,29 @@
+{"page":"003",
+ "topic":"Ownership leaf: book no. 22, 'this book belongs to Stoldo Frescobaldi'",
+ "section":"front-matter",
+ "layout_note":"First original leaf, otherwise blank: a centred book number 'N(umer)o xxij' at the top (only its single boxed 'x' is transcribed as line 1) and below it a one-line ownership note in a careful, upright, rather formal mercantesca (line 2), both in the same ink; heavy show-through from the verso and a modern pencil '1' in a circle at top right.",
+ "interpretive_note":"This leaf is Stoldo's own title page: a book number and the conventional ownership formula 'this book belongs to Stoldo di Lionardo Frescobaldi'. Florentine merchants routinely opened their account books and notebooks this way, naming the owner with his patronymic ('son of Lionardo') so that the volume could be identified among the family's or the firm's papers. The number 22 (xxij) shows the notebook was counted within a series of the owner's or the family's books, and it agrees with the eighteenth-century shelf mark 'Libro N: 22' on the cover leaf (leaf 001), so the later archivists kept Stoldo's own numbering. The ownership note is written larger and more formally than the working text of the notebook, as befits a title.",
+ "lines":[
+  {"n":1,"en":""},
+  {"n":2,"en":"this book belongs to Stoldo di Lionardo Fresco(baldi)(?) [Stoldo son of Lionardo Frescobaldi]"}
+ ],
+ "glossary":[
+  {"form":"libro","lemma":"libro","en":"book; here the owner's (numbered) notebook","kind":"term"},
+  {"form":"N(umer)o","lemma":"numero","en":"number (book number in a series, written N with superscript o)","kind":"term"},
+  {"form":"xxij","lemma":"ventidue","en":"22 (roman numeral, final i written as long j)","kind":"term"},
+  {"form":"di","lemma":"di","en":"'of', in a name: patronymic 'son of' (Stoldo di Lionardo = Stoldo son of Lionardo)","kind":"term"}
+ ],
+ "entities":{
+  "places":[],
+  "commodities":[],
+  "measures":[],
+  "currencies":[],
+  "conversions":[],
+  "dates":[],
+  "quality_terms":[]},
+ "reading_doubts":[
+  {"n":1,"word":"x","comment":"Line 1 is a fragment box covering one letter of the heading 'N(umer)o xxij' (book no. 22); its English is left empty as a fragment. The line note says 'the text given is the whole heading', but the text field holds only 'x' — the full heading is given in the page_note. The reading N(umer)o of the preceding sign is less secure than the numeral."},
+  {"n":2,"word":"fresco(baldi)(?)","comment":"The page_note's adopted notation keeps the raised b outside the brackets (frescob(aldi)) and says no word remains doubtful, while the line text has fresco(baldi)(?) with the b supplied and a doubt marker. The surname Frescobaldi is secure from context (and the cover leaf 001); only the written form of the blotted, flourished ending is in question."},
+  {"n":2,"word":"q(uest)o","comment":"The page_note gives qu(est)o (u actually written, in its v-form) while the line text has q(uest)o; a notational difference only, the word is certainly questo."},
+  {"n":2,"word":"e","comment":"The stand-alone stroked &-like sign is read as e = è ('is'); 'questo libro è di X' is the standard ownership formula, so 'belongs to' is the sense."}
+ ]}

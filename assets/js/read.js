@@ -9,7 +9,7 @@ let ov = localStorage.getItem('rd.ov') || 'hover';
 let GLOSS = {};
 const $ = id => document.getElementById(id);
 const NS = 'http://www.w3.org/2000/svg';
-const READER_NAMES = { fable: 'Fable 5.2', astra: 'GPT-6 Astra', htr: 'HTR' };
+const READER_NAMES = { fable: 'Fable 5.2', astra: 'GPT-6.3 Astra', htr: 'HTR' };
 const STATUS_TXT = {
   agreed: 'both readers agree', adjudicated: 'readers disagreed — resolved against the image',
   new: 'readers disagreed — new reading', doubtful: 'uncertain reading'

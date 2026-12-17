@@ -1,0 +1,120 @@
+{
+ "page": "001",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "1409(?) p(er) Comodo di Ritrovare questo Libro",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "1409(?)",
+      "14c19(?)"
+     ],
+     "chosen": "1409(?)",
+     "why": "After a tall '1' and '4' comes a 'c'-shaped bowl whose foot runs by a hairline up to a second, right-hand stroke, then a clear '9'. That second stroke is not a '1': the certain '1' at the start is a tall, straight, unhooked slanted stroke, whereas this one is only bowl-high (same height as the 'c' and as the bowl of the 9), is bowed like ')' and hooks back at the top towards the 'c'. The two strokes together are one figure: a zero made in two strokes and left open at top and bottom. A letter 'c' inside a number has no sense here. It is wider than the scribe's closed letter 'o' and never closes, so the (?) stays; '1419' (with a redundant stroke) cannot be fully excluded."
+    },
+    {
+     "options": [
+      "p(er)",
+      "p(er)(?)"
+     ],
+     "chosen": "p(er)",
+     "why": "The sign (two converging slanted strokes crossed by a horizontal that ends in a loop at the left) is the ordinary 17th-18th-c. Italian 'per' abbreviation. The identical sign opens line 4, where the syntax requires 'per' (raccolte da Stoldo Frescobaldi per l'Esercizio ...); a bare reference mark would leave that sentence ungrammatical."
+    }
+   ],
+   "flag": "The number is underlined by a flourish beginning with a hook at the left; it is a shelf/inventory number ('for convenience in finding this book'), not necessarily a year."
+  },
+  {
+   "n": 2,
+   "text": "Libro N: 22. Spogliato",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "H(?):",
+      "N:"
+     ],
+     "chosen": "N:",
+     "why": "Two parallel slanted stems; a faint hairline rises from the first stem to the head of the second (the cursive N ductus of this period), and a long stroke crosses both stems, starting well to the left of the first and ending in a raised hook to the right of the second. An H bar would sit between the stems; a stroke running through and beyond both is an abbreviation stroke: N with stroke = N(umero), followed by a colon and the number 22. Left unexpanded as 'N:'."
+    },
+    {
+     "options": [
+      "22.",
+      "22"
+     ],
+     "chosen": "22.",
+     "why": "A small short mark sits at the baseline just after the second 2, level with the lower dot of the colon and of the same dash-like shape; taken as a point. Punctuation only, low weight."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Notizie diverse raccolte da Stoldo Frescobaldi",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 4,
+   "text": "p(er) l'Esercizio della Mercatura circa i generi,",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "p(er)",
+      "p(er)(?)"
+     ],
+     "chosen": "p(er)",
+     "why": "Same looped sign as in line 1, standing in the margin just left of the numbered box; the sentence running on from line 3 needs 'per'. Read without (?)."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "pesi, misure, valore, e Ragguagli da(?) una Piazza",
+   "conf": 0.88,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Valore",
+      "valore"
+     ],
+     "chosen": "valore",
+     "why": "The v is of x-height (no taller than the following a and e) and of minuscule form, like 'pesi' and 'misure' in the same list; the true capitals of the line (Ragguagli, Piazza) are much larger."
+    },
+    {
+     "options": [
+      "da(?) una",
+      "d'una"
+     ],
+     "chosen": "da(?) una",
+     "why": "Both readers give da(?). After the looped d a dense ink blot covers exactly one letter-space at x-height (an 'a', or a cancelled letter), and a faint looped arc rises over the blot towards the u (a washed-out stroke, perhaps from a first attempt). 'da una Piazza all'Altra' is the expected construction; the letter under the blot cannot be seen, so (?) stays."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "all'Altra",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "all'Altra.",
+      "all'altra"
+     ],
+     "chosen": "all'Altra",
+     "why": "The a after the apostrophe is minuscule in form but about twice the height of the first a of 'all'': an enlarged letter serving as a capital, in keeping with the capitalised nouns of the title (Piazza, Ragguagli). No full stop: the final a runs into a long horizontal terminal stroke; the dot further right is a speck in the paper, well away from the writing."
+    }
+   ]
+  }
+ ],
+ "hand_notes": "NOT the hand of the notebook: this is a later (18th-century) italic/cursive archival hand that wrote a title on the cover leaf. Do not use these forms for Stoldo's mercantesca in HAND.md. Features of this later hand: 'per' = two converging slanted strokes crossed by a horizontal with a loop at the left (lines 1 and 4); N(umero) = two slanted stems with a long crossing stroke hooked up at the right, followed by a colon; long s inside words (questo, Esercizio, pesi, misure, Frescobaldi); d with ascender looping back to the left (di, da, Stoldo, Frescobaldi); z with descender (Notizie, Esercizio) beside a short z (Piazza); tall first figures (1, 4) but bowl-high 0 and a 9 with a long tail; nouns capitalised (Libro, Comodo, Mercatura, Ragguagli, Piazza); large flourished initials L, N, S, R; long terminal dash after final a/e.",
+ "page_note": "Cover/title leaf with six lines by a later archival hand (18th c.), no 15th-century text: a shelf number with a finding note (line 1), 'Libro N: 22. Spogliato' (line 2), and the title 'Notizie diverse raccolte da Stoldo Frescobaldi p(er) l'Esercizio della Mercatura circa i generi, pesi, misure, valore, e Ragguagli da una Piazza all'Altra' (lines 3-6). The rest of the leaf is blank (stains, sewing holes, a binding slip crossing lines 3-5). Notation settled for this leaf: the looped 'per' sign is always written p(er) (both occurrences, no (?)); the N with abbreviation stroke is written 'N:' as it stands, not expanded to N(umero); long s is written s; enlarged minuscule letters serving as capitals are written as capitals (Altra). Remaining doubts: the third figure of the number in line 1 (1409, less likely 1419) and the blotted letter of 'da' in line 5."
+}

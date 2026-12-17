@@ -1,0 +1,107 @@
+{
+  "page": "001",
+  "adjudicator": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "1409(?) p(er)(?) Comodo di Ritrovare questo Libro",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "14c19(?)",
+            "1409(?)"
+          ],
+          "chosen": "1409(?)",
+          "why": "Prefer R2, provisionally. Between the clear 4 and descending 9 are two opposed curved strokes of matching height, joined by a fine rising hairline. They can form an open, two-stroke 0; the right component is curved, without a separate upright comparable to the initial 1. This favours four digits over R1's c plus 1, but there is no other secure zero on this leaf to establish the unusual form. Both the dispute crop and an enlarged, contrast-adjusted crop of the original were checked."
+        },
+        {
+          "options": [
+            "p(er)(?)",
+            "p(er)"
+          ],
+          "chosen": "p(er)(?)",
+          "why": "Retain R1's qualification. The sign has two sloping strokes meeting below, crossed by a long stroke with a leftward loop; the same construction recurs before l'Esercizio in line 4. The reading per fits both positions, but the doubled, crossed shape is not an unambiguous ordinary p. A repeated reference sign cannot be completely excluded. Use the same qualified expansion at both occurrences."
+        }
+      ],
+      "flag": "The numeral is underlined with a left-hand flourish. The flourish is not an additional digit. The number is not assumed to be a date or corrected to the notebook's date range."
+    },
+    {
+      "n": 2,
+      "text": "Libro H: 22. Spogliato",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Libro N: 22 Spogliato",
+            "Libro H(?): 22. Spogliato"
+          ],
+          "chosen": "Libro H: 22. Spogliato",
+          "why": "Prefer R2's letter and punctuation, removing the question mark on H. Two long, nearly parallel sloping stems are crossed by a separate transverse stroke extending beyond both stems and turning upward at the right. The fine rising connection at the top does not supply the descending diagonal expected for N. The ornamental N of Notizie is also a different construction. Two separate points follow the letter; both 2s have a curved head and a lower foot, and a short point follows the second 2. The dispute crop and an enlarged crop from the original were checked."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Notizie diverse raccolte da Stoldo Frescobaldi",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Both readings confirmed against the complete line. The narrow binding strip reaches the lower edge of Stoldo but does not require a missing-letter supplement."
+    },
+    {
+      "n": 4,
+      "text": "p(er)(?) l'Esercizio della Mercatura circa i generi,",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "p(er)(?)",
+            "p(er)"
+          ],
+          "chosen": "p(er)(?)",
+          "why": "Retain R1's qualification consistently with line 1. An expanded crop of the original includes the entire sign to the left of the numbered box: two sloping strokes, the right one looped, share a lower junction and are crossed by a leftward loop and rightward horizontal flourish. Its correspondence with the line-1 sign is secure; its expansion as per remains less secure than the visible shape."
+        }
+      ],
+      "flag": "The initial sign belongs to this line although it falls left of its supplied box. The remaining words and the final comma are confirmed. The binding strip separates Mercatura from circa without concealing an expected word."
+    },
+    {
+      "n": 5,
+      "text": "pesi, misure, Valore, e Ragguagli da(?) una Piazza",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "valore",
+            "Valore"
+          ],
+          "chosen": "Valore",
+          "why": "Prefer R2's capital. The initial rounded V has a tall rising right stroke extending well above the following a; it is larger than the medial v in diverse. The enlargement supports preserving the capital rather than regularising the title's case."
+        }
+      ],
+      "flag": "Shared uncertainty retained: da(?). The looped d is clear, and una has four discernible strokes for u/n followed by a, but a dense blot covers the intervening letter. Enlargement and grayscale contrast adjustment do not recover a secure a; a faint curved stroke immediately to the right of the blot does not establish an apostrophe or a deletion. The alternative d'una remains possible. The da of line 3 supplies a comparison, not grounds for restoring the obscured letter. No definite unanimous lexical error was found."
+    },
+    {
+      "n": 6,
+      "text": "all'Altra.",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "all'altra",
+            "all'Altra."
+          ],
+          "chosen": "all'Altra.",
+          "why": "Prefer R2's case and punctuation. The a after the apostrophe is conspicuously enlarged relative to the initial a of all and the final a; retain it as capital A. After the final a's long horizontal exit stroke there is a separate dark point. The connected horizontal stroke is a flourish, not a separately written dash."
+        }
+      ]
+    }
+  ],
+  "hand_notes": "These observations concern the large, flourished hand of the cover annotation and should not be transferred automatically to the notebook's running mercantesca. Long s is used in questo, Frescobaldi, Esercizio, pesi and misure; it is transcribed s. The d has a conspicuous upper loop, clearly comparable in Comodo, di and da. Capital N in Notizie is ornamental and looped; the isolated H of line 2 has two sloping stems crossed by an extended transverse stroke. The 2s have curved heads and feet; 4 has an open top and crossbar; 9 has an oval head and a long descending tail. The proposed two-stroke open 0 remains provisional, not an established numeral allograph. Final letters often send a fine horizontal flourish into the following space. The matching crossed, double-stroke signs in lines 1 and 4 are provisionally expanded p(er)(?).",
+  "page_note": "Cover/title leaf: a short finding or register note in lines 1-2, followed by the descriptive title in lines 3-6. LEXICON section 6.1 identifies the cover title as a later addition; its catalogue wording was not substituted for the ink, and no date was inferred from the opening numeral. HAND.md was absent. Both supplied dispute crops, the overview, all six line crops, and enlarged crops from work/full/001.jpg were examined. No parallel quantities or sums occur; 22 was checked as two repeated 2s, while the initial number lacks an independent zero for comparison. Consistent notation: write both matching signs as p(er)(?), with only the proposed expanded letters in parentheses and the uncertainty on the expansion; do not alternate a literal symbol and a confident expansion. Preserve visibly enlarged capitals (Valore, Altra), retain discrete punctuation, and omit connected terminal flourishes as decoration. The 6 decision records comprise the 2 principal disputes (both favour R2, the numeral provisionally) and 4 further notation/case decisions: 2 favour R1 and 2 favour R2. Totals: R1 2, R2 4. Remaining doubts are 1409(?), p(er)(?) in lines 1 and 4, and da(?) in line 5."
+}

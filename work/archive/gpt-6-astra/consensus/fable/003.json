@@ -1,0 +1,50 @@
+{
+ "page": "003",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "N(umer)o xxij",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "x",
+      "N(umer)o(?) xxij"
+     ],
+     "chosen": "N(umer)o xxij",
+     "why": "The box holds only the second x of a short centred heading; with no other box for it, the whole heading belongs here (R2), not the one boxed letter (R1). Numeral: x, x, then one short minim joined by a headstroke to a long j curving left = xxij (one minim only before the j, so not xxiij), followed by a point. Sign before it: two stems of equal height, each with a serif, joined by an arched (not flat) cross-stroke that springs from the middle of the first stem; the second stem runs on below the line into a long left-curving tail; a clear superscript o stands above. This is the ordinary late-medieval Italian majuscule N of uncial type, not an H (flat bar) nor a minuscule h (tall left ascender, absent here): N with superscript o = N(umer)o. The (?) is dropped: the form is regular, and the 18th-c. cover note on leaf 001 ('Libro N: 22') gives the same number. R2's alternative, a year [14]22, has no support: there is no sign for 'anno' or for the thousands/hundreds."
+    }
+   ],
+   "flag": "Structural: fragment box covering one letter; the text given is the whole heading (book number 22), written in the same ink and pen as line 2. The point after xxij is not transcribed (see page_note)."
+  },
+  {
+   "n": 2,
+   "text": "qu(est)o libro e di stoldo di lionardo frescob(aldi)",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "q(uest)o",
+      "Q(uest)o"
+     ],
+     "chosen": "qu(est)o",
+     "why": "Own reading; neither reader transcribed the second letter. One continuous stroke makes a minuscule q (bowl of ordinary x-height, descender) whose tail sweeps left, up and over the letter as a large enclosing flourish and comes down as the thick left arm of a second letter with a closed bowl at the right: the v-form of u (arm leaning from upper left to lower right; the b of 'libro' beside it has an upright ascender hooked to the right). Above it a clear superscript o. So the letters written are q, u, o: qu(est)o. Lower case as R1: the body of the letter is a minuscule q, enlarged only by the flourish. R2's note already allowed 'u' for the middle letter."
+    },
+    {
+     "options": [
+      "frescob(aldi)(?)",
+      "fresco(baldi)"
+     ],
+     "chosen": "frescob(aldi)",
+     "why": "'fresco' is clear on the line (f with descender, c-shaped r, blotted e, round s, c, o). The exit stroke of the o rises in a hook to a raised, ink-filled sign that still shows two counters: a tall looped ascender at the left and a smaller bowl at lower right, from whose base the long wavy flourish runs off. Ascender left + bowl right is b (a 'di' would have the bowl left and the ascender right). The b is therefore a letter seen and stays outside the brackets (R1); the flourish stands for the rest, (aldi). The surname itself is not in doubt, so no (?); the only residual doubt is the blotted superscript."
+    }
+   ],
+   "flag": "The readers were counted as agreeing on this line; the two differences are of notation (capital, what is inside the brackets) plus the untranscribed u. 'e' is the stroked &-like sign standing alone between two points (= è). 'dilionardo' is written as one word."
+  }
+ ],
+ "hand_notes": "Ownership note in a careful, upright mercantesca, larger and more formal than the text hand. Words separated by points at mid-height (qu°·libro·e·di·stoldo·dilionardo·fresco...). r is low and c-shaped, joined from the preceding letter (libro, lionardo, fresco): easily misread as c. b: upright ascender hooked to the right, closed bowl. u after q in the v-form: thick arm leaning from upper left, closed bowl at right, b-like but leaning the other way. d: tall ascender curving to the right at the top (looks like 'cl'). l hooked to the right at the top. Round s in all positions here (stoldo, fresco), no long s. f descends below the line, its bar running into the next letter. Stand-alone e (= è) is the stroked, &-like sign. Superscript o as abbreviation mark: N° = N(umer)o, qu° = qu(est)o. Majuscule N: H-like, two serifed stems, arched cross-stroke, second stem descending into a left-curving tail. Initial q: minuscule form wrapped in a large loop made from its own tail. Roman numerals in lower case; final ij = short minim + long j joined by a headstroke (η-like), no dots. Surname suspended: fresco + raised looped b + long wavy flourish.",
+ "page_note": "Leaf 003 (modern pencil '1' in a circle at top right, not boxed): the first original leaf, blank except for a centred book number, 'N(umer)o xxij' (line 1), and the ownership note 'questo libro è di Stoldo di Lionardo Frescobaldi' (line 2), both in one ink; heavy show-through from the verso, and ends of lines of the next leaf visible past the right edge. The number agrees with the 18th-c. cover note 'Libro N: 22' on leaf 001. NOTATION adopted for the whole leaf, as close to the ink as possible: letters actually written stand outside the brackets and only supplied letters inside, so superscript o is given on the line with the suspended letters before it (N(umer)o, qu(est)o) and the raised b of the surname is kept (frescob(aldi)); lower case throughout as written, including the flourished initial q and the personal names; no accent or apostrophe added (e = è); the mid-height points that separate the words, and the point after xxij, are not transcribed; 'dilionardo' is divided 'di lionardo'. No word remains marked doubtful; residual doubt is limited to the blotted raised b of the surname."
+}

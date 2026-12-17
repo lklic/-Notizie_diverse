@@ -105,7 +105,7 @@ def p_read(n, fam):
             f"work/packets/{n}/ by viewing the line crop images (use your image viewing tool on each LKK.jpg; crop/zoom with Python PIL into "
             f"work/tmp-astra-{n}/ where needed, and delete that folder at the end). Do NOT open anything in transcriptions/, data/, work/readings/, "
             f"work/compare/, work/consensus/ or work/debate/: this must be an independent blind reading. Write your JSON to work/readings/astra/{n}.json "
-            f"(reader: \"gpt-6-astra\"). Do not modify any other file. Reply with the short summary the protocol asks for.")
+            f"(reader: \"gpt-6.3-astra\"). Do not modify any other file. Reply with the short summary the protocol asks for.")
 
 def p_adj(n, fam):
     common = (f"In {ROOT}: read and follow work/protocol/ADJUDICATOR.md exactly. Leaf NNN={n}. Use the anonymised comparison sheet "
@@ -117,13 +117,13 @@ def p_adj(n, fam):
         return common + (f"Write your result to work/consensus/fable/{n}.json (adjudicator \"fable-5.2\") instead of the path in the protocol; "
                          f"write no other file in the repository (scratch crops go in /tmp). Reply with the summary the protocol asks for, using R1/R2.")
     return common + (f"Look at every dispute crop with your image tool: do not decide from the text alone. Write your result to "
-                     f"work/consensus/astra/{n}.json (adjudicator \"gpt-6-astra\") instead of the path in the protocol; scratch crops in "
+                     f"work/consensus/astra/{n}.json (adjudicator \"gpt-6.3-astra\") instead of the path in the protocol; scratch crops in "
                      f"work/tmp-adj-astra-{n}/ (delete it at the end); write no other file. Reply with the summary the protocol asks for, using R1/R2.")
 
 def p_arb(n, fam):
     return (f"In {ROOT}: read and follow work/protocol/ARBITER.md exactly. Leaf NNN={n}. The lines in dispute and all evidence are listed in "
             f"work/debate/{n}.md. Do not open work/readings/, work/consensus/, transcriptions/ or data/ (everything you need is in the debate file, "
-            f"the crops and the images). Write work/debate/{n}.result.json (arbiter \"{'fable-5.2' if fam == 'fable' else 'gpt-6-astra'}\") and nothing "
+            f"the crops and the images). Write work/debate/{n}.result.json (arbiter \"{'fable-5.2' if fam == 'fable' else 'gpt-6.3-astra'}\") and nothing "
             f"else in the repository" + (" (scratch crops in /tmp)." if fam == 'fable' else f" (scratch crops in work/tmp-arb-{n}/, delete at the end).") +
             " Reply with the summary the protocol asks for.")
 
@@ -139,7 +139,7 @@ def p_hand():
     return (f"In {ROOT}: read and follow work/protocol/HAND.md exactly. Write only inside work/reference/.")
 def p_rev(n, fam):
     return (f"In {ROOT}: read and follow work/protocol/REVIEW.md exactly. Leaf NNN={n}. Write work/review/{n}.json and nothing else in the "
-            f"repository (reviewer \"{'fable-5.2' if fam == 'fable' else 'gpt-6-astra'}\"; scratch crops "
+            f"repository (reviewer \"{'fable-5.2' if fam == 'fable' else 'gpt-6.3-astra'}\"; scratch crops "
             + ("in /tmp)." if fam == 'fable' else f"in work/tmp-rev-{n}/, delete it at the end)."))
 ALL_SETTLED = all(settled(n) for n in LEAVES)
 ALL_TRANSLATED = all(ex('translation', f'{n}.json') for n in LEAVES)
@@ -180,7 +180,7 @@ for pri, fam, label, prompt in todo:
     elif fam == 'fable':
         cmd = [SA, 'submit', '-b', 'claude', '-m', 'claude-fable-5-2', '-e', 'high', '-C', ROOT, '-l', label, '-t', '180' if label.startswith('hand') else '90', '-']
     else:
-        cmd = [SA, 'submit', '-b', 'codex', '-m', 'gpt-6-astra', '-e', 'xhigh' if not label.startswith('read') else 'high', '-a', 'write', '-C', ROOT, '-l', label, '-t', '90', '-']
+        cmd = [SA, 'submit', '-b', 'codex', '-m', 'gpt-6.3-astra', '-e', 'xhigh' if not label.startswith('read') else 'high', '-a', 'write', '-C', ROOT, '-l', label, '-t', '90', '-']
     if DRY: log('DRY submit', label); inflight[fam] += 1; sub_today[fam] += 1; continue
     r = subprocess.run(cmd, input=prompt, capture_output=True, text=True)
     jid = (r.stdout.strip().split() or [''])[-1]
@@ -207,7 +207,7 @@ if not DRY:
         run('python3', 'build_site_data.py'); run(PY, 'build_edition.py')
         git('add', '-A'); git('commit', '-q', '-m', 'Re-reading complete: every leaf final\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>')
         p = git('push', '-u', 'origin', 'rereading-2026')
-        body = ('Every leaf re-read blind by Claude Fable 5.2 and GPT-6 Astra, cross-adjudicated, arbitrated and reviewed with '
+        body = ('Every leaf re-read blind by Claude Fable 5.2 and GPT-6.3 Astra, cross-adjudicated, arbitrated and reviewed with '
                 'whole-book evidence (see work/PIPELINE.md). New reader: hover any word on the facsimile.\n\n'
                 '🤖 Generated with [Claude Code](https://claude.com/claude-code)')
         pr = subprocess.run(['gh', 'pr', 'create', '--head', 'rereading-2026', '--title', 'New multi-model edition of the notebook',

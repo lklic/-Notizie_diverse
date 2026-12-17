@@ -1,0 +1,27 @@
+{
+ "page": "003",
+ "lines": [
+  {
+   "n": 1,
+   "text": "x",
+   "conf": 0.99,
+   "status": "adjudicated",
+   "sources": "debate",
+   "why": "A. The original-image crop at [1120, 558, 1184, 649], explicitly marked fragment in lines.json, contains one x: two crossing oblique strokes with curved upper terminals, matching the immediately preceding x. The red baseline also spans only this second x. The wider heading visibly contains xxij (two crosses, one short minim and a final long, left-curving j), preceded by a two-stemmed sign with superscript o. B's N(umer)o xxij expands the transcription beyond the assigned fragment; the absence of another heading box establishes incomplete segmentation, not an instruction to extend this box. The contextual expansion N(umer)o(?) remains less secure than the numeral and is not included in the line text. No doubt remains about the boxed x.",
+   "note": "Structural: fragment box covering one letter; the text given is the whole heading (book number 22), written in the same ink and pen as line 2. The point after xxij is not transcribed (see page_note). / Segmentazione incompleta della numerazione superiore: il contesto mostra xxij (due x, un tratto breve e un ultimo tratto lungo discendente) preceduto da un segno con o soprascritta. La lettura N(umer)o di quel segno resta dubbia; non viene introdotta nel frammento."
+  },
+  {
+   "n": 2,
+   "text": "q(uest)o libro e di stoldo di lionardo fresco(baldi)(?)",
+   "conf": 0.88,
+   "status": "uncertain",
+   "sources": "both adjudicators",
+   "note": "The readers were counted as agreeing on this line; the two differences are of notation (capital, what is inside the brackets) plus the untranscribed u. 'e' is the stroked &-like sign standing alone between two points (= è). 'dilionardo' is written as one word. / La concordanza 1.0 della scheda non equivale a identità diplomatica: i lettori differiscono per q/Q, per la b inclusa o esclusa dallo scioglimento e per il segnale di dubbio. Nessun errore lessicale unanime accertato; la terminazione del cognome resta incerta."
+  }
+ ],
+ "page_note": "Leaf 003 (modern pencil '1' in a circle at top right, not boxed): the first original leaf, blank except for a centred book number, 'N(umer)o xxij' (line 1), and the ownership note 'questo libro è di Stoldo di Lionardo Frescobaldi' (line 2), both in one ink; heavy show-through from the verso, and ends of lines of the next leaf visible past the right edge. The number agrees with the 18th-c. cover note 'Libro N: 22' on leaf 001. NOTATION adopted for the whole leaf, as close to the ink as possible: letters actually written stand outside the brackets and only supplied letters inside, so superscript o is given on the line with the suspended letters before it (N(umer)o, qu(est)o) and the raised b of the surname is kept (frescob(aldi)); lower case throughout as written, including the flourished initial q and the personal names; no accent or apostrophe added (e = è); the mid-height points that separate the words, and the point after xxij, are not transcribed; 'dilionardo' is divided 'di lionardo'. No word remains marked doubtful; residual doubt is limited to the blotted raised b of the surname.",
+ "hand_notes": {
+  "fable": "Ownership note in a careful, upright mercantesca, larger and more formal than the text hand. Words separated by points at mid-height (qu°·libro·e·di·stoldo·dilionardo·fresco...). r is low and c-shaped, joined from the preceding letter (libro, lionardo, fresco): easily misread as c. b: upright ascender hooked to the right, closed bowl. u after q in the v-form: thick arm leaning from upper left, closed bowl at right, b-like but leaning the other way. d: tall ascender curving to the right at the top (looks like 'cl'). l hooked to the right at the top. Round s in all positions here (stoldo, fresco), no long s. f descends below the line, its bar running into the next letter. Stand-alone e (= è) is the stroked, &-like sign. Superscript o as abbreviation mark: N° = N(umer)o, qu° = qu(est)o. Majuscule N: H-like, two serifed stems, arched cross-stroke, second stem descending into a left-curving tail. Initial q: minuscule form wrapped in a large loop made from its own tail. Roman numerals in lower case; final ij = short minim + long j joined by a headstroke (η-like), no dots. Surname suspended: fresco + raised looped b + long wavy flourish.",
+  "astra": "Su questo foglio la x ha due diagonali incrociate e apici superiori ricurvi; la j finale della numerazione scende molto sotto la linea. La q iniziale della nota di possesso ha un piccolo corpo con discendente e un grande tratto avvolgente, accanto a una o soprascritta. Le l e le d hanno aste alte; la d presenta un occhiello basso a sinistra dell'asta. La f del cognome scende sotto la linea. Il segno isolato tra libro e di si rende e secondo il protocollo. Le anse rialzate dopo fresco non permettono di stabilire con sicurezza singole lettere della terminazione; il lungo tratto ondulato terminale è uno svolazzo. Queste osservazioni riguardano il solo foglio 003; HAND.md non è presente."
+ }
+}

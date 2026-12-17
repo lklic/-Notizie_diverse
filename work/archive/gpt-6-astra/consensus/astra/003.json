@@ -1,0 +1,42 @@
+{
+  "page": "003",
+  "adjudicator": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "x",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "x",
+            "N(umer)o(?) xxij"
+          ],
+          "chosen": "x",
+          "why": "R1. Il ritaglio di disputa mostra due tratti obliqui incrociati, con brevi apici superiori ricurvi: x, identica alla x immediatamente precedente. Il riquadro frammentario e la sottolineatura della riga 1 comprendono soltanto questa seconda x. R2 trascrive anche segni esterni al riquadro; il contesto completo non appartiene al testo assegnato alla riga 1."
+        }
+      ],
+      "flag": "Segmentazione incompleta della numerazione superiore: il contesto mostra xxij (due x, un tratto breve e un ultimo tratto lungo discendente) preceduto da un segno con o soprascritta. La lettura N(umer)o di quel segno resta dubbia; non viene introdotta nel frammento."
+    },
+    {
+      "n": 2,
+      "text": "q(uest)o libro e di stoldo di lionardo fresco(baldi)(?)",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "q(uest)o libro e di stoldo di lionardo frescob(aldi)(?)",
+            "Q(uest)o libro e di stoldo di lionardo fresco(baldi)"
+          ],
+          "chosen": "q(uest)o libro e di stoldo di lionardo fresco(baldi)(?)",
+          "why": "Soluzione propria che combina la minuscola e la cautela di R1 con il confine di scioglimento di R2. L'iniziale ha un piccolo corpo di q con tratto discendente, un ampio svolazzo e o soprascritta; la dimensione dello svolazzo non impone Q. Nel cognome si distinguono f con discendente, r, e, s, c e o; segue un gruppo rialzato ad anse sovrapposte, con lungo svolazzo, nel quale una b autonoma non è abbastanza sicura da stamparla fuori parentesi. Confrontato con la b di libro, il gruppo finale resta meno distinto. Fresco(baldi) è uno scioglimento plausibile, compatibile con il nome nel LEXICON, ma non una sequenza interamente leggibile: si conserva (?). I nomi stoldo e lionardo e il resto della riga sono confermati sul ritaglio completo e sugli ingrandimenti."
+        }
+      ],
+      "flag": "La concordanza 1.0 della scheda non equivale a identità diplomatica: i lettori differiscono per q/Q, per la b inclusa o esclusa dallo scioglimento e per il segnale di dubbio. Nessun errore lessicale unanime accertato; la terminazione del cognome resta incerta."
+    }
+  ],
+  "hand_notes": "Su questo foglio la x ha due diagonali incrociate e apici superiori ricurvi; la j finale della numerazione scende molto sotto la linea. La q iniziale della nota di possesso ha un piccolo corpo con discendente e un grande tratto avvolgente, accanto a una o soprascritta. Le l e le d hanno aste alte; la d presenta un occhiello basso a sinistra dell'asta. La f del cognome scende sotto la linea. Il segno isolato tra libro e di si rende e secondo il protocollo. Le anse rialzate dopo fresco non permettono di stabilire con sicurezza singole lettere della terminazione; il lungo tratto ondulato terminale è uno svolazzo. Queste osservazioni riguardano il solo foglio 003; HAND.md non è presente.",
+  "page_note": "Due riquadri numerati: un frammento della numerazione superiore e una nota di possesso su un foglio per il resto quasi vuoto. Esaminati il solo ritaglio di disputa elencato (L01_d1.jpg), entrambe le righe, la panoramica e ingrandimenti ricavati da work/full/003.jpg. Si rispetta l'estensione di ciascun riquadro: la numerazione superiore completa non viene aggiunta alla riga 1 né duplicata nella riga 2. Notazione uniforme: minuscole per i corpi minuscoli anche se ornati; lettere leggibili fuori parentesi, lettere integrate nelle abbreviazioni fra parentesi tonde; (?) dopo uno scioglimento incerto; e per il segno e/et; numeri romani in minuscolo. I punti separatori non sono riprodotti. Il cognome è reso una sola volta come fresco(baldi)(?), senza fingere leggibile la terminazione. Il LEXICON sostiene soltanto la plausibilità dello scioglimento. Non ci sono somme o ragguagli da verificare. Due decisioni registrate: una con R1, nessuna integralmente con R2, una soluzione propria che combina elementi dei due lettori; la seconda comprende le differenze di notazione della riga 2."
+}

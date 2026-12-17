@@ -1,0 +1,385 @@
+{
+  "page": "033",
+  "adjudicator": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Di giunta(?) il chostume delle vendite e chonpere di merchatantia a Valenza",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {"options": ["agiunta(?) il chostume(?)", "giunta(?) Ragionare(?)"], "chosen": "giunta(?) il chostume", "why": "Lettura propria: l'inizio resta ambiguo fra g e ag; seguono una grande iniziale con l e il gruppo ch-o-s-t-u-m-e, con s lunga. Non si vedono le lettere di Ragionare. Ritaglio ampliato dall'originale."},
+        {"options": ["a", "ad"], "chosen": "a", "why": "R1: dopo a, il cappio alto con ritorno rotondo appartiene alla v iniziale di Valenza, confrontabile con la u iniziale di ungheri; non è una d aggiuntiva."}
+      ]
+    },
+    {
+      "n": 2,
+      "text": "16",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Numero di carta cerchiato nel margine superiore destro; distinto dalle frazioni del testo."
+    },
+    {
+      "n": 3,
+      "text": "Oro filato di Cholognia si vende a chasse che sono matasse dua grosse le quali",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["Cholognia", "bologna"], "chosen": "Cholognia", "why": "R1: nella riga completa l'attacco è il gruppo ch con h discendente, non b; la sequenza finale g-n-i-a corrisponde a Cholognia nella riga 22. Il ritaglio automatico taglia parte del nome."},
+        {"options": ["due", "dua"], "chosen": "dua", "why": "R2: la vocale finale ha corpo chiuso e tratto d'uscita superiore, come a; non la e aperta di matasse."}
+      ]
+    },
+    {
+      "n": 4,
+      "text": "pesono lb 4 1/2 o circha vale la chassa lb 14 di barzalo(nesi)",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["pesono", "pesano"], "chosen": "pesono", "why": "R1: dopo la s lunga si vede un ovale chiuso senza il secondo tratto della a; segue n-o."},
+        {"options": ["o circha", "oncia"], "chosen": "o circha", "why": "R1: dopo o isolata seguono i tratti bassi di cir e una h con cappio e discendente; il gruppo coincide con circha della riga 9."},
+        {"options": ["barzalo(nesi)", "barzalo(ne)(?)"], "chosen": "barzalo(nesi)", "why": "R1: sono scritti barzalo e un segno finale di abbreviazione; la stessa forma ricorre nelle righe 7 e 13. L'espansione monetaria barzalonesi è sostenuta dal LEXICON; nesi non è scritto per esteso."}
+      ],
+      "flag": "Confermati lb, 4 1/2 e 14. Il segno di metà ha una barra e due brevi tratti verticali, come nelle righe 28 e 33."
+    },
+    {
+      "n": 5,
+      "text": "Oro di Bruggia si vende a dozzina di matassina s 12 in 14 la dozzina // e ongni(?)",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {"options": ["Bruggia(?)", "brugga"], "chosen": "Bruggia", "why": "R1: dopo b e i minimi di ru sono visibili due g discendenti e un breve tratto di i prima della a finale."},
+        {"options": ["matassine", "matassina"], "chosen": "matassina", "why": "R2: la vocale finale è chiusa, con uscita alta, diversamente dalla e aperta di matassine nella riga 8."},
+        {"options": ["//", ""], "chosen": "//", "why": "R1: due tratti obliqui paralleli separano dozzina dalla congiunzione successiva."},
+        {"options": ["ongni(?)", "ogni(?)"], "chosen": "ongni(?)", "why": "R1: prima della lettera discendente si distinguono più minimi di quanti richieda il solo o. La terminazione è compressa; resta dubbia anche nel ritaglio ampliato."}
+      ]
+    },
+    {
+      "n": 6,
+      "text": "matasse fa uno mazzetto che pesa circha d'oncie(?) 15 che [...] si vende in grosso",
+      "conf": 0.68,
+      "status": "uncertain",
+      "decisions": [
+        {"options": ["matassa", "matasse"], "chosen": "matasse", "why": "R2: la vocale dopo le due s è aperta verso destra e prosegue nel tratto terminale, come la e di matasse nella riga 3."},
+        {"options": ["circha d'oncie(?)", "meza oncia(?)"], "chosen": "circha d'oncie(?)", "why": "R1: il primo gruppo termina con h a cappio e discendente, come circha nelle righe 4 e 9. Segue d con un gruppo di minimi e vocale finale aperta, compatibile con oncie; la divisione interna resta dubbia."},
+        {"options": ["che no(?) si", "grani(?)"], "chosen": "che [...] si", "why": "Lettura propria: dopo 15 si distinguono ch con cappio e una piccola e, poi un gruppo basso non risolto e infine s lunga con i puntata. Non è un unico grani; il gruppo intermedio non permette di confermare no."}
+      ],
+      "flag": "15 è scritto in linea, senza barra di frazione. Conservata la sequenza di peso senza correggerla in base a un rapporto presunto."
+    },
+    {
+      "n": 7,
+      "text": "el mazzo che una(?) chassetta lb 9 in 10 1/2 barzalo(nesi)",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {"options": ["el", "al"], "chosen": "el", "why": "R1: la lettera iniziale è un arco aperto, distinto dalle a chiuse della stessa riga."},
+        {"options": ["", "è"], "chosen": "", "why": "R1: fra che e il gruppo letto una non compare una seconda e autonoma. Il cappio alto seguente può appartenere alla u, ma la sequenza rimane difficile; non si aggiunge un verbo non scritto."},
+        {"options": ["barzalo(nesi)", "barzalo(ne)(?)"], "chosen": "barzalo(nesi)", "why": "R1: barzalo con lungo svolazzo abbreviativo, uguale alle righe 4 e 13; espansione monetaria sostenuta dal LEXICON."}
+      ],
+      "flag": "Confermati 9, in abbreviato e 10 1/2. La sintassi di che una resta irregolare nella trascrizione."
+    },
+    {
+      "n": 8,
+      "text": "Filo di chotone tinto in indacho matassine picchole d'oncie 2 in",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["d'oncie", "di oncie"], "chosen": "d'oncie", "why": "R1: fra la d discendente e l'o iniziale non c'è una i separata. Il gruppo oncie presenta gli stessi minimi della riga 12."}
+      ]
+    },
+    {
+      "n": 9,
+      "text": "circha l'una vendesi s 5 libra",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["l'una", "l una"], "chosen": "l'una", "why": "R1: l e una sono contigui senza vocale intermedia; l'apostrofo è una separazione editoriale della stessa sequenza grafica, non un segno presente nel manoscritto."}
+      ]
+    },
+    {
+      "n": 10,
+      "text": "F",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Iniziale di Filo, separata dal resto della parola nella riga 11."
+    },
+    {
+      "n": 11,
+      "text": "ilo di chotone da veli vogliono essere molto sottili e messi in su chan(n)oni",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["voghliono", "vogliono"], "chosen": "vogliono", "why": "R2: dopo vo si vedono g e l ascendente, senza un ulteriore cappio o discendente per h. Il numero dei tratti non sostiene voghliono."},
+        {"options": ["sottili", "sotili"], "chosen": "sottili", "why": "R1: nella riga completa si vedono due brevi aste di t con traversa comune prima di i-l-i. Questa divergenza non è isolata fra i ritagli automatici."}
+      ],
+      "flag": "La F è nella riga 10. Confermati i due tratti di tt in sottili e la barra abbreviativa sopra chan(n)oni."
+    },
+    {
+      "n": 12,
+      "text": "di chan(n)a e oncie una di chotone filato p(er) chan(n)one / vendesi p(er) chorso della",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["oncie", "onne"], "chosen": "oncie", "why": "R1: dopo o i tratti di n e ci sono compressi; il gruppo è identico all'unità prima di 2 nella riga 8. Il piccolo tratto di c è basso e aperto."},
+        {"options": ["/", ""], "chosen": "/", "why": "R1: un tratto obliquo isolato separa chan(n)one da vendesi; non appartiene alla discendente della riga superiore."},
+        {"options": ["chorso", "chorsa(?)"], "chosen": "chorso", "why": "R1: la vocale dopo s è un piccolo ovale chiuso, privo del tratto d'uscita alto della a."}
+      ]
+    },
+    {
+      "n": 13,
+      "text": "terra da s 1 in s 2 barzalo(nesi) l'oncia sechondo la sottigliezza",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["barzalo(nesi) l'oncia", "barzalo(ne)(?) l onna"], "chosen": "barzalo(nesi) l'oncia", "why": "R1: la valuta porta lo stesso svolazzo abbreviativo delle righe 4 e 7. Dopo l'o di l'oncia il gruppo basso di minimi è coerente con n-ci, confrontato con oncie nelle righe 8 e 12."},
+        {"options": ["sottigliezza", "sottillezza"], "chosen": "sottigliezza", "why": "R1: dopo i due t c'è una g con occhiello discendente seguita da l alta; non due sole aste di ll. Seguono i tratti bassi e le due z discendenti."}
+      ]
+    },
+    {
+      "n": 14,
+      "text": "+ Apresso più leghe di ff e chome e a che(?) leghe si lavora in più parti",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {"options": ["concha(?) legha", "e a ch(e)(?) leghe"], "chosen": "e a che(?) leghe", "why": "R2: l'inizio è una piccola e aperta; segue un corpo rotondo e il gruppo ch con discendente. La separazione a che rimane dubbia nei tratti uniti. La vocale finale di leghe è aperta, come nella prima occorrenza della stessa riga."}
+      ]
+    },
+    {
+      "n": 15,
+      "text": "ff di Firenze meglio d 3 e charati 24",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 16,
+      "text": "",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["15", ""], "chosen": "", "why": "R2: il riquadro contiene soltanto l'estremità destra della barra della frazione della riga 17. Il numeratore 15 è più a sinistra e non cade nel riquadro."}
+      ],
+      "flag": "Frammento di tratto, senza lettere o cifre autonome. La frazione 15/16 è trascritta nella riga 17."
+    },
+    {
+      "n": 17,
+      "text": "Duchati di Vinegia e genovini meglio d 1 e charati 23 15/16",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Il ritaglio ampliato conferma 15/16: il 5 ha testa aperta e discesa angolata, distinta dal 3 della riga 31. Il piccolo riquadro 16 isola soltanto la coda della barra."
+    },
+    {
+      "n": 18,
+      "text": "ff",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Segno iniziale dei fiorini, da unire alla riga 19."
+    },
+    {
+      "n": 19,
+      "text": "di Pisa / di Siena / di Bolognia / di Melano / di Padova / inperiali sanza navichiello",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["/", ""], "chosen": "/", "why": "R1: nella riga completa è visibile un separatore obliquo dopo Pisa, distinto dal tratto iniziale della d seguente."},
+        {"options": ["/", ""], "chosen": "/", "why": "R1: un secondo separatore obliquo segue Siena; ripete quello dopo Pisa."},
+        {"options": ["Bolognia /", "bologna"], "chosen": "Bolognia /", "why": "R1: dopo la g si distinguono n, un breve tratto ulteriore di i e a; segue una barra obliqua. Verificato sulla riga intera perché il ritaglio è spostato a destra."},
+        {"options": ["Melano /", "milano"], "chosen": "Melano /", "why": "R1: dopo m la vocale è aperta e articolata, non un semplice minimo di i; segue l-a-n-o e un separatore. Controllato nel contesto allargato."},
+        {"options": ["Padova /", "padua"], "chosen": "Padova /", "why": "R1: dopo la d è presente un piccolo corpo vocalico prima del tratto di v e della a; la barra finale è indipendente. Il ritaglio automatico mostra soprattutto la parola successiva, perciò si usa anche la riga completa."},
+        {"options": ["navichiello", "naviciello"], "chosen": "navichiello", "why": "R1: nel gruppo centrale ch si vede un cappio alto con lunga discesa, assente in una semplice c; dopo h resta un breve minimo prima di e-ll-o."}
+      ],
+      "flag": "L'iniziale ff è nella riga 18; l'elenco prosegue nella riga 20."
+    },
+    {
+      "n": 20,
+      "text": "ff papali e ungheri del giglio pari sono di charati 23 7/8",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["del", "dal"], "chosen": "del", "why": "R1: fra la d e la l il tratto è una e aperta e angolata, non l'occhiello chiuso della a."},
+        {"options": ["nuovi", "pari"], "chosen": "pari", "why": "R2: l'iniziale ha un occhiello discendente di p, seguito da a, r e i finale prolungata; nuovi richiederebbe minimi iniziali senza questa discendente."}
+      ],
+      "flag": "Pari conclude la qualificazione dell'elenco delle righe 19–20. Confermato 23 7/8."
+    },
+    {
+      "n": 21,
+      "text": "ff ungheri / duchati romani e inperiali del navichello peggio d 3 sono di charati 23 3/4",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["/", ""], "chosen": "/", "why": "R1: il tratto obliquo dopo ungheri è isolato e non connesso alle lettere adiacenti."},
+        {"options": ["navichello", "naviciello"], "chosen": "navichello", "why": "R1: il gruppo ch ha il consueto cappio e la lunga discendente; qui non si distingue il minimo aggiuntivo dopo h presente in navichiello della riga 19."}
+      ],
+      "flag": "Frazione 3/4 confermata confrontando il 3 con quello della riga 23 e il 4 con le altre frazioni in quarti."
+    },
+    {
+      "n": 22,
+      "text": "ff di Reno e di Cholognia peggio s 6 a ff sono di charati 19 1/8",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Confermati 19 1/8; il denominatore ha due piccoli occhielli di 8, malgrado l'addensamento d'inchiostro."
+    },
+    {
+      "n": 23,
+      "text": "ff del chonte di Lubisse(?) peggio d 3 sono di charati 23 3/4",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {"options": ["Lubisse(?)", "lubessa(?)"], "chosen": "Lubisse(?)", "why": "R1: dopo l-u-b segue un breve minimo, non una e chiaramente articolata; poi due s lunghe e una vocale finale aperta. La giunzione bi e la vocale finale rimangono incerte anche nell'ingrandimento."}
+      ]
+    },
+    {
+      "n": 24,
+      "text": "ff di Ghellere Magnia bassa cioè di gh[...]ticha peggio s 14 a ff di charati 13",
+      "conf": 0.7,
+      "status": "uncertain",
+      "decisions": [
+        {"options": ["Ghellere Magnia", "ghelleri(?) a magina(?)"], "chosen": "Ghellere Magnia", "why": "R1: Ghellere termina con e aperta come nella riga 25. Segue direttamente il grande attacco di m, senza una a autonoma; il gruppo g-n-i-a ha minimi stretti."},
+        {"options": ["cioè", "ne(?)"], "chosen": "cioè", "why": "R1: il piccolo gruppo iniziale di ci è seguito da o chiusa e da e aperta con lunga uscita; la sequenza non si riduce a n-e."},
+        {"options": ["glavetircha(?)", "charintiza(?)"], "chosen": "gh[...]ticha", "why": "Lettura propria: il ritaglio ampliato mostra un attacco g seguito da h a cappio, un t alto più avanti e il gruppo finale i-ch-a. I tratti fra gh e t non permettono di scegliere una delle due forme complete; nessun toponimo viene integrato dal solo contesto."}
+      ],
+      "flag": "Confermati s 14 e charati 13. La cifra prima di 4 è presente; il confronto con s 7 e charati 18 nella riga 25 non giustifica modificarla."
+    },
+    {
+      "n": 25,
+      "text": "ff di Ghellere nuovi peggio s 7 a ff sono di charati 18",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["Ghellere", "ghelleri(?)"], "chosen": "Ghellere", "why": "R1: l'ultima lettera presenta un piccolo arco aperto e uscita orizzontale, non una i; corrisponde alla terminazione della riga 24."}
+      ]
+    },
+    {
+      "n": 26,
+      "text": "ff pitetti di Vignone s 2 a ff peggio sono di charati 21 7/8",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["pitetti", "pititti(?)"], "chosen": "pitetti", "why": "R1: fra il primo t e i due t successivi è presente una piccola e angolata, distinta da un minimo di i. La riga 27 ripete la medesima forma."}
+      ]
+    },
+    {
+      "n": 27,
+      "text": "ff pitetti di P(ro)venza s 1 d 6 a ff peggio charati 22",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["pitetti", "pititti(?)"], "chosen": "pitetti", "why": "R1: dopo il primo t il breve tratto è aperto e angolato come una e, uguale alla vocale nella riga 26; non è una semplice asta di i."}
+      ],
+      "flag": "P iniziale di P(ro)venza con cappio abbreviativo. Confermato 22 intero, senza aggiungere una frazione per uniformare il rapporto col peggio."
+    },
+    {
+      "n": 28,
+      "text": "Franchi a ppiè e a chavallo e chorone vecchie peggio d 6 a ff sono di charati 23 1/2",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["a ppiè", "a pie"], "chosen": "a ppiè", "why": "R1: il gruppo dopo a presenta due attacchi stretti di p prima della i e della e. La differenza è visibile nella riga completa, benché il confronto automatico assegni accordo 1.0; l'accento è editoriale."}
+      ],
+      "flag": "Il gruppo dopo a mostra il raddoppiamento di p conservato da R1. Confermata la frazione di metà nella forma a barra con due brevi tratti verticali."
+    },
+    {
+      "n": 29,
+      "text": "Motoni battuti di nuovo s 1 d 8 a ff peggio charati 21 7/8",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 30,
+      "text": "ff di Raghona s 8 a ff peggio l'uno sono di charati 17 3/8",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["di Raghona", "d araghona"], "chosen": "di Raghona", "why": "R1: dopo il segno di di segue direttamente la grande R, confrontabile con Reno della riga 22; non si vede una a iniziale del nome prima di R."},
+        {"options": ["l'uno", "l uno"], "chosen": "l'uno", "why": "R1: la l alta prosegue direttamente nei minimi di uno. L'apostrofo è editoriale e non aggiunge una lettera."}
+      ],
+      "flag": "Confermata la frazione 3/8 confrontando numeratore e denominatore con le righe adiacenti."
+    },
+    {
+      "n": 31,
+      "text": "Nobili d'Inghilterra d 3 a ff [del: [...]] peggio di charati 23 13/16",
+      "conf": 0.93,
+      "status": "uncertain",
+      "decisions": [
+        {"options": ["d'Inghilterra", "d inghilterra"], "chosen": "d'Inghilterra", "why": "R1: d e il nome sono uniti nella scrittura; l'apostrofo editoriale rappresenta la medesima sequenza senza introdurre vocali."},
+        {"options": ["", "[del: ...]"], "chosen": "[del: [...]]", "why": "R2: prima della p leggibile di peggio è presente un piccolo gruppo annerito e attraversato da tratti correttivi. Il testo sottostante non è recuperabile con sicurezza."},
+        {"options": ["13/16", ""], "chosen": "13/16", "why": "R1: allargando a destra il ritaglio si leggono 13 sopra la barra e 16 sotto. Il 3 ha lo stesso attacco e la stessa uscita del 3 intero vicino; la frazione appartiene ai 23 charati della riga."}
+      ],
+      "flag": "Incertezza limitata alla cancellatura. La frazione è ricomposta qui; il 16 della riga 32 è lo stesso denominatore, non un numero aggiuntivo."
+    },
+    {
+      "n": 32,
+      "text": "16",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Frammento: denominatore della frazione 13/16 già ricomposta nella riga 31. Non concatenare questo 16 una seconda volta nella lettura continua."
+    },
+    {
+      "n": 33,
+      "text": "Nobili di Fiandra s 1 a ff peggio charati 23 1/2",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 34,
+      "text": "Franchi d'Alonda s 6 d 6 a ff peggio charati 19 1/4",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["dalonda(?)", "d olanda"], "chosen": "d'Alonda", "why": "R1: l'ingrandimento mostra d-a-l-o-n-d-a: una a prima della l e una o dopo di essa. Si conserva quest'ordine delle vocali, senza normalizzarlo in Olanda; l'apostrofo è editoriale."}
+      ],
+      "flag": "La forma grafica Alonda è conservata senza imporre un'identificazione geografica. Confermati 19 1/4 e s 6 d 6."
+    },
+    {
+      "n": 35,
+      "text": "Reali di Chastiglia d 3 peggio charati 23 3/4",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 36,
+      "text": "Reali di porto ghallo d 6 a ff peggio charati 23 3/4",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["Portoghallo", "porto ghallo"], "chosen": "porto ghallo", "why": "R2: fra l'o finale di porto e il gruppo gh c'è uno spazio netto e il secondo gruppo riparte con un tratto autonomo. La separazione viene conservata."}
+      ],
+      "flag": "Confermata la lettura condivisa d 6 e 23 3/4. Alla riga 28 d 6 accompagna invece 23 1/2: si conserva la differenza, poiché i numeri sono leggibili e il rapporto fra peggio e titolo non è uniforme nella lista."
+    },
+    {
+      "n": 37,
+      "text": "Dobbre di Spagnia s 5 a ff peggio charati 20 3/4",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["Spagnia", "spagna"], "chosen": "Spagnia", "why": "R1: dopo la g seguono i minimi di n e un breve tratto ulteriore prima della a finale, come nella terminazione di Bolognia della riga 19."}
+      ]
+    },
+    {
+      "n": 38,
+      "text": "Dobbre di Tunizi s 6 a ff peggio charati 20",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 39,
+      "text": "Duchati d'Altoluocho s 1 a ff peggio sono di charati 23 1/4",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "decisions": [
+        {"options": ["dal tolnoccho(?)", "d altoluogho(?)"], "chosen": "d'Altoluocho", "why": "Lettura propria: nell'ingrandimento la sequenza è d-a-l-t-o-l-u-o-ch-o, con l alta, u bassa e o distinta; il gruppo finale ha la c aperta e la h a cappio di duchati. Altoluogo nel LEXICON sostiene il riconoscimento del nome, ma si conserva la grafia con ch dell'inchiostro."}
+      ]
+    }
+  ],
+  "hand_notes": "La h nei gruppi ch e gh presenta un cappio alto e spesso una lunga discesa ricurva; si confrontino chotone, Cholognia e navichello. La g ordinaria di peggio ha invece un piccolo occhiello inferiore. Le u/v iniziali possono avere un cappio alto con ritorno rotondo, come in ungheri e Valenza. La e finale è generalmente aperta e prosegue nel tratto orizzontale; la a ha corpo più chiuso e uscita alta. I gruppi n-ci di oncie/oncia sono molto compressi e somigliano a nn. S lunga e l hanno aste alte, ma la s scende sotto il rigo. Le z di dozzina e sottigliezza hanno discendenti a occhiello. Le barre sopra chan(n)one e chan(n)oni indicano abbreviazione; barzalo reca uno svolazzo finale ripetuto. Il segno di metà è una barra con un breve tratto sopra e uno sotto, senza un 2 ordinario. Il 3 ha testa orizzontale e uscita inferiore prolungata; il 5 ha testa aperta e tratto inferiore angolato. Il 4 è a occhiello con asta discendente, l'8 ha due occhielli, il 6 una curva superiore aperta e un occhiello inferiore. Separazioni con / e // sono effettivamente tracciate. Il segno dei fiorini è mantenuto come ff secondo i due lettori; la grande F di filo è invece una sola iniziale alfabetica.",
+  "page_note": "Adjudicazione basata esclusivamente sul confronto anonimizzato R1/R2, sui 53 ritagli di disputa (tutti esaminati singolarmente), sull'overview, sulle 39 immagini di riga, sui riquadri del pacchetto, su ritagli ampliati da work/full/033.jpg e sul LEXICON locale. HAND.md non è presente. Nelle liste options l'ordine è sempre R1, R2. Le 55 decisioni comprendono i 53 gruppi di disputa e due differenze non isolate dal confronto automatico, sottili/sotili alla riga 11 e ppiè/pie alla riga 28: 42 seguono R1, 9 R2, 4 sono letture proprie o miste. Il conteggio include le scelte di separatori e apostrofi e non considera come divergenze le sole maiuscole, le convenzioni di espansione o la rimozione di un dubbio. Le parentesi nelle abbreviazioni indicano espansioni editoriali, non lettere lette. Gli apostrofi e gli accenti sono editoriali. La pagina comprende indicazioni su oro filato e filo di cotone, poi una rubrica e una lista di leghe di monete. Riesaminate anche le letture condivise: nessuna emendazione numerica unanime è stata imposta. I rapporti fra peggio/meglio e titolo non sono costanti; si conservano, fra l'altro, 22 alla riga 27 e 23 3/4 alla riga 36. La riga 16 non contiene testo autonomo; le righe 10 e 18 sono iniziali separate; la riga 32 ripete come frammento il denominatore già ricomposto nella riga 31. Dubbi residui: giunta (riga 1), ongni (5), d'oncie e la parola fra che e si (6), una e la connessione sintattica che una (7), a che (14), Lubisse (23), il nome parzialmente leggibile gh[...]ticha (24), il breve testo cancellato prima di peggio (31)."
+}

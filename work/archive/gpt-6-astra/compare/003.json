@@ -1,0 +1,63 @@
+{
+ "page": "003",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 2,
+  "mean_agreement": 0.6,
+  "lines_identical": 1,
+  "n_diffs": 1
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "x",
+    "fable": "N(umer)o(?) xxij"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Riquadro frammentario: comprende soltanto la seconda x di una numerazione più estesa visibile nel contesto superiore. Trascritto esclusivamente il segno compreso nel riquadro e sottolineato in rosso.",
+    "fable": "Fragment box: it encloses only the second 'x' of a short centred heading written above line 2; I give the whole heading. 'xxij' (x, x, i, long j, followed by a dot) is clear. The sign before it is an H-shaped capital whose right stroke descends into a long left-curving tail, with a small superscript 'o' above: read as N with 'o' = 'N(umer)o', but uncertain. Alternative: the heading is a year, [14]22, with a different abbreviation sign in front of the numeral."
+   },
+   "htr": "X",
+   "agreement": 0.2,
+   "diffs": [
+    {
+     "astra": "x",
+     "fable": "N(umer)o(?) xxij"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/003/L01_d1.jpg",
+     "astra": "x",
+     "fable": "N(umer)o(?) xxij"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "q(uest)o libro e di stoldo di lionardo frescob(aldi)(?)",
+    "fable": "Q(uest)o libro e di stoldo di lionardo fresco(baldi)"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Abbreviazione iniziale con o soprascritta; sciolta q(uest)o. Il cognome termina in un gruppo abbreviato e svolazzante: lettura frescob(aldi) probabile, ma lo scioglimento finale resta incerto. La numerazione superiore visibile nel ritaglio non appartiene alla riga bersaglio.",
+    "fable": "Ownership inscription; words separated by mid-line dots. First word: large looped Q, a b/v-shaped second letter and superscript 'o' = 'Q(uest)o' (the middle letter could be read 'u'). 'e' is the stroked e/et-like sign standing alone between two dots (= è). Surname written 'fresco' with the final o rising into a small superscript loop (b or di, blotted) and a long wavy pen flourish trailing down to the right: expansion '(baldi)' is from the abbreviation, not from letters seen."
+   },
+   "htr": "ꝯuͦ. libto & di stosdo dilionatdo fcesco ͤ",
+   "agreement": 1.0,
+   "diffs": []
+  }
+ ]
+}

@@ -59,7 +59,7 @@
     <ol class="method">
       <li><b>Lines, not pages.</b> The full-resolution scans were segmented into baselines (<em>kraken</em>), with
         column-aware reading order for the ledger pages. Each reader works from native-resolution crops of single lines.</li>
-      <li><b>Three independent readings.</b> <em>Claude Fable&nbsp;5.2</em> and <em>GPT-6 Astra</em> each transcribe every line
+      <li><b>Three independent readings.</b> <em>Claude Fable&nbsp;5.2</em> and <em>GPT-6.3 Astra</em> each transcribe every line
         without seeing the other; a medieval handwriting-recognition model (<em>CATMuS Medieval</em>) adds a raw machine reading
         that also tells us where each letter sits on the page.</li>
       <li><b>Disagreements, zoomed.</b> The readings are aligned word by word; every place they differ is cut out of the image
@@ -125,7 +125,7 @@
           IIIF Level-0 tiles; the page-turn facsimile via <strong>StPageFlip</strong>; the map via
           <strong>Leaflet</strong>; transcription, translation and normalized data carried in JSON. No server required.</p>
         <p style="color:#e6d6ba">Line segmentation and machine reading with <strong>kraken</strong> and the <strong>CATMuS Medieval</strong>
-          model; readings and adjudication by <strong>Claude Fable&nbsp;5.2</strong> and <strong>GPT-6 Astra</strong>; translation and data
+          model; readings and adjudication by <strong>Claude Fable&nbsp;5.2</strong> and <strong>GPT-6.3 Astra</strong>; translation and data
           with <strong>Claude Opus</strong>. All intermediate readings, decisions and their reasons are kept in the repository
           (<code>work/</code>), so every word of the edition can be traced back to the evidence.</p>
       </div>
