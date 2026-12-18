@@ -5,9 +5,10 @@
   "lon": 11.2558,
   "region": "Tuscany",
   "kind": "city",
-  "count": 38,
+  "count": 39,
   "pages": [
    "005",
+   "010",
    "012",
    "014",
    "017",
@@ -56,6 +57,7 @@
   ],
   "roles": {
    "origin": 6,
+   "destination": 1,
    "market": 17,
    "pivot": 11,
    "mentioned": 4
@@ -110,8 +112,8 @@
    "Inbarçalona / barçalona"
   ],
   "roles": {
-   "market": 18,
-   "pivot": 10,
+   "market": 19,
+   "pivot": 9,
    "origin": 2,
    "mentioned": 1
   }
@@ -122,8 +124,9 @@
   "lon": 10.4017,
   "region": "Tuscany",
   "kind": "city",
-  "count": 23,
+  "count": 24,
   "pages": [
+   "010",
    "012",
    "018",
    "021",
@@ -157,6 +160,7 @@
    "di pisa[?]"
   ],
   "roles": {
+   "destination": 1,
    "market": 9,
    "mentioned": 7,
    "pivot": 5,
@@ -210,50 +214,6 @@
   }
  },
  {
-  "name": "Bologna",
-  "lat": 44.4949,
-  "lon": 11.3426,
-  "region": "Italy",
-  "kind": "city",
-  "count": 21,
-  "pages": [
-   "010",
-   "011",
-   "023",
-   "025",
-   "027",
-   "031",
-   "033",
-   "034",
-   "037",
-   "039",
-   "040",
-   "041",
-   "042",
-   "044",
-   "045",
-   "046",
-   "047",
-   "052",
-   "055",
-   "056"
-  ],
-  "originals": [
-   "Bnonna",
-   "Bologna",
-   "Bolognia",
-   "Bolonga / bono(n)a",
-   "Inbologna",
-   "abonona"
-  ],
-  "roles": {
-   "mentioned": 2,
-   "market": 13,
-   "origin": 4,
-   "pivot": 2
-  }
- },
- {
   "name": "Avignon",
   "lat": 43.9493,
   "lon": 4.8055,
@@ -293,6 +253,49 @@
    "origin": 1,
    "mentioned": 1,
    "pivot": 1
+  }
+ },
+ {
+  "name": "Bologna",
+  "lat": 44.4949,
+  "lon": 11.3426,
+  "region": "Italy",
+  "kind": "city",
+  "count": 20,
+  "pages": [
+   "011",
+   "023",
+   "025",
+   "027",
+   "031",
+   "033",
+   "034",
+   "037",
+   "039",
+   "040",
+   "041",
+   "042",
+   "044",
+   "045",
+   "046",
+   "047",
+   "052",
+   "055",
+   "056"
+  ],
+  "originals": [
+   "Bnonna",
+   "Bologna",
+   "Bolognia",
+   "Inbologna",
+   "abonona",
+   "bologna"
+  ],
+  "roles": {
+   "market": 13,
+   "origin": 4,
+   "mentioned": 1,
+   "pivot": 2
   }
  },
  {
@@ -382,43 +385,41 @@
   }
  },
  {
-  "name": "Catalonia",
-  "lat": 41.7,
-  "lon": 1.7,
-  "region": "Catalonia",
-  "kind": "region",
+  "name": "Valencia",
+  "lat": 39.4699,
+  "lon": -0.3763,
+  "region": "Spain",
+  "kind": "city",
   "count": 17,
   "pages": [
    "005",
-   "006",
    "007",
-   "019",
-   "020",
-   "021",
-   "023",
+   "008",
+   "010",
+   "014",
+   "018",
    "024",
-   "034",
-   "038",
+   "033",
    "040",
+   "041",
    "042",
-   "047",
-   "052",
-   "059"
+   "053",
+   "055",
+   "056"
   ],
   "originals": [
-   "Calonza",
-   "Chatalogna",
-   "achalca",
-   "argatalogma[?] / dischatalogna",
-   "chalonh",
-   "chatalameschi"
+   "Balanza",
+   "Valanza",
+   "Valenza",
+   "Valenza / dbalenza",
+   "Vall(e)nza / Valenza",
+   "balanza"
   ],
   "roles": {
-   "mentioned": 4,
-   "origin": 8,
-   "destination": 1,
-   "market": 3,
-   "pivot": 1
+   "mentioned": 1,
+   "destination": 3,
+   "market": 12,
+   "origin": 1
   }
  },
  {
@@ -461,41 +462,42 @@
   }
  },
  {
-  "name": "Valencia",
-  "lat": 39.4699,
-  "lon": -0.3763,
-  "region": "Spain",
-  "kind": "city",
+  "name": "Catalonia",
+  "lat": 41.7,
+  "lon": 1.7,
+  "region": "Catalonia",
+  "kind": "region",
   "count": 16,
   "pages": [
    "005",
-   "007",
-   "008",
-   "009",
-   "014",
-   "018",
+   "006",
+   "019",
+   "020",
+   "021",
+   "023",
    "024",
-   "033",
+   "034",
+   "038",
    "040",
-   "041",
    "042",
-   "053",
-   "055",
-   "056"
+   "047",
+   "052",
+   "059"
   ],
   "originals": [
-   "Balanza",
-   "Valanza",
-   "Valenza",
-   "Valenza / dbalenza",
-   "Vall(e)nza / Valenza",
-   "avalanza / d'balanza / a balanza / avalinza"
+   "Calonza",
+   "Chatalogna",
+   "achalca",
+   "argatalogma[?] / dischatalogna",
+   "chalonh",
+   "chatalameschi"
   ],
   "roles": {
-   "mentioned": 1,
-   "pivot": 2,
-   "market": 12,
-   "origin": 1
+   "mentioned": 4,
+   "destination": 1,
+   "origin": 7,
+   "market": 3,
+   "pivot": 1
   }
  },
  {
@@ -526,7 +528,7 @@
   "originals": [
    "Inmonpolieri",
    "Monolieri",
-   "Monpolieri / monpoliery",
+   "Monpolieri / monpolieri",
    "Monpolieri[?]",
    "Montpoliery",
    "d’monpolicus"
@@ -753,6 +755,38 @@
   }
  },
  {
+  "name": "Gaeta",
+  "lat": 41.2134,
+  "lon": 13.5713,
+  "region": "Italy",
+  "kind": "city",
+  "count": 10,
+  "pages": [
+   "010",
+   "014",
+   "034",
+   "039",
+   "041",
+   "042",
+   "043",
+   "053",
+   "055",
+   "063"
+  ],
+  "originals": [
+   "Gaeta",
+   "chaeta / ghaeta",
+   "gaeta",
+   "ghacta",
+   "ghaeta"
+  ],
+  "roles": {
+   "destination": 1,
+   "market": 8,
+   "mentioned": 1
+  }
+ },
+ {
   "name": "England",
   "lat": 52.5,
   "lon": -1.5,
@@ -805,44 +839,13 @@
   "originals": [
    "In palerma",
    "Palermo",
-   "Paleruo / Palruo",
    "palerm",
    "palermo",
    "palermo / palarem(os)"
   ],
   "roles": {
-   "mentioned": 1,
+   "origin": 1,
    "market": 8
-  }
- },
- {
-  "name": "Gaeta",
-  "lat": 41.2134,
-  "lon": 13.5713,
-  "region": "Italy",
-  "kind": "city",
-  "count": 9,
-  "pages": [
-   "014",
-   "034",
-   "039",
-   "041",
-   "042",
-   "043",
-   "053",
-   "055",
-   "063"
-  ],
-  "originals": [
-   "Gaeta",
-   "chaeta / ghaeta",
-   "gaeta",
-   "ghacta",
-   "ghaeta"
-  ],
-  "roles": {
-   "market": 8,
-   "mentioned": 1
   }
  },
  {
@@ -1061,6 +1064,35 @@
   }
  },
  {
+  "name": "Aragon",
+  "lat": 41.5,
+  "lon": -0.9,
+  "region": "Spain",
+  "kind": "region",
+  "count": 7,
+  "pages": [
+   "008",
+   "033",
+   "046",
+   "047",
+   "049",
+   "063"
+  ],
+  "originals": [
+   "Araona",
+   "Raghona",
+   "araona",
+   "arsunna[?]",
+   "d'(a)ragona",
+   "dr(a)gona"
+  ],
+  "roles": {
+   "mentioned": 5,
+   "market": 1,
+   "origin": 1
+  }
+ },
+ {
   "name": "Barbary (North Africa)",
   "lat": 34.0,
   "lon": 5.0,
@@ -1118,32 +1150,25 @@
   }
  },
  {
-  "name": "Aragon",
-  "lat": 41.5,
-  "lon": -0.9,
+  "name": "Teruel",
+  "lat": 40.3456,
+  "lon": -1.1065,
   "region": "Spain",
-  "kind": "region",
+  "kind": "city",
   "count": 6,
   "pages": [
-   "008",
-   "033",
-   "046",
-   "047",
-   "049",
-   "063"
+   "007",
+   "008"
   ],
   "originals": [
-   "Raghona",
-   "arsunna[?]",
-   "avraona",
-   "d'(a)ragona",
-   "dr(a)gona",
-   "harghona"
+   "Ruovelo(?)",
+   "t(e)r(uol)o",
+   "taruolo(?)",
+   "teruolo",
+   "tiavuolo(?)"
   ],
   "roles": {
-   "market": 1,
-   "mentioned": 4,
-   "origin": 1
+   "mentioned": 6
   }
  },
  {
@@ -1166,6 +1191,7 @@
    "p(er)l[i]mnera",
    "p(er)pignano",
    "p(er)pignano / p(er)pignanj",
+   "pirpigniano(?) / p(er)pigniano",
    "ppanony brionelli"
   ],
   "roles": {
@@ -1190,7 +1216,6 @@
    "052"
   ],
   "originals": [
-   "Firanç(a) / frama",
    "Fra(n)cia",
    "Francia",
    "Fre[n]ce",
@@ -1198,7 +1223,8 @@
    "usfrane"
   ],
   "roles": {
-   "mentioned": 4,
+   "origin": 1,
+   "mentioned": 3,
    "market": 2
   }
  },
@@ -1228,31 +1254,6 @@
   "roles": {
    "mentioned": 5,
    "origin": 1
-  }
- },
- {
-  "name": "Tortosa",
-  "lat": 40.8126,
-  "lon": 0.5214,
-  "region": "Catalonia",
-  "kind": "city",
-  "count": 5,
-  "pages": [
-   "008",
-   "009",
-   "017",
-   "019",
-   "031"
-  ],
-  "originals": [
-   "dtortosa",
-   "torabba d(e)lgroues",
-   "tortosa",
-   "tortosino"
-  ],
-  "roles": {
-   "market": 3,
-   "origin": 2
   }
  },
  {
@@ -1389,19 +1390,42 @@
   "count": 4,
   "pages": [
    "007",
-   "009",
+   "008",
    "032",
    "033"
   ],
   "originals": [
-   "Castiglia",
    "Chastiglia",
-   "d’ghostella",
-   "ghastella"
+   "chastella",
+   "d’ghostella"
   ],
   "roles": {
-   "origin": 2,
-   "mentioned": 2
+   "mentioned": 3,
+   "origin": 1
+  }
+ },
+ {
+  "name": "Tortosa",
+  "lat": 40.8126,
+  "lon": 0.5214,
+  "region": "Catalonia",
+  "kind": "city",
+  "count": 4,
+  "pages": [
+   "008",
+   "017",
+   "019",
+   "031"
+  ],
+  "originals": [
+   "dtortosa",
+   "tortosa",
+   "tortosino"
+  ],
+  "roles": {
+   "mentioned": 1,
+   "market": 1,
+   "origin": 2
   }
  },
  {
@@ -1505,8 +1529,8 @@
    "038"
   ],
   "originals": [
+   "Darli",
    "d'arbi[?]",
-   "darli",
    "dorli"
   ],
   "roles": {
@@ -1528,8 +1552,8 @@
    "024"
   ],
   "originals": [
+   "Daghuamorta",
    "dachuramoeta [?]",
-   "daghuamorta",
    "dasgnomonta"
   ],
   "roles": {
@@ -1745,30 +1769,29 @@
   ],
   "originals": [
    "monsuvolany",
-   "mostivolieri"
+   "mostivolieri(?)"
   ],
   "roles": {
    "origin": 2
   }
  },
  {
-  "name": "Como",
-  "lat": 45.8081,
-  "lon": 9.0852,
-  "region": "Lombardy",
-  "kind": "city",
+  "name": "Languedoc",
+  "lat": 43.6,
+  "lon": 3.5,
+  "region": "France",
+  "kind": "region",
   "count": 2,
   "pages": [
    "010",
-   "045"
+   "017"
   ],
   "originals": [
-   "chomo",
-   "come"
+   "dalgoram",
+   "linghuadocho"
   ],
   "roles": {
-   "mentioned": 1,
-   "origin": 1
+   "origin": 2
   }
  },
  {
@@ -2164,23 +2187,6 @@
   }
  },
  {
-  "name": "Castellón de la Plana",
-  "lat": 39.9864,
-  "lon": -0.0513,
-  "region": "Spain",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "007"
-  ],
-  "originals": [
-   "Chastighone"
-  ],
-  "roles": {
-   "origin": 1
-  }
- },
- {
   "name": "Vila-real (Villarreal)",
   "lat": 39.9387,
   "lon": -0.1014,
@@ -2208,24 +2214,7 @@
    "007"
   ],
   "originals": [
-   "almenara"
-  ],
-  "roles": {
-   "origin": 1
-  }
- },
- {
-  "name": "Murcia",
-  "lat": 37.9922,
-  "lon": -1.1307,
-  "region": "Spain",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "007"
-  ],
-  "originals": [
-   "murya"
+   "almenara(?)"
   ],
   "roles": {
    "origin": 1
@@ -2249,9 +2238,9 @@
   }
  },
  {
-  "name": "Pamplona",
-  "lat": 42.8125,
-  "lon": -1.6458,
+  "name": "Murcia",
+  "lat": 37.9922,
+  "lon": -1.1307,
   "region": "Spain",
   "kind": "city",
   "count": 1,
@@ -2259,78 +2248,10 @@
    "007"
   ],
   "originals": [
-   "apanssola / pampisgola"
-  ],
-  "roles": {
-   "pivot": 1
-  }
- },
- {
-  "name": "Navarre (valley)",
-  "lat": 42.7,
-  "lon": -1.6,
-  "region": "Spain",
-  "kind": "region",
-  "count": 1,
-  "pages": [
-   "007"
-  ],
-  "originals": [
-   "d'llovalle disnavarra"
+   "murza"
   ],
   "roles": {
    "origin": 1
-  }
- },
- {
-  "name": "Teruel",
-  "lat": 40.3456,
-  "lon": -1.1065,
-  "region": "Spain",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "008"
-  ],
-  "originals": [
-   "gterunolo / terunolo / alterunino"
-  ],
-  "roles": {
-   "market": 1
-  }
- },
- {
-  "name": "Biscay",
-  "lat": 43.2,
-  "lon": -2.9,
-  "region": "Spain",
-  "kind": "region",
-  "count": 1,
-  "pages": [
-   "009"
-  ],
-  "originals": [
-   "biçava"
-  ],
-  "roles": {
-   "market": 1
-  }
- },
- {
-  "name": "Zaragoza",
-  "lat": 41.6488,
-  "lon": -0.8891,
-  "region": "Spain",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "009"
-  ],
-  "originals": [
-   "soraoghosa"
-  ],
-  "roles": {
-   "market": 1
   }
  },
  {
@@ -2347,7 +2268,7 @@
    "tortonda"
   ],
   "roles": {
-   "market": 1
+   "origin": 1
   }
  },
  {
@@ -2481,23 +2402,6 @@
   ],
   "originals": [
    "datriuigi"
-  ],
-  "roles": {
-   "origin": 1
-  }
- },
- {
-  "name": "Languedoc",
-  "lat": 43.6,
-  "lon": 3.5,
-  "region": "France",
-  "kind": "region",
-  "count": 1,
-  "pages": [
-   "017"
-  ],
-  "originals": [
-   "dalgoram"
   ],
   "roles": {
    "origin": 1
@@ -3300,6 +3204,23 @@
   ],
   "roles": {
    "mentioned": 1
+  }
+ },
+ {
+  "name": "Como",
+  "lat": 45.8081,
+  "lon": 9.0852,
+  "region": "Lombardy",
+  "kind": "city",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "chomo"
+  ],
+  "roles": {
+   "origin": 1
   }
  },
  {

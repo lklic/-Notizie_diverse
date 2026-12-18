@@ -1,0 +1,1281 @@
+{
+ "page": "006",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "La snoa(?) da ro(ve) 400 chomunali e anchora in chatalogna pigliale(?) chome ditto e",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "La snia(?)",
+      "Castroa(?)"
+     ],
+     "chosen": "La snoa(?)",
+     "why": "Initial is L, the same letter as in La ppola (l.5) and La mata (l.17), not the lying looped C of Chastello/Chabanes. Then a, long s, two minims (n), a closed round letter (o) and final a with tail: L-a-s-n-o-a. R2's division and letters, except that the letter before the final a is a closed bowl, not a minim. No t or r after the long s (against Castroa). Probably La Senia; the name stays doubtful."
+    },
+    {
+     "options": [
+      "e anchora(?)",
+      "comchorca(?)"
+     ],
+     "chosen": "e anchora",
+     "why": "The hooked e-sign, then a-n-c-h-o-r-a: bowl with stem (a), two minims (n), c + h with its tail, o, v-shaped r, final a. No initial c and no m. Sense: 'and also in Catalonia'."
+    },
+    {
+     "options": [
+      "pigliale(?)",
+      "pero vale"
+     ],
+     "chosen": "pigliale(?)",
+     "why": "Two ascenders stand in the word (the l of gli and the l of le), with a g-descender between p and the first of them; 'pero vale' has only one ascender and no descender after p. The strokes after pi are cramped, so (?) kept."
+    },
+    {
+     "options": [
+      "ditto",
+      "detto"
+     ],
+     "chosen": "ditto",
+     "why": "d, one plain minim, tt, o. No e-loop or tongue between d and tt."
+    }
+   ],
+   "flag": "Place name doubtful (La snoa / La snia; perhaps La Senia). Sentence runs on into l.2."
+  },
+  {
+   "n": 2,
+   "text": "di sopra pesono a ro(ve) a di porto a panischola [del: son(?)] s 3 i(n) s 3 1/2 saccho di ro(ve) 5 1/2",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesono",
+     "why": "After long s a bowl with no stem and two legs (n), then o: -ono. Judged instance by instance: the scribe really alternates pesono/pesano on this leaf."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    },
+    {
+     "options": [
+      "son(?)]",
+      "sono(?)]"
+     ],
+     "chosen": "son(?)",
+     "why": "Cancelled word under heavy ink: long s, a round letter and about three minim strokes; no room for a second o before the soldi sign. Doubtful either way."
+    },
+    {
+     "options": [
+      "i(n)(?)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "Notation: the range sign between the two figures is a single minim with a long wavy overline (T-shaped). One letter written, n supplied: i(n) (R2's form); the sign is the same every time and not in doubt, so no (?) (R1's certainty)."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Rusello a da ro(ve) 800 buone peso a ro(ve) a di porto s 3 1/2 saccho fino a panischola",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Rusello(?)",
+      "Rusello"
+     ],
+     "chosen": "Rusello",
+     "why": "Large R (tall stroke with hook, 2-shaped shoulder, bar, curl at the foot), then u (two minims), long s, e, ll, o. The letters are clear; the (?) is dropped. = Rossell."
+    },
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Magraniera(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Mageomiera(?)",
+      "Magraniera(?)"
+     ],
+     "chosen": "Magraniera(?)",
+     "why": "After g: v-shaped r, a (bowl + stem), n (two minims), i with its accent stroke, e, r, a. The ending -iera is the same as in boschiera (l.9). R2's e-o-m needs a bowl without stem and one minim more than are there. The g is overwritten, hence (?). Probably Malgraner."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "La ppola",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "La ppola(?)",
+      "Lappola"
+     ],
+     "chosen": "La ppola",
+     "why": "Same letters in both readings. Two p-descenders stand side by side after La; the doubled consonant is put with the second word, as in chi lla (l.29). Reading not in doubt, (?) dropped. = La Pobla (de Benifassa)."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "da ro(ve) 600 i(n) 700 lani chomunali pesono a ro(ve) a ro(ve) [del: a di spe] a",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "i(n)(?)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "Notation: the range sign between the two figures is a single minim with a long wavy overline (T-shaped). One letter written, n supplied: i(n) (R2's form); the sign is the same every time and not in doubt, so no (?) (R1's certainty)."
+    },
+    {
+     "options": [
+      "lane(?)",
+      "lani"
+     ],
+     "chosen": "lani",
+     "why": "Final letter is a single stroke dropping well below the line (the scribe's final i), not the small loop with a mid-height tongue of his final e (cf. lane, l.18)."
+    },
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesono",
+     "why": "Bowl without stem + two legs + o."
+    },
+    {
+     "options": [
+      "di spe(?)]",
+      "dispe]"
+     ],
+     "chosen": "a di spe",
+     "why": "Same letters. Struck words: a, d, i, long s, p, e, clear under the stroke (no (?), R1); divided 'a di spe' like the 'a di spesa' it begins (R2)."
+    }
+   ],
+   "flag": "The weight sign is written twice (a ro(ve) a ro(ve)), a dittography left standing. The final a joins nno at the head of l.8 (a|nno)."
+  },
+  {
+   "n": 7,
+   "text": "Fredisi(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Fredisi(?)",
+      "Fredesi(?)"
+     ],
+     "chosen": "Fredisi(?)",
+     "why": "Between d and long s stands only a short minim-like downstroke, without the c-curve and tongue of this scribe's e. = Fredes."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "nno di spesa fino a panischola di porto s 5 i(n) 6 saccho",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    },
+    {
+     "options": [
+      "i(n)(?)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "Notation: the range sign between the two figures is a single minim with a long wavy overline (T-shaped). One letter written, n supplied: i(n) (R2's form); the sign is the same every time and not in doubt, so no (?) (R1's certainty)."
+    }
+   ],
+   "flag": "Continues l.6: a|nno."
+  },
+  {
+   "n": 9,
+   "text": "Il boschiera(?)",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Il boschiera(?)",
+      "Ilboschiara(?)"
+     ],
+     "chosen": "Il boschiera(?)",
+     "why": "After ch: minim (i), e with tongue, v-shaped r, final a; the same -iera as in Magraniera (l.4). The letter before r has no closed bowl with stem, so not a. Large I and l set off as the article. = El Boixar."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Choromiano(?) da ro(ve) 650 sono chattive lani pesono a ro(ve) e di spesa di porto fino",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Choromiano(?)",
+      "Choramiano(?)"
+     ],
+     "chosen": "Choromiano(?)",
+     "why": "After Chor: a bowl, then four minims (accent stroke over the last), then a-n-o. Bowl without stem + m + i gives -omi-; Choramiano would need five strokes after the bowl. Alternative with the same count: Choraniano."
+    },
+    {
+     "options": [
+      "chattive",
+      "chattiva"
+     ],
+     "chosen": "chattive",
+     "why": "Final letter is a small closed loop with a mid-height tongue (e); final a in this hand is a bowl with a tail leaving from the baseline."
+    },
+    {
+     "options": [
+      "lane(?)",
+      "lani"
+     ],
+     "chosen": "lani",
+     "why": "Final long descending stroke = i."
+    },
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesono",
+     "why": "Bowl without stem + two legs + o."
+    },
+    {
+     "options": [
+      "e",
+      "a"
+     ],
+     "chosen": "e",
+     "why": "The c-stroke with tongue (hooked e-sign), not the open alpha-shaped a that stands alone elsewhere on the leaf."
+    }
+   ],
+   "flag": "Bracketed with l.11; the text continues there."
+  },
+  {
+   "n": 11,
+   "text": "Penarogia a panischola s 7 i(n) 8 saccho di ro(ve) 5 1/2 saccho",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Penarogia(?)",
+      "Penarogia"
+     ],
+     "chosen": "Penarogia",
+     "why": "Same letters; all are clear (P-e-n-a-r-o-g-i-a), (?) dropped. = Pena-roja."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    },
+    {
+     "options": [
+      "i(n)(?)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "Notation: the range sign between the two figures is a single minim with a long wavy overline (T-shaped). One letter written, n supplied: i(n) (R2's form); the sign is the same every time and not in doubt, so no (?) (R1's certainty)."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Morella da ro(ve) 1000 di chattive e chomunali di piu(?) p(er)sone chattive p(er)sone no(n) ne",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chattive",
+      "chattiva"
+     ],
+     "chosen": "chattive",
+     "why": "Final small closed loop with mid-height tongue = e, the same ending as the second chattive in this line, which both readers give with e."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "chonparare se no(n) truovi altrove a di spesa fino a panischola s 4 il saccho",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chonperare(?)",
+      "chonperare"
+     ],
+     "chosen": "chonparare",
+     "why": "Both readers give -per-. After the crossed p stands a closed bowl with a stem (a), then r, a, r, e: chonparare. R2's note already allows it."
+    },
+    {
+     "options": [
+      "se no(n) truovi altrove",
+      "sanza(?) tenorj(?) altrova(?)"
+     ],
+     "chosen": "se no(n) truovi altrove",
+     "why": "long s + e; no with a macron; t, v-shaped r, u, o, v, long final i; altrove ends in the looped e with tongue. No z-descender for 'sanza'. Sense: do not buy unless you find none elsewhere."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Unanimous chonperare changed to chonparare (a, not e, after p)."
+  },
+  {
+   "n": 14,
+   "text": "e pesano a saccho a saccho",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesano",
+     "why": "Here a bowl + three legs before o: the first leg hugs the bowl (a), then n."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Forchaglio(?) da ro(ve) 200 chomunali a di porto a panischola s 5 saccho",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Name unanimous but cramped in the middle (-chaglio / -chaolio). = Forcall."
+  },
+  {
+   "n": 16,
+   "text": "Zitora(?) a da ro(ve) 400 buone lani pesano a ro(ve) a di spesa s 5 saccho fino a panischola",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Zitorio(?)",
+      "Zitora(?)"
+     ],
+     "chosen": "Zitora(?)",
+     "why": "Final letter is a bowl with a tail from the baseline = a, not o. Before it the v-shaped r with its e-like hook, which R2 took for an i. Z-i-t-o-r-a. Perhaps Zorita with the syllables transposed."
+    },
+    {
+     "options": [
+      "lane(?)",
+      "lani"
+     ],
+     "chosen": "lani",
+     "why": "Final long descending i."
+    },
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesano",
+     "why": "Bowl + three legs + o."
+    },
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "La mata a poche lani e chattive no(n) te ne inpacciare",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "La mata",
+      "Lamata"
+     ],
+     "chosen": "La mata",
+     "why": "Same letters; divided as article + name, like La ppola. = La Mata."
+    },
+    {
+     "options": [
+      "lane(?)",
+      "lani"
+     ],
+     "chosen": "lani",
+     "why": "Final long descending i."
+    },
+    {
+     "options": [
+      "inpacciare(?)",
+      "inpaniare"
+     ],
+     "chosen": "inpacciare",
+     "why": "Graphically undecidable: -acci- and -ani- are both a bowl + four strokes with the accent on the last, since cc and n are made alike in this hand (cf. saccho). Decided by language: 'non te ne impacciare' (do not meddle with it) is the set phrase, and it returns in l.19."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Mirabello ro(ve) 200 // tronno(?) ro(ve) 300 / chattive lane di spesa fino a panischola",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Tronno(?)",
+      "tronino(?)"
+     ],
+     "chosen": "tronno(?)",
+     "why": "t, r, o, then four legs and o: n + n. No accent stroke marks an i among the minims, and the scribe usually adds one. Small t, not a capital. Probably Tronchon; if so the last two legs could be c-strokes (troncho-like)."
+    },
+    {
+     "options": [
+      "chattive lane",
+      "chattiva lana"
+     ],
+     "chosen": "chattive lane",
+     "why": "Both words end in the small loop with mid-height tongue (e), unlike the a with baseline tail of panischola in the same line."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Two places on one line. Mirabello (Mirambel) is clear; R2's (?) dropped. Continues in l.19."
+  },
+  {
+   "n": 19,
+   "text": "di porto s 6 i(n) 7 saccho non te ne inpacciare",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "i(n)(?)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "Notation: the range sign between the two figures is a single minim with a long wavy overline (T-shaped). One letter written, n supplied: i(n) (R2's form); the sign is the same every time and not in doubt, so no (?) (R1's certainty)."
+    },
+    {
+     "options": [
+      "inpacciare(?)",
+      "inpaniare"
+     ],
+     "chosen": "inpacciare",
+     "why": "As in l.17: same strokes, the set phrase decides."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Portello ro(ve) 150 chattive pesono a ro(ve) a di porto s 6 saccho a panischola di ro(ve) 5 1/2",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesono",
+     "why": "Bowl without stem + two legs + o."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Chastello fforte ro(ve) 300 chomunali lani pesano a ro(ve) a di porto s 6 saccho a panischola",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "forto(?)",
+      "fforte"
+     ],
+     "chosen": "fforte",
+     "why": "The initial is the doubled looped f, different from the single f of fino; final letter is the loop with tongue (e), not a closed o. = Castellfort."
+    },
+    {
+     "options": [
+      "lane(?)",
+      "lani"
+     ],
+     "chosen": "lani",
+     "why": "Final long descending i."
+    },
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesano",
+     "why": "Bowl + three legs + o."
+    },
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "Villa ffrancha ro(ve) 200 chomunali pesano a rove a di porto s 6 saccho a panischola",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "francha",
+      "ffrancha"
+     ],
+     "chosen": "ffrancha",
+     "why": "Same doubled looped f as in fforte (l.21)."
+    },
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesano",
+     "why": "Bowl + three legs + o; fairly sure."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "The unit is written out in full here: a rove."
+  },
+  {
+   "n": 23,
+   "text": "Salbiemso(?) da ro(ve) 500 assai buone pesano a rove a di porto fino a panischola s 4 saccho di ro(ve) 5 1/2",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Salbuenso(?)",
+      "Salibiemso(?)"
+     ],
+     "chosen": "Salbiemso(?)",
+     "why": "Crossed S, a, tall l, then b directly (no minim between l and b, against R1), one minim (i), e, three legs (m), long s, o. R2's u would need two minims before e, and only three legs follow e. Place not identified."
+    },
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesano",
+     "why": "Heavily inked; bowl + three legs + o is the more probable count."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "rove written out in full after pesano; abbreviated at the end of the line."
+  },
+  {
+   "n": 24,
+   "text": "Chatinda(?) da ro(ve) 300 buone tosansi a piana(?) pesansi a ro(ve) a di porto a panischola s 3 saccho",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "tosonsi",
+      "tosansi"
+     ],
+     "chosen": "tosansi",
+     "why": "Bowl + three legs before the second long s: a + n."
+    },
+    {
+     "options": [
+      "piano(?)",
+      "piana(?)"
+     ],
+     "chosen": "piana(?)",
+     "why": "Final letter has the tail leaving from the baseline (a), not a closed o. The sense of 'a piana' is unclear, (?) kept."
+    },
+    {
+     "options": [
+      "pesonsi",
+      "pesansi"
+     ],
+     "chosen": "pesansi",
+     "why": "Bowl + three legs before the second long s, as in tosansi."
+    },
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Chatinda is unanimous but the minims between t and d could divide differently (Chatiuda). Place not identified (Cati?)."
+  },
+  {
+   "n": 25,
+   "text": "A Rens(?) da ro(ve) 300 assai buone pesano a ro(ve) a di porto fino a panischola s 5 i(n) 5 1/2 saccho",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Arens(?)",
+      "Ad Ares(?)"
+     ],
+     "chosen": "A Rens(?)",
+     "why": "After the X-shaped A stands not d + another letter but one large R: tall stroke with a hook at the top, 2-shaped shoulder, bar to the right and a curl at the foot, here closed into a loop. It is the R of Rusello (l.3) and of the rove sign. Then the hooked stroke (e), legs (n) and the round 6-shaped s. R2's letters; the A is set apart because of the gap, as in A ttenoi (l.32). Probably Ares."
+    },
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesano",
+     "why": "Bowl + three legs + o."
+    },
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    },
+    {
+     "options": [
+      "i(n)(?)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "Notation: the range sign between the two figures is a single minim with a long wavy overline (T-shaped). One letter written, n supplied: i(n) (R2's form); the sign is the same every time and not in doubt, so no (?) (R1's certainty)."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Benizale(?) da ro(ve) 200 chattive a di porto fino a panischola s 4 saccho",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Benassale(?)",
+      "Benizale(?)"
+     ],
+     "chosen": "Benizale(?)",
+     "why": "After Ben stand two crossing descenders that do not rise above the letter height, so they are not long s (which is tall in this hand, cf. assai). First a long i, then z with its looped tail, then a, l, e. Could also be zz (Benizzale). = Benassal."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "Chaliom(?) ro(ve) 200 chattive a di porto a panischola s 4 saccho di ro(ve) 5 1/2 saccho",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Chalom(?)",
+      "Chaliai(?)"
+     ],
+     "chosen": "Chaliom(?)",
+     "why": "C, h, a, tall l, one minim (i, missing in R2), a round bowl without stem (o, not R1's a), then three strokes of which the last drops below the line. That is -om with a trailing last leg, or -oni with the final long i. Place not identified."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Alternative reading Chalioni."
+  },
+  {
+   "n": 28,
+   "text": "Vistabella ro(ve) 600 chomunali pesa a saccho a di porto a panischola s 5 saccho e",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Continues in l.29."
+  },
+  {
+   "n": 29,
+   "text": "chi lla volesse a orpesa s 4 saccho di ro(ve) 5 1/2 saccho",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "orpesa(?)",
+      "ore(?) pesa"
+     ],
+     "chosen": "a orpesa",
+     "why": "a, o, v-shaped r with its hook (which R1 read as a separate e), p, e, long s, a, written as one word with no gap. It names a second port, Orpesa (Oropesa): 'whoever wants it at Orpesa, 4 soldi the sack'."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Bomforchos(?) ro(ve) 150 buone pesa a ro(ve) a di porto fino a panischola s 4 1/2 saccho",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Bomforchos(?)",
+      "Bomfarchos(?)"
+     ],
+     "chosen": "Bomforchos(?)",
+     "why": "After f a bowl and only two strokes before ch: o + the two-stroke r. An a would add a stem (three strokes). = Benafigos, much altered."
+    },
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Albochaciero(?) ro(ve) 600 chomunali pesa a saccho a di porto s 3 saccho a panischola",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Albochacero(?)",
+      "Albochaniro(?)"
+     ],
+     "chosen": "Albochaciero(?)",
+     "why": "After cha: two minims, an e-shaped letter, the two-stroke r, o. R2 has one stroke too few before the e, and R1 reads the e-shape as i. Two minims + e = c + i + e, the same -cie- the scribe writes in Cierto (l.33). The two minims could also be n (Albochanero). = Albocasser."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "A ttenoi(?) ro(ve) 200 buone lane pesa a ro(ve) a di porto s 3 saccho a panischola",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Attenoi(?)",
+      "A ttenoj(?)"
+     ],
+     "chosen": "A ttenoi(?)",
+     "why": "Same letters. Gap after the X-shaped A and doubled t: divided A ttenoi (R1), the doubling going with the second word. The final descending letter with its accent is given as i, as everywhere on this leaf (R2). Place doubtful (Tirig?)."
+    },
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Cierto ro(ve) 200 triste pesano a ro(ve) a di [del: s(?)] porto fino a panischola s 3 saccho",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "pesono",
+      "pesano"
+     ],
+     "chosen": "pesano",
+     "why": "Bowl + three legs + o."
+    },
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "[del: s(?)]",
+      ""
+     ],
+     "chosen": "[del: s(?)]",
+     "why": "Between 'a di' and porto a tall letter is blotted out with a thick stroke whose tail runs on below the line. It is a cancelled letter and belongs in the text; its height suggests the long s of 'spesa'."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Cierto (Xert) is clear; R2's (?) dropped."
+  },
+  {
+   "n": 34,
+   "text": "Sa(n) matteo ro(ve) 200 chattive e chonsumasi nella terra",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chonsu(m)asi(?)",
+      "chonsumasi"
+     ],
+     "chosen": "chonsumasi",
+     "why": "Five minims stand between long s and a: u (2) + m (3), all written, nothing to supply. The bar R2 saw over the word is the tail of the cancelling stroke of l.33, not an abbreviation."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "A las chavas(?) ro(ve) 400 assai chattive pesa a saccho a di spesa fino a panischola s 3 saccho",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "les choves(?)",
+      "las chavas(?)"
+     ],
+     "chosen": "las chavas(?)",
+     "why": "Three vowels to judge. Between l and long s a closed, heavily inked bowl with a stroke (a). After ch a bowl + three strokes = a + v (o + v would be bowl + two). Before the final round s a closed bowl, as in donsemas (l.43) and unlike the e of Chabanes (l.38). = Les Coves, which would favour choves; the ink does not."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "Villa nuova ro(ve) 550 buone pesa a ro(ve) a di porto s 3 saccho fino a panischola",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)",
+      "ro(v)e"
+     ],
+     "chosen": "ro(ve)",
+     "why": "Notation, settled once for the leaf: the small form of the sign is a v-shaped r whose second stroke is a small e-like hook, with a raised o above. The same hooked r stands in porto (l.30, looks like 'poreto') and formosa (l.39, looks like 'foremosa'), where no e is possible, so the hook is part of the r and no e is written: r + raised o = ro(ve), the same expansion as for the large R + raised o + stroke."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Barchol(?) ro(ve) 200 assai buone pesa a saccho a di porto s 3 1/2 saccho a panischola",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Name unanimous; place not identified."
+  },
+  {
+   "n": 38,
+   "text": "Chabanes ro(ve) 250 chattive a di porto fino a panischola s 3 1/2 saccho di ro(ve) 5 1/2 saccho",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Chabanes(?)",
+      "Chabanes"
+     ],
+     "chosen": "Chabanes",
+     "why": "C-h-a-b-a-n-e-s, every letter clear; (?) dropped. = Cabanes."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Villa formosa ro(ve) 250 chattive pesa a saccho a di porto s 4 saccho a panischola",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "formosa",
+      "foremosa(?)"
+     ],
+     "chosen": "formosa",
+     "why": "What R1 reads as e is the e-like hook of the v-shaped r; then m (three legs), o, long s, a. The same name is split fo|rmosa in ll.43-44. Single f, unlike fforte/ffrancha."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "A ballancho(?) terra biancho(?) poche lane e chattive",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "barblancho(?)",
+      "ballancho(?)"
+     ],
+     "chosen": "ballancho(?)",
+     "why": "b, a, two tall l-loops, a, n, ch, o. No r and no second b between the first a and the l's. Place not identified."
+    }
+   ],
+   "flag": "biancho ends in a clear o (unanimous); the sense of 'terra biancho' is unclear, so the (?) is kept. No figures on this line."
+  },
+  {
+   "n": 41,
+   "text": "Alla poballa(?) tornese a poche lane e chattive",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "poballa(?)",
+      "pobella"
+     ],
+     "chosen": "poballa(?)",
+     "why": "Between b and ll a small closed bowl joined to the l from the baseline (a); an e would join by its mid-height tongue. Small and cramped, (?) kept. tornese is clear and stands without (?). = La Pobla Tornesa."
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "text": "Ordelari(?) ro(ve) 200 assai buone a di porto fino a panischola s 6 saccho",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Oedelavi(?)",
+      "Oredalarj(?)"
+     ],
+     "chosen": "Ordelari(?)",
+     "why": "Large O; one small hooked element only, which is the r as written at the head of l.44 (rmosa), so not R1's r + e; round d; a low e joining to tall l (R2); a with stem; v-shaped r and final long i (R1). Stained area; place not identified."
+    },
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "text": "Villa donsemas(?) ro(ve) 300 chattive apomo(?) tanto q(u)ante quella di villa [del: fo] fo",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Bonsemes(?)",
+      "donsemas(?)"
+     ],
+     "chosen": "donsemas(?)",
+     "why": "Initial is the round d with its ascender bent back to the left (as in da, di), not the tall looped B of Benizale/Barchol. The letter before final s is a closed bowl (a). Place not identified."
+    },
+    {
+     "options": [
+      "ma(?) no(n)(?)",
+      "apomo(?)"
+     ],
+     "chosen": "apomo(?)",
+     "why": "Ink: open alpha-shaped a, a letter with a long looped descender sweeping left (the x-like p, or z), o, three legs, o. There is no initial m and no macron, so 'ma no(n)' is not what is written, although the sense wants something like it. The word stays unexplained."
+    },
+    {
+     "options": [
+      "q(u)ante(?)",
+      "quanto"
+     ],
+     "chosen": "q(u)ante",
+     "why": "q is followed directly by a (bowl + stem), n, t and the open final e with a long tongue; the tanto before it ends in a closed round o. No u is written (compare quella, next word, with its two minims), so it is supplied in brackets."
+    }
+   ],
+   "flag": "'apomo' is the letters as they stand; sense unresolved. The struck fo is clear. Continues fo|rmosa in l.44."
+  },
+  {
+   "n": 44,
+   "text": "rmosa a di porto s 2 1/2 saccho fino a panischola",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ponischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "Port name, same decision on every line: after p stands a closed bowl with a stem hugging it (this scribe's a) and then three more legs, the last one carrying the i-stroke before long s: bowl + 4 legs = a-n-i, not o-n-i (bowl + 3). Checked at 8-11x on ll.8 and 11. = Peniscola."
+    }
+   ],
+   "flag": "Continues l.43: fo|rmosa."
+  },
+  {
+   "n": 45,
+   "text": "Villa del chovo(?) del termine d alborassi che p(r)esso [del: a terminischa(?) a bonissime lane d(?)]",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chovo(?)",
+      "erchovo(?)"
+     ],
+     "chosen": "chovo(?)",
+     "why": "The tall C-shaped letter after de is the l of del, written exactly so in 'del termine' two words on; the small stroke after it is the c of ch. No E and no r. Probably Villar del Cobo."
+    },
+    {
+     "options": [
+      "presso",
+      "p(r)esso"
+     ],
+     "chosen": "p(r)esso",
+     "why": "After p only one element stands before the two long s, the e; the r is not written and is supplied."
+    },
+    {
+     "options": [
+      "termi[...]scha(?)",
+      "terminischa(?)"
+     ],
+     "chosen": "terminischa(?)",
+     "why": "Under the cancelling stroke: t, e, r, a run of minims with an accent, long s, ch, a. The count fits termini + scha; the scribe skipped 'di chon', struck the phrase and rewrote it in l.46."
+    },
+    {
+     "options": [
+      "",
+      "d(?)"
+     ],
+     "chosen": "d(?)",
+     "why": "A looped d-like letter stands after lane and the cancelling stroke runs through it, so it is put inside the deletion. Perhaps the beginning of 'di'."
+    }
+   ],
+   "flag": "A short tick stands to the right of the final i of alborassi (unanimous); taken as the i-stroke, but it could be a mark for n (alborassin = Albarracin). The end of the line is struck and rewritten as l.46."
+  },
+  {
+   "n": 46,
+   "text": "a termini di chonscha a bonissime lane",
+   "conf": 0.9,
+   "status": "agreed",
+   "flag": "Replaces the struck end of l.45. chonscha (Cuenca) is clear; R2's (?) dropped."
+  }
+ ],
+ "hand_notes": "Minim counting separates a from o in this hand: medial a is a closed bowl with a stem that hugs it (it looks like o + minim), o is the bowl alone. So on = bowl + 2 legs, an = bowl + 3, ani = bowl + 4. Standing alone, a is an open alpha shape. e is a c-stroke with a tongue; final e is a small closed loop with a long tongue at mid-height, final a a bowl with a tail leaving from the baseline. The conjunction e is a hooked sign or a large rounded E. r is a two-stroke v-form (stem + small hook); the hook often closes into an e-like loop, so porto looks like 'poreto' and formosa like 'foremosa'. At the head of a line (l.44) r is the hook alone. Capital R: tall stroke with a hook at the top, 2-shaped shoulder, bar to the right, curl at the foot. Final i is a long stroke dropping below the line (lani, truovi), given as i. An oblique accent stroke marks i in runs of minims (termine, bonissime, panischola). cc and n are made alike (saccho, inpacciare). p has two forms: stem + bowl, and an x-like crossed form after n (chonparare, inpacciare); p with crossed descender = p(er). d is round with the ascender bent back to the left; before ro(ve) it carries a low tail (di). h has a tail curling below the line; the c of ch is a small stroke before it. z has a looped descender that does not rise above letter height; long s is tall. Round final s is 6- or 8-shaped (Chabanes, chavas). Initials: L (La snoa, La ppola, La mata) against the lying looped C (Chastello, Chabanes, Cierto); X-shaped A; crossed S; large O; doubled looped ff at the head of names (fforte, ffrancha) against single f (fino, formosa). Rove is written three ways: large R + raised o + stroke; small r + raised o; in full (a rove, ll.22-23). Range sign between figures: a minim with a long wavy overline = i(n). no(n) with macron; Sa(n) with overline. Soldi sign = long s with a loop; fractions written with a bar. The scribe alternates pesono and pesano. Cancellations are a thick horizontal stroke (ll.2, 6, 43, 45) or a blot (l.33).",
+ "page_note": "List of wool-producing places of the Maestrat, the Ports of Morella and neighbouring districts, each with its yearly quantity in rove, the quality, how the wool is weighed (by the rova or by the sack) and the carriage per sack to the port of Peniscola; ll.4-9 and 10-11 are names bracketed to a shared entry on the right, and ll.45-46 end with Villar del Cobo near Albarracin and Cuenca. Notation settled for the whole leaf, staying as close as possible to what is written: (1) the rove sign is always ro(ve), for the large R form and the small r form alike, because the e-like stroke of the small form is the hook of the r (see hand notes); 'rove' only where spelled out (ll.22, 23). (2) The range sign is i(n), without (?). (3) The port is panischola on every line (bowl + 4 legs). (4) Final long i is given as i, not j. (5) Word division is editorial; a doubled initial consonant goes with the second word (La ppola, chi lla, A ttenoi), and the X-shaped A is set apart where a gap follows it. (6) Names are lowercase as written unless a large initial is written. (7) pesono/pesano are not harmonised: each instance is read from its own minims (pesono ll.2, 6, 10, 20; pesano ll.14, 16, 21, 22, 23, 25, 33). Most remaining doubts are place names, read letter by letter and not corrected towards their modern forms; identifications in the notes are suggestions only. Two unanimous readings were changed or queried: chonperare to chonparare (l.13), and the tick after alborassi (l.45). The word apomo(?) in l.43 is unexplained."
+}

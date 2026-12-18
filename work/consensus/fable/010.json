@@ -1,0 +1,795 @@
+{
+ "page": "010",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ perpigniano chon barzalona",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "perpignano",
+      "p(er)pigniano"
+     ],
+     "chosen": "perpigniano",
+     "why": "In the heading the name is written out: p + minim + v-shaped r + p, with no crossed descender (the abbreviation p(er) with the loop through the descender is used in ll.2, 3, 8), so R2 is right about 'per'. After g there are three minims before the a (n + i), as in pigniano of ll.2, 3, 8, so R1 is right about -gniano. The vowel between p and r is one bare minim, read e by comparison with chonperano/chonperati; 'pir-' (Pegolotti's Pirpignano) cannot be excluded."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Lo quintale di p(er)pigniano e meno che quello di barzalona lb 1 1/2",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "Notation only: the sign is l-i-b with a bar through the ascenders; given as lb throughout the leaf (reader convention)."
+    }
+   ],
+   "flag": "The fraction is 1 over a bar over a small hook: the scribe's half sign (not a real 2, unlike the true 3 of 1/3 in ll.4, 11). Given as 1/2 without (?) here and in ll.8, 20, 21, 22: in ll.20-22 the same sign gives 9 1/2 + 7 = 16 1/2."
+  },
+  {
+   "n": 3,
+   "text": "Panni chads(?) di p(er)pigniano si chonperano a ff . poi si tancha ogni ff . ff 3",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chads(?)",
+      "chadis(?)"
+     ],
+     "chosen": "chads(?)",
+     "why": "After cha come two looped letters only: the 8-shaped d (closed upper loop) and the 6-shaped round final s; the baseline stroke joins them directly, no minim for an i. The word is the cloth 'cadis'; the i is not written."
+    },
+    {
+     "options": [
+      "ff . / ff .",
+      "ff / ff"
+     ],
+     "chosen": "ff .",
+     "why": "A clear point follows the ff sign both after 'a ff' and after 'ogni ff'; it is ink, kept as a separate point."
+    },
+    {
+     "options": [
+      "(3 in box 4)",
+      "ff 3"
+     ],
+     "chosen": "ff 3",
+     "why": "The whole number 3 stands between the two boxes (about x 3242-3292; box 3 ends at 3246, box 4 starts at 3279). It is on the baseline of this line and directly follows the second ff, so it is given here; box 4 keeps the raised fraction. The running text is the same either way: ff 3 1/3."
+    }
+   ],
+   "flag": "'tancha' (and 'tanchato' l.5) is unanimous and I keep it, but n and u cannot be told apart in these minims: 'taucha/tauchato' (Catalan-Occitan tauxar, 'to assess, rate') is possible. The second ff is the plain two-stroke form, paler than the first."
+  },
+  {
+   "n": 4,
+   "text": "1/3",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "3 1/3",
+      "1/3"
+     ],
+     "chosen": "1/3",
+     "why": "Same question as the last decision of l.3: the box holds the raised fraction 1 over 3 (angular 3, like the whole number); the whole 3 is given at the end of l.3."
+    }
+   ],
+   "flag": "Fragment: fraction belonging to the end of l.3 (ff 3 1/3). 18 x 3 1/3 = 60 (l.5)."
+  },
+  {
+   "n": 5,
+   "text": "siche un pan(n)o che chosti ff 18 sara tanchato ff 60 che sono lb 33 // o vuoi po",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "un",
+      "uno"
+     ],
+     "chosen": "un",
+     "why": "Low wavy v + two minims, then at once the p of panno: no o between n and p."
+    },
+    {
+     "options": [
+      "pa(n)no",
+      "pan(n)o"
+     ],
+     "chosen": "pan(n)o",
+     "why": "Notation only: written p-a-n-o with a bar over -an-. Given as pan(n)o / pan(n)i throughout, like fan(n)o and an(n)o on this and earlier leaves."
+    }
+   ],
+   "flag": "18 x 3 1/3 = 60 and 60 ff at s 11 = lb 33. 'po' continues as 'ni' in l.6 (poni). On tanchato see l.3."
+  },
+  {
+   "n": 6,
+   "text": "ni sop(r)a il vero chosto ff 4 e ragiona il ff s 30 cioe ff 18 e 4 fan(n)o",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sop(r)a",
+      "sopra"
+     ],
+     "chosen": "sop(r)a",
+     "why": "Only s-o-p-a are written; the r is a return stroke looping back under the p, no v-shaped r between p and a."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "ff 22 a s 30 luno sono lb 33",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "luno",
+      "l'uno"
+     ],
+     "chosen": "luno",
+     "why": "Notation only: no apostrophe is added; the elided l stays attached, as on the earlier leaves (luna, loncia). 22 x 30 s = lb 33."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Anno di spesa i detti pan(n)i insino spacciati di p(er)pigniano 1/2 p(er) c(ent)o / di p(r)ovigione",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Anno",
+      "+ Anno"
+     ],
+     "chosen": "Anno",
+     "why": "The large sign at the line head is the scribe's X-shaped capital A itself (as on leaves 005-008), followed by nno; there is no separate cross."
+    },
+    {
+     "options": [
+      "c(ent)o",
+      "c(ento)"
+     ],
+     "chosen": "c(ent)o",
+     "why": "Notation only: the sign is c with a raised o, so the o is written. Used in ll.8, 20, 22."
+    },
+    {
+     "options": [
+      "p(ro)vigione(?) (both readers)",
+      "p(r)ovigione"
+     ],
+     "chosen": "p(r)ovigione",
+     "why": "Unanimous reading adjusted in notation: looped p, then a small written o, then the tall b-shaped v, igione. Same word and same form as p(r)ovigioni in l.22."
+    }
+   ],
+   "flag": "spacciati: cc is made like n (two strokes) followed by an accented i; no other word fits. The sentence runs on into l.9."
+  },
+  {
+   "n": 9,
+   "text": "5 2/3 i(n) 6 e poi la voite(?) i noli dove si mandano",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "levate(?)",
+      "la volte(?)"
+     ],
+     "chosen": "la voite(?)",
+     "why": "Letter by letter: looped l, a (bowl + stem), low wavy v, closed round o, one short minim, t with the bar, final e whose tongue runs far to the right and ends in a dot. The second letter is the a of 'la', not e; the stroke between o and t is a short minim, not the tall looped l of this hand, so neither 'levate' nor 'volte' is what is written. If o + minim is taken as the two-part a the word is 'vate'. Sense unclear; perhaps the carriage (cf. vetture l.27, French voiture), but that is not in the ink."
+    },
+    {
+     "options": [
+      "i noli",
+      "ino[..](?)"
+     ],
+     "chosen": "i noli",
+     "why": "J-shaped i, then n-o-l and the long final i: i noli, 'the freights', which fits 'dove si mandano'."
+    },
+    {
+     "options": [
+      "i(n)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "Notation only: between the figures stands the minim with a bar, given i(n) on every line; 'in' only where J + n is written out."
+    }
+   ],
+   "flag": "Continues l.8. The first figure is the 5 of this hand (cf. ll.18, 35); 2/3 has the wavy 2 over an angular 3."
+  },
+  {
+   "n": 10,
+   "text": "Anno di spesa da charichi in barzalona e venduti a pisa cho nolo",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Anno",
+      "+ Anno"
+     ],
+     "chosen": "Anno",
+     "why": "As in l.8: the big X-shaped sign is the capital A."
+    },
+    {
+     "options": [
+      "venduti",
+      "chonduti(?)"
+     ],
+     "chosen": "venduti",
+     "why": "The word begins with the tall looped b-shaped v (as in venduti ll.12, 21), not with ch, which in this hand always has a tail below the line; then e-n, a blotted d-u, and ti."
+    },
+    {
+     "options": [
+      "cho nolo",
+      "chonolo"
+     ],
+     "chosen": "cho nolo",
+     "why": "Notation only: written chonolo in one word with a single n (= chon nolo); divided editorially like the other words."
+    }
+   ],
+   "flag": "charichi looks like 'chouerchi' (a = bowl + stem, r = v-stroke + hook); the same word and shape recur in l.20."
+  },
+  {
+   "n": 11,
+   "text": "ff 3 1/3 p(er) c(ento) chon ogni altre spese salvo sichurta ff 1 s 2 a o(ro)(?) i(n) ff 1 1/8 pezza",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "p(er)(?)",
+      "p(er) c(ento)"
+     ],
+     "chosen": "p(er) c(ento)",
+     "why": "The sign is a p enclosed on the left by a large round loop, with a long bar above: a compressed per cento, different from the p + c with raised o of ll.8, 20, 22. The arithmetic supports it: 3 1/3 per cent of 33 (l.7) is 1.1, i.e. ff 1 s 2 a oro, the figure that follows."
+    },
+    {
+     "options": [
+      "altre spese",
+      "altra spesa"
+     ],
+     "chosen": "altre spese",
+     "why": "Both words end in the e-form (small closed loop with a long tongue at mid-height), not the a-form with its tail on the baseline seen in spesa of ll.8, 10. The r of altre has its usual hook."
+    },
+    {
+     "options": [
+      "ogni",
+      "ogn(i)"
+     ],
+     "chosen": "ogni",
+     "why": "Three minims follow the g (n + i); the i is written."
+    },
+    {
+     "options": [
+      "ad(?)",
+      "oro(?)"
+     ],
+     "chosen": "a o(ro)(?)",
+     "why": "Two letters: the open alpha-shaped a, then a round bowl from whose top a stroke rises and turns right into a long overline. The second is o with an abbreviation bar rather than d (whose ascender bends back to the left in this hand): a o(ro), 'soldi a oro', which fits ff 1 s 2 = 1.1 fiorini."
+    },
+    {
+     "options": [
+      "pezza",
+      "p(er) pezza(?)"
+     ],
+     "chosen": "pezza",
+     "why": "Only one p: hooked head and large closed descender loop, then e, zz, a. No separate p(er) sign stands before it."
+    }
+   ],
+   "flag": "The fraction after ff 3 has a true 3 as denominator (1/3), not the half sign."
+  },
+  {
+   "n": 12,
+   "text": "/ e sono venduti in firenze chomunali ff 2 1/8 i(n) 2 1/4 [del: ff [...]] p(er) pan(n)o",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "[del: p(er) fiorino(?)]",
+      "[del: ff [...]]"
+     ],
+     "chosen": "[del: ff [...]]",
+     "why": "The cancelled passage opens with the plain two-stroke ff sign (as the second ff of l.3 and the ff of l.11), struck by an oblique line. After it comes a letter with a small head and a long closed descender loop (p?) and four or five letters under the heavy bar (..on..). 'p(er) fiorino' is possible but cannot be verified under the cancellation."
+    }
+   ],
+   "flag": "The p(er) before pan(n)o is blotted (written over something); a thin line leads from the cancelled words to it."
+  },
+  {
+   "n": 13,
+   "text": "+ Monpolieri chon barzalona",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Monpolieri",
+      "monpolieri"
+     ],
+     "chosen": "Monpolieri",
+     "why": "Notation only: the heading has the scribe's enlarged round M with descender; elsewhere on the leaf the name has ordinary m."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "\\monpolieri\\",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "\\monpolieri\\",
+      "monpolieri"
+     ],
+     "chosen": "\\monpolieri\\",
+     "why": "Notation only: interlinear insertion above the cancelled word of l.15, marked with \\...\\ as the reader protocol asks."
+    }
+   ],
+   "flag": "Fragment, cramped: enlarged m, small o, p, and -lieri with two dots; the n is not clearly made."
+  },
+  {
+   "n": 15,
+   "text": "Le lb 100 grosse di [del: barzalona] sono lb 129 sottili e dette lb 100 grosse fan(n)o",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "Notation only (three times): crossed l-i-b, given as lb."
+    }
+   ],
+   "flag": "The cancelled word is replaced by the interlinear monpolieri of l.14. Under the bar the tall b, the looped descender of z and -lona are visible, so (?) is dropped. 129: the last digit is 9 (round bowl, curled tail), not the crossed 4."
+  },
+  {
+   "n": 16,
+   "text": "lb 100 in barzalona e llo q(uintale)(?) di monpolieri fan(n)o lb 100",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "Notation only (twice)."
+    },
+    {
+     "options": [
+      "q(uintale)(?)",
+      "qui(ntale)(?)"
+     ],
+     "chosen": "q(uintale)(?)",
+     "why": "The sign is a bowl with a stem (q), a second small bowl on the stem, a tick above and a looped stroke through the descender. Only the q is certain, so the whole expansion goes in brackets, as for the crossed q of leaf 005."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Vale a monpolieri il ff s 16 / e l francho s 20 / e llo schudo s 22 d 6 di tornesi / e di",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e l",
+      "el"
+     ],
+     "chosen": "e l",
+     "why": "Notation only: written elfrancho; divided like 'e llo schudo' in the same line, conjunction apart, no apostrophe."
+    },
+    {
+     "options": [
+      "d(i)",
+      "a"
+     ],
+     "chosen": "di",
+     "why": "The last letter is the round d with the ascender bent back over the bowl, followed by a long filler stroke; it is not the alpha-shaped a. It introduces parigini (l.18) in parallel with 'di tornesi'. Given as 'di' like every other d = di on the leaf (see page note)."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "parigini(?) il francho s 16 / e 8 ▽ vagliono 9 franchi / e 5 ff vagliono 4 fra(n)ch(i)",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "parigini(?)",
+      "parigi"
+     ],
+     "chosen": "parigini(?)",
+     "why": "Between the small bowl of g and the long final i stand further minims (an n), so the word is longer than parigi. It is money of Paris, parallel to 'di tornesi': the franc of 20 s tornesi is 16 s parisis. The exact minim count g-i-n-i is not clear (parigni/parisini also possible), hence (?)."
+    },
+    {
+     "options": [
+      "fra(nchi)(?)",
+      "fra(n)ch(i)"
+     ],
+     "chosen": "fra(n)ch(i)",
+     "why": "f-r-a and then the looped h of ch with its tail are written; only n and the ending are missing."
+    }
+   ],
+   "flag": "▽ is an outlined triangle, the sign for schudi. 8 x 22 1/2 = 9 x 20 and 5 x 16 = 4 x 20."
+  },
+  {
+   "n": 19,
+   "text": "Panni di linghuadocho chonperati a monpolieri fuori di fiera s 1 p(er) lb di diritto",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "The d before diritto is the bare looped d, with no i-minim of its own."
+  },
+  {
+   "n": 20,
+   "text": "si pagha / e dalin(?) di spesa insino charichi in nave da 9 1/2 p(er) c(ent)o / e manda",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di li(?)",
+      "dalin(?)"
+     ],
+     "chosen": "dalin(?)",
+     "why": "Pale, cramped group: d, a small vowel squeezed on the baseline, tall looped l, a minim under two dots, and a last arch (n). R2's 'di li' leaves the last arch unread. The sense is unclear (one expects 'e anno di spesa'; perhaps 'e di li in')."
+    }
+   ],
+   "flag": "manda ends in a trailing hook (mandati/mandando?); the sentence runs on into l.21. nave = n-a-u-e."
+  },
+  {
+   "n": 21,
+   "text": "a ghaeta chol nolo di ff 4 1/2 p(er) balla di 11 i(n) 12 pan(n)i venduti in fiera an(n)o di",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di",
+      "ch(e)"
+     ],
+     "chosen": "di",
+     "why": "The sign fused with ff is the same looped d with a tail as the 'di' before 11 a few words later, and unlike the ch of 'chol' just before it (c-tick + h). 'chol nolo di ff 4 1/2 per balla'."
+    },
+    {
+     "options": [
+      "d(i)",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "Notation only (line end): d with a tail, given as di like the others."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "spesa sanza sichurta da 7 p(er) c(ent)o in tutto chon tutte p(r)ovigioni da 16 1/2 p(er) c(ent)o /",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "9 1/2 (l.20) + 7 = 16 1/2: the three figures agree."
+  },
+  {
+   "n": 23,
+   "text": "e chonperandoli a monpolieri i(n) fiera savanza d 6 p(er) lb che d 6 pagha piu",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chonperandoli",
+      "e chonp(er)andoli"
+     ],
+     "chosen": "e chonperandoli",
+     "why": "Two c-shaped strokes stand before the h: an e with its tongue, then the c-tick of ch (chonperati in l.19 has only one). The syllable per is written out (p with its closed loop, then e-r), not abbreviated."
+    },
+    {
+     "options": [
+      "savanza",
+      "s'avanza"
+     ],
+     "chosen": "savanza",
+     "why": "Notation only: no apostrophe, elided s attached."
+    },
+    {
+     "options": [
+      "d",
+      "dov(e)(?)"
+     ],
+     "chosen": "d",
+     "why": "It is the denari sign again: d with the crossed looped flourish, the same doubled-looking glyph as before 6 and 2 in l.25."
+    },
+    {
+     "options": [
+      "pur(?)",
+      "piu"
+     ],
+     "chosen": "piu",
+     "why": "After p come three strokes, the last one dropping below the line like any final minim of this hand: i + u. A final r would be the v-shaped letter with a hook."
+    }
+   ],
+   "flag": "Sense: outside the fair s 1 per lb is paid (l.19); in the fair 6 d are saved."
+  },
+  {
+   "n": 24,
+   "text": "La spesa a trarre fuori detti pan(n)i di reame p(er) mare / o / p(er) terra p(er) via di nizza",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 25,
+   "text": "p(er) reva d 4 p(er) lb / d 6 p(er) lb p(er) chiaveria(?) / d 2 p(er) lb a maestri di porti in tutto",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "riba(?)",
+      "reva"
+     ],
+     "chosen": "reva",
+     "why": "After p(er): v-shaped r, one small vowel stroke, the tall looped b/v letter, a. The tall letter is given as v (as in vetture, venduti); the vowel stroke is not decisive but the word is the export duty called rève, which was 4 d per lira."
+    },
+    {
+     "options": [
+      "chiaberna(?)",
+      "chiaveria(?)"
+     ],
+     "chosen": "chiaveria(?)",
+     "why": "ch-i-a, the tall b/v letter, an e, then a run of four or five minims before the final a. The run suits r + n (chiaverna) slightly better than r + i, but only chiaveria (the claverie, a toll office) is a word; kept with (?)."
+    }
+   ],
+   "flag": "The denari sign before 6 and 2 looks doubled (d + crossed loop); it is the same sign as the single d before 4."
+  },
+  {
+   "n": 26,
+   "text": "s 1° p(er) lb allo stimo(?) del chosto",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "1°",
+      "1"
+     ],
+     "chosen": "1°",
+     "why": "A small raised o is written after the 1 (uno), as after j in l.29; it is kept."
+    },
+    {
+     "options": [
+      "stemo(?)",
+      "stimo(?)"
+     ],
+     "chosen": "stimo(?)",
+     "why": "Long s, t, then four minims and o: i + m. No c-shaped e is made. 'allo stimo del chosto' = on the assessed cost."
+    }
+   ],
+   "flag": "4 + 6 + 2 d of l.25 = s 1."
+  },
+  {
+   "n": 27,
+   "text": "E p(er) vetture da monpolieri a nizza e p(er) chonciatura(?) di x(?) pan(n)i ff 6",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "E",
+      "(nothing)"
+     ],
+     "chosen": "E",
+     "why": "A large round E with a long tongue stands in the margin on this baseline, just left of the line box (same form as the E of l.31)."
+    },
+    {
+     "options": [
+      "achomiature(?)",
+      "chonciatura(?)"
+     ],
+     "chosen": "chonciatura(?)",
+     "why": "The round form after the p(er) stem is the bowl of the p itself (as in 'p(er) chiaveria', l.25), so no a precedes ch. Then cho, four minims with an accent over the last (n + c + i; cc/c is made like a minim), atura. The final letter is the a-form with bowl and stem."
+    },
+    {
+     "options": [
+      "vettura (both readers)",
+      "vetture"
+     ],
+     "chosen": "vetture",
+     "why": "Unanimous reading changed: the last letter is the small pointed loop with a long tongue at mid-height (e-form), unlike the final a of chonciatura and nizza in the same line."
+    }
+   ],
+   "flag": "The quantity before pan(n)i is a single looped x-like sign, probably Roman x (10)."
+  },
+  {
+   "n": 28,
+   "text": "Lo grano viene del terreno di francia a di spesa fino venduto in barzalona",
+   "conf": 0.8,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "terreno: t, e, two v-shaped r, e-n-o, fairly clear at high zoom. francia: n and ci are both pairs of minims (franna), as in l.31."
+  },
+  {
+   "n": 29,
+   "text": "s j° p(er) sestiere / cento sestieri fan(n)o in barzalona q(u)artini 75(?) i(n) 78 sicho(n)do la",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "j°",
+      "j"
+     ],
+     "chosen": "j°",
+     "why": "The raised o after j is written and kept."
+    },
+    {
+     "options": [
+      "quartini",
+      "q(u)artieri"
+     ],
+     "chosen": "q(u)artini",
+     "why": "Each reader has half of it. The q has a bar through its descender and is followed at once by the a (no u written): q(u), as R1 saw. After the t stand three minims and the long final i (i-n-i), with no e and no v-shaped r: -tini, as R2 saw. The word is written in full as quartini in l.30."
+    },
+    {
+     "options": [
+      "75(?)",
+      "74(?)"
+     ],
+     "chosen": "75(?)",
+     "why": "Both figures were retraced in thick dark ink. The second digit of the first has a flag running right from its top and a tail curling down-left: the 5 of this hand (ll.18, 35); the 4 here is a closed loop crossed by a bar. 74 would make 76 (l.30) the exact mean, so it stays possible."
+    },
+    {
+     "options": [
+      "secho(n)do",
+      "sicho(n)do(?)"
+     ],
+     "chosen": "sicho(n)do",
+     "why": "The second letter is a plain short minim, not the c-shaped e; same spelling in l.34. Written s-i-ch-o-d-o under a bar."
+    }
+   ],
+   "flag": "78: the 8 is certain, the 7 is a retraced wedge."
+  },
+  {
+   "n": 30,
+   "text": "misura di la / cioe detti 100 sestieri ragionagli(?) 76 quartini",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di la",
+      "dala(?)"
+     ],
+     "chosen": "di la",
+     "why": "Round d joined straight to the looped l, then a: no a is written between d and l. The bare d is the preposition (di la = of that place)."
+    },
+    {
+     "options": [
+      "ragionagli(?)",
+      "ragionali(?)"
+     ],
+     "chosen": "ragionagli(?)",
+     "why": "Between the a and the looped l there is one more small round bowl, the compact g of this hand: ragiona + gli. The letters are pale."
+    },
+    {
+     "options": [
+      "quartini",
+      "quartieri"
+     ],
+     "chosen": "quartini",
+     "why": "Written out here: q-u-a-r-t, then three minims and the long i."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "E 114 sestieri di francia fano a valenza 31 chafisso / e in barzalona 80 q(u)artini",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "quartini",
+      "q(u)artieri"
+     ],
+     "chosen": "q(u)artini",
+     "why": "As in l.29: crossed q with no u, ending -tini."
+    },
+    {
+     "options": [
+      "fanno",
+      "fan(n)o"
+     ],
+     "chosen": "fano",
+     "why": "Bowl + three minims + o and no bar above, unlike the fan(n)o of ll.6, 15, 16, 29: neither a second n nor an abbreviation is written."
+    }
+   ],
+   "flag": "114: the last digit is the crossed 4. 80 is clear."
+  },
+  {
+   "n": 32,
+   "text": "Zucchero di palermo truovo(?) che torna 1 3/5 di palermo e torna in monpolieri",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "terobo(?)",
+      "truovo(?)"
+     ],
+     "chosen": "truovo(?)",
+     "why": "t, a c-like stroke, two minims, o, the tall b/v letter, o. The strokes allow t-e-r or t-r-u; the tall letter is the v of this hand, and 'truovo che' ('I find that') is a real phrase where 'terobo' is not a word. The same verb was read on leaf 005."
+    },
+    {
+     "options": [
+      "torna",
+      "e torna"
+     ],
+     "chosen": "e torna",
+     "why": "A c-shaped e with tongue is joined to the t of the second torna (etorna); the first torna, after che, has none."
+    },
+    {
+     "options": [
+      "Zucchero",
+      "Zuchero"
+     ],
+     "chosen": "Zucchero",
+     "why": "After the large Z: u (two minims), one more stroke, then the c-tick and h: two c."
+    }
+   ],
+   "flag": "Continues in l.33 (chassa j)."
+  },
+  {
+   "n": 33,
+   "text": "chassa jª e a di spesa da palermo",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "jª",
+      "j"
+     ],
+     "chosen": "jª",
+     "why": "A small raised a with a tail stands above the j (una); kept."
+    }
+   ],
+   "flag": "The line continues in box 34, to its right on the same baseline."
+  },
+  {
+   "n": 34,
+   "text": "insino venduto in monpolieri e sicho(n)do(?)",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [],
+   "flag": "Right-hand part of l.33. The last word has the 8-shaped s, a bar and two dots above; it could also be divided 'di ch..do'. Its sense before 'sichurta' (l.35) is unclear."
+  },
+  {
+   "n": 35,
+   "text": "sichurta ff 5 p(er) chassa",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": []
+  }
+ ],
+ "hand_notes": "Same quick mercantesca as leaves 005-009. Forms that decided this leaf: (1) per is written three ways: in full (perpigniano l.1, chonperano, chonperandoli), as p with a loop through the descender = p(er), and as a looped p + written o = p(r)o (p(r)ovigione ll.8, 22); in l.11 a p inside a large round loop under a long bar = p(er) c(ento). (2) The half sign is 1 over a bar over a small hook, distinct from the true 2 (z-shaped, ll.7, 11) and from 1/3 with an angular 3. (3) Numerals: 5 has a flag to the right and a tail curling left (ll.9, 18, 35); 4 is a closed loop crossed by a bar (ll.6, 12, 21, 31); 9 has a round bowl and curled tail (l.15); 3 is angular; 7 has a flat top; Roman j with raised o or a = uno/una; x is a looped cross. (4) Round s is 8-shaped before i (si tancha, si mandano, sicho(n)do, sichurta, insino) and 6-shaped when final (chads); the 8-shaped s and the looped d are nearly the same sign. (5) d = bowl with the ascender bent back to the left; the preposition di is d + a small i-minim, d with a tail, or bare d (before diritto, monpolieri, la). (6) v/b share the tall looped letter (venduti, vetture, reva, chiaveria, p(r)ovigione, truovo); initial v is also a low wavy stroke (vagliono, vuoi, voite); medial v as u (nave, savanza). (7) e has a c-form with tongue and an open two-stroke form (vetture); final e = small loop with a long tongue at mid-height, final a = bowl, stem and tail on the baseline (altre spese against spesa). (8) r = v-stroke + hook, which makes charichi look like chouerchi. (9) c/cc are made like minims (spacciati, francia, chonciatura); an accent stroke marks i in minim runs. (10) ch = small c-tick + looped h with a tail below the line; an e before it gives two c-strokes (e chonperandoli). (11) Final minims drop below the line (piu, quartini). (12) Crossed q = q(u) (q(u)artini ll.29, 31; cf. quartini written out l.30). (13) Initials: X-shaped A (Anno ll.8, 10), round E with tongue (ll.27, 31), large L, P, V, Z, round M with descender in the heading l.13. (14) Money and units: ff with a looped head and a plain two-stroke ff; long-s sign = s; d + crossed loop = d (looks doubled in ll.23, 25); crossed lib = lb; c with raised o = c(ent)o; minim with bar = i(n); outlined triangle = schudi. (15) Retraced figures in darker ink in l.29.",
+ "page_note": "Two sections of ragguagli with Barcelona. I 'perpigniano chon barzalona' (ll.1-12): the quintal; how cadis cloths are priced in florins and reckoned in Barcelona lire, with a worked example; costs to dispatch from Perpignan and from Barcelona to Pisa; sale in Florence. II 'Monpolieri chon barzalona' (ll.13-35): weights; exchange of florin, franc and scudo in tornesi and parigini; duty and costs on Languedoc cloths, in and out of the fair, by Gaeta and by Nice (reva, chiaveria, maestri di porti); grain measures (sestieri of France against Barcelona quartini and Valencia chafisso); Palermo sugar. Box 4 is the fraction ending l.3, box 14 the interlinear word replacing the cancelled one in l.15, box 34 the right-hand continuation of l.33; l.6 continues l.5 (po|ni), l.9 continues l.8, l.18 continues l.17, ll.20-22 are one sentence. ONE notation is used for the notation-only disagreements, as close to the writing as possible: (1) the crossed l-i-b sign is lb; s = soldi, d = denari, ff as written; the point after ff in l.3 is kept. (2) Abbreviations show the letters actually written: p(er) for the crossed p but per where spelled out (perpigniano l.1, chonperano, chonperandoli); p(r)o for looped p + o; sop(r)a; c(ent)o for c with raised o, p(er) c(ento) for the single compressed sign of l.11; i(n) for the barred minim and in for J + n; q(u)artini for the crossed q and quartini where the u is written; q(uintale) for the sign of l.16; fra(n)ch(i). (3) A bar over a word is resolved after the written n: pan(n)o, pan(n)i, fan(n)o, an(n)o; sicho(n)do where no n is written; fano in l.31, which has no bar. (4) Raised letters are kept: 1°, j°, jª. (5) The half sign is 1/2 without (?) (see l.2). (6) The preposition is printed di in all its forms, including the bare d (l.17 end, l.19 before diritto, l.21 end, l.30); I did not expand it as d(i) and did not check every one of the other instances for its i-stroke. (7) Word division is editorial with no apostrophes: luno, savanza (elided letter attached), e l francho, e llo schudo, cho nolo, a di spesa, i noli. (8) '+' only for the crosses before the two headings; the X-shaped sign of ll.8 and 10 is the capital A. (9) Names are lower case except the enlarged M of l.13 and line initials. (10) u/v by value; the tall b-shaped letter is v in reva, chiaveria, vetture, venduti, truovo, p(r)ovigione. (11) Cancelled text is [del: ...], the insertion \\...\\; ▽ is the schudi sign. Readings changed against both readers: vetture (l.27), fano (l.31), p(r)ovigione (l.8, notation). Internal checks that hold: 18 x 3 1/3 = 60; 60 ff at s 11 = 22 ff at s 30 = lb 33; 3 1/3 per cent of 33 = ff 1 s 2 a oro; 8 schudi at s 22 d 6 = 9 franchi and 5 ff at s 16 = 4 franchi; 9 1/2 + 7 = 16 1/2; 4 + 6 + 2 d = s 1. One that does not close: 114 sestieri = 80 quartini (l.31) is about 70 per 100, against 75-78 and 76 in ll.29-30, so these may be two different sestieri. No work/reference/HAND.md was available; hand rules come from the earlier leaves and this page. The dispute crops were checked against my own enlargements of work/full/010.jpg."
+}

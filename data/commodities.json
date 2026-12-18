@@ -25,7 +25,31 @@
    "lana",
    "lana / dilana",
    "lana / lane",
-   "lane"
+   "lana / lane / lani(?)"
+  ]
+ },
+ {
+  "name": "spices",
+  "category": "spice",
+  "count": 9,
+  "pages": [
+   "005",
+   "037",
+   "042",
+   "043",
+   "044",
+   "046",
+   "047",
+   "049",
+   "050"
+  ],
+  "originals": [
+   "sp<e>çye / spory",
+   "spagie / spegierie / sprigione",
+   "speza / spezia",
+   "spezerie",
+   "spezie / spazie",
+   "spezierie"
   ]
  },
  {
@@ -185,50 +209,6 @@
   ]
  },
  {
-  "name": "spices",
-  "category": "spice",
-  "count": 8,
-  "pages": [
-   "037",
-   "042",
-   "043",
-   "044",
-   "046",
-   "047",
-   "049",
-   "050"
-  ],
-  "originals": [
-   "sp<e>çye / spory",
-   "spagie / spegierie / sprigione",
-   "speza / spezia",
-   "spezerie",
-   "spezie / spazie",
-   "spezierie"
-  ]
- },
- {
-  "name": "silver",
-  "category": "metal",
-  "count": 7,
-  "pages": [
-   "010",
-   "034",
-   "037",
-   "041",
-   "044",
-   "045",
-   "059"
-  ],
-  "originals": [
-   "arie(n)to",
-   "ariento",
-   "ariento / arigento",
-   "arvento (ariento)",
-   "c[ar]g[i]nta (argento?)"
-  ]
- },
- {
   "name": "tin",
   "category": "metal",
   "count": 7,
@@ -384,6 +364,25 @@
    "pape / pepe",
    "paper (pepe)",
    "pepe"
+  ]
+ },
+ {
+  "name": "silver",
+  "category": "metal",
+  "count": 6,
+  "pages": [
+   "034",
+   "037",
+   "041",
+   "044",
+   "045",
+   "059"
+  ],
+  "originals": [
+   "arie(n)to",
+   "ariento",
+   "ariento / arigento",
+   "arvento (ariento)"
   ]
  },
  {
@@ -665,22 +664,8 @@
   ],
   "originals": [
    "p(ann)i fiorentini",
-   "pa(n)ni fiorentini",
+   "pan(n)i fiorentini",
    "panni di firenza"
-  ]
- },
- {
-  "name": "wheat",
-  "category": "foodstuff",
-  "count": 3,
-  "pages": [
-   "010",
-   "043",
-   "063"
-  ],
-  "originals": [
-   "formento",
-   "fro(me)nto"
   ]
  },
  {
@@ -960,29 +945,16 @@
   ]
  },
  {
-  "name": "woollen cloths",
+  "name": "brussels cloths",
   "category": "cloth",
   "count": 2,
   "pages": [
-   "010",
-   "029"
+   "005",
+   "051"
   ],
   "originals": [
-   "drappi / panni",
-   "pany d[i] llana"
-  ]
- },
- {
-  "name": "coarse wool",
-  "category": "wool",
-  "count": 2,
-  "pages": [
-   "010",
-   "045"
-  ],
-  "originals": [
-   "lana grossa",
-   "llano g[r]oso"
+   "pan(n)i borselle",
+   "pany d'brusella"
   ]
  },
  {
@@ -1502,6 +1474,18 @@
   ]
  },
  {
+  "name": "wheat",
+  "category": "foodstuff",
+  "count": 2,
+  "pages": [
+   "043",
+   "063"
+  ],
+  "originals": [
+   "formento"
+  ]
+ },
+ {
   "name": "cottons",
   "category": "other",
   "count": 2,
@@ -1553,17 +1537,6 @@
   ]
  },
  {
-  "name": "wools",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "lane / lani"
-  ]
- },
- {
   "name": "white milanese fustians",
   "category": "cloth",
   "count": 1,
@@ -1586,84 +1559,51 @@
   ]
  },
  {
-  "name": "malines cloths",
+  "name": "cloths of malines",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "pa(n)ni di mellina"
+   "pan(n)i di mellina"
   ]
  },
  {
-  "name": "wervik(?) cloths",
+  "name": "cloths of wervik(?) and courtrai",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "pa(n)ni di vervi(?)"
+   "pan(n)i di vervi(?) e choltrao"
   ]
  },
  {
-  "name": "courtrai cloths",
+  "name": "cloths of lier(?)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "choltrao"
+   "pan(n)i di lire(?)"
   ]
  },
  {
-  "name": "lier cloths",
+  "name": "cloths of montivilliers(?) and rouen",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "pa(n)ni di lirre"
+   "pan(n)i mostivolieri(?) e roano"
   ]
  },
  {
-  "name": "montivilliers cloths",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "pa(n)ni mostivolieri"
-  ]
- },
- {
-  "name": "brussels(?) cloths, lesser and large",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "Pan(n)i borselle"
-  ]
- },
- {
-  "name": "spicery (spices and drugs)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "spezieria"
-  ]
- },
- {
-  "name": "wool(s)",
+  "name": "wool (raw, by place of origin)",
   "category": "wool",
   "count": 1,
   "pages": [
@@ -1674,80 +1614,91 @@
   ]
  },
  {
-  "name": "medium-staple wool",
+  "name": "very good wool (villar del cobo, albarracín/cuenca district)",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "006"
+  ],
+  "originals": [
+   "bonissime lane"
+  ]
+ },
+ {
+  "name": "wool in the fleece",
   "category": "wool",
   "count": 1,
   "pages": [
    "007"
   ],
   "originals": [
-   "lane d'pelo morsorte"
+   "lane di pelo"
   ]
  },
  {
-  "name": "first-prepared/combed wool",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "007"
-  ],
-  "originals": [
-   "lane chonzaprime"
-  ]
- },
- {
-  "name": "gum/grease wool (greasy fleece)",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "007"
-  ],
-  "originals": [
-   "ghommale / ghommali"
-  ]
- },
- {
-  "name": "teruel-grade wool",
+  "name": "short-stapled wool",
   "category": "wool",
   "count": 1,
   "pages": [
    "008"
   ],
   "originals": [
-   "terunolo (lana)"
+   "buone lani di pelo chorte / un pocho d(i) pelo chorte"
   ]
  },
  {
-  "name": "argiento (a wool/place)",
+  "name": "black wool (one fifth of the clip)",
   "category": "wool",
   "count": 1,
   "pages": [
    "008"
   ],
   "originals": [
-   "argiento"
+   "il 1/5 nera"
   ]
  },
  {
-  "name": "washed wool",
-  "category": "wool",
+  "name": "cadis cloths of perpignan",
+  "category": "cloth",
   "count": 1,
   "pages": [
-   "009"
+   "010"
   ],
   "originals": [
-   "lana alla seura"
+   "Panni chads(?) di p(er)pigniano"
   ]
  },
  {
-  "name": "rye",
+  "name": "languedoc cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "010"
+  ],
+  "originals": [
+   "Panni di linghuadocho"
+  ]
+ },
+ {
+  "name": "grain (wheat) of france",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "010"
   ],
   "originals": [
-   "S[ig]ale (segale)"
+   "grano"
+  ]
+ },
+ {
+  "name": "sugar of palermo",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "010"
+  ],
+  "originals": [
+   "Zucchero di palermo"
   ]
  },
  {
@@ -3145,6 +3096,17 @@
   ],
   "originals": [
    "tagnio[?]"
+  ]
+ },
+ {
+  "name": "woollen cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "drappi / panni"
   ]
  },
  {
@@ -5359,6 +5321,17 @@
   ]
  },
  {
+  "name": "coarse wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "lana grossa"
+  ]
+ },
+ {
   "name": "apples",
   "category": "foodstuff",
   "count": 1,
@@ -6060,17 +6033,6 @@
   ],
   "originals": [
    "pany d'firenze fini / bassi"
-  ]
- },
- {
-  "name": "brussels cloths",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "pany d'brusella"
   ]
  },
  {

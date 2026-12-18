@@ -368,7 +368,7 @@
   "id": "1218-000002-e396",
   "family": "fable",
   "day": "2026-12-18",
-  "state": "queued",
+  "state": "done",
   "at": 1797548402.2778676,
   "retries": 0
  },
@@ -376,7 +376,7 @@
   "id": "1218-000002-abea",
   "family": "fable",
   "day": "2026-12-18",
-  "state": "queued",
+  "state": "done",
   "at": 1797548402.3999367,
   "retries": 0
  },
@@ -384,7 +384,7 @@
   "id": "1218-000002-ed9c",
   "family": "fable",
   "day": "2026-12-18",
-  "state": "queued",
+  "state": "done",
   "at": 1797548402.465023,
   "retries": 0
  },
@@ -392,7 +392,7 @@
   "id": "1218-000002-c9ec",
   "family": "astra",
   "day": "2026-12-18",
-  "state": "queued",
+  "state": "done",
   "at": 1797548402.5536273,
   "retries": 0
  },
@@ -400,7 +400,7 @@
   "id": "1218-000002-aa7f",
   "family": "astra",
   "day": "2026-12-18",
-  "state": "queued",
+  "state": "done",
   "at": 1797548402.6481934,
   "retries": 0
  },
@@ -408,8 +408,376 @@
   "id": "1218-000002-753b",
   "family": "astra",
   "day": "2026-12-18",
-  "state": "queued",
+  "state": "done",
   "at": 1797548402.7873318,
+  "retries": 0
+ },
+ "read-astra-022": {
+  "id": "1218-003006-2ea7",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797550206.4979806,
+  "retries": 0
+ },
+ "read-astra-023": {
+  "id": "1218-003006-af64",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797550206.566764,
+  "retries": 0
+ },
+ "read-astra-024": {
+  "id": "1218-003006-c8e8",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797550206.6780477,
+  "retries": 0
+ },
+ "read-astra-025": {
+  "id": "1218-010006-acab",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797552006.6169457,
+  "retries": 0
+ },
+ "read-astra-026": {
+  "id": "1218-010006-e2b3",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797552006.6866415,
+  "retries": 0
+ },
+ "read-astra-027": {
+  "id": "1218-010006-4504",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797552006.7527769,
+  "retries": 0
+ },
+ "arb-astra-005": {
+  "id": "1218-013012-7118",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797553812.0385797,
+  "retries": 0
+ },
+ "arb-fable-006": {
+  "id": "1218-013012-7e9c",
+  "family": "fable",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797553812.1035862,
+  "retries": 0
+ },
+ "arb-astra-007": {
+  "id": "1218-013012-cd48",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797553812.244174,
+  "retries": 0
+ },
+ "adj-fable-008": {
+  "id": "1218-013012-c96d",
+  "family": "fable",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797553812.3472815,
+  "retries": 0
+ },
+ "adj-fable-009": {
+  "id": "1218-013012-5ec6",
+  "family": "fable",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797553812.4783788,
+  "retries": 0
+ },
+ "read-astra-028": {
+  "id": "1218-013012-d3f7",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797553812.6019995,
+  "retries": 0
+ },
+ "trans-opus-005": {
+  "id": "1218-020007-5a3c",
+  "family": "opus",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797555607.2569203,
+  "retries": 0
+ },
+ "trans-opus-007": {
+  "id": "1218-020007-d086",
+  "family": "opus",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797555607.3750365,
+  "retries": 0
+ },
+ "read-astra-029": {
+  "id": "1218-020007-1a0f",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797555607.453477,
+  "retries": 0
+ },
+ "read-astra-030": {
+  "id": "1218-020007-d276",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797555607.5211718,
+  "retries": 0
+ },
+ "read-astra-031": {
+  "id": "1218-020007-e386",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797555607.601579,
+  "retries": 0
+ },
+ "read-astra-032": {
+  "id": "1218-023006-d559",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797557406.8783324,
+  "retries": 0
+ },
+ "read-astra-034": {
+  "id": "1218-023006-76a8",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797557406.963722,
+  "retries": 0
+ },
+ "read-astra-036": {
+  "id": "1218-023007-e8eb",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797557407.0708432,
+  "retries": 0
+ },
+ "read-astra-037": {
+  "id": "1218-030006-7772",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797559206.4989421,
+  "retries": 0
+ },
+ "read-astra-038": {
+  "id": "1218-030006-c99a",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797559206.6083298,
+  "retries": 0
+ },
+ "read-astra-039": {
+  "id": "1218-030006-5d18",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797559206.7528458,
+  "retries": 0
+ },
+ "read-astra-040": {
+  "id": "1218-033008-9625",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797561008.4299543,
+  "retries": 0
+ },
+ "read-astra-041": {
+  "id": "1218-033008-7549",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797561008.5705876,
+  "retries": 0
+ },
+ "read-astra-042": {
+  "id": "1218-033008-2916",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797561008.734789,
+  "retries": 0
+ },
+ "read-astra-043": {
+  "id": "1218-040006-4944",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797562806.65091,
+  "retries": 0
+ },
+ "read-astra-044": {
+  "id": "1218-040006-9063",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797562806.7705548,
+  "retries": 0
+ },
+ "read-astra-045": {
+  "id": "1218-040006-632f",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797562806.840398,
+  "retries": 0
+ },
+ "trans-opus-006": {
+  "id": "1218-043012-1c92",
+  "family": "opus",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797564612.17608,
+  "retries": 0
+ },
+ "arb-fable-008": {
+  "id": "1218-043012-7a35",
+  "family": "fable",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797564612.2719607,
+  "retries": 0
+ },
+ "arb-astra-009": {
+  "id": "1218-043012-0e1b",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797564612.3877118,
+  "retries": 0
+ },
+ "adj-fable-010": {
+  "id": "1218-043012-73b7",
+  "family": "fable",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797564612.4962966,
+  "retries": 0
+ },
+ "adj-fable-011": {
+  "id": "1218-043012-5e9f",
+  "family": "fable",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797564612.5722504,
+  "retries": 0
+ },
+ "read-astra-046": {
+  "id": "1218-043012-2942",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797564612.6766486,
+  "retries": 0
+ },
+ "read-astra-047": {
+  "id": "1218-043012-dee3",
+  "family": "astra",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797564612.7569458,
+  "retries": 0
+ },
+ "trans-opus-009": {
+  "id": "1218-050007-9eb1",
+  "family": "opus",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797566407.3799546,
+  "retries": 0
+ },
+ "trans-opus-008": {
+  "id": "1218-053009-0bdb",
+  "family": "opus",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797568209.8181329,
+  "retries": 0
+ },
+ "arb-fable-010": {
+  "id": "1218-053009-742d",
+  "family": "fable",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797568209.9451306,
+  "retries": 0
+ },
+ "trans-opus-010": {
+  "id": "1218-070003-ed89",
+  "family": "opus",
+  "day": "2026-12-18",
+  "state": "done",
+  "at": 1797573603.8840337,
+  "retries": 0
+ },
+ "arb-astra-011": {
+  "id": "1219-000002-eabd",
+  "family": "astra",
+  "day": "2026-12-19",
+  "state": "queued",
+  "at": 1797634802.7792888,
+  "retries": 0
+ },
+ "adj-fable-019": {
+  "id": "1219-000002-8ab1",
+  "family": "fable",
+  "day": "2026-12-19",
+  "state": "queued",
+  "at": 1797634802.877773,
+  "retries": 0
+ },
+ "adj-fable-033": {
+  "id": "1219-000002-8faf",
+  "family": "fable",
+  "day": "2026-12-19",
+  "state": "queued",
+  "at": 1797634802.9559665,
+  "retries": 0
+ },
+ "adj-fable-035": {
+  "id": "1219-000003-b1c2",
+  "family": "fable",
+  "day": "2026-12-19",
+  "state": "queued",
+  "at": 1797634803.0859246,
+  "retries": 0
+ },
+ "read-astra-048": {
+  "id": "1219-000003-76e3",
+  "family": "astra",
+  "day": "2026-12-19",
+  "state": "queued",
+  "at": 1797634803.197979,
+  "retries": 0
+ },
+ "read-astra-049": {
+  "id": "1219-000003-ac7f",
+  "family": "astra",
+  "day": "2026-12-19",
+  "state": "queued",
+  "at": 1797634803.341125,
   "retries": 0
  }
 }

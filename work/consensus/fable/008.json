@@ -1,0 +1,1421 @@
+{
+ "page": "008",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Ascherico(?) / alchastellanio(?) r° 300 assai buone e r° di teruolo a d(i) porto a valenza s 2 r°",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Aschrice(?)",
+      "Ascherico(?)"
+     ],
+     "chosen": "Ascherico(?)",
+     "why": "an e with its tongue stands between ch and r, and the final letter is a closed o, not the e-loop with tongue"
+    },
+    {
+     "options": [
+      "alchastellano(?)",
+      "alchastellanio(?)"
+     ],
+     "chosen": "alchastellanio(?)",
+     "why": "three minims before the final o, an accent stroke over the third marking i"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final is the small closed loop with long mid-height tongue (e), cf. buone l.16 against buona l.17 with bowl, stem and baseline tail"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "terruolo",
+      "teruolo"
+     ],
+     "chosen": "teruolo",
+     "why": "one r (v-stroke plus its hook) between e and u"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a d(i)",
+     "why": "two words, a + bare d: this d lacks the looped descending i-stroke of 'di teruolo/di termino', so the i goes in brackets; sense 'à di porto/spesa'"
+    },
+    {
+     "options": [
+      "balenza",
+      "valenza"
+     ],
+     "chosen": "valenza",
+     "why": "notation: tall 6-shaped allograph of v (same letter in va, rova); printed v"
+    }
+   ],
+   "flag": "Initial is the X-shaped capital A. Probably Escriche and El Castellar (suggestion only); alt. Aschrico."
+  },
+  {
+   "n": 2,
+   "text": "Visado(?) r° 800 buone r° d(i) ter(uolo)(?) . prima va a tteruono(?) e ppoi a valenza a d(i) porto",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Visado(?)",
+      "Voesado(?)"
+     ],
+     "chosen": "Visado(?)",
+     "why": "capital V = wavy approach stroke + bowl (as in Vilara, Vise); the supposed 'oe' is that bowl followed by i"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "e-loop with tongue"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "ter[...]",
+      "teres(?) ."
+     ],
+     "chosen": "ter(uolo)(?) .",
+     "why": "neither: ter + small e-like stroke carried into a long suspension stroke, then a point; an abbreviation of teruolo rather than letters 'es'"
+    },
+    {
+     "options": [
+      "tterruolo",
+      "tteruono(?)"
+     ],
+     "chosen": "tteruono(?)",
+     "why": "single r; last consonant is two minims without ascender (n, not l); scribal slip for teruolo"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a d(i)",
+     "why": "two words, a + bare d: this d lacks the looped descending i-stroke of 'di teruolo/di termino', so the i goes in brackets; sense 'à di porto/spesa'"
+    }
+   ],
+   "flag": "Visado probably Visiedo (suggestion only)."
+  },
+  {
+   "n": 3,
+   "text": "fino a valenza s 2 1/2 r°",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "balenza",
+      "valenza"
+     ],
+     "chosen": "valenza",
+     "why": "notation: tall 6-shaped allograph of v (same letter in va, rova); printed v"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Chamante(?) r° 400 / argiento r° 300 / volare(?) doregiento(?) r° 250 / parali(?) r° 600 / pe",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "volare(?)",
+      "volarco(?)"
+     ],
+     "chosen": "volare(?)",
+     "why": "the 'c' is the hook of r; the word ends in the e-loop with tongue, not o"
+    },
+    {
+     "options": [
+      "doregiento(?)",
+      "dovesanto(?)"
+     ],
+     "chosen": "doregiento(?)",
+     "why": "fourth letter has the compact g-bowl with short descender, not long s; i + e + n follow (cf. argiento in the same line)"
+    },
+    {
+     "options": [
+      "parali(?)",
+      "paralis(?)"
+     ],
+     "chosen": "parali(?)",
+     "why": "final is the long descending i (as in lani), not s"
+    },
+    {
+     "options": [
+      "pe",
+      "po"
+     ],
+     "chosen": "pe",
+     "why": "final letter has the tongue of e"
+    }
+   ],
+   "flag": "'volare — doregiento' is one item joined by a long dash. Final 'pe' runs on into l.5 (pe|chalischos may be a single name). argiento = Argente, parali = Perales? (suggestions only)."
+  },
+  {
+   "n": 5,
+   "text": "chalischos(?) r° 250 / chagniabalida r° 200 / tutte buone lani e r° di teruolo e",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "chagniabalda(?)",
+      "chagniabalida"
+     ],
+     "chosen": "chagniabalida",
+     "why": "a minim stands between l and d"
+    },
+    {
+     "options": [
+      "lani",
+      "lane"
+     ],
+     "chosen": "lani",
+     "why": "final is the long descending i-stroke, unlike the e of buone beside it"
+    },
+    {
+     "options": [
+      "terruolo",
+      "teruolo"
+     ],
+     "chosen": "teruolo",
+     "why": "single r"
+    }
+   ],
+   "flag": "Blot (correction) before chagniabalida (= Cañada Vellida, suggestion only)."
+  },
+  {
+   "n": 6,
+   "text": "prima va a teruolo e ppoi va a valenza e a d(i) porto e d(i) spesa s 3 r°",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "poi",
+      "ppoi"
+     ],
+     "chosen": "ppoi",
+     "why": "two p-descenders after the tironian e, as in l.2"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a d(i)",
+     "why": "two words, a + bare d: this d lacks the looped descending i-stroke of 'di teruolo/di termino', so the i goes in brackets; sense 'à di porto/spesa'"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Alfabra e in tutto i rio dellalfabra(?) fa da r° 1500 chattive lane e ppiene",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Alfaibra(?)",
+      "Alfabra"
+     ],
+     "chosen": "Alfabra",
+     "why": "the supposed i is the stem of a (a = bowl + separate stem in this hand)"
+    },
+    {
+     "options": [
+      "i(l)",
+      "in"
+     ],
+     "chosen": "i",
+     "why": "a single i-stroke, no second minim for n; no abbreviation sign either, so plain i (= i' rio, il rio)"
+    },
+    {
+     "options": [
+      "dellafabra(?)",
+      "della fabra(?)"
+     ],
+     "chosen": "dellalfabra(?)",
+     "why": "neither: d-l-l, then a further tall arched stroke (al) before fabra = dell alfabra, the alternative both readers mention"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "ppiene",
+      "p(er) prima"
+     ],
+     "chosen": "ppiene",
+     "why": "pp + three minims + e-loops; sense runs on 'ppiene / di terra' (l.8)"
+    }
+   ],
+   "flag": "X-shaped capital A. The final of 'lane' is close to the a-form; 'lane' kept with chattive. Río Alfambra (suggestion only)."
+  },
+  {
+   "n": 8,
+   "text": "di terra r° di termino a d(i) porto a valenza s 2 1/2 r°",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "terra",
+      "terera(?)"
+     ],
+     "chosen": "terra",
+     "why": "two r, each with its hook; the hooks were read as e"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a d(i)",
+     "why": "two words, a + bare d: this d lacks the looped descending i-stroke of 'di teruolo/di termino', so the i goes in brackets; sense 'à di porto/spesa'"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Chabodetto(?) r° 250 buone r° d(i) termino a d(i) spesa fino a valenza s 2 r°",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Chodo(?) ditto",
+      "Chabo detto(?)"
+     ],
+     "chosen": "Chabodetto(?)",
+     "why": "a + tall b-allograph + o, then d-e-tt-o with the e-tongue; no gap, so written as one name"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "e-loop with tongue"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "speso(?)",
+      "spesa"
+     ],
+     "chosen": "spesa",
+     "why": "bowl with stem and tail = a"
+    },
+    {
+     "options": [
+      "balenza",
+      "valenza"
+     ],
+     "chosen": "valenza",
+     "why": "notation: tall 6-shaped allograph of v (same letter in va, rova); printed v"
+    }
+   ],
+   "flag": "Place-name not identified (Caudé?)."
+  },
+  {
+   "n": 10,
+   "text": "celfa r° 400 / vilara(?) e lomo(n)do(?) r° 400 / santa vilaura(?) r° 300 / tora lacharchora(?)",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Çelfa(?)",
+      "celfa"
+     ],
+     "chosen": "celfa",
+     "why": "the tall stroke at the left is the marginal brace spanning ll.10-11, not part of the letter"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "vilara(?)",
+      "vilarca(?)"
+     ],
+     "chosen": "vilara(?)",
+     "why": "the 'c' is the hook of r"
+    },
+    {
+     "options": [
+      "[...]lamod(?)",
+      "e lomo(n)do(?)"
+     ],
+     "chosen": "e lomo(n)do(?)",
+     "why": "tironian e, l, round o, m with bar, o-d-o"
+    },
+    {
+     "options": [
+      "vilaria(?)",
+      "vilaura(?)"
+     ],
+     "chosen": "vilaura(?)",
+     "why": "four strokes between la and the final a (u + r), no dot or accent for i"
+    },
+    {
+     "options": [
+      "tora",
+      "torra"
+     ],
+     "chosen": "tora",
+     "why": "one r"
+    },
+    {
+     "options": [
+      "lacharchera(?)",
+      "lacharchora(?)"
+     ],
+     "chosen": "lacharchora(?)",
+     "why": "round closed o before r, no tongue"
+    }
+   ],
+   "flag": "The quantity of the last name follows on l.11. Suggestions only: Cella (medieval Celfa), Villarquemado?, Santa Eulalia, Torrelacárcel."
+  },
+  {
+   "n": 11,
+   "text": "r° 350 / villa francha r° 350 / buongiora(?) r° 100 / chomunali lane ed evi(?) il 1/5",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "villa francha",
+      "villafrancha"
+     ],
+     "chosen": "villa francha",
+     "why": "word division is editorial; transparent compound separated"
+    },
+    {
+     "options": [
+      "bruonguera(?)",
+      "buongiorca(?)"
+     ],
+     "chosen": "buongiora(?)",
+     "why": "neither: no r after b; g + i + o + r + a, the 'c' of R1 being the hook of r"
+    },
+    {
+     "options": [
+      "chomunali(?)",
+      "[del: .]chomunali"
+     ],
+     "chosen": "chomunali",
+     "why": "no separate cancelled letter: the initial ch itself is heavily overwritten"
+    },
+    {
+     "options": [
+      "el(?)",
+      "il"
+     ],
+     "chosen": "il",
+     "why": "tall I-form, no e-loop"
+    }
+   ],
+   "flag": "Initial ch of chomunali blotted/overwritten. Sense continues 'il 1/5 / nera' on l.12 (evi = v'è). Villafranca, Bueña? (suggestions only)."
+  },
+  {
+   "n": 12,
+   "text": "nera e r° di termino a d(i) spesa fino [del: .] a valenza s 2 1/2 r°",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "(nothing)",
+      "[del: .]"
+     ],
+     "chosen": "[del: .]",
+     "why": "a blotted stroke stands before the a of 'a valenza'"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Lana della serra delbarazzi sono tutte buone migliori che q(ue)lle della termina(?)",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "delbarazzi(?)",
+      "dalbarazzi"
+     ],
+     "chosen": "delbarazzi",
+     "why": "the first glyph is the same d+e ligature followed by l as in 'della' on this line"
+    },
+    {
+     "options": [
+      "q(ue)lla",
+      "q(ue)lle"
+     ],
+     "chosen": "q(ue)lle",
+     "why": "same final as q(ue)lle in l.16: loop with tongue"
+    },
+    {
+     "options": [
+      "della termina(?)",
+      "del termine"
+     ],
+     "chosen": "della termina(?)",
+     "why": "two l and a-forms (bowl + stem) are written; the form is odd, so kept doubtful"
+    }
+   ],
+   "flag": "Written without -no (delbarazzino ll.16, 26): Sierra de Albarracín."
+  },
+  {
+   "n": 14,
+   "text": "e di teruolo ed e la rova maggiore once 9 p(er) r° ma an(n)o d 6 p(er) r° piu d(i) spesa",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "(nothing)",
+      "e"
+     ],
+     "chosen": "e",
+     "why": "a tironian e stands at the line start"
+    },
+    {
+     "options": [
+      "terruolo",
+      "teruolo"
+     ],
+     "chosen": "teruolo",
+     "why": "single r"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    },
+    {
+     "options": [
+      "ma(?) an(n)o",
+      "mo(n)ta(n)o"
+     ],
+     "chosen": "ma an(n)o",
+     "why": "m + a, then a + n with bar + o; no t"
+    },
+    {
+     "options": [
+      "6",
+      "26"
+     ],
+     "chosen": "6",
+     "why": "what precedes the 6 is the denari sign itself (d + crossed looped flourish), identical before 14 (l.27) and 16 (l.28)"
+    }
+   ],
+   "flag": "Blot over the r of rova."
+  },
+  {
+   "n": 15,
+   "text": "Ciera(?) / vatteta(?) / e d(i) tutto loro termini si chonpera posta a ogi magio(?) e chonperasi",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Ciera(?)",
+      "Cuenca(?)"
+     ],
+     "chosen": "Ciera(?)",
+     "why": "too few strokes for Cuenca: C + i + e + r + a (alt. Cieva)"
+    },
+    {
+     "options": [
+      "vatteta(?)",
+      "vaueta(?)"
+     ],
+     "chosen": "vatteta(?)",
+     "why": "two crossed t-shafts, not minims"
+    },
+    {
+     "options": [
+      "chompera",
+      "chonpera"
+     ],
+     "chosen": "chonpera",
+     "why": "two minims before p: the scribe writes n before p"
+    },
+    {
+     "options": [
+      "oginegio(?)",
+      "ogi magio(?)"
+     ],
+     "chosen": "ogi magio(?)",
+     "why": "three minims + a-bowl after ogi; mark over the final io; low confidence"
+    },
+    {
+     "options": [
+      "chomperasi",
+      "chonperasi"
+     ],
+     "chosen": "chonperasi",
+     "why": "n before p"
+    }
+   ],
+   "flag": "After 'posta a' a place-name is expected (cf. 'posta a valenza' l.20, 'poste in valenza' l.22); 'a ogi magio' (every May?) is doubtful. vatteta = Beteta? (suggestion only)."
+  },
+  {
+   "n": 16,
+   "text": "a rova delbarazzino sono buone e migliori che q(ue)lle delbarazzino / ma non si",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "aroba",
+      "a rova"
+     ],
+     "chosen": "a rova",
+     "why": "tall allograph of v; division editorial"
+    },
+    {
+     "options": [
+      "delbarazzino (twice)",
+      "dalbarazzino (twice)"
+     ],
+     "chosen": "delbarazzino",
+     "why": "d+e ligature followed by l, as in della"
+    }
+   ],
+   "flag": "The repetition 'delbarazzino ... che q(ue)lle delbarazzino' is as written; one of the two is probably a slip for another name."
+  },
+  {
+   "n": 17,
+   "text": "vuole dare danar(i) innanzi sanza buona fermanza // A Raona chostuma",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "danari(?)",
+      "danar(i)"
+     ],
+     "chosen": "danar(i)",
+     "why": "no i written: the word ends in r, crossed by the entry stroke of innanzi"
+    },
+    {
+     "options": [
+      "Araona",
+      "A Raona(?)"
+     ],
+     "chosen": "A Raona",
+     "why": "X-shaped capital A followed by capital R"
+    },
+    {
+     "options": [
+      "chostuma",
+      "chosomma(?)"
+     ],
+     "chosen": "chostuma",
+     "why": "long s + t with cross-stroke, then u + m + a"
+    }
+   ],
+   "flag": "Blot inside chostuma (between ch and o)."
+  },
+  {
+   "n": 18,
+   "text": "d(i) venderle giudei chattivi spezialmente don massa(?) dellorto(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "venderle",
+      "vendevele(?)"
+     ],
+     "chosen": "venderle",
+     "why": "d-e-r with hook, then le"
+    },
+    {
+     "options": [
+      "giudei(?)",
+      "andaci(?)"
+     ],
+     "chosen": "giudei",
+     "why": "g + three minims + d + e + i with accent"
+    },
+    {
+     "options": [
+      "don",
+      "da"
+     ],
+     "chosen": "don",
+     "why": "clear round o followed by n"
+    },
+    {
+     "options": [
+      "dellorto(?)",
+      "dalloreto(?)"
+     ],
+     "chosen": "dellorto(?)",
+     "why": "del- ligature; the 'e' of R1 is the hook of r"
+    }
+   ],
+   "flag": "The last two groups are probably a personal name (don Massa dell'Orto?)."
+  },
+  {
+   "n": 19,
+   "text": "Choncha a fine lani e cholorite p(er) peso buone ed e la rova lb 35 2/3 ma",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lani(?)",
+      "lane"
+     ],
+     "chosen": "lani",
+     "why": "long descending final i"
+    },
+    {
+     "options": [
+      "buone",
+      "buono"
+     ],
+     "chosen": "buone",
+     "why": "loop with tongue, not closed o"
+    }
+   ],
+   "flag": "Choncha = Cuenca (suggestion only)."
+  },
+  {
+   "n": 20,
+   "text": "chonperasi posta a valenza a quella rova",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chomperasi",
+      "chonperasi"
+     ],
+     "chosen": "chonperasi",
+     "why": "n before p"
+    },
+    {
+     "options": [
+      "roba",
+      "rova"
+     ],
+     "chosen": "rova",
+     "why": "tall allograph of v"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Moia sono buone e fini lane un pocho d(i) pelo chorte chiare d(i) cholore",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Moia(?)",
+      "Mola(?)"
+     ],
+     "chosen": "Moia",
+     "why": "short minim, no ascender"
+    },
+    {
+     "options": [
+      "chiare",
+      "grave(?)"
+     ],
+     "chosen": "chiare",
+     "why": "first glyph is ch (looped h with tail), then i-a-r-e"
+    }
+   ],
+   "flag": "Moia = Moya (suggestion only)."
+  },
+  {
+   "n": 22,
+   "text": "e lla rova e lb 38 1/2 ma chonperasi poste in valenza e(?) quel peso",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "llaroba(?)",
+      "lla rova"
+     ],
+     "chosen": "lla rova",
+     "why": "tall allograph of v; division editorial"
+    },
+    {
+     "options": [
+      "chomperasi",
+      "chonperasi"
+     ],
+     "chosen": "chonperasi",
+     "why": "n before p"
+    },
+    {
+     "options": [
+      "e",
+      "a"
+     ],
+     "chosen": "e(?)",
+     "why": "the sign before quel has the e-form; kept as written but doubtful"
+    }
+   ],
+   "flag": "'a quel peso' is expected (cf. 'a quella rova' l.20); a small hook after valenza may be that a."
+  },
+  {
+   "n": 23,
+   "text": "Il choraggio(?) del termine di teruolo an(n)o molto pelo ma no(n) molte buone",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Alchoraggio(?)",
+      "+ L choraggio(?)"
+     ],
+     "chosen": "Il choraggio(?)",
+     "why": "neither: the mark is not the X-shaped A (ll.1, 7, 17) nor the plain + (ll.24, 29, 32) but the looped J-form I of 'In tutto'/'Innanzi', followed by l"
+    },
+    {
+     "options": [
+      "no(n)(?)",
+      "(so)no(?)"
+     ],
+     "chosen": "no(n)",
+     "why": "ma + n-o with bar; no s"
+    }
+   ],
+   "flag": "'choraggio' is obscure (a place or district name is expected; plural verb an(n)o)."
+  },
+  {
+   "n": 24,
+   "text": "+ Diritti",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Dritti",
+      "Diritti"
+     ],
+     "chosen": "Diritti",
+     "why": "four strokes between D and tt (i, r, i); accent over the final long i"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Nel termine di teruolo in tutto si pagha d(i) pedaggio p(er) quint(ale)(?) s 2",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "quint(ale)(?)",
+      "diritti(?)"
+     ],
+     "chosen": "quint(ale)(?)",
+     "why": "q with looped descender + u-i-n-t and a suspension stroke"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Nella serra delbarazzino d(i) saccha(?) 50 / 1° cioe 2 p(er) c(ent)o e ffan(n)o grazia",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "delbarazzino",
+      "dalbarazzino"
+     ],
+     "chosen": "delbarazzino",
+     "why": "del- ligature"
+    },
+    {
+     "options": [
+      "saccha(?)",
+      "chancha(?)"
+     ],
+     "chosen": "saccha(?)",
+     "why": "initial long s after the d, then a + cch + a"
+    },
+    {
+     "options": [
+      "cioe",
+      "roe(?)"
+     ],
+     "chosen": "cioe",
+     "why": "c + i + o + e"
+    },
+    {
+     "options": [
+      "c(ent)o",
+      "r°"
+     ],
+     "chosen": "c(ent)o",
+     "why": "c with raised o; 1 sack in 50 = 2 per cent"
+    },
+    {
+     "options": [
+      "ffan(n)o(?)",
+      "ff an(n)o"
+     ],
+     "chosen": "ffan(n)o",
+     "why": "one word, doubled f after e"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "In tutto a Raona si pagha p(er) gienerale d 14 ghamochesi(?) p(er) r°",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "araona",
+      "a Raona"
+     ],
+     "chosen": "a Raona",
+     "why": "capital R"
+    },
+    {
+     "options": [
+      "gienerale",
+      "generale"
+     ],
+     "chosen": "gienerale",
+     "why": "a minim (i) after g; seven to eight strokes before the final e"
+    },
+    {
+     "options": [
+      "giachesi(?)",
+      "ghamochesi(?)"
+     ],
+     "chosen": "ghamochesi(?)",
+     "why": "the strokes are gh-form initial, a, minims, a bowl, then chesi: more than 'giachesi' holds; low confidence"
+    },
+    {
+     "options": [
+      "ro(ve) / ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is r with a raised o and nothing else; kept as written, not expanded (see page_note)"
+    }
+   ],
+   "flag": "The coin name is doubtful: by sense 'giachesi' (jaqueses) is expected, but the strokes do not match; alt. ghanochesi."
+  },
+  {
+   "n": 28,
+   "text": "Nel Rio di tortosa si pagha delda(?) d(i) mingheranza(?) e daschona d 16 p(er) saccho",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "mingheranza(?)",
+      "minghinanza(?)"
+     ],
+     "chosen": "mingheranza(?)",
+     "why": "e + r with hook after gh, not two minim groups"
+    },
+    {
+     "options": [
+      "saccho(?)",
+      "chargho"
+     ],
+     "chosen": "saccho",
+     "why": "long s initial and cch, same medial strokes as saccha l.26"
+    }
+   ],
+   "flag": "Unanimous 'delda' is probably 'lelda' (lezda, toll); the tolls of Mequinenza and Ascó on the Ebro (suggestions only)."
+  },
+  {
+   "n": 29,
+   "text": "+ In chastello d(i) termine d(i) molina",
+   "conf": 0.8,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Unanimous 'chastello' confirmed (closed final o), but the sense is probably Castile, cf. 'chastella' l.31."
+  },
+  {
+   "n": 30,
+   "text": "Molina / novecha(?) / orea / lustani(?) / pinchera(?) / chor[del: ...] tadado(?) / tutti sono nel termi",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "roricha(?)",
+      "novecha(?)"
+     ],
+     "chosen": "novecha(?)",
+     "why": "initial is two minims (n), then o, low v, e, ch, a"
+    },
+    {
+     "options": [
+      "lustoni(?)",
+      "lustani(?)"
+     ],
+     "chosen": "lustani(?)",
+     "why": "a = bowl + stem before the n"
+    },
+    {
+     "options": [
+      "pincheria(?)",
+      "pinchera(?)"
+     ],
+     "chosen": "pinchera(?)",
+     "why": "no i between r and a"
+    },
+    {
+     "options": [
+      "char(?) [del:",
+      "chove[del:"
+     ],
+     "chosen": "chor[del: ...]",
+     "why": "neither: ch + round o (R1) + r (R2); R1's 've' is r with its hook; then the cancellation"
+    },
+    {
+     "options": [
+      "tadis(?)",
+      "tadado(?)"
+     ],
+     "chosen": "tadado(?)",
+     "why": "t-a-d + a further bowl-and-stem + d-o; a stroke over the fourth letter may mark i (tadido?)"
+    }
+   ],
+   "flag": "termi|ne is split across ll.30-31. Suggestions only: Orea, Alustante (lustani), Traíd (tadado?)."
+  },
+  {
+   "n": 31,
+   "text": "ne d(i) molina e chastella e tutte an(n)o buona lana",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chastello(?)",
+      "chastella"
+     ],
+     "chosen": "chastella",
+     "why": "final is the a-form with stem and tail"
+    },
+    {
+     "options": [
+      "buone lane",
+      "buona lana"
+     ],
+     "chosen": "buona lana",
+     "why": "both words end in the a-form (bowl, stem, baseline tail), unlike buone l.16"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "+ Nella montagna d(i) chanpo di rocha",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di chanpo",
+      "del champo"
+     ],
+     "chosen": "d(i) chanpo",
+     "why": "bare d, no l; two minims (n) before p"
+    }
+   ],
+   "flag": "'chanpo di rocha' (also ll.34, 37) = Campo de Daroca (suggestion only)."
+  },
+  {
+   "n": 33,
+   "text": "Vise(?) / moreale(?) / moraba(?) / ettoi(?) / [del: que(?)] plenas / merchadella(?) / el vilara(?) de [del: ...] nabaros /",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Vise(?)",
+      "Voise(?)"
+     ],
+     "chosen": "Vise(?)",
+     "why": "capital V = wavy stroke + bowl; the 'o' is that bowl"
+    },
+    {
+     "options": [
+      "mormole(?)",
+      "moreale(?)"
+     ],
+     "chosen": "moreale(?)",
+     "why": "r with hook, then a (bowl + stem) + le; alt. moiuale"
+    },
+    {
+     "options": [
+      "macaba(?)",
+      "moraba(?)"
+     ],
+     "chosen": "moraba(?)",
+     "why": "round o and r with hook before the a"
+    },
+    {
+     "options": [
+      "ettoi(?)",
+      "ottoi(?)"
+     ],
+     "chosen": "ettoi(?)",
+     "why": "initial has the tongue of e"
+    },
+    {
+     "options": [
+      "[del: que(?)] plenas",
+      "[del: qui(?)] planas"
+     ],
+     "chosen": "[del: que(?)] plenas",
+     "why": "e-loops in both places"
+    },
+    {
+     "options": [
+      "merchadella(?)",
+      "munchadella(?)"
+     ],
+     "chosen": "merchadella(?)",
+     "why": "e + r with hook after m, not four minims"
+    },
+    {
+     "options": [
+      "el vilara(?) de",
+      "chulara(?) d"
+     ],
+     "chosen": "el vilara(?) de",
+     "why": "e + l without the descending tail of h; then V-form, ilara; 'de' is written before the blot"
+    }
+   ],
+   "flag": "Suggestions only: Plenas, El Villar de los Navarros; moreale alt. moiuale (Moyuela?)."
+  },
+  {
+   "n": 34,
+   "text": "ferare(?) / alguiglo(?) / sono tutte nella montagna del chanpo di rocha / e sono tutte",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "fferare(?)",
+      "fereruce(?)"
+     ],
+     "chosen": "ferare(?)",
+     "why": "neither exactly: R2's letters (r with hook, a, r, e) but a single f as in R1; faint ink"
+    },
+    {
+     "options": [
+      "alguiglo(?)",
+      "algunglo(?)"
+     ],
+     "chosen": "alguiglo(?)",
+     "why": "an accent stroke marks i among the minims"
+    }
+   ],
+   "flag": "Herrera, Aguilón? (suggestions only)."
+  },
+  {
+   "n": 35,
+   "text": "buona lana / e migliore del chanpo delloschus(?) . e del termine d(i) chuos(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "buone lane",
+      "buona lana"
+     ],
+     "chosen": "buona lana",
+     "why": "a-forms (bowl, stem, tail) in both words"
+    },
+    {
+     "options": [
+      "chanpo",
+      "champo"
+     ],
+     "chosen": "chanpo",
+     "why": "two minims before p"
+    },
+    {
+     "options": [
+      "delloschos(?)",
+      "delloschus(?) ."
+     ],
+     "chosen": "delloschus(?) .",
+     "why": "two open minims, no closed bowl, before the final s; a point follows"
+    }
+   ],
+   "flag": "Stain over the start of the line. Loscos, Huesa? (suggestions only)."
+  },
+  {
+   "n": 36,
+   "text": "Choncha buona / ffererola(?) / vallbent(?) / lonch[...]ffrona(?) / navaret / lansola(?) / chorpeglio(?) /",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ffererola(?)",
+      "funarola(?)"
+     ],
+     "chosen": "ffererola(?)",
+     "why": "doubled f; what follows is e + r with hook twice, not u-n-a"
+    },
+    {
+     "options": [
+      "vallbent(?)",
+      "vallconit(?)"
+     ],
+     "chosen": "vallbent(?)",
+     "why": "the fifth letter is the tall 6-shaped b, not c + o; minims and final t follow"
+    },
+    {
+     "options": [
+      "lancha[...]zona",
+      "lonchaffrona(?)"
+     ],
+     "chosen": "lonch[...]ffrona(?)",
+     "why": "neither exactly: R1's letters (o, double long stroke ff, r), but the letter after ch is blotted out and left open as in R2"
+    },
+    {
+     "options": [
+      "lansala(?)",
+      "lansola(?)"
+     ],
+     "chosen": "lansola(?)",
+     "why": "closed round bowl without stem between long s and l (o); the final is a"
+    },
+    {
+     "options": [
+      "chorpeglio(?)",
+      "torpeglio(?)"
+     ],
+     "chosen": "chorpeglio(?)",
+     "why": "initial is the ch-form with tail, as in choriggio l.38; the fourth letter has a slanting looped descender (p or x)"
+    }
+   ],
+   "flag": "Suggestions only: Cuencabuena, Ferreruela, Navarrete, Lanzuela."
+  },
+  {
+   "n": 37,
+   "text": "mainara(?) / sono del chanpo di rocha lana buona e vantaggiose(?)",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "marinaro(?)",
+      "mainara(?)"
+     ],
+     "chosen": "mainara(?)",
+     "why": "no r after ma: accent over the i; final is the a-form"
+    },
+    {
+     "options": [
+      "chanpo",
+      "champo"
+     ],
+     "chosen": "chanpo",
+     "why": "two minims before p"
+    },
+    {
+     "options": [
+      "lane buone",
+      "lana buona"
+     ],
+     "chosen": "lana buona",
+     "why": "a-forms in both words"
+    }
+   ],
+   "flag": "Singular 'lana buona' followed by plural 'vantaggiose' as written. Mainar (suggestion only)."
+  },
+  {
+   "n": 38,
+   "text": "Moreal / choriggio(?) / odone / puzzal / blaques / bello / ogniosneggro(?) / sono nel chanpo",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "choriggio(?)",
+      "torriggio(?)"
+     ],
+     "chosen": "choriggio(?)",
+     "why": "initial is the ch-glyph with tail; one r"
+    },
+    {
+     "options": [
+      "ognios(?) neggro(?)",
+      "ogniosneggro(?)"
+     ],
+     "chosen": "ogniosneggro(?)",
+     "why": "written without a break, medial long s"
+    },
+    {
+     "options": [
+      "chanpo",
+      "champo"
+     ],
+     "chosen": "chanpo",
+     "why": "two minims before p"
+    }
+   ],
+   "flag": "The ending of ogniosneggro shows a single short stroke before o (alt. -neggio). Suggestions only: Monreal, Odón, Pozuel, Blancas, Bello, Ojos Negros."
+  },
+  {
+   "n": 39,
+   "text": "di moreale e del chanpo d(i) ghalochat(?) e sono buone lani",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chanpo",
+      "champo"
+     ],
+     "chosen": "chanpo",
+     "why": "two minims before p"
+    },
+    {
+     "options": [
+      "ghalochat(?)",
+      "chalhochat(?)"
+     ],
+     "chosen": "ghalochat(?)",
+     "why": "initial round body + h with tail = gh; a minim after l noted; long final bar over the last letters"
+    },
+    {
+     "options": [
+      "lani",
+      "lane"
+     ],
+     "chosen": "lani",
+     "why": "long descending final i"
+    }
+   ],
+   "flag": "Letter before 'le' in moreale blotted. Gallocanta (suggestion only)."
+  }
+ ],
+ "hand_notes": "Mercantesca, same hand as the preceding leaves. Letter-forms that decided this leaf: r = v-shaped stroke + small hook, and the hook is easily read as a separate c or e (volare, vilara, buongiora, terra, dellorto); a = bowl + separate stem (looks like o+i: Alfabra, lustani); final a = bowl with stem and a tail on the baseline, final e = small closed loop with a long tongue at mid-height, final i = long descending stroke (lani, parali); v has a low wavy form and a tall 6-shaped form identical with b (valenza, rova, va); capital V in names = wavy approach stroke + bowl (Visado, Vilara, Vise); capital A is X-shaped with a bowl (ll.1, 7, 17); capital I is a large J with a loop crossing the stem (In, and 'Il' l.23); capital C before h is a circle enclosing a stroke; ch = looped h with descending tail, gh = round body + the same h; del- is a d+e ligature followed by l (della, delbarazzino); bare d stands for di, while written-out di has a looped descending i-stroke; accent strokes mark i within minim runs; the scribe writes n before p (chonpera, chanpo); the denari sign is d + crossed looped flourish (d 6, d 14, d 16), the soldi sign a long-s form.",
+ "page_note": "Wool-producing places of Aragon and neighbouring Castile, grouped by district (términos of Teruel ll.1-12, Sierra de Albarracín ll.13-17, Cuenca and Moya ll.19-22, tolls 'Diritti' ll.24-28, Castile/Molina ll.29-31, mountain of the Campo de Daroca and Campo de Monreal ll.32-39): rove per year, quality, and carriage or cost to Valencia per rova. ONE notation is used for the recurring notation disputes: (1) the unit sign is kept as r° everywhere, never expanded to ro(ve)/ro(va), as on leaf 007; 'rova' only where spelled out (ll.14, 16, 19, 20, 22); (2) the tall b-like allograph is printed v in valenza, rova, va (never balenza/roba), and b only in names where the value is unknown (nabaros, moraba, vallbent); (3) bare d is d(i), 'di' only where the i-stroke is written; hence 'a d(i) porto', 'a d(i) spesa' (= à di porto/spesa), two words, never 'ad' (on this leaf, unlike leaf 007, the d of this formula has no i-stroke); (4) n before p as written: chanpo, chonpera(si); (5) del- for the d+e ligature + l: della, delbarazzi(no), dellorto; (6) word division is editorial: transparent compounds separated (villa francha, santa vilaura, a rova, lla rova), opaque names left joined (ogniosneggro, lacharchora, delloschus, Chabodetto); (7) no accents added (e, not è); (8) d = denari, s = soldi, lb = libbre; c(ent)o for the per-cent sign in l.26. Modern place-names in the flags are suggestions only and are never imported into the text. Most place-names remain doubtful and carry (?)."
+}

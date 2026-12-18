@@ -1,0 +1,1139 @@
+{
+ "page": "005",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "2",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Folio number 2 inside an open curved stroke, top right corner; not part of the text."
+  },
+  {
+   "n": 2,
+   "text": "Apresso sara scritto o(n)ni usanza di pesi di piu terre e altre chostume che",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "+"
+     ],
+     "chosen": "",
+     "why": "The large X-shaped sign with a flat foot running into the p is the scribe's capital A, not a paragraph cross: the identical sign opens the place-name Alchanare (Alcanar) in line 44, where a letter is required. So the word is Apresso and no '+' is to be supplied. The crosses of lines 19-23 have a different, looped f-like shape."
+    },
+    {
+     "options": [
+      "Apresso",
+      "Ap(re)sso"
+     ],
+     "chosen": "Apresso",
+     "why": "After p stand an r (short stroke with flag), an e whose tongue is the dash leading to ss, then sso: the word is written out, nothing is abbreviated."
+    },
+    {
+     "options": [
+      "[...]sonza",
+      "o(n)ni usanza(?)"
+     ],
+     "chosen": "o(n)ni usanza",
+     "why": "o with a small titulus above it, then five minims (n 2, i 1, u 2), long s, a, n, z with looped descender, a. Letters and minim count fit 'o(n)ni usanza' exactly; the formula 'ogni usanza di pesi di piu terre' is what the heading needs. The (?) is dropped."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No writing: crease/stain at the paper edge."
+  },
+  {
+   "n": 4,
+   "text": "i(n) merchatantia si chostuma e chome luna si chonfa e truova chon altra",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "luna",
+      "l una"
+     ],
+     "chosen": "luna",
+     "why": "Notation only. Elided article written in one with its noun; kept attached, without apostrophe or space (see page_note)."
+    },
+    {
+     "options": [
+      "teneba(?) chonaltra",
+      "truova chon altra"
+     ],
+     "chosen": "truova chon altra",
+     "why": "t, r (low two-stroke form), u (two minims), small o, then the tall 6-shaped letter, a. That tall letter is the scribe's v (same letter in mostivolieri l.14, vervi l.12, rova l.5): 'truova'. 'teneba' is not a word and has no b to support it. chon and altra are two full words, so they are separated like di pesi, in barzalona."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "La charicha in barzalona e q(uintali) 3 e lo q(uintale) e 4 rove e lla rova e lb 26 di barzalona",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "charricha",
+      "charicha"
+     ],
+     "chosen": "charicha",
+     "why": "Between a and ch stand r, i only. This scribe's r is a two-stroke v-shaped letter, often followed by a small extra hook (cf. morta written like 'moreta' l.23, argienti l.6); counted stroke by stroke in lines 5, 21 and 22 there is room for one r, one i and the c of ch, not for rr. Same decision in lines 7, 21, 22."
+    },
+    {
+     "options": [
+      "el",
+      "e lo"
+     ],
+     "chosen": "e lo",
+     "why": "e, tall looped l, then a clear round o joined to the crossed q: 'e lo q(uintale)'."
+    },
+    {
+     "options": [
+      "llaroba",
+      "lla rova"
+     ],
+     "chosen": "lla rova",
+     "why": "Word division: lla (la with doubled l after e) is a full word and is separated. Letter: the tall 6-shaped sign is v, not b. The same word is written with ordinary u in this line (4 roue) and in line 8 (tali roue), and the tall sign certainly stands for v in truova (l.4), mostivolieri (l.14), vervi (l.12). b and tall v are nearly identical in this hand, so the word decides."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Lo marcho e oncie 8 e loncia e 16 argienti",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "o + four minim-strokes (n 2, c 1, i 1) + e with tongue; the same four strokes stand in loncia later in the line."
+    },
+    {
+     "options": [
+      "loncia",
+      "l oncia"
+     ],
+     "chosen": "loncia",
+     "why": "Notation only: elided article kept attached as written."
+    },
+    {
+     "options": [
+      "aregenti(?)",
+      "argienti"
+     ],
+     "chosen": "argienti",
+     "why": "a, two-part r (v-stroke plus small hook, which R1 took for an e), g, short i, e, n, t, long final i. The hook after r is part of the letter, as in morta l.23. Barcelona's ounce of 16 argenti (argenços) confirms the word."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "La rova grossa nelna(?) peso p(er) se se no(n) rove 1 1/4 di charicha e fa rove una",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Laroba",
+      "La rova"
+     ],
+     "chosen": "La rova",
+     "why": "Article separated (full word); tall 6-shaped letter = v as in line 5."
+    },
+    {
+     "options": [
+      "nonna(?)",
+      "nelna(?)"
+     ],
+     "chosen": "nelna(?)",
+     "why": "Letters as written: n, an open e-like letter, a tall unlooped stroke hooked to the left at the top, n, a. Not n-o-n-n-a (no second o, no four minims). The sense is surely 'non a peso per se', and the tall stroke may be a suspension sign on 'no'; I cannot prove it, so the letters are given with (?)."
+    },
+    {
+     "options": [
+      "se no(n) robe",
+      "son(n)o rove"
+     ],
+     "chosen": "se no(n) rove",
+     "why": "After 'p(er) se' comes long s, an open c-shaped e (not a closed o), n, o with a wavy macron: 'se no(n)', as R1. Sense: the rova grossa has no weight of its own, except that 1 1/4 rove of the carica make one. The noun has the tall v: rove, as R2."
+    },
+    {
+     "options": [
+      "",
+      "e"
+     ],
+     "chosen": "e",
+     "why": "Before the f of fa there is a closed looped stroke on the left end of the crossbar; the other f's of the leaf (fassi l.8, fino l.28, franche l.43) start with a plain short bar. It is a small e joined to f."
+    },
+    {
+     "options": [
+      "robe",
+      "rova"
+     ],
+     "chosen": "rove",
+     "why": "Tall v as above (against R1's b); the last letter is the closed e with a long tongue at mid-height, the same form as in the first rove of the line and in buone l.29, not the a with its tail on the baseline (against R2's -a)."
+    }
+   ],
+   "flag": "Sense expects 'fa rova una grossa' (singular); the ink has -e. 'nelna' probably stands for 'non a'. The sentence continues in line 8."
+  },
+  {
+   "n": 8,
+   "text": "grossa e tali rove si vende la lana e fassi noli",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "rove here written with ordinary u (roue), which fixes the word for lines 5 and 7."
+  },
+  {
+   "n": 9,
+   "text": "F",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Large initial of Fustani, split from line 10 by the segmentation."
+  },
+  {
+   "n": 10,
+   "text": "ustani bianchi di melano debbe ess(ere) in barzalona longezza(?) ca(nne) 19 1/4",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di br(accia)(?) [...]",
+      "debbo(no) ess(ere)"
+     ],
+     "chosen": "debbe ess(ere)",
+     "why": "d, short e, two looped b's, then an open e with a long tongue; then e, ss and a suspension flourish. R1's 'di br(accia)' misreads the double b. Against R2: the last letter is not a closed o and there is no mark of suspension over the word; the long stroke is the tongue of e (as after terre, altre in l.2). So 'debbe', 3rd singular used with a plural subject."
+    },
+    {
+     "options": [
+      "la pezza",
+      "longezza(?)"
+     ],
+     "chosen": "longezza(?)",
+     "why": "L, closed o, a v-shaped letter (n written open, or r), g with descender, e in its open two-stroke form, zz with looped descenders, a. No p and no long ascender of 'la pezza'. The v-shaped letter could be r (largezza), but a width of 19 canne is impossible for a fustian, so longezza; the n/r doubt keeps the (?)."
+    },
+    {
+     "options": [
+      "ca(nne)",
+      "can(ne)"
+     ],
+     "chosen": "ca(nne)",
+     "why": "Only c and a are written under the long wavy macron (the stroke after the bowl is the stem of a)."
+    },
+    {
+     "options": [
+      "1/4",
+      "1/2"
+     ],
+     "chosen": "1/4",
+     "why": "Stroke over a bar, and under the bar the scribe's 4 (loop at left crossed by a horizontal, cf. the 4 of 1 1/4 in l.7 and of '4 rove' in l.5). The half is a different sign on this leaf: bar with a single short stroke under it (ll. 11, 13, 14, 37)."
+    }
+   ],
+   "flag": "Initial F is in box 9."
+  },
+  {
+   "n": 11,
+   "text": "Fustani neri debbe tornare in detto luogho can(n)e 18 1/2",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di br(accia)(?) tornano",
+      "debbo(no) tornare"
+     ],
+     "chosen": "debbe tornare",
+     "why": "Same word as in line 10: d, e, bb, e with long tongue = debbe. Then t, o, r, n, a, r, e with tongue: infinitive tornare (R2), depending on debbe."
+    },
+    {
+     "options": [
+      "can(ne)",
+      "can(n)e"
+     ],
+     "chosen": "can(n)e",
+     "why": "c, a, n and a final e are written, with a macron for the second n."
+    },
+    {
+     "options": [
+      "1/2",
+      "1/4"
+     ],
+     "chosen": "1/2",
+     "why": "Bar with a stroke above and a single short stroke below: the half sign. No 4-glyph under the bar (contrast l.10)."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Pan(n)i di mellina can(n)e 15 e simile pan(n)i di vervi e choltrao tornano i(n) barzalo(na)",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "simile",
+      "bru[..]lle"
+     ],
+     "chosen": "simile",
+     "why": "Round initial s (closed lower bowl, hook to the right, the same letter as in Saccho l.29, 35), then five minims (i, m, i), one looped l, e with tongue. There is no r, no long s and only one l, so Bruselle is excluded; 'e simile panni di ...' is good sense."
+    },
+    {
+     "options": [
+      "berri(?)",
+      "vervi(?)"
+     ],
+     "chosen": "vervi",
+     "why": "Tall 6-shaped v, e, r, v in its low u-form (two minims), long final i. Two minims after r, not a second r. Panni di Vervi (Wervik) stand beside Courtrai and Malines in the manuals. b/v are graphically alike here, but berui is no place."
+    }
+   ],
+   "flag": "choltrao (Courtrai) ends in a clear round o, as both readers give it."
+  },
+  {
+   "n": 13,
+   "text": "Pan(n)i di lire tornano in detto luogho can(n)e 13 i(n) 13 1/2",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lire(?)",
+      "lirre"
+     ],
+     "chosen": "lire",
+     "why": "After l: one minim (i), a two-stroke r, e with long tongue. Three strokes in all; lirre would need five. Lier in Brabant. (?) dropped."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Pan(n)i mostivolieri e roano can(n)e 7 1/2",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e roano(?)",
+      "truoano(?)"
+     ],
+     "chosen": "e roano",
+     "why": "A separate small e with tongue, then r, o, a, n, o. No t (no crossbar, no ascender). Roano is Rouen, which belongs beside Montivilliers; (?) dropped."
+    },
+    {
+     "options": [
+      "1/2",
+      "1/4"
+     ],
+     "chosen": "1/2",
+     "why": "Bar, stroke above, single short stroke below: the half sign, as in lines 11 and 13."
+    }
+   ],
+   "flag": "mostivolieri is written with the tall 6-shaped v in the middle of the word: firm evidence that this sign is v, not b."
+  },
+  {
+   "n": 15,
+   "text": "Pan(n)i borselle minori can(n)e 15 di grandi ca(nne) 20",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "borsella(?)",
+      "borselle"
+     ],
+     "chosen": "borselle",
+     "why": "Last letter is the e with a long tongue at mid-height, not a."
+    },
+    {
+     "options": [
+      "e grandi",
+      "di grana"
+     ],
+     "chosen": "di grandi",
+     "why": "First sign is the looped d that everywhere on this leaf stands for di (di lire l.13, di piano l.31), not the e-sign. The word ends n, d, and a long descending i: grandi (R1), not grana. 'minori canne 15, di grandi canne 20'."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Pan(n)i fiorentini cholle perse(?) torna i(n) detto luogho di barzalo(na) ca(nne) 17 7/8",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cholle pinse(?)",
+      "cholla perse(?)"
+     ],
+     "chosen": "cholle perse(?)",
+     "why": "cholle: the last letter has the mid-height tongue of e. Second word: p, two minims, a v-shaped r, long s, e. The strokes before r are e in its two-stroke form or u (purse); pinse would put the r-shaped letter inside an n. The word is not understood, hence (?)."
+    }
+   ],
+   "flag": "The vowel after r in fiorentini looks like a (fiorantini); both readers print e and I leave it."
+  },
+  {
+   "n": 17,
+   "text": "Passaggi di rodano prima allaio(?) alla meta(?) e a sangilio p(er) ciaschuno chorpo",
+   "conf": 0.66,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "a lameta(?)",
+      "alla mota"
+     ],
+     "chosen": "alla meta(?)",
+     "why": "a, ll, a, m, an open two-stroke letter, t, a. The vowel before t is open at the top like the scribe's e, not a closed o: meta (R1's letters). alla is a full word and is separated (R2's division). The toll of La Motte on the Petit Rhone near Saint-Gilles would be 'mota': possible if the o was left open, hence (?)."
+    },
+    {
+     "options": [
+      "songlio(?)",
+      "sangilio"
+     ],
+     "chosen": "sangilio",
+     "why": "long s, a (bowl with stem, like the a of Passaggi), n, compact g, i, l, i, o. One minim stands between g and l and another after l. Saint-Gilles; the same name opens line 19."
+    }
+   ],
+   "flag": "Unanimous 'allario(?)' doubted: after alla- I see one minim carrying an oblique tick (i) and o; there is no two-stroke r. I print allaio(?), as the HTR also reads; place unidentified. Sentence continues in line 18."
+  },
+  {
+   "n": 18,
+   "text": "grande o piccholo g(r)o(ssi) — d 4",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "s —",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "g(r)o(ssi) —",
+     "why": "The sign is the scribe's 6-shaped capital G (the same letter begins 'grande' at the start of this very line) with a raised o: g(r)o(ssi). The soldi sign on this leaf is the long s with a stroke (ll. 27-45) and never has a raised o. The horizontal dash after it, standing where the number of grossi would be, is written and is kept (R1)."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "+ Sangilio p(er) ciaschuno chorpo di spezieria g(r)o(ssi) 2",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Songlio(?)",
+      "Sangilio"
+     ],
+     "chosen": "Sangilio",
+     "why": "As in line 17: S, a, n, g, i, l, i, o."
+    },
+    {
+     "options": [
+      "spezierie(?) s",
+      "spezieria g(r)o(ssi)"
+     ],
+     "chosen": "spezieria g(r)o(ssi)",
+     "why": "Final letter is a (tail from the foot of the bowl). Unit: G with raised o, as in line 18."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "+ Taraschona chostale di 4 quint(al)i dintrata e uscita g(r)o(ssi) 2 d 4",
+   "conf": 0.83,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "quint(al)i",
+      "q(ui)ntali"
+     ],
+     "chosen": "quint(al)i",
+     "why": "Notation. Written: q, five minims (u, i, n), crossed t and a final hooked stroke; the letters u-i-n-t are there and only -al- is suspended. Same in lines 21, 22."
+    },
+    {
+     "options": [
+      "dentrata",
+      "d intrata"
+     ],
+     "chosen": "dintrata",
+     "why": "After d stand three plain minims (i, n) and no bowl of e: intrata (R2). The elided d is kept attached, without space (notation). Line 23 has dentrata with a visible e."
+    },
+    {
+     "options": [
+      "",
+      "d"
+     ],
+     "chosen": "",
+     "why": "After the e-sign comes one tall looped sign with a bowl and then directly long s: it is the tall initial v of 'vscita' = uscita. There is no d followed by a two-minim u."
+    },
+    {
+     "options": [
+      "s",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "g(r)o(ssi)",
+     "why": "G with raised o, as in line 18."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "+ Belchaire p(er) charicha di 4 quint(al)i g(r)o(ssi) 1 d 6",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "s",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "g(r)o(ssi)",
+     "why": "G with raised o, as in line 18."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "+ Darli p(er) charicha di 3 quint(al)i g(r)o(ssi) 3",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "s",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "g(r)o(ssi)",
+     "why": "G with raised o, as in line 18."
+    }
+   ],
+   "flag": "A filler dash follows the 3 (no denari). Darli = d Arli, kept attached as written."
+  },
+  {
+   "n": 23,
+   "text": "+ Daghuamorta chosi di passo chosi di passo chome dentrata e uscita d 2 p(er) lb(?)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Daghua morta(?)",
+      "d aghuamorta"
+     ],
+     "chosen": "Daghuamorta",
+     "why": "Notation: written as one unit, elided d attached (like Darli), no gap between aghua and morta. The r is the two-part form, which makes the word look like 'moreta'."
+    },
+    {
+     "options": [
+      "passo",
+      "poisso(?)"
+     ],
+     "chosen": "passo",
+     "why": "p, a round bowl and a stem standing slightly apart, ss, o: the bowl and stem are the two halves of a, as often in this hand. So the phrase 'chosi di passo' really is written twice."
+    },
+    {
+     "options": [
+      "dentrata",
+      "d entrata"
+     ],
+     "chosen": "dentrata",
+     "why": "Notation: elided d attached. Here a bowl-shaped e is visible between d and n."
+    },
+    {
+     "options": [
+      "",
+      "d"
+     ],
+     "chosen": "",
+     "why": "e-sign, then tall initial v and long s: e uscita, as in line 20."
+    },
+    {
+     "options": [
+      "d",
+      "g(r)o(ssi)"
+     ],
+     "chosen": "d",
+     "why": "The sign is the looped d with curl used for denari in lines 18, 20, 21, not the 6-shaped G with raised o."
+    },
+    {
+     "options": [
+      "lb(?)",
+      "c(haricha)"
+     ],
+     "chosen": "lb(?)",
+     "why": "A single looped ascender with a bowl at its foot and a horizontal bar running out to the right. It is not the round C with inner stroke of Cierviera/Challe, so not c(haricha). I take it as the crossed l of lire: 2 denari per lira, an ad valorem due, which suits the wording 'chosi di passo ... chome dentrata e uscita'. It differs from the two-ascender lb of line 5 (weight), so (?) stays."
+    }
+   ],
+   "flag": "'chosi di passo' twice: probably a slip for two different words, but both are written alike."
+  },
+  {
+   "n": 24,
+   "text": "Lane di san matteo di buo(n) luoghi e belle lane e inchomi(n)ciaremo(?) alle lane de",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "sanmatteo",
+      "sa matteo"
+     ],
+     "chosen": "san matteo",
+     "why": "Five minims stand between the a of sa and the a of matteo: n (2) + m (3). The n is written. Two words, separated."
+    },
+    {
+     "options": [
+      "inchomi(n)ceremo(?)",
+      "in(?) chom(un)e(?) vanno(?)"
+     ],
+     "chosen": "inchomi(n)ciaremo(?)",
+     "why": "Jn, then cho, four minims (m, i) under a macron, c, a pointed a-like letter, r, e, m, o. One verb, 'we shall begin with the wools of ...', which is what the list that follows needs (R1). The vowel after c looks like a rather than e (the HTR also has -aremo), so I print -ciaremo, with (?)."
+    },
+    {
+     "options": [
+      "de",
+      "di"
+     ],
+     "chosen": "de",
+     "why": "d followed by e with a long tongue."
+    }
+   ],
+   "flag": "Continues in line 25."
+  },
+  {
+   "n": 25,
+   "text": "di le(?) piana / La piana e sa(n) matteo di barzalona",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "lla piana(?) la piana",
+      "Clergiana(?) / Laguana(?)"
+     ],
+     "chosen": "di le(?) piana / La piana",
+     "why": "Second name: La + the letter with a v-shaped top and a large closed descender loop + iana. That letter is the scribe's p (identical in 'peso' l.7 and 'di piano' l.31); his g in La giana (l.37) is a small compact bowl. So 'La piana' (R1), the Plana, not Lagiana. First group: the first tall letter has a bowl at its foot and is the looped d that stands for di (cf. di lire l.13), not l and not C; then l, an open e-like vowel, and the same p + iana. The oblique stroke between the two groups is written and kept."
+    },
+    {
+     "options": [
+      "matto(?)",
+      "matteo"
+     ],
+     "chosen": "matteo",
+     "why": "m, a, tt, e, o: the e is there."
+    }
+   ],
+   "flag": "'de' at the end of line 24 and 'di' at the start of this line look like a repetition; 'le piana' should be 'la piana' and the vowel may be an open a. Round s in sa(n)."
+  },
+  {
+   "n": 26,
+   "text": "Cierviera sono le migliori a da ro(ve) 400 pesa a 2 ro(ve) ed a di spesa il sa",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Cierbiera(?)",
+      "Cierviana"
+     ],
+     "chosen": "Cierviera",
+     "why": "C, i, e, r, tall v, i, e, r, a. Only one bowl (the final a) follows the v, with three strokes before it: -iera, not -iana (R1). The tall letter is v (R2): Cervera del Maestre. Same name in line 34."
+    },
+    {
+     "options": [
+      "a(?)",
+      "di(?)"
+     ],
+     "chosen": "a",
+     "why": "An alpha-shaped a without ascender; the d of this hand always has its looped ascender. 'pesa a 2 rove' matches 'pesa a ro(ve) 2' in lines 28, 29."
+    },
+    {
+     "options": [
+      "e da",
+      "ed a"
+     ],
+     "chosen": "ed a",
+     "why": "Letters e, d, a. The verb is a (ha), as in 'a di spesa' of line 28: 'ed a di spesa'."
+    },
+    {
+     "options": [
+      "il",
+      "del"
+     ],
+     "chosen": "il",
+     "why": "A J-shaped capital I (as in Jn, ll. 5, 24) followed by l. No bowl of d."
+    }
+   ],
+   "flag": "sa is completed by ccho in line 27 (saccho)."
+  },
+  {
+   "n": 27,
+   "text": "ccho insino a panischola s 1 i(n) s 1 d 3",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "insino",
+      "infino"
+     ],
+     "chosen": "insino",
+     "why": "The tall letter has no crossbar: long s. Compare fino with a clear crossed f in line 28."
+    }
+   ],
+   "flag": "Unanimous 'cho' doubted: two strokes joined by an arch stand before the h, i.e. cc; the word is divided sa|ccho, in agreement with the spelling saccho of lines 28-45."
+  },
+  {
+   "n": 28,
+   "text": "Challe(?) a da ro(ve) 300 buona pesa a ro(ve) 2 a di spesa s 2 saccho di porto fino a panischola",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Challe(?)",
+      "Challa(?)"
+     ],
+     "chosen": "Challe(?)",
+     "why": "Final letter has the mid-height tongue of e. Place not identified, so (?) stays."
+    },
+    {
+     "options": [
+      "saccho(?)",
+      "sacho"
+     ],
+     "chosen": "saccho",
+     "why": "Between the bowl of a and the h stand three strokes: the stem of a and two c's. sacho would leave two, sancho would need four. (?) dropped. Same in lines 35, 37, 38, 39, 45."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Salsadella a da ro(ve) 700 buone pesa a ro(ve) 2 e di spesa s 2 sacche(?) di porto fino a panischola",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "Narrow final letter with a straight tongue at mid-height (e); line 28 has a different final, the a with a curled tail."
+    },
+    {
+     "options": [
+      "",
+      "a"
+     ],
+     "chosen": "",
+     "why": "e is joined directly to the looped d of di; no separate a between them (contrast 'a di spesa' in line 28)."
+    },
+    {
+     "options": [
+      "saccho(?)",
+      "sache(?)"
+     ],
+     "chosen": "sacche(?)",
+     "why": "cc as in line 28 (R1). The final vowel is open and e-like here and in line 36, unlike the closed o of lines 35, 37, 38 (R2). An o left open is possible, hence (?)."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Les choevins(?)",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Les chovins(?)",
+      "Las choevins(?)"
+     ],
+     "chosen": "Les choevins(?)",
+     "why": "After L an open e with tongue, long s: Les. Then cho, one v-shaped letter, about five minims, round final s. R2's count (e + v, i, n) fits the strokes better than chovins, which leaves two minims over. Les Coves (de Vinroma) is probably meant; the middle of the word is not secure."
+    }
+   ],
+   "flag": "Left-column name, bracketed with line 32 to the text of line 31."
+  },
+  {
+   "n": 31,
+   "text": "di piano sono buone lane",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "e with long tongue, as in line 29."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "Lequena(?)",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Lequena(?)",
+      "Laguana(?)"
+     ],
+     "chosen": "Lequena(?)",
+     "why": "L, open e, a letter with closed bowl and short descender (q or g), two minims joined at the top (u), e with long tongue, n, a. The vowels are e...e, not a...a, and the descender letter is not the p of 'La piana' in line 25, so this is not the same name. q or g cannot be settled; place unidentified."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Panischola da ro(ve) 200 tenghono un pocho di terra pesa a ro(ve) 2 e chostumolle",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "un pocho",
+      "li(?) poche(?)"
+     ],
+     "chosen": "un pocho",
+     "why": "Tall initial v + n with descending last stroke = vn (un); p, o, ch with a large looped h, o."
+    },
+    {
+     "options": [
+      "terra",
+      "stana(?)"
+     ],
+     "chosen": "terra",
+     "why": "t, e, two v-shaped r's, a: the same group as 'terre' in line 2. 'They hold a little earth'."
+    },
+    {
+     "options": [
+      "chostumolle(?)",
+      "chosi m[..]olla"
+     ],
+     "chosen": "chostumolle",
+     "why": "cho, long s, t, u, m (six strokes after s), o, lle with a long final tongue. One word; it governs 'vendere' in line 34. (?) dropped."
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "vendere chome q(ue)lle di cierviera",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vendere",
+      "vendiva(?)"
+     ],
+     "chosen": "vendere",
+     "why": "v, e, n, d, e, r, e with tongue."
+    },
+    {
+     "options": [
+      "q(ue)lle",
+      "q(ue)lla"
+     ],
+     "chosen": "q(ue)lle",
+     "why": "Final e with tongue; plural, agreeing with the wools."
+    },
+    {
+     "options": [
+      "cerviera(?)",
+      "cierviana"
+     ],
+     "chosen": "cierviera",
+     "why": "c, i, e, r, v, i, e, r, a: the i after c is written (R2) and the ending is -iera (R1), exactly as in line 26."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Benicharlot(?) da ro(ve) 150 chattivissime a di porto a panischola d 8 saccho",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Bencharlot(?)",
+      "Benicharlot(?)"
+     ],
+     "chosen": "Benicharlot(?)",
+     "why": "Three minims between the vowel and ch (n + i). The vowel after B is a closed bowl and could be a (Banicharlot), so (?) stays. Benicarlo."
+    },
+    {
+     "options": [
+      "chattivissime",
+      "chattivissima"
+     ],
+     "chosen": "chattivissime",
+     "why": "Final e with long tongue."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "Chalig da ro(ve) 300 buone pesa a rova(?) a di porto a panischola d 12 i(n) 15 sacche(?)",
+   "conf": 0.76,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "e with tongue, as in line 29."
+    },
+    {
+     "options": [
+      "roba",
+      "rova(?)"
+     ],
+     "chosen": "rova(?)",
+     "why": "r, a blotted letter, tall v, a, with a curved stroke above. Written out, or corrected from the usual 'ro(ve) 2'; the blot keeps the (?). v, not b, as throughout."
+    },
+    {
+     "options": [
+      "saccho(?)",
+      "sache(?)"
+     ],
+     "chosen": "sacche(?)",
+     "why": "As in line 29: cc, and an open e-like final."
+    }
+   ],
+   "flag": "Chalig (Calig): the final letter is a y-shaped g with a long open descender; both readers' (?) dropped."
+  },
+  {
+   "n": 37,
+   "text": "La giana da ro(ve) 250 buone pesa a ro(ve) 2 i(n) 2 di porto a panischola s 1 1/2 i(n) s 2 saccho",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "La giana",
+      "Lagiana"
+     ],
+     "chosen": "La giana",
+     "why": "Notation: article and name are two full words, separated like La piana, La rova. The g here is the small compact form; La Jana."
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "e with tongue."
+    }
+   ],
+   "flag": "'2 i(n) 2' is what is written (a fraction may have been forgotten). The second soldi sign is blotted."
+  },
+  {
+   "n": 38,
+   "text": "Traghera da ro(ve) 300 chattive(?) pesa a ro(ve) di porto s 2 saccho di ro(ve) 5 1/2 saccho",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Traghera",
+      "Treaghera(?)"
+     ],
+     "chosen": "Traghera",
+     "why": "The large cross-shaped sign is the capital T. What R2 reads as e after r is the hook of the two-part r (as in morta l.23). Traiguera."
+    }
+   ],
+   "flag": "Unanimous 'chattiva' doubted: the final letter has the mid-height tongue of e (as buone, chattive l.40), so chattive(?). No number is written after 'pesa a ro(ve)'."
+  },
+  {
+   "n": 39,
+   "text": "Channeto da ro(ve) 150 chomunali pesa a ro(ve) di porto s 1 1/2 i(n) s 2 saccho a panischola",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chommunali(?)",
+      "chomunali"
+     ],
+     "chosen": "chomunali",
+     "why": "The minims after cho suffice for m, u, n; a second m is not required."
+    }
+   ],
+   "flag": "No number after 'pesa a ro(ve)'. Canet lo Roig."
+  },
+  {
+   "n": 40,
+   "text": "Cierth(?) a da ro(ve) 150 chattive e grosse lane",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Cireh(?)",
+      "Cierth(?)"
+     ],
+     "chosen": "Cierth(?)",
+     "why": "C, i, e, r, then a tall barred stroke (t) running into a tail below the line (h, or only a flourish). i-e-r are in that order. Xert."
+    },
+    {
+     "options": [
+      "chattive",
+      "chattiva"
+     ],
+     "chosen": "chattive",
+     "why": "Tall v, e with long tongue."
+    },
+    {
+     "options": [
+      "grosse lane",
+      "grossa lana"
+     ],
+     "chosen": "grosse lane",
+     "why": "Both words end in e with tongue / descending final stroke, the same ending as lane in lines 24, 31."
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Uldichone(?) da ro(ve) 500 sono chattivissime lane vendesi al peso di balanza(?) p(er)che",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Vldichone(?)",
+      "Uldichone(?)"
+     ],
+     "chosen": "Uldichone(?)",
+     "why": "Notation: the V-shaped capital stands for the vowel and is printed U, as una, uscita. The letter between d and ch is a single short stroke, i or e. Ulldecona."
+    },
+    {
+     "options": [
+      "valenza",
+      "balanza(?)"
+     ],
+     "chosen": "balanza(?)",
+     "why": "6-shaped letter (b or v, indistinguishable), a, l, a closed round vowel that is a rather than e, n, z, a. The vowel favours -anza. Sense: weighing by the balance; 'of Valencia' would contradict the reason given in line 43, that they are in Catalonia. The b/v doubt keeps the (?)."
+    },
+    {
+     "options": [
+      "p(er)che",
+      "p(er)ch(e)"
+     ],
+     "chosen": "p(er)che",
+     "why": "A final e with tongue is written after ch."
+    }
+   ],
+   "flag": "First of four left-column names (41, 42, 44, 46) bracketed to the text of lines 41, 43, 45."
+  },
+  {
+   "n": 42,
+   "text": "La ventaglia(?)",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "La centagha(?)",
+      "Lamentaoha(?)"
+     ],
+     "chosen": "La ventaglia(?)",
+     "why": "L, a (bowl and stem), two minims (v in u-form), open e, n, t, a, a small compact g, a tall looped letter, one minim, a. The tall letter has no tail below the line, and the scribe's h always has one: it is l, followed by i. So -taglia, not -tagha or -taoha. Les Ventalles, a hamlet of Ulldecona, would be 'La ventaglia'. Minims at the start are crowded, so (?)."
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "text": "sono in chatalognia a picchola ro(va) e sono franche di chatalognia",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chatalogna",
+      "chatalognia"
+     ],
+     "chosen": "chatalognia",
+     "why": "g, n, i, a: three minims before the final a, both times."
+    },
+    {
+     "options": [
+      "picchola(?) ro(va) e",
+      "panichola(?) r(ove)(?) ch(e)"
+     ],
+     "chosen": "picchola ro(va) e",
+     "why": "p, one minim and two c-strokes before h (the same three strokes as in saccho), ola: picchola, no bowl of a after p. R with raised o = ro(va), singular with picchola. Then the 7-shaped e-sign (as before fassi l.8, belle l.24), not ch(e)."
+    }
+   ],
+   "flag": "Round s at the start of sono. Continues line 41, continued by line 45."
+  },
+  {
+   "n": 44,
+   "text": "Alchanare(?)",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Alchanare(?)",
+      "+ Erchanara(?)"
+     ],
+     "chosen": "Alchanare(?)",
+     "why": "The X-shaped sign is the capital A of line 2, not a cross plus E. Then l, ch, a, n, a, a blot, r, e with tongue. Alcanar. The blot keeps the (?)."
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "text": "a di spesa di porto fino a panischola s 2 1/2 in s 3 saccho",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "in",
+      "i(n)"
+     ],
+     "chosen": "in",
+     "why": "Jn is written out with its n here, no macron."
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "text": "Ghodagrole(?)",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "S ghodagriolo(?)",
+      "Ghodarole(?)"
+     ],
+     "chosen": "Ghodagrole(?)",
+     "why": "The large sign at the left is the 6-shaped capital G (as in grande l.18), followed by h with its tail and o: Gho, not S + gho. Then d, a, a round g-like letter that R2 passes over, r, o, l, e with tongue. I see one stroke between g and o, not r + i. Godall is the expected place; the ending is not understood."
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Stoldo's working mercantesca, quick and ligatured. b and v: the v has a tall 6-shaped form (back-leaning or looped ascender over a closed bowl) used at the start of words (vervi, vende, valenza/balanza, and for the vowel: vna, vn, vscita) and also inside them (truova, mostivolieri, rova, rove, cierviera, chattive); it is practically the same sign as b (bianchi, barzalona, debbe, belle). Inside words v is also written as ordinary u (roue ll.5, 8). Only the word decides. r: low two-stroke v-shaped letter, often with a small extra hook after it that looks like an e or a second r (charicha, argienti, morta, Traghera). Double r is two v-shapes (terre, terra). e: two forms, a c with a tongue and an open two-stroke u-like form (debbe, longezza, mellina); final e carries a long straight tongue at mid-height (buone, lane, rove), while final a has its tail at the foot or a curled flourish (buona l.28). a: bowl plus a stem that may stand apart, so that a looks like o + i (passo l.23). d: bowl with a looped ascender; alone before a noun it stands for di (di lire, di piano, di grandi). p: v-shaped top and a large closed descender loop (peso, piano, piana); g: a small compact bowl with short descender inside words (giana, sangilio), y-shaped when final (Chalig); capital G 6-shaped with flat top (grande, g(r)o(ssi), Ghoda-). s: long s inside words, a round closed s at the start of some words (simile, sono l.43, Saccho, Sangilio, sa(n)). h always has a tail curving left below the line. z has a looped descender. Capital A is a large X with a flat foot (Apresso l.2, Alchanare l.44); capital C is round with a short inner stroke (Cierviera, Challe, Chalig, Channeto, Cierth); capital T is a large cross with a long bar; J-shaped I in Jn, Jl. Conjunction e: a c with tongue, or a 7-shaped sign. Numerals: 3 z-shaped, 4 a loop crossed by a horizontal, 5 flag-shaped, 7 angular. Half = a bar with a stroke above and one short stroke below; quarter = 1 over a bar over the 4-glyph; 7/8 written with both figures. Units: R with raised o = ro(ve)/ro(va); q with crossed descender = q(uintale); quint + hook = quint(al)i; G with raised o = g(r)o(ssi) (Rhone tolls); long s with stroke = soldi; looped d with curl = denari; ca or can..e under a macron = canne; lb with two ascenders and a bar = libbre (l.5). Macron for n (pan(n)i, i(n), buo(n), no(n), o(n)ni); crossed p = p(er). Doubled c before h (saccho, picchola).",
+ "page_note": "Recto of the first text leaf (folio number 2). Heading (ll.2-4), then four blocks: Barcelona weights (5-8); lengths of cloths as they measure out in Barcelona (9-16); Rhone tolls from Saint-Gilles to Aigues-Mortes, in grossi and denari (17-23); wools of San Mateo and the Maestrat with yearly quantity in rove, quality, tare and carriage to Peniscola (24-46). Lines 30/32 and 41/42/44/46 are left-column names bracketed to a common text at their right (31; 41, 43, 45). Line 27 completes line 26 (sa|ccho), 18 continues 17, 8 continues 7, 25 continues 24, 34 continues 33. Notation settled for the leaf, as close to the writing as possible: (1) Signs with a raised o show both written letters: ro(ve)/ro(va), g(r)o(ssi); crossed q is q(uintali)/q(uintale); quint(al)i where u-i-n-t are written; ca(nne) where only ca stands under the macron, can(n)e where n and e are written. (2) Full words are separated in the modern way even where the scribe joins them (di pesi, chon altra, la rova, e lla rova, san matteo, La giana, La piana, alla meta); an elided l or d, which has no written form of its own, stays attached to its word with no apostrophe or space (luna, loncia, dintrata, dentrata, Darli, Daghuamorta). (3) The tall 6-shaped letter is printed v where the word has v (rova, rove, truova, vervi, mostivolieri, cierviera, chattive) and u where it is the vowel (una, un, uscita, Uldichone); the word is never roba/robe. (4) saccho with cc, and r single in charicha. (5) Long s and the soldi sign are s, denari d, the weight/money sign lb; the half sign is 1/2 and the 4-glyph fraction 1/4. (6) '+' only for the looped crosses of lines 19-23; the large X of lines 2 and 44 is the capital A. Large initials are capitals, other names stay lower-case as written. The dash of line 18, standing for a missing number, and the oblique stroke of line 25 are kept. Remaining doubts carry (?): nelna, longezza, perse, allaio, alla meta, lb, inchomi(n)ciaremo, le, Challe, sacche, Les choevins, Lequena, Benicharlot, rova (l.36), chattive (l.38), Cierth, Uldichone, balanza, La ventaglia, Alchanare, Ghodagrole."
+}

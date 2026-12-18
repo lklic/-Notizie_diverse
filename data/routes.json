@@ -50,7 +50,7 @@
     "page": "005",
     "from": "Florence",
     "to": "Barcelona",
-    "what": "length of a Florentine cloth",
+    "what": "Florentine cloth with allowances",
     "value": "ca(nne) 17 7/8"
    },
    {
@@ -799,6 +799,41 @@
  },
  {
   "a": "Barcelona",
+  "b": "Perpignan",
+  "count": 4,
+  "examples": [
+   {
+    "page": "010",
+    "from": "Perpignan",
+    "to": "Barcelona",
+    "what": "quintal (Perpignan's lighter)",
+    "value": "e meno … lb 1 1/2"
+   },
+   {
+    "page": "010",
+    "from": "Perpignan",
+    "to": "Barcelona",
+    "what": "tagged florin price of cadis cloths",
+    "value": "ogni ff . ff 3 1/3"
+   },
+   {
+    "page": "010",
+    "from": "Perpignan",
+    "to": "Barcelona",
+    "what": "cloth costing ff 18 tagged in florins and in lire",
+    "value": "ff 18 … ff 60 che sono lb 33"
+   },
+   {
+    "page": "010",
+    "from": "Perpignan",
+    "to": "Barcelona",
+    "what": "alternative reckoning: cost + ff 4, florin at s 30",
+    "value": "ff 22 a s 30 luno sono lb 33"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
   "b": "Majorca",
   "count": 4,
   "examples": [
@@ -939,57 +974,29 @@
  },
  {
   "a": "Barcelona",
-  "b": "Perpignan",
+  "b": "Montpellier",
   "count": 3,
   "examples": [
    {
     "page": "010",
-    "from": "Perpignano",
+    "from": "Montpellier",
     "to": "Barcelona",
-    "what": "weight (quintale to lb)",
-    "value": "lb 1 ¼"
+    "what": "heavy pound",
+    "value": "lb 100 grosse fanno lb 100 in barzalona"
    },
    {
     "page": "010",
-    "from": "Perpignano",
+    "from": "Montpellier",
     "to": "Barcelona",
-    "what": "weight (100 lb grosse to lb)",
-    "value": "129"
+    "what": "quintal",
+    "value": "q(uintale)(?) … fanno lb 100"
    },
    {
-    "page": "010",
-    "from": "Perpignano",
-    "to": "Barcelona",
-    "what": "export duty on cloth",
-    "value": "¼ p(er)c(ento)"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "France",
-  "count": 3,
-  "examples": [
-   {
-    "page": "010",
-    "from": "Barcelona",
-    "to": "France",
-    "what": "charge per cloth sold",
-    "value": "fp 2 ⅛ – 2 ¼"
-   },
-   {
-    "page": "010",
-    "from": "France",
-    "to": "Barcelona",
-    "what": "coin (signori) value",
-    "value": "76 of 100"
-   },
-   {
-    "page": "010",
-    "from": "France",
-    "to": "Barcelona",
-    "what": "coin (114 signori)",
-    "value": "80"
+    "page": "056",
+    "from": "Monpolieri",
+    "to": "Barzalona",
+    "what": "usance",
+    "value": "dì xx vista"
    }
   ]
  },
@@ -1366,36 +1373,36 @@
     "page": "005",
     "from": "Milan",
     "to": "Barcelona",
-    "what": "length of a white Milanese fustian",
+    "what": "piece of white fustian",
     "value": "ca(nne) 19 1/4"
    },
    {
     "page": "005",
     "from": "Milan(?)",
     "to": "Barcelona",
-    "what": "length of a black fustian",
+    "what": "piece of black fustian",
     "value": "can(n)e 18 1/2"
    }
   ]
  },
  {
   "a": "Barcelona",
-  "b": "Montpellier",
+  "b": "France",
   "count": 2,
   "examples": [
    {
     "page": "010",
-    "from": "Montpellier",
+    "from": "France",
     "to": "Barcelona",
-    "what": "cloth fair charges / advantage",
-    "value": "6 p(er)c(ento)"
+    "what": "grain: setiers to quarteras",
+    "value": "100 sestieri = quartini 75(?) i(n) 78; ragionagli(?) 76"
    },
    {
-    "page": "056",
-    "from": "Monpolieri",
-    "to": "Barzalona",
-    "what": "usance",
-    "value": "dì xx vista"
+    "page": "010",
+    "from": "France",
+    "to": "Barcelona",
+    "what": "grain: setiers to quarteras",
+    "value": "114 sestieri = 80 q(u)artini"
    }
   ]
  },
@@ -1889,9 +1896,9 @@
   "examples": [
    {
     "page": "005",
-    "from": "Montivilliers",
+    "from": "Montivilliers / Rouen",
     "to": "Barcelona",
-    "what": "length of a Montivilliers cloth",
+    "what": "cloth",
     "value": "can(n)e 7 1/2"
    }
   ]
@@ -1903,38 +1910,24 @@
   "examples": [
    {
     "page": "005",
-    "from": "Brussels(?)",
+    "from": "Brussels",
     "to": "Barcelona",
-    "what": "length of lesser / large Brussels(?) cloths",
-    "value": "can(n)e 15 / can(ne) 20"
+    "what": "cloth (smaller / large)",
+    "value": "can(n)e 15; ca(nne) 20"
    }
   ]
  },
  {
-  "a": "Teruel",
+  "a": "France",
   "b": "Valencia",
-  "count": 1,
-  "examples": [
-   {
-    "page": "008",
-    "from": "Teruel",
-    "to": "Valencia",
-    "what": "freight/charge of wool",
-    "value": "f 2"
-   }
-  ]
- },
- {
-  "a": "Bologna",
-  "b": "France",
   "count": 1,
   "examples": [
    {
     "page": "010",
     "from": "France",
-    "to": "Bologna",
-    "what": "coin (114 signori)",
-    "value": "31"
+    "to": "Valencia",
+    "what": "grain: setiers to cafís",
+    "value": "114 sestieri = 31 chafisso"
    }
   ]
  },
@@ -1947,8 +1940,8 @@
     "page": "010",
     "from": "Palermo",
     "to": "Montpellier",
-    "what": "coin/weight (oro)",
-    "value": "1 ⅗"
+    "what": "sugar: Palermo measure to case",
+    "value": "1 3/5 di palermo … chassa jª"
    }
   ]
  },
