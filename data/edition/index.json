@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "text_leaves": 60,
-"words": 23210,
-"agreed": 20473,
+"words": 27753,
+"agreed": 24537,
 "leaves": {
 "001": {
 "stage": "consensus",
@@ -53,28 +53,28 @@
 "doubtful": 22
 },
 "011": {
-"stage": "adjudication",
-"words": 330,
-"agreed": 279,
-"doubtful": 6
+"stage": "consensus",
+"words": 329,
+"agreed": 277,
+"doubtful": 8
 },
 "012": {
-"stage": "reading:astra",
-"words": 445,
-"agreed": 419,
-"doubtful": 26
+"stage": "consensus",
+"words": 448,
+"agreed": 375,
+"doubtful": 11
 },
 "013": {
-"stage": "reading:astra",
-"words": 475,
-"agreed": 451,
-"doubtful": 24
+"stage": "consensus",
+"words": 479,
+"agreed": 353,
+"doubtful": 12
 },
 "014": {
-"stage": "reading:astra",
-"words": 473,
-"agreed": 441,
-"doubtful": 32
+"stage": "adjudication",
+"words": 471,
+"agreed": 410,
+"doubtful": 16
 },
 "015": {
 "stage": "reading:astra",
@@ -101,10 +101,10 @@
 "doubtful": 34
 },
 "019": {
-"stage": "reading:fable",
-"words": 500,
+"stage": "consensus",
+"words": 503,
 "agreed": 413,
-"doubtful": 31
+"doubtful": 32
 },
 "020": {
 "stage": "reading:astra",
@@ -185,10 +185,10 @@
 "doubtful": 57
 },
 "033": {
-"stage": "reading:fable",
-"words": 451,
-"agreed": 398,
-"doubtful": 15
+"stage": "consensus",
+"words": 454,
+"agreed": 402,
+"doubtful": 9
 },
 "034": {
 "stage": "reading:astra",
@@ -197,10 +197,10 @@
 "doubtful": 16
 },
 "035": {
-"stage": "reading:fable",
+"stage": "consensus",
 "words": 412,
 "agreed": 292,
-"doubtful": 21
+"doubtful": 30
 },
 "036": {
 "stage": "reading:astra",
@@ -276,21 +276,93 @@
 },
 "048": {
 "stage": "reading:astra",
-"words": 465,
-"agreed": 442,
-"doubtful": 23
+"words": 474,
+"agreed": 447,
+"doubtful": 27
 },
 "049": {
 "stage": "reading:astra",
-"words": 498,
-"agreed": 453,
-"doubtful": 45
+"words": 508,
+"agreed": 469,
+"doubtful": 39
 },
 "050": {
 "stage": "reading:astra",
-"words": 403,
-"agreed": 353,
-"doubtful": 50
+"words": 409,
+"agreed": 381,
+"doubtful": 28
+},
+"051": {
+"stage": "reading:astra",
+"words": 460,
+"agreed": 400,
+"doubtful": 60
+},
+"052": {
+"stage": "reading:astra",
+"words": 464,
+"agreed": 433,
+"doubtful": 31
+},
+"053": {
+"stage": "reading:astra",
+"words": 358,
+"agreed": 330,
+"doubtful": 28
+},
+"054": {
+"stage": "reading:astra",
+"words": 303,
+"agreed": 276,
+"doubtful": 27
+},
+"055": {
+"stage": "reading:astra",
+"words": 648,
+"agreed": 630,
+"doubtful": 18
+},
+"056": {
+"stage": "reading:astra",
+"words": 282,
+"agreed": 275,
+"doubtful": 7
+},
+"058": {
+"stage": "reading:astra",
+"words": 464,
+"agreed": 434,
+"doubtful": 30
+},
+"059": {
+"stage": "reading:astra",
+"words": 475,
+"agreed": 456,
+"doubtful": 19
+},
+"060": {
+"stage": "reading:astra",
+"words": 213,
+"agreed": 194,
+"doubtful": 19
+},
+"061": {
+"stage": "reading:astra",
+"words": 350,
+"agreed": 319,
+"doubtful": 31
+},
+"062": {
+"stage": "reading:astra",
+"words": 301,
+"agreed": 274,
+"doubtful": 27
+},
+"063": {
+"stage": "reading:astra",
+"words": 190,
+"agreed": 165,
+"doubtful": 25
 }
 }
 }

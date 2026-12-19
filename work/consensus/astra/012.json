@@ -1,0 +1,662 @@
+{
+  "page": "012",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Saona chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 2,
+      "text": "Channe 100 di chanovacci di saona sono i(n) barzalona can(n)e 190 grosse e suole chostare",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The second measure has a low c and a nasal bar as in L7. The middle digit of 190 has the long hooked return of 9 in L23."
+    },
+    {
+      "n": 3,
+      "text": "delle larghe ff 15 e strette ff 12 in Saona il c° delle chan(n)e",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "delle larghe",
+            "della largha"
+          ],
+          "chosen": "delle larghe",
+          "why": "Both endings have the little foot and high exit of the e in strette and Channe. The a of Saona exits low."
+        },
+        {
+          "options": [
+            "il c(ento) delle",
+            "p(er) c° della"
+          ],
+          "chosen": "il c° delle",
+          "why": "The initial lower loop rises to a separate tall l as in L14 and L27. The c carries a raised circle. After ll the small open e leads into ch."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Lo centinaro di saona che x rubbi sie q(u)intt(?) 1 2/3 di gienova / e quali x rubbi so",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "centinaro(?)",
+            "cantinaro(?)"
+          ],
+          "chosen": "centinaro",
+          "why": "After the angular c the pen makes an open, low hook like e in delle. The closed a is visible farther on in -naro."
+        },
+        {
+          "options": [
+            "genova",
+            "gienova"
+          ],
+          "chosen": "gienova",
+          "why": "A short extra minim intervenes between the two bowls of g and the open e before n."
+        }
+      ],
+      "flag": "The two x signs match the x after s in L12. The two crossed uprights and trailing suspension in the weight recur in L12. The ending is unresolved. The last so continues into L5."
+    },
+    {
+      "n": 5,
+      "text": "no do[...]° 7 1/2 di barzalona / e a questo c° si chonpera chanape el filato ella stoppa",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "do[...]o",
+            "d'arr°(?)"
+          ],
+          "chosen": "do[...]°",
+          "why": "A d and a round o are followed by a pale peak and a hooked stroke under a raised o. I cannot resolve two r forms. The rova of LEXICON §2.4 does not establish the spelling here."
+        },
+        {
+          "options": [
+            "c(ento)",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "The circle is separate and directly above the long exit of c, as after p(er) in L6."
+        },
+        {
+          "options": [
+            "e l",
+            "el"
+          ],
+          "chosen": "el",
+          "why": "The e runs directly into the one tall loop of l. I retain the joined form as in ella."
+        },
+        {
+          "options": [
+            "e la",
+            "ella"
+          ],
+          "chosen": "ella",
+          "why": "Two adjacent high loops between e and a give ll, as in della in L15."
+        }
+      ],
+      "flag": "Initial no completes so in L4. The stacked half after 7 has the same short hooked lower stroke as in L14."
+    },
+    {
+      "n": 6,
+      "text": "e simile chose / e l altro centt(o)(?) di saona e q(u)asi q(u)anto q(u)ello di g(enov)a(?) che ve(?) circha di 3 1/2 p(er) c°",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "l altro centt(o)(?)",
+            "l'altro cantt(aro)"
+          ],
+          "chosen": "l altro centt(o)(?)",
+          "why": "The open stroke after c resembles the start of centinaro in L4. Two short crossed shafts and a looped suspension follow. The expansion is tentative."
+        },
+        {
+          "options": [
+            "ch[...] meno",
+            "chava(?) circha"
+          ],
+          "chosen": "che ve(?) circha",
+          "why": "After ch I see an open e, a faint trough with a rising tip and another e. The next word has the same low strokes and descending loop of ch as circha in L8 and L14."
+        },
+        {
+          "options": [
+            "c(ento)",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "The small raised ring is clear above the angular c after the looped p."
+        }
+      ],
+      "flag": "After di a low loop and a raised a with a curved stroke suggest the place in L4. The intervening letters are suppressed. The faded ve could also be ne."
+    },
+    {
+      "n": 7,
+      "text": "Chanovacci di palce(?) fan(n)o la pezza can(n)e 3 3/4 di barzalona sono larghi palmi 3 1/4",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "palce(?) fan(n)o",
+            "palie(?) sono"
+          ],
+          "chosen": "palce(?) fan(n)o",
+          "why": "The stroke after l turns across at the top like c in can(n)e. The verb has a crossed f like fa in L8 and a nasal bar. Compare the plain long s of sono later in L7."
+        }
+      ],
+      "flag": "Both denominators have the loop and short descending stem of 4. The numerators are a bent 3 and a single upright respectively."
+    },
+    {
+      "n": 8,
+      "text": "La chan(n)a di saona fa in barzalona chan(n)e 3 1/5 in circha",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The angular c before h matches that in the second measure. The denominator is the open, S-shaped 5 as in L20."
+    },
+    {
+      "n": 9,
+      "text": "+ pisa chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 10,
+      "text": "Pelle agnine an(n)o di spesa in pisa insino vendute chontando nolo e no(n) sichurta da 10 1/2 p(er) c°",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "an(n)o",
+            "on(n)o"
+          ],
+          "chosen": "an(n)o",
+          "why": "In the wider view the flattened initial bowl has a right stroke joining the minims as in Pan(n)i in L24. The final o is open above. A wavy bar marks the nasal."
+        },
+        {
+          "options": [
+            "c(ento)",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "A high detached ring follows the c after the half and p(er)."
+        }
+      ],
+      "flag": "The first dispute crop centres on agnine. The verb is farther right. The first word ends with a short upturned exit after the two l loops."
+    },
+    {
+      "n": 11,
+      "text": "Chuoia p(er) lo detto modo ano di spesa insino vendute no(n) chontando sichurta / ma",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ano",
+            "on(n)o"
+          ],
+          "chosen": "ano",
+          "why": "The small a and two short legs before o match L10, but the space above them is clear. There is no nasal bar here."
+        },
+        {
+          "options": [
+            "ana(?)",
+            "ma"
+          ],
+          "chosen": "ma",
+          "why": "The small marginal group has a closed first arch, a long last leg and a separate a. The compact m fits ma nolo si across the break."
+        }
+      ],
+      "flag": "The last word is lighter and follows the slash at the right edge."
+    },
+    {
+      "n": 12,
+      "text": "nolo si s x a o(ro) p(er) q(u)intt(?) // e(?) ff 1 1/5 di peso il q(u)intar della lana",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "a[...]o",
+            "a o(ro)"
+          ],
+          "chosen": "a o(ro)",
+          "why": "Two bodies are visible, an a with a right leg and an o carrying a long return above. The soldi a oro formula in LEXICON §2.5 supports the expansion."
+        },
+        {
+          "options": [
+            "il quintar",
+            "p(er) q(u)intare"
+          ],
+          "chosen": "il q(u)intar",
+          "why": "The first loop returns upward into l as in L3. A crossed q precedes three short legs and t. The terminal r trails out without the distinct e of L27."
+        }
+      ],
+      "flag": "Both readers may have missed e after //. An open hook like the e after // in L30 precedes the usual left loop of ff. The first weight ends with the suspension seen in L4. The denominator matches 5 in L20."
+    },
+    {
+      "n": 13,
+      "text": "Biaccha(?) poi che chonperata a pisa a di spesa insino [del: a qui(?) s 5] a barzalona s 5",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "a qui(?)",
+            "aquj"
+          ],
+          "chosen": "a qui(?)",
+          "why": "The cancellation leaves the q shaft and a final descending i like that of poi. The initial bowl suggests a. The stroke hides the joins, so the division remains doubtful."
+        }
+      ],
+      "flag": "The low strokes between ia and the descending h may also represent n in Biancha. The cancelled soldi sign and open 5 recur unstruck at right."
+    },
+    {
+      "n": 14,
+      "text": "i(n) 5 1/2 al barile e di nolo s 2 i(n) 2 1/2 il barile in tutto circha d(i) s 8 a di spesa sino a barzalo(na)",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "il",
+            "p(er)"
+          ],
+          "chosen": "il",
+          "why": "The lower loop is followed by a high loop for l before the b of barile. The separate p(er) in L12 has a single stem with a long return to the left."
+        },
+        {
+          "options": [
+            "meno",
+            "circha"
+          ],
+          "chosen": "circha",
+          "why": "The full line shows a looped h with a long dipping tail and final a matching L8. The two ranges total 7 to 8 soldi, consistent with circha 8."
+        }
+      ],
+      "flag": "The first range starts with s 5 in L13. A horizontal contraction stroke spans the compressed place name at the right edge."
+    },
+    {
+      "n": 15,
+      "text": "Il q(u)intar della lana torna in pisa che l peso di firenze lb 140 i(n) 142 netta",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "quintar",
+            "q(u)intare"
+          ],
+          "chosen": "q(u)intar",
+          "why": "Three short legs for in follow the looped q. After t the a and shoulders of r lead into a horizontal exit, as in L21. L27 adds a clear e."
+        },
+        {
+          "options": [
+            "che l",
+            "del"
+          ],
+          "chosen": "che l",
+          "why": "The initial c enters a loop above and sweeps far below the line as in che in L22. A small hooked e and tall l precede the low loop of p."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "A single bar crosses both tall loops of the weight ligature before 140. The protocol renders this lb."
+        }
+      ],
+      "flag": "The opening Il is enlarged and spaced. Both the figure 140 and the barred i before 142 recur in L21."
+    },
+    {
+      "n": 16,
+      "text": "Pan(n)i chadis da charichi(?) in nave venduti a pisa",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "Chadis ends in a round s as in L24. The two descending h loops in charichi agree with charicha in L17, but the last short stroke is indistinct. The entry ends after pisa with no amount."
+    },
+    {
+      "n": 17,
+      "text": "Riso chonperato a valenza torna la charicha di valenza in pisa lb 375",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "balenza(?)",
+            "Valenza"
+          ],
+          "chosen": "valenza",
+          "why": "The second initial has a slanting upper loop and small lower bowl. This v also occurs in valenza in L28 and venduti in L24. The b in barzalona has a taller upright stem."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "Two looped uprights share a long horizontal stroke before 375, matching the weight sign in L15."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "+ firenze chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 19,
+      "text": "Braccio uno di lavoro di firenze torna in barzalona palmi tre",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lavoro",
+            "lamoreo(?)"
+          ],
+          "chosen": "lavoro",
+          "why": "After la the two short legs fit medial v. The two round o bodies flank a single angular r like that of torna farther right. There is no separate e."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Le libr(e) 1 1/5 di firenze torna a barzalona lb una",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The crossed ligature before una is identical to that above the figures in L21. The uncrossed libr(e) at left shows the distinction."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Lo q(u)intar della lana torna in firenze netta lb 140 i(n) 142 chosi de' tornare",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "quintar",
+            "q(u)intare"
+          ],
+          "chosen": "q(u)intar",
+          "why": "The low return through q and the final upward exit of r match L15, with no additional e body as in L27."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "One sweeping bar joins the two ascenders between netta and 140, the same construction as in L15."
+        },
+        {
+          "options": [
+            "di",
+            "de'"
+          ],
+          "chosen": "de'",
+          "why": "The d leads into an open e before the t as in detto in L11. The angled r of tornare matches torna earlier in this line."
+        }
+      ],
+      "flag": "The macron marks i(n) between the same two weights as in L15. The apostrophe in de' marks the contracted verb editorially."
+    },
+    {
+      "n": 22,
+      "text": "Le libr(e) 100 di maiolicha torna a firenze lb 125 di grana che a di spesa da chari",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The compact crossed l and b sit immediately before 125. Compare the longer uncrossed form after Le."
+        },
+        {
+          "options": [
+            "che a",
+            "ch'à"
+          ],
+          "chosen": "che a",
+          "why": "A small open e follows the loop and descending return of ch. Its exit runs into a separate closed a."
+        }
+      ],
+      "flag": "The dotted i at the edge ends chari. The next line supplies cha."
+    },
+    {
+      "n": 23,
+      "text": "cha a maiolicha venduta a firenze chon provisione e nolo e no(n) sichurta da 9 1/2 p(er) c°",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "provisione",
+            "provigione"
+          ],
+          "chosen": "provisione",
+          "why": "The wider view shows one small hanging loop under the link between the two i strokes as in L24 and L26. The g in L29–30 has a distinct upper bowl as well."
+        },
+        {
+          "options": [
+            "c(ento)",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "The c has a separate raised ring at the extreme right. The hooked 9 and stacked half precede p(er)."
+        }
+      ],
+      "flag": "Initial cha completes charicha from L22."
+    },
+    {
+      "n": 24,
+      "text": "Pan(n)i chadis an(n)o di spesa insino venduti a firenze cho nolo e provisione",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "an(n)o",
+            "on(n)o"
+          ],
+          "chosen": "an(n)o",
+          "why": "The first vowel matches the flat a of Pan(n)i at left. The nasal bar spans the short legs before the round final o."
+        },
+        {
+          "options": [
+            "provisione",
+            "provigione"
+          ],
+          "chosen": "provisione",
+          "why": "The small low loop hangs from an almost level joining stroke. There is no second closed bowl above it as in the g of L30."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "e no(n) sichurta ne tara ff 2 1/2 p(er) pan(n)o",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "tara(?)",
+            "torna(?)"
+          ],
+          "chosen": "tara",
+          "why": "The bowl after t has a right leg, followed by one peaked r and the final a. The extra arch of n in torna on L19 is absent. Tara also fits the list of exclusions."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Lane an(n)o di spesa insino vendute in firenze cho nolo / e p(r)ovisione / e no(n) sichurta",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "an(n)o",
+            "on(n)o"
+          ],
+          "chosen": "an(n)o",
+          "why": "The low first vowel and its right leg match a in Lane. A bar lies over the minims, as in L24."
+        },
+        {
+          "options": [
+            "p(r)ovisione",
+            "p(ro)vigione"
+          ],
+          "chosen": "p(r)ovisione",
+          "why": "The returning stroke of p leads to a separate round o before the tall v. The single low loop inside -isione matches L23–24."
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "text": "ff due di firenze il q(u)intare",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "il",
+            "p(er)"
+          ],
+          "chosen": "il",
+          "why": "A low loop crosses into a separate high loop for l. The horizontal exit reaches q, unlike the backward sweep of p(er) in L25."
+        }
+      ],
+      "flag": "The last e has its own small bowl and a long finishing stroke, unlike the shorter form in L12, L15 and L21."
+    },
+    {
+      "n": 28,
+      "text": "Seta d'almeria chonperata a valenza a di spesa insino charicha in nave",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "After dal the three legs of m are followed by a low open e, a pointed r and a short i leading into the final a. The entry continues in L29."
+    },
+    {
+      "n": 29,
+      "text": "cholla p(r)ovigione di j° p(er) c° d(i) d(?) 14 p(er) libra / e a firenze a di spesa insino venduta",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "1º",
+            "j°"
+          ],
+          "chosen": "j°",
+          "why": "The long single stroke drops below the writing and carries a detached circle. Its repeat on L30 has a hooked foot. The 1 in 14 is shorter."
+        },
+        {
+          "options": [
+            "c(ento) di s(?)",
+            "c° d(enari)"
+          ],
+          "chosen": "c° d(i) d(?)",
+          "why": "The raised ring belongs to c. After the first d a second sign has a small left bowl, tall loop and diagonal tail. It looks like d for denari. The s of L14 has a straighter shaft through a lower right loop."
+        }
+      ],
+      "flag": "The looped p is followed by a visible o as in L26. Here and in L30 the g has two bowls. The denomination before 14 remains less secure than the digits."
+    },
+    {
+      "n": 30,
+      "text": "chon provigione di j° p(er) c° no(n) chontando sichurta da 7 1/2 p(er) c° // e libr(e) 100 in",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1º",
+            "j°"
+          ],
+          "chosen": "j°",
+          "why": "The long stem curves distinctly left below the line, with a circle at upper right. Compare the short 1 in 100 at right."
+        },
+        {
+          "options": [
+            "c(ento)",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "The first angular c has a small ring above its upturned exit, separate from the bar on no(n)."
+        },
+        {
+          "options": [
+            "c(ento)",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "The same raised ring sits over the long second c before the double slash."
+        },
+        {
+          "options": [
+            "in",
+            "di"
+          ],
+          "chosen": "in",
+          "why": "The high lead-in turns into a low loop and a trailing n as in the in before firenze in L31. The d of di in L29 has a closed upper loop."
+        }
+      ],
+      "flag": "The last in governs valenza at the start of L31."
+    },
+    {
+      "n": 31,
+      "text": "valenza sono in firenze lb 105 1/2 nette",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The horizontal stroke from firenze meets the crossed pair of ascenders before 105. This is the weight sign of L20–22."
+        },
+        {
+          "options": [
+            "nette",
+            "netto(?)"
+          ],
+          "chosen": "nette",
+          "why": "The two crossed t strokes lead into an open lower hook with a high straight exit. Compare the terminal e of L27 and closed o of nolo in L12."
+        }
+      ],
+      "flag": "The upright over a short lower hook gives the half after 105. The long line after nette is a finishing stroke."
+    }
+  ],
+  "hand_notes": "The large C in L2, L7 and L11 has a short internal curl. Lower-case ch begins with an angular c and the h often returns below the line in a long leftward loop. The low loop of i in il and in leads into a high l or a trailing n. Compare il in L3, L12, L14 and L27 with the single stem and backward sweep of p(er) in L25. A looped v can resemble b, especially in valenza and venduti. A flat a before n merges into the first minim. The nasal bar is clear in an(n)o in L10, L24 and L26 and absent in L11. Final i may descend like j. Arabic 4 has a short downward stem and transverse exit, 9 a long hooked return, and 5 an open S shape. The half has a short lower tick or hook under the bar.",
+  "page_note": "Three sections headed by a cross compare Saona, pisa and firenze with barzalona. The line breaks divide so/no in L4–5 and chari/cha in L22–23. The options follow the sheet order R2, R1. I retain a raised o as ° in c°, j° and the fragment on L5. I use lb for the crossed weight sign, libr(e) for the longer uncrossed suspension, ff for the paired currency strokes, s for soldi and d for denari. Parentheses supply letters, including the u of the looped or crossed q. I leave the ending of q(u)intt(?) open in L4 and L12. I distinguish q(u)intar in L12, L15 and L21 from q(u)intare in L27. I retain word-final i even when it descends, and use j for the long numeral in j°. Word division and the apostrophes in de' and d'almeria are editorial. Case follows the letterforms. The slashes and cancellation belong to the manuscript."
+}

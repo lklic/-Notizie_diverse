@@ -2,12 +2,13 @@
  {
   "name": "wool",
   "category": "wool",
-  "count": 14,
+  "count": 15,
   "pages": [
    "005",
    "007",
    "008",
    "009",
+   "011",
    "012",
    "013",
    "016",
@@ -53,27 +54,26 @@
   ]
  },
  {
-  "name": "cloths",
-  "category": "cloth",
+  "name": "silk",
+  "category": "silk",
   "count": 9,
   "pages": [
    "011",
-   "012",
-   "025",
-   "027",
-   "028",
-   "032",
-   "037",
-   "048",
-   "050"
+   "017",
+   "019",
+   "035",
+   "038",
+   "040",
+   "045",
+   "049",
+   "053"
   ],
   "originals": [
-   "panni",
-   "panni / panne",
-   "panny",
-   "panny / panni",
-   "pany (panni)",
-   "pany / panni"
+   "Sete / Seta",
+   "seda",
+   "seta",
+   "seta / sete",
+   "sete"
   ]
  },
  {
@@ -143,28 +143,6 @@
   ]
  },
  {
-  "name": "silk",
-  "category": "silk",
-  "count": 8,
-  "pages": [
-   "017",
-   "019",
-   "035",
-   "038",
-   "040",
-   "045",
-   "049",
-   "053"
-  ],
-  "originals": [
-   "Sete / Seta",
-   "seda",
-   "seta",
-   "seta / sete",
-   "sete"
-  ]
- },
- {
   "name": "copper",
   "category": "metal",
   "count": 8,
@@ -182,7 +160,8 @@
    "Rame",
    "ame / rame",
    "rame",
-   "rami"
+   "rami",
+   "ra|me"
   ]
  },
  {
@@ -209,6 +188,26 @@
   ]
  },
  {
+  "name": "silver",
+  "category": "metal",
+  "count": 7,
+  "pages": [
+   "013",
+   "034",
+   "037",
+   "041",
+   "044",
+   "045",
+   "059"
+  ],
+  "originals": [
+   "arie(n)to",
+   "ariento",
+   "ariento / arigento",
+   "arvento (ariento)"
+  ]
+ },
+ {
   "name": "tin",
   "category": "metal",
   "count": 7,
@@ -226,28 +225,6 @@
    "stagnio",
    "stagno",
    "sto[g]no"
-  ]
- },
- {
-  "name": "ginger",
-  "category": "spice",
-  "count": 7,
-  "pages": [
-   "019",
-   "021",
-   "026",
-   "031",
-   "035",
-   "038",
-   "049"
-  ],
-  "originals": [
-   "Giengiovo",
-   "gengiovo",
-   "gengiovo saunolo",
-   "ghonelyrona",
-   "giengiovi",
-   "gunghouy (gengiovi)"
   ]
  },
  {
@@ -309,6 +286,27 @@
   ]
  },
  {
+  "name": "cloths",
+  "category": "cloth",
+  "count": 7,
+  "pages": [
+   "025",
+   "027",
+   "028",
+   "032",
+   "037",
+   "048",
+   "050"
+  ],
+  "originals": [
+   "panni",
+   "panni / panne",
+   "panny",
+   "panny / panni",
+   "pany / panni"
+  ]
+ },
+ {
   "name": "fustians",
   "category": "cloth",
   "count": 7,
@@ -360,6 +358,7 @@
   ],
   "originals": [
    "Pepe",
+   "Pepe / pepe",
    "il pepe",
    "pape / pepe",
    "paper (pepe)",
@@ -367,41 +366,24 @@
   ]
  },
  {
-  "name": "silver",
-  "category": "metal",
+  "name": "ginger",
+  "category": "spice",
   "count": 6,
   "pages": [
-   "034",
-   "037",
-   "041",
-   "044",
-   "045",
-   "059"
+   "019",
+   "021",
+   "026",
+   "031",
+   "038",
+   "049"
   ],
   "originals": [
-   "arie(n)to",
-   "ariento",
-   "ariento / arigento",
-   "arvento (ariento)"
-  ]
- },
- {
-  "name": "cloth",
-  "category": "cloth",
-  "count": 5,
-  "pages": [
-   "013",
-   "036",
-   "040",
-   "044",
-   "053"
-  ],
-  "originals": [
-   "padno",
-   "pani",
-   "panni",
-   "panno / palmo (cloth width)",
-   "pany"
+   "gengiovo",
+   "gengiovo saunolo",
+   "ghonelyrona",
+   "giengiovi",
+   "gunghouy (gengiovi)",
+   "zinghoro / zingoro"
   ]
  },
  {
@@ -416,7 +398,7 @@
    "052"
   ],
   "originals": [
-   "Mele",
+   "Mele / mele",
    "e mele",
    "mele"
   ]
@@ -433,7 +415,7 @@
    "038"
   ],
   "originals": [
-   "Channella",
+   "Channella / Chanella",
    "chanella",
    "dachynamonta",
    "nanomomo (canamomo)"
@@ -545,18 +527,34 @@
   ]
  },
  {
-  "name": "spun gold thread",
+  "name": "rice",
+  "category": "foodstuff",
+  "count": 4,
+  "pages": [
+   "012",
+   "018",
+   "038",
+   "047"
+  ],
+  "originals": [
+   "Riso",
+   "risj",
+   "riso",
+   "riso[?]"
+  ]
+ },
+ {
+  "name": "gold",
   "category": "metal",
   "count": 4,
   "pages": [
    "013",
-   "039",
-   "047",
-   "049"
+   "025",
+   "041",
+   "045"
   ],
   "originals": [
-   "oro carcento filato",
-   "oro filato"
+   "oro"
   ]
  },
  {
@@ -586,9 +584,27 @@
    "035"
   ],
   "originals": [
-   "Indacho",
-   "indacho",
-   "mdorso (indaco?)"
+   "Indacho / Indachi",
+   "Indacho / indacho",
+   "mdorso (indaco?)",
+   "nindacho(?)"
+  ]
+ },
+ {
+  "name": "zedoary",
+  "category": "spice",
+  "count": 4,
+  "pages": [
+   "019",
+   "035",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Zettovaria(?)",
+   "zetto / varia",
+   "zettoaria",
+   "zettovaria"
   ]
  },
  {
@@ -609,19 +625,18 @@
   ]
  },
  {
-  "name": "mace",
-  "category": "spice",
+  "name": "unidentified",
+  "category": "other",
   "count": 4,
   "pages": [
    "019",
-   "035",
-   "051"
+   "035"
   ],
   "originals": [
-   "Macie",
-   "Macis",
-   "mace",
-   "macie"
+   "Albentoni(?)",
+   "Giechoma(?)",
+   "chofollo(?)",
+   "linadia(?)"
   ]
  },
  {
@@ -654,6 +669,23 @@
   ]
  },
  {
+  "name": "cloth",
+  "category": "cloth",
+  "count": 4,
+  "pages": [
+   "036",
+   "040",
+   "044",
+   "053"
+  ],
+  "originals": [
+   "pani",
+   "panni",
+   "panno / palmo (cloth width)",
+   "pany"
+  ]
+ },
+ {
   "name": "florentine cloths",
   "category": "cloth",
   "count": 3,
@@ -669,46 +701,18 @@
   ]
  },
  {
-  "name": "merchandise",
-  "category": "other",
+  "name": "lambskins",
+  "category": "hide-leather",
   "count": 3,
   "pages": [
-   "013",
-   "059",
-   "060"
-  ],
-  "originals": [
-   "m(er)cantia / m(er)candita",
-   "mercatantia",
-   "merchatantia / merchant[i]a"
-  ]
- },
- {
-  "name": "rice",
-  "category": "foodstuff",
-  "count": 3,
-  "pages": [
-   "018",
-   "038",
+   "012",
+   "016",
    "047"
   ],
   "originals": [
-   "risj",
-   "riso",
-   "riso[?]"
-  ]
- },
- {
-  "name": "long pepper",
-  "category": "spice",
-  "count": 3,
-  "pages": [
-   "019",
-   "026",
-   "031"
-  ],
-  "originals": [
-   "pepe lungho"
+   "Pelle agnine",
+   "agnine",
+   "pelly dagniellotty"
   ]
  },
  {
@@ -742,18 +746,18 @@
   ]
  },
  {
-  "name": "zedoary",
+  "name": "mace",
   "category": "spice",
   "count": 3,
   "pages": [
    "019",
-   "038",
+   "035",
    "051"
   ],
   "originals": [
-   "zetto varia",
-   "zettoaria",
-   "zettovaria"
+   "Macis / Mace",
+   "mace",
+   "macie"
   ]
  },
  {
@@ -772,6 +776,19 @@
   ]
  },
  {
+  "name": "long pepper",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "019",
+   "026",
+   "031"
+  ],
+  "originals": [
+   "pepe lungho"
+  ]
+ },
+ {
   "name": "cardamoms",
   "category": "spice",
   "count": 3,
@@ -782,20 +799,6 @@
   ],
   "originals": [
    "chardamomi"
-  ]
- },
- {
-  "name": "unidentified",
-  "category": "other",
-  "count": 3,
-  "pages": [
-   "019",
-   "035"
-  ],
-  "originals": [
-   "Albintoni(?)",
-   "Giechoma(?)",
-   "linadia"
   ]
  },
  {
@@ -841,19 +844,6 @@
    "grano",
    "grano / grome",
    "gromo / grano"
-  ]
- },
- {
-  "name": "gold",
-  "category": "metal",
-  "count": 3,
-  "pages": [
-   "025",
-   "041",
-   "045"
-  ],
-  "originals": [
-   "oro"
   ]
  },
  {
@@ -910,7 +900,7 @@
    "051"
   ],
   "originals": [
-   "Chanfora",
+   "Chanfera(?)",
    "canfora",
    "ghanfora"
   ]
@@ -925,7 +915,7 @@
    "051"
   ],
   "originals": [
-   "Horpimento",
+   "Horpimento / Orpimento",
    "orpimento"
   ]
  },
@@ -942,6 +932,20 @@
    "ghomme d'ar[a]b(i)a[?]",
    "gomma arabica",
    "gomma gromata"
+  ]
+ },
+ {
+  "name": "spun gold thread",
+  "category": "metal",
+  "count": 3,
+  "pages": [
+   "039",
+   "047",
+   "049"
+  ],
+  "originals": [
+   "oro carcento filato",
+   "oro filato"
   ]
  },
  {
@@ -962,25 +966,12 @@
   "category": "hide-leather",
   "count": 2,
   "pages": [
-   "011",
+   "012",
    "021"
   ],
   "originals": [
-   "chuoia",
+   "Chuoia",
    "guoy (cuoi)"
-  ]
- },
- {
-  "name": "lambskins",
-  "category": "hide-leather",
-  "count": 2,
-  "pages": [
-   "016",
-   "047"
-  ],
-  "originals": [
-   "agnine",
-   "pelly dagniellotty"
   ]
  },
  {
@@ -1049,6 +1040,19 @@
   ]
  },
  {
+  "name": "galingale",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "019",
+   "035"
+  ],
+  "originals": [
+   "Ghalingha",
+   "ghaligha"
+  ]
+ },
+ {
   "name": "cassia fistula",
   "category": "spice",
   "count": 2,
@@ -1057,8 +1061,8 @@
    "038"
   ],
   "originals": [
-   "chassia fistola",
-   "chassiafistola"
+   "chassafistola",
+   "chassia fistola"
   ]
  },
  {
@@ -1082,7 +1086,7 @@
    "035"
   ],
   "originals": [
-   "Charte",
+   "Charte / Charti(?)",
    "pape (paper, as packing)"
   ]
  },
@@ -1306,18 +1310,6 @@
   ]
  },
  {
-  "name": "ginger of all sorts",
-  "category": "spice",
-  "count": 2,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "Giengiovi d(i) tutte sorti",
-   "Zenggiovo d(i) tutte sorte"
-  ]
- },
- {
   "name": "raisins",
   "category": "foodstuff",
   "count": 2,
@@ -1326,7 +1318,7 @@
    "053"
   ],
   "originals": [
-   "Uve passe",
+   "Uve passe / Uva passa",
    "zibibbo"
   ]
  },
@@ -1344,19 +1336,6 @@
   ]
  },
  {
-  "name": "ducats",
-  "category": "coin",
-  "count": 2,
-  "pages": [
-   "035",
-   "044"
-  ],
-  "originals": [
-   "Duchati",
-   "duschati"
-  ]
- },
- {
   "name": "ivory tusks",
   "category": "other",
   "count": 2,
@@ -1365,7 +1344,7 @@
    "038"
   ],
   "originals": [
-   "Denti d'avorio",
+   "Denti davorio",
    "denti d'avorio"
   ]
  },
@@ -1537,6 +1516,19 @@
   ]
  },
  {
+  "name": "merchandise",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "059",
+   "060"
+  ],
+  "originals": [
+   "mercatantia",
+   "merchatantia / merchant[i]a"
+  ]
+ },
+ {
   "name": "white milanese fustians",
   "category": "cloth",
   "count": 1,
@@ -1702,84 +1694,84 @@
   ]
  },
  {
-  "name": "camel-hair[?]",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "011"
-  ],
-  "originals": [
-   "chamilla[?]"
-  ]
- },
- {
-  "name": "coarse linen cloth",
+  "name": "linen cloths (of avignon, sold by the corda)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "011"
   ],
   "originals": [
-   "tela orghorda (tela grossa)"
+   "tele"
   ]
  },
  {
-  "name": "white fustians",
+  "name": "white fustians of milan",
   "category": "cloth",
   "count": 1,
   "pages": [
    "011"
   ],
   "originals": [
-   "ustany bianchi (fustagni bianchi)"
+   "F / ustani bianchi di melano"
   ]
  },
  {
-  "name": "leather hides",
-  "category": "hide-leather",
+  "name": "woollen cloths of rouen and (?) montivilliers",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "011"
   ],
   "originals": [
-   "d'amory chuoia (cuoia di ...)"
+   "Pan(n)i di roano a(?) must[...]s"
   ]
  },
  {
-  "name": "wool[?]",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "011"
-  ],
-  "originals": [
-   "lalona[?] (lana?)"
-  ]
- },
- {
-  "name": "taffeta[?]",
+  "name": "silk goods, woven silks",
   "category": "silk",
   "count": 1,
   "pages": [
    "011"
   ],
   "originals": [
-   "affitta[?] (taffettà?)"
+   "lavori / Lavori di seta"
   ]
  },
  {
-  "name": "lambs'-wool goods",
-  "category": "wool",
+  "name": "taffetas of bologna",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "011"
+  ],
+  "originals": [
+   "Taffetta di bolognia"
+  ]
+ },
+ {
+  "name": "canvas",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "012"
   ],
   "originals": [
-   "agnine"
+   "chanovacci"
   ]
  },
  {
-  "name": "spun thread",
+  "name": "hemp",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "012"
+  ],
+  "originals": [
+   "chanape"
+  ]
+ },
+ {
+  "name": "yarn",
   "category": "other",
   "count": 1,
   "pages": [
@@ -1790,7 +1782,7 @@
   ]
  },
  {
-  "name": "tow (coarse hemp/flax)",
+  "name": "tow",
   "category": "other",
   "count": 1,
   "pages": [
@@ -1801,36 +1793,113 @@
   ]
  },
  {
-  "name": "silk (of almeria?)",
-  "category": "silk",
+  "name": "wools",
+  "category": "wool",
   "count": 1,
   "pages": [
    "012"
   ],
   "originals": [
-   "seta[?] dalmuria[?]"
+   "Lane"
   ]
  },
  {
-  "name": "marolicha (mallorcan goods?)",
+  "name": "white lead (ceruse)",
   "category": "other",
   "count": 1,
   "pages": [
    "012"
   ],
   "originals": [
-   "marolicha[?]"
+   "Biaccha(?)"
   ]
  },
  {
-  "name": "rough/coarse cloth",
+  "name": "cadis cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "012"
+  ],
+  "originals": [
+   "Pan(n)i chadis"
+  ]
+ },
+ {
+  "name": "kermes (grain)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "012"
+  ],
+  "originals": [
+   "grana"
+  ]
+ },
+ {
+  "name": "almería silk",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "012"
+  ],
+  "originals": [
+   "Seta d almeria"
+  ]
+ },
+ {
+  "name": "canvas (doubtful reading)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "013"
   ],
   "originals": [
-   "arbasa"
+   "chanovaci(?)"
+  ]
+ },
+ {
+  "name": "spun gold, gold thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "013"
+  ],
+  "originals": [
+   "oro filato / Oro filato"
+  ]
+ },
+ {
+  "name": "silk (sent from valencia)",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "013"
+  ],
+  "originals": [
+   "Seta"
+  ]
+ },
+ {
+  "name": "lambswool (doubtful reading)",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "013"
+  ],
+  "originals": [
+   "Agnielline(?)"
+  ]
+ },
+ {
+  "name": "cloth, woollen cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "013"
+  ],
+  "originals": [
+   "padno / pan(n)i"
   ]
  },
  {
@@ -1966,17 +2035,6 @@
   ]
  },
  {
-  "name": "cooked honey / syrup",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "019"
-  ],
-  "originals": [
-   "mele chotto"
-  ]
- },
- {
   "name": "raw cotton",
   "category": "other",
   "count": 1,
@@ -1988,25 +2046,25 @@
   ]
  },
  {
-  "name": "clove stalks",
+  "name": "clove stems",
   "category": "spice",
   "count": 1,
   "pages": [
    "019"
   ],
   "originals": [
-   "fusti d'essi"
+   "fusti dessi"
   ]
  },
  {
-  "name": "galingale",
+  "name": "grains of paradise",
   "category": "spice",
   "count": 1,
   "pages": [
    "019"
   ],
   "originals": [
-   "ghaligha"
+   "meleghette(?)"
   ]
  },
  {
@@ -2028,7 +2086,7 @@
    "019"
   ],
   "originals": [
-   "cinabro"
+   "cinabro(?)"
   ]
  },
  {
@@ -2039,18 +2097,7 @@
    "019"
   ],
   "originals": [
-   "Risalghallo"
-  ]
- },
- {
-  "name": "unidentified (alquifoux?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "019"
-  ],
-  "originals": [
-   "achofollo"
+   "risalghallo"
   ]
  },
  {
@@ -4283,29 +4330,29 @@
    "033"
   ],
   "originals": [
-   "Oro filato di Cholognia"
+   "Oro filato di cholognia"
   ]
  },
  {
-  "name": "gold thread of bruges",
+  "name": "gold (thread) of bruges",
   "category": "metal",
   "count": 1,
   "pages": [
    "033"
   ],
   "originals": [
-   "Oro di Bruggia"
+   "Oro di bruggia"
   ]
  },
  {
-  "name": "cotton thread dyed with indigo",
+  "name": "cotton thread dyed in indigo",
   "category": "other",
   "count": 1,
   "pages": [
    "033"
   ],
   "originals": [
-   "Filo di chotone tinto in indacho"
+   "Filo di chotone tinto in nindacho(?)"
   ]
  },
  {
@@ -4320,25 +4367,25 @@
   ]
  },
  {
-  "name": "green ginger",
+  "name": "ginger (of all sorts)",
   "category": "spice",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "Giengiovi verdi"
+   "Giengiovi / Giengiovo / Zengiovo(?) (di tutte sorti)"
   ]
  },
  {
-  "name": "green ginger in … (?)",
+  "name": "green (preserved) ginger",
   "category": "spice",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "Giengiovo in na[...] verdi"
+   "Giengiovi(?) verdi / Giengio verde / Giengiovo verde"
   ]
  },
  {
@@ -4353,25 +4400,14 @@
   ]
  },
  {
-  "name": "zedoary (?)",
+  "name": "nuts, probably nutmegs",
   "category": "spice",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "Zettodaria(?)"
-  ]
- },
- {
-  "name": "nuts (nutmegs?)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "Noci"
+   "Noci / Noce"
   ]
  },
  {
@@ -4382,7 +4418,7 @@
    "035"
   ],
   "originals": [
-   "Nocie mos(chade)(?)"
+   "Noce mo(scade)(?)"
   ]
  },
  {
@@ -4397,25 +4433,14 @@
   ]
  },
  {
-  "name": "galangal",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "Ghalingha"
-  ]
- },
- {
-  "name": "brazilwood",
+  "name": "brazil-wood",
   "category": "dye",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "Verzino"
+   "Verzini / Verzino"
   ]
  },
  {
@@ -4430,29 +4455,51 @@
   ]
  },
  {
-  "name": "satin (?)",
+  "name": "resin (or borax)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Ragia(?)"
+  ]
+ },
+ {
+  "name": "candy sugar",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Chand(i)(?)"
+  ]
+ },
+ {
+  "name": "bocasin cloth",
   "category": "cloth",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "Raso(?)"
+   "Bocchaccini(?)"
   ]
  },
  {
-  "name": "bocasins (fine cotton cloth)",
-  "category": "cloth",
+  "name": "ducats (coin returned)",
+  "category": "coin",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "Bocchaccini"
+   "Duchati"
   ]
  },
  {
-  "name": "borax (?)",
+  "name": "borax",
   "category": "other",
   "count": 1,
   "pages": [
@@ -4470,18 +4517,18 @@
    "035"
   ],
   "originals": [
-   "Polvere d(i) zucchero"
+   "Polvere di zucchero"
   ]
  },
  {
-  "name": "cash in bezants",
+  "name": "bezants in cash",
   "category": "coin",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "D(ana)r(i)(?) chontanti ... d(i) bisanti"
+   "bisanti (contanti)"
   ]
  },
  {
@@ -4496,14 +4543,14 @@
   ]
  },
  {
-  "name": "vair",
+  "name": "vair (squirrel fur)",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "035"
   ],
   "originals": [
-   "Vai"
+   "Vai(?)"
   ]
  },
  {
@@ -5263,6 +5310,17 @@
   ],
   "originals": [
    "armadure"
+  ]
+ },
+ {
+  "name": "ducats",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "044"
+  ],
+  "originals": [
+   "duschati"
   ]
  },
  {

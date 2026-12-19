@@ -1,0 +1,680 @@
+{
+  "page": "014",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Vinegia chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Titolo centrato con croce iniziale."
+    },
+    {
+      "n": 2,
+      "text": "Libre 140 sottili o circha di vinegia fan(n)o j° q(u)intare di barzalona",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fan(n)o",
+            "son(n)o"
+          ],
+          "chosen": "fan(n)o",
+          "why": "L’asta ad anello è tagliata da una traversa che entra nella a, come in fa alle rr. 6 e 10. Il tratto sopra no indica la nasale omessa."
+        }
+      ],
+      "flag": "La sequenza unita o circha si confronta con circha della r. 27."
+    },
+    {
+      "n": 3,
+      "text": "Ooncie(?) 16 / o pocho piu(?) di vinegia fan(n)o libre una in barzalona",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Oncie(?)",
+            "D(?)oncie"
+          ],
+          "chosen": "Ooncie(?)",
+          "why": "La grande iniziale tonda col trattino interno è quella di Oglio alla r. 6. Seguono anche il piccolo o chiuso e le aste di oncie come alla r. 4. Conservo entrambi i cerchi."
+        },
+        {
+          "options": [
+            "fan(n)o libre",
+            "son(n)o libra"
+          ],
+          "chosen": "fan(n)o libre",
+          "why": "Traversa della f come sopra. Dopo br la lettera finale ha un breve piede e un filetto alto come la e di Libre alla r. 2, diversamente dalla a di una."
+        }
+      ],
+      "flag": "Possibile ripresa dell’iniziale in minuscola. Dopo pocho vedo p, un nodo alto e una coda sotto il rigo. La lettura comune piu resta dubbia."
+    },
+    {
+      "n": 4,
+      "text": "Lo marcho di vinegia e oncie 8 ed e maggiore 2 p(er) c° che quello di maiolicha",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(ent)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Dopo la p attraversata si vedono una c angolosa e un piccolo o staccato sopra il tratto di uscita."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Lo peso dellariento e delle gioie di vinegia e maggiore 12 1/2 p(er) c° che q(u)ello di barzalona",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(ent)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "L’occhiello è in alto sopra la c come alla r. 4. La frazione precedente ha due tratti verticali separati dalla barra."
+        }
+      ],
+      "flag": "Dopo ch resta una e. Rispetto a quello della r. 4 la q è tagliata, seguita da e e dalle due aste alte di ll."
+    },
+    {
+      "n": 6,
+      "text": "Oglio botte una e mezzo fa j° migliaio",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Oglio",
+            "D(?)olio"
+          ],
+          "chosen": "Oglio",
+          "why": "Il tondo con trattino precede una g a forma di 6 con collegamento alto alla l. Si confrontino la G di Gigliati alla r. 27 e il gruppo gli a fine rigo."
+        },
+        {
+          "options": [
+            "migliaro",
+            "migliaio"
+          ],
+          "chosen": "migliaio",
+          "why": "Fra a e o c’è un solo minimo basso, uguale alla i dopo l. Manca il ritorno a uncino della r di lira alla r. 7."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "La lira di grossi di vinegia sintende x duchati el duchato vale d g(rossi)(?) 24",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "d g(rossi)(?)",
+            "d(enari)"
+          ],
+          "chosen": "d g(rossi)(?)",
+          "why": "Oltre alla d si distinguono un secondo occhiello alto e una lunga coda ripiegata a sinistra. Rispetto alla d semplice della r. 15 c’è spazio per un secondo segno, forse g di grossi."
+        }
+      ],
+      "flag": "Dieci ducati da 24 danno 240 denari per la lira di grossi. Il conto sostiene il valore. La forma della seconda lettera resta dubbia."
+    },
+    {
+      "n": 8,
+      "text": "el danaio(?) 32 piccioli",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "piccioli(?)",
+            "picholi"
+          ],
+          "chosen": "piccioli",
+          "why": "Dopo pi due tratti corti e un minimo di raccordo prima di o, come nel gruppo cci della r. 14. La sola asta alta è la l dopo o. Una h avrebbe un occhiello alto e una coda."
+        }
+      ],
+      "flag": "Rigo rientrato. Dopo dana il gruppo a 8 con lunga coda a sinistra ricorda il segno davanti a 24 alla r. 7. Possibile dana(io) g(rosso)."
+    },
+    {
+      "n": 9,
+      "text": "Lana sucida di samatteo a vinegia a migliaio grosso ch(e) e lb 1500 // e Rove(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "sanmatteo(?)",
+            "samatteo"
+          ],
+          "chosen": "samatteo",
+          "why": "Dopo sa conto tre aste brevi, poi la seconda a e la doppia t. Non c’è un’altra coppia di minimi né un titolo per n. La lana di San Matteo del lessico conferma il referente."
+        },
+        {
+          "options": [
+            "migliaro",
+            "migliaio"
+          ],
+          "chosen": "migliaio",
+          "why": "L’inchiostro copre parte della a, ma prima della o c’è lo stesso minimo corto della r. 10. La r di grosso ha un diverso attacco."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "La traversa unisce le due aste di l e b e passa sopra un minimo interno. È la sigla di peso resa lb anche alle rr. 16, 21 e 22."
+        }
+      ],
+      "flag": "Le aste tra su e da sono serrate. Dopo le due sbarre la R è ripassata. Si distinguono ove come alla r. 11 e il numero 36 segue a capo."
+    },
+    {
+      "n": 10,
+      "text": "36 di valenza fa netto a vinegia migliaio j° e q(u)ando e R° 35 1/4 i(n) 35 1/2 //",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "migliaro",
+            "migliaio"
+          ],
+          "chosen": "migliaio",
+          "why": "La sequenza l-i-a-i-o è chiara qui. I due minimi separati dalla a hanno la stessa piega, come alla r. 6."
+        }
+      ],
+      "flag": "R con o in alto fra le due occorrenze di Rove. Il primo denominatore è un 4 con traversa, il secondo è il tratto verticale della metà."
+    },
+    {
+      "n": 11,
+      "text": "e a di spesa chol nolo e p(r)ovigione sanza sichurta duchati 1 1/2 le 4 Rove",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "La a di spesa ha lo stesso filetto in uscita della r. 14. Dopo la p con svolazzo si vede già la o. Ripasso scuro in duchati."
+    },
+    {
+      "n": 12,
+      "text": "Lariento bollato e onci(e) 11 1/4 chostando il meno(?) duca(ti) 5 3/4 il marcho ven",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "Dopo onc scende un tratto simile alla i finale di Reali. Tra il e duca leggo m e un breve arco aperto seguito da n e o. Manca l’asta della h di marcho. La a di duca è sotto un arco. La parola ven continua alla r. 13."
+    },
+    {
+      "n": 13,
+      "text": "dendolo a maiolicha Reali 6 3/4 il marcho chontando sopra l chosto nolo",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "dendolo completa ven della r. 12. Il numeratore sopra il 4 è 3. La R di Reali ha i due tratti distinti della R di Rove."
+    },
+    {
+      "n": 14,
+      "text": "1 1/2 p(er) c° e ogni altra spesa eccietto sichurta e ragionando il duchato",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(ent)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Qui l’occhiello sopra la c è unito al tratto d’uscita. Stessa sigla delle rr. 4 e 5."
+        },
+        {
+          "options": [
+            "eccietto(?)",
+            "e nietto(?)"
+          ],
+          "chosen": "eccietto",
+          "why": "Dopo la e iniziale due brevi aste di c e un terzo tratto puntato, come nel gruppo cci di piccioli alla r. 8. Seguono una e e due t tagliate. L’esclusione della sichurta ricorre alle rr. 11 e 17–18."
+        },
+        {
+          "options": [
+            "e",
+            ""
+          ],
+          "chosen": "e",
+          "why": "Davanti ai due tratti della R c’è un occhiello orizzontale chiuso a sinistra che manca a Reali e Rove. Leggo la e legata alla lettera successiva."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "s 15 / el reale s 14 d 7 va di pro da 12 p(er) c°",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "va",
+            "ve"
+          ],
+          "chosen": "va",
+          "why": "La vocale ha un occhiello chiuso e un’asta a destra, come nella a di da poco oltre. La e della r. 18 è aperta in basso."
+        },
+        {
+          "options": [
+            "c(ent)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Il cerchietto è ben separato, sopra la c dal lungo filetto terminale."
+        }
+      ],
+      "flag": "Il prezzo di 6 3/4 reali a 14 s 7 d dà circa 98,44 s. I 5 3/4 ducati a 15 s col nolo dell’1 1/2 per cento danno circa 87,54 s. Il margine prima delle altre spese è circa il 12,4 per cento."
+    },
+    {
+      "n": 16,
+      "text": "Rame in pani il m° grosso fa in valenza q(u)int(ar)i(?) 11 di lb 120 q(u)intare",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "m(igliar)o",
+            "m(igliai)o"
+          ],
+          "chosen": "m°",
+          "why": "Si vedono la m con coda e il piccolo o sovrapposto. Il confronto con migliaio grosso alla r. 9 suggerisce lo scioglimento migliaio, ma la sigla non distingue i da r."
+        },
+        {
+          "options": [
+            "q(u)int(ar)i(?)",
+            "q(u)intali"
+          ],
+          "chosen": "q(u)int(ar)i(?)",
+          "why": "Dopo la q tagliata e i minimi si vede un tratto trasversale e una chiusa ad ansa discendente. Manca una l alta. Integro ar con riserva da q(u)intare a fine rigo e q(u)intari alla r. 28."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "La traversa scavalca entrambe le aste del segno di peso, qui legato a di. È lo stesso lb della r. 9."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Il quale q(uintare) si vende chostando a vinegia duc(ati) 62 e lle spese sanza",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "q(uintare)(?)",
+            "q(ui)(?)"
+          ],
+          "chosen": "q(uintare)",
+          "why": "La q isolata ha la stessa asola a destra e lo stesso lungo taglio di ritorno della sigla prima di 11 alla r. 16. Riprende il q(u)intare di 120 lb appena definito."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "sichurta vendendolo a valenza s 105 ve di pro da x p(er) c°",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(ent)o",
+            "c°"
+          ],
+          "chosen": "c°",
+          "why": "Dopo la x con occhiello e la p attraversata, la c ha un o staccato sopra il tratto finale come alla r. 15."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "[...]de e mandarle(?) a vinegia an(n)o di spesa s 1 3/5 ad(?) a dozzina e di nolo",
+      "conf": 0.69,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "F[...]de",
+            "[...]"
+          ],
+          "chosen": "[...]de",
+          "why": "La grande asta con ansa inferiore somiglia alla I della r. 21. Le due asole alte successive ricordano ll di delle alla r. 5. Solo la chiusa con d a doppio occhiello ed e distesa è sicura."
+        },
+        {
+          "options": [
+            "mandorle",
+            "mandarle"
+          ],
+          "chosen": "mandarle(?)",
+          "why": "Subito dopo d il piccolo ovale ha un’asta che scende a destra come nella prima a. Preferisco mandarle, con riserva per l’addensamento d’inchiostro prima di r."
+        },
+        {
+          "options": [
+            "ad(?)",
+            "a d(enari)(?)"
+          ],
+          "chosen": "ad(?)",
+          "why": "Dopo a compare un ovale con uncino alto e filetto a destra. Lo registro come ad con riserva. Manca la coda della d monetaria della r. 15."
+        }
+      ],
+      "flag": "La prima merce resta illeggibile. Nel lessico si trova la variante mandorle. L’uncino dopo la frazione potrebbe essere un segno soprascritto, forse in a o(ro)."
+    },
+    {
+      "n": 20,
+      "text": "s 1 3/5 in tutto s 3 1/5 ad(?) dozzina da chariche vendute",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ad(?)",
+            "a d(enari)(?)"
+          ],
+          "chosen": "ad(?)",
+          "why": "Si ripete il gruppo della r. 19, qui con il tratto superiore più aperto. Non è sicuro lo scioglimento in denari dopo un importo già espresso in soldi e frazioni."
+        },
+        {
+          "options": [
+            "vendute",
+            "vendite(?)"
+          ],
+          "chosen": "vendute",
+          "why": "Alla d segue una discesa con un secondo breve arco prima della t, come nella legatura du di duca alla r. 12. Il participio concorda con chariche."
+        }
+      ],
+      "flag": "Le due quote di 1 3/5 danno 3 1/5. In da chariche si vedono le due h con la coda lunga come in charicho al rigo seguente."
+    },
+    {
+      "n": 21,
+      "text": "Il pepe si vende si pesa a charicho ch(e) e lb 400 sottili / e laltre spezerie",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "su peso(?)",
+            "si pesa(?)"
+          ],
+          "chosen": "si pesa",
+          "why": "Un solo minimo dopo la s lunga, come nel si di si vende. La vocale dopo pes ha il tratto destro che risale e si prolunga come in spesa alle rr. 11 e 14."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "Prima di 400 il segno con l e b legate è attraversato da un tratto ricurvo, come alla r. 16."
+        },
+        {
+          "options": [
+            "spezerie",
+            "spezie"
+          ],
+          "chosen": "spezerie",
+          "why": "Dopo la z con ansa sotto il rigo resta una e aperta, poi il ritorno della r e un minimo prima della e finale. È troppo lungo per il solo ie."
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "a centinaio sottile che torna a barzalona il c° lb 74 di barzalona",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(ent)o lb",
+            "c° lib"
+          ],
+          "chosen": "c° lb",
+          "why": "Visibili il piccolo o sopra la c e il gruppo seguente con due aste tagliate. Conservo il primo segno e rendo il secondo lb come sopra."
+        }
+      ],
+      "flag": "Dopo la t di centinaio la chiusa aio ripete quella di migliaio. Il 7 ha un solo tratto in discesa, il 4 l’occhiello con traversa."
+    },
+    {
+      "n": 23,
+      "text": "+ Napoli e ghaeta chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Titolo con croce iniziale dopo un ampio spazio bianco."
+    },
+    {
+      "n": 24,
+      "text": "Loncia di charlini si e 30 tari el tari e 20 grani e 100 grani vale ff j° el ff",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "si e",
+            "sie"
+          ],
+          "chosen": "si e",
+          "why": "La s lunga e il minimo della i sono legati alla e con filetto, distinta come la e che precede 20. Separo le due parole."
+        },
+        {
+          "options": [
+            "e l",
+            "el"
+          ],
+          "chosen": "el",
+          "why": "Il tratto che attraversa la e raggiunge direttamente la l. Mantengo el come davanti a ff nello stesso rigo e a gigliato e grano nel successivo."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "vale 10 gigliati el gigliato vale 10 grani el grano vale 2 tornesi e ff 6 /",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Si distinguono le due aste del segno ff prima del 6. La sbarra obliqua ha riscontro all’inizio della r. 26."
+    },
+    {
+      "n": 26,
+      "text": "o / 60 charlini vale loncia",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continuazione rientrata. I 30 tari da 20 grani corrispondono ai 6 fiorini da 100 grani e ai 60 charlini da 10."
+    },
+    {
+      "n": 27,
+      "text": "Gigliati 59 fa un marcho a barzalona che vale circha a s 96 barzalonesi",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "circha",
+            "verga(?)"
+          ],
+          "chosen": "circha",
+          "why": "Il gruppo iniziale ripete cir della r. 2. Seguono una breve c e una h con occhiello alto e lunga coda a sinistra come in marcho. La g di gigliati ha l’ansa in basso."
+        }
+      ],
+      "flag": "Fra circha e il segno dei soldi c’è una piccola a separata. Il 5 di 59 è aperto, i due 9 sono chiusi."
+    },
+    {
+      "n": 28,
+      "text": "Lo q(u)intare di napoli fa in barzalona q(u)intari due(?)",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "La lettura comune due è plausibile per il ragguaglio. Tra d ed e si vede però un solo breve arco sormontato da un tratto obliquo, simile a una i segnata. Graficamente è possibile die."
+    },
+    {
+      "n": 29,
+      "text": "+ Le fiere si fan(n)o nel Reame",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "si fan(n)o",
+            "ch(e)(?) sono"
+          ],
+          "chosen": "si fan(n)o",
+          "why": "La s tonda tagliata è quella di sichurta alla r. 18 e di salerno alla r. 31. Segue un minimo. La f ha la stessa traversa di fiere e il titolo sopra no richiama le rr. 2 e 3."
+        }
+      ],
+      "flag": "Titolo centrato con croce."
+    },
+    {
+      "n": 30,
+      "text": "A ghaeta chomincia a di j° di settenbre e finiscie a di xv di settenbre",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "settembre",
+            "settenbre"
+          ],
+          "chosen": "settenbre",
+          "why": "Dopo la doppia t la breve e angolosa è seguita da due soli minimi prima dell’asta alta di b, come nella seconda occorrenza."
+        },
+        {
+          "options": [
+            "finiscie(?)",
+            "finisce"
+          ],
+          "chosen": "finiscie",
+          "why": "Dopo la s lunga conto il tratto breve della c e un secondo minimo che scende fino al piede della e. È il gruppo cie di oncie alla r. 4."
+        },
+        {
+          "options": [
+            "x(?)",
+            "xv"
+          ],
+          "chosen": "xv",
+          "why": "Dopo l’occhiello basso della x la penna risale in una seconda lettera a doppia ansa, come la v di xxviij alla r. 33. Il segno ordinale di j° è invece piccolo e staccato."
+        },
+        {
+          "options": [
+            "settembre",
+            "settenbre"
+          ],
+          "chosen": "settenbre",
+          "why": "A fine rigo è più netto il primo tratto della e dopo tt, poi due minimi di n e la b ad ansa alta."
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "text": "A salerno a di xiiij° di settenbre finiscie a di xxiiij° di settenbre",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "settembre finiscie(?)",
+            "settenbre finisce"
+          ],
+          "chosen": "settenbre finiscie",
+          "why": "Dopo la e di sette restano due minimi davanti alla b. Nel rigo intero, oltre il limite del ritaglio, si distinguono dopo la s lunga i due tratti di ci e una e angolosa come alla r. 30."
+        },
+        {
+          "options": [
+            "settembre",
+            "settenbre"
+          ],
+          "chosen": "settenbre",
+          "why": "Fra tt e b si distinguono ancora la e e due minimi. La r dopo b ha il secondo tratto rivolto in alto."
+        }
+      ],
+      "flag": "Dopo x e xx ricorre la stessa serie di tre minimi e una j finale più lunga con piccolo o in alto. Manca il verbo iniziale delle voci vicine."
+    },
+    {
+      "n": 32,
+      "text": "A l duchato d . . . chomi(n)cia a di 24 di settenbre e finiscie a di 2 dottobre",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di",
+            "d . ."
+          ],
+          "chosen": "d . . .",
+          "why": "La d isolata si chiude subito dopo il secondo occhiello. Allargando il campo si vedono tre punti distanziati prima di chomi(n)cia. Non c’è una i autonoma."
+        },
+        {
+          "options": [
+            "settembre",
+            "settenbre"
+          ],
+          "chosen": "settenbre",
+          "why": "Dopo il taglio di tt il primo tratto corrisponde alla e. Ne restano due prima della b, come alle rr. 30 e 31."
+        },
+        {
+          "options": [
+            "finiscie(?)",
+            "finisce"
+          ],
+          "chosen": "finiscie",
+          "why": "Si ripetono la s alta e le due brevi discese di ci, seguite dalla e a filetto. La chiusa è più angolosa che alla r. 30."
+        }
+      ],
+      "flag": "Il luogo dopo duchato è lasciato in bianco. I numeri 24 e 2 sono in cifre arabe."
+    },
+    {
+      "n": 33,
+      "text": "A ghaeta chomi(n)cia a di xxij di marzo e dura a di xxviij di marzo",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "La prima data ha due x basse e due minimi. Nella seconda dopo xx si alza il nodo della v, come alla r. 30, seguito da tre aste, l’ultima allungata."
+    },
+    {
+      "n": 34,
+      "text": "La pezza del pan(n)o in barzalona de ess(ere) in barzalona can(n)e 5 1/2 e in napoli ca(nne)",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Le due occorrenze di in barzalona sono entrambe visibili. Il gruppo ess con doppia asta attraversata ricorre con e finale alla r. 35. Il numero dopo ca(nne) è al rigo seguente."
+    },
+    {
+      "n": 35,
+      "text": "[del: [...]] 11 1/2 i(n) 12 se .e. a[...]chato de esse(re) il chonperatore rifatto",
+      "conf": 0.75,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "aponchato(?) de esse(re)(?)",
+            "a[...]chato dasse(?)"
+          ],
+          "chosen": "a[...]chato de esse(re)",
+          "why": "Dopo a il tratto che scende a sinistra può essere una p, ma l’ovale seguente e le aste serrate non danno una lettura sicura prima di chato. Ritrovo de e le due s tagliate della r. 34, qui seguite da una e."
+        },
+        {
+          "options": [
+            "",
+            "e"
+          ],
+          "chosen": "",
+          "why": "Il tratto dopo la e di chonperatore è un filetto orizzontale. Dopo lo spazio seguono direttamente la r a uncino, il minimo di i e la f con traversa."
+        }
+      ],
+      "flag": "Cancellatura prima di 11. Il numeratore della metà tocca la coda della z del rigo superiore. Due punti isolano la e dopo se. Possibile aponchato."
+    }
+  ],
+  "hand_notes": "La f di fa e fan(n)o ha una traversa che entra nella a. La s lunga può formare lo stesso anello ma resta senza traversa. La s tonda tagliata ricorre in sichurta, si e salerno alle rr. 18, 29 e 31. L’iniziale O delle rr. 3 e 6 ha un tratto verticale interno. La g può avere forma di 6 con filetto superiore verso l, come in Oglio e migliaio. La h di ch ha un’ansa alta e una coda che spesso rientra a sinistra sotto il rigo. Il gruppo ci prima di vocale può sembrare una n, come in oncie e chomi(n)cia. Nelle date la x ha un piccolo occhiello a destra, la v sale sopra le aste e si ripiega a 8. Per 1/2 due trattini verticali sono divisi da una barra, per 1/4 si vede sotto la barra il 4 con traversa.",
+  "page_note": "Tre titoli con croce alle rr. 1, 23 e 29. Ampio intervallo dopo la r. 22. Conservo l’occhiello soprascritto con ° nelle sigle c° (cento), m° (migliaio), R° (rove) e nei numerali come j°. Rendo sempre p(er) c° la formula percentuale e lb la sigla di peso barrata, anche se compare un minimo interno. Uso s, d e ff per i segni monetari. Indico fra parentesi solo le lettere integrate negli altri scioglimenti. Conservo ad(?) alle rr. 19–20 senza scioglierne l’uncino. Separo «si e» e mantengo unito «el» nelle formule monetarie delle rr. 24–25. I tre punti della r. 32 sono scritti nel vuoto lasciato per il luogo. Le opzioni di ciascuna decisione seguono l’ordine R1, R2."
+}
