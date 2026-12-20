@@ -2,7 +2,7 @@
  {
   "name": "wool",
   "category": "wool",
-  "count": 15,
+  "count": 16,
   "pages": [
    "005",
    "007",
@@ -12,7 +12,6 @@
    "012",
    "013",
    "016",
-   "017",
    "028",
    "036",
    "038",
@@ -21,20 +20,22 @@
    "050"
   ],
   "originals": [
-   "Lana",
    "l(an)a[?]",
    "lana",
    "lana / dilana",
    "lana / lane",
-   "lana / lane / lani(?)"
+   "lana / lane / lani(?)",
+   "lane"
   ]
  },
  {
   "name": "spices",
   "category": "spice",
-  "count": 9,
+  "count": 11,
   "pages": [
    "005",
+   "014",
+   "015",
    "037",
    "042",
    "043",
@@ -49,8 +50,32 @@
    "spagie / spegierie / sprigione",
    "speza / spezia",
    "spezerie",
-   "spezie / spazie",
-   "spezierie"
+   "speze|rie",
+   "spezie / spazie"
+  ]
+ },
+ {
+  "name": "oil",
+  "category": "foodstuff",
+  "count": 10,
+  "pages": [
+   "014",
+   "018",
+   "019",
+   "022",
+   "031",
+   "045",
+   "048",
+   "049",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Oglio",
+   "olio",
+   "oolro",
+   "oslio (olio)",
+   "oçho / oltio"
   ]
  },
  {
@@ -59,7 +84,7 @@
   "count": 9,
   "pages": [
    "011",
-   "017",
+   "016",
    "019",
    "035",
    "038",
@@ -93,30 +118,9 @@
   ],
   "originals": [
    "Ciera",
+   "Ciera(?)",
    "cera",
    "ciera"
-  ]
- },
- {
-  "name": "oil",
-  "category": "foodstuff",
-  "count": 9,
-  "pages": [
-   "018",
-   "019",
-   "022",
-   "031",
-   "045",
-   "048",
-   "049",
-   "051",
-   "052"
-  ],
-  "originals": [
-   "olio",
-   "oolro",
-   "oslio (olio)",
-   "oçho / oltio"
   ]
  },
  {
@@ -140,6 +144,49 @@
    "zaffarano",
    "zafferano",
    "zafrana / azafrana"
+  ]
+ },
+ {
+  "name": "silver",
+  "category": "metal",
+  "count": 8,
+  "pages": [
+   "013",
+   "014",
+   "034",
+   "037",
+   "041",
+   "044",
+   "045",
+   "059"
+  ],
+  "originals": [
+   "arie(n)to",
+   "ariento",
+   "ariento / arigento",
+   "arvento (ariento)"
+  ]
+ },
+ {
+  "name": "almonds",
+  "category": "foodstuff",
+  "count": 8,
+  "pages": [
+   "015",
+   "019",
+   "038",
+   "045",
+   "047",
+   "051",
+   "052",
+   "053"
+  ],
+  "originals": [
+   "Amandorle",
+   "amandoule",
+   "mandorle",
+   "mandrele",
+   "mandula"
   ]
  },
  {
@@ -188,23 +235,25 @@
   ]
  },
  {
-  "name": "silver",
-  "category": "metal",
+  "name": "pepper",
+  "category": "spice",
   "count": 7,
   "pages": [
-   "013",
-   "034",
-   "037",
-   "041",
-   "044",
-   "045",
-   "059"
+   "014",
+   "019",
+   "021",
+   "026",
+   "031",
+   "035",
+   "051"
   ],
   "originals": [
-   "arie(n)to",
-   "ariento",
-   "ariento / arigento",
-   "arvento (ariento)"
+   "Pepe",
+   "Pepe / pepe",
+   "il pepe",
+   "pape / pepe",
+   "paper (pepe)",
+   "pepe"
   ]
  },
  {
@@ -228,24 +277,22 @@
   ]
  },
  {
-  "name": "almonds",
-  "category": "foodstuff",
+  "name": "salt",
+  "category": "other",
   "count": 7,
   "pages": [
-   "019",
-   "038",
-   "045",
-   "047",
-   "051",
-   "052",
-   "053"
+   "017",
+   "018",
+   "022",
+   "023",
+   "024",
+   "049",
+   "059"
   ],
   "originals": [
-   "Amandorle",
-   "amandoule",
-   "mandorle",
-   "mandrele",
-   "mandula"
+   "chale / dichale (sale)",
+   "oyole",
+   "sale"
   ]
  },
  {
@@ -327,42 +374,21 @@
   ]
  },
  {
-  "name": "salt",
-  "category": "other",
+  "name": "dates",
+  "category": "foodstuff",
   "count": 6,
   "pages": [
-   "018",
-   "022",
-   "023",
-   "024",
-   "049",
-   "059"
-  ],
-  "originals": [
-   "chale / dichale (sale)",
-   "oyole",
-   "sale"
-  ]
- },
- {
-  "name": "pepper",
-  "category": "spice",
-  "count": 6,
-  "pages": [
+   "017",
    "019",
-   "021",
-   "026",
-   "031",
+   "032",
    "035",
-   "051"
+   "038",
+   "047"
   ],
   "originals": [
-   "Pepe",
-   "Pepe / pepe",
-   "il pepe",
-   "pape / pepe",
-   "paper (pepe)",
-   "pepe"
+   "Datteri",
+   "datteri",
+   "dattery"
   ]
  },
  {
@@ -384,6 +410,24 @@
    "giengiovi",
    "gunghouy (gengiovi)",
    "zinghoro / zingoro"
+  ]
+ },
+ {
+  "name": "rice",
+  "category": "foodstuff",
+  "count": 5,
+  "pages": [
+   "012",
+   "015",
+   "018",
+   "038",
+   "047"
+  ],
+  "originals": [
+   "Riso",
+   "risj",
+   "riso",
+   "riso[?]"
   ]
  },
  {
@@ -436,23 +480,6 @@
    "zovronto",
    "zucchero",
    "zucharj"
-  ]
- },
- {
-  "name": "dates",
-  "category": "foodstuff",
-  "count": 5,
-  "pages": [
-   "019",
-   "032",
-   "035",
-   "038",
-   "047"
-  ],
-  "originals": [
-   "Datteri",
-   "datteri",
-   "dattery"
   ]
  },
  {
@@ -527,23 +554,6 @@
   ]
  },
  {
-  "name": "rice",
-  "category": "foodstuff",
-  "count": 4,
-  "pages": [
-   "012",
-   "018",
-   "038",
-   "047"
-  ],
-  "originals": [
-   "Riso",
-   "risj",
-   "riso",
-   "riso[?]"
-  ]
- },
- {
   "name": "gold",
   "category": "metal",
   "count": 4,
@@ -558,19 +568,20 @@
   ]
  },
  {
-  "name": "cotton",
-  "category": "other",
+  "name": "grain",
+  "category": "foodstuff",
   "count": 4,
   "pages": [
-   "015",
-   "035",
-   "045"
+   "017",
+   "024",
+   "037",
+   "047"
   ],
   "originals": [
-   "Chotoni",
-   "abonbarga / bambagia",
-   "banbere / bambagia",
-   "bombasi"
+   "biadi",
+   "grano",
+   "grano / grome",
+   "gromo / grano"
   ]
  },
  {
@@ -710,9 +721,24 @@
    "047"
   ],
   "originals": [
+   "Agnielline",
    "Pelle agnine",
-   "agnine",
-   "pelly dagniellotty"
+   "agnine"
+  ]
+ },
+ {
+  "name": "hides",
+  "category": "hide-leather",
+  "count": 3,
+  "pages": [
+   "012",
+   "015",
+   "021"
+  ],
+  "originals": [
+   "Chuoia",
+   "chuoia",
+   "guoy (cuoi)"
   ]
  },
  {
@@ -832,21 +858,6 @@
   ]
  },
  {
-  "name": "grain",
-  "category": "foodstuff",
-  "count": 3,
-  "pages": [
-   "024",
-   "037",
-   "047"
-  ],
-  "originals": [
-   "grano",
-   "grano / grome",
-   "gromo / grano"
-  ]
- },
- {
   "name": "white cloths",
   "category": "cloth",
   "count": 3,
@@ -920,6 +931,20 @@
   ]
  },
  {
+  "name": "cotton",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "035",
+   "045"
+  ],
+  "originals": [
+   "Chotoni",
+   "abonbarga / bambagia",
+   "banbere / bambagia"
+  ]
+ },
+ {
   "name": "gum arabic",
   "category": "spice",
   "count": 3,
@@ -959,32 +984,6 @@
   "originals": [
    "pan(n)i borselle",
    "pany d'brusella"
-  ]
- },
- {
-  "name": "hides",
-  "category": "hide-leather",
-  "count": 2,
-  "pages": [
-   "012",
-   "021"
-  ],
-  "originals": [
-   "Chuoia",
-   "guoy (cuoi)"
-  ]
- },
- {
-  "name": "hides / leather",
-  "category": "hide-leather",
-  "count": 2,
-  "pages": [
-   "017",
-   "023"
-  ],
-  "originals": [
-   "chuoia / chibr (cuoiame)",
-   "chuoia / dchuoia / ghuora"
   ]
  },
  {
@@ -1903,80 +1902,245 @@
   ]
  },
  {
-  "name": "wax and candles (probable subject)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "014"
-  ],
-  "originals": [
-   "cera / linde e mandrele[?]"
-  ]
- },
- {
-  "name": "spices/wares",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "014"
-  ],
-  "originals": [
-   "spezie"
-  ]
- },
- {
-  "name": "sealed wax (pope's/leaded wax?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "014"
-  ],
-  "originals": [
-   "papa[?] piombante"
-  ]
- },
- {
-  "name": "quicksilver / archavecha (uncertain)",
+  "name": "stamped silver",
   "category": "metal",
   "count": 1,
   "pages": [
-   "015"
+   "014"
   ],
   "originals": [
-   "arghoueza[?]"
+   "Lariento bollato"
   ]
  },
  {
-  "name": "goods (general)",
+  "name": "jewels",
   "category": "other",
+  "count": 1,
+  "pages": [
+   "014"
+  ],
+  "originals": [
+   "gioie"
+  ]
+ },
+ {
+  "name": "unwashed san matteo wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "014"
+  ],
+  "originals": [
+   "Lana sucida di samatteo"
+  ]
+ },
+ {
+  "name": "copper in cakes",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "014"
+  ],
+  "originals": [
+   "Rame in pani"
+  ]
+ },
+ {
+  "name": "tawed skins (?)",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "014"
+  ],
+  "originals": [
+   "Allude(?)"
+  ]
+ },
+ {
+  "name": "woollen cloth",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "014"
+  ],
+  "originals": [
+   "pan(n)o"
+  ]
+ },
+ {
+  "name": "saffron (sort perhaps of balaguer)",
+  "category": "spice",
   "count": 1,
   "pages": [
    "015"
   ],
   "originals": [
-   "robe"
+   "Zafferano biglingieri(?)"
   ]
  },
  {
-  "name": "lamb-wool",
+  "name": "woollen cloths of wervik or courtrai",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "015"
+  ],
+  "originals": [
+   "Pan(n)i vervi o choltrai"
+  ]
+ },
+ {
+  "name": "woollen cloths of malines",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "015"
+  ],
+  "originals": [
+   "Panni di mellina"
+  ]
+ },
+ {
+  "name": "wool (of majorca)",
   "category": "wool",
   "count": 1,
   "pages": [
    "016"
   ],
   "originals": [
-   "agnielli / agniellme / agnelline"
+   "Lane"
   ]
  },
  {
-  "name": "crimson royal rose silk",
+  "name": "lamb's wool / lambskins",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "agnielline"
+  ]
+ },
+ {
+  "name": "skins of lambs that died naturally",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "mortume(?)"
+  ]
+ },
+ {
+  "name": "skins of slaughtered milk lambs",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "Rontali(?)"
+  ]
+ },
+ {
+  "name": "raw skins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "pelli crude"
+  ]
+ },
+ {
+  "name": "skins of 4–6-month lambs with much wool",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "Pastrognie(?)"
+  ]
+ },
+ {
+  "name": "olive oil",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "ogli"
+  ]
+ },
+ {
+  "name": "orchil (lichen dye)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "oricello(?)"
+  ]
+ },
+ {
+  "name": "silks (coarse silk from barbary)",
   "category": "silk",
   "count": 1,
   "pages": [
    "017"
   ],
   "originals": [
-   "carmosino reale rosa"
+   "sete"
+  ]
+ },
+ {
+  "name": "hides (hairy, untanned)",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "017"
+  ],
+  "originals": [
+   "chuoia"
+  ]
+ },
+ {
+  "name": "kermes (grain dye)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "017"
+  ],
+  "originals": [
+   "Grane(?)"
+  ]
+ },
+ {
+  "name": "butter",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "017"
+  ],
+  "originals": [
+   "Burro(?)"
+  ]
+ },
+ {
+  "name": "wool (minorcan)",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "017"
+  ],
+  "originals": [
+   "Lana"
   ]
  },
  {
@@ -2538,6 +2702,17 @@
   ],
   "originals": [
    "grano / digrano"
+  ]
+ },
+ {
+  "name": "hides / leather",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "023"
+  ],
+  "originals": [
+   "chuoia / chibr (cuoiame)"
   ]
  },
  {

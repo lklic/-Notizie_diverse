@@ -462,6 +462,90 @@
   ]
  },
  {
+  "a": "Valencia",
+  "b": "Venice",
+  "count": 5,
+  "examples": [
+   {
+    "page": "014",
+    "from": "Valencia",
+    "to": "Venice",
+    "what": "wool: rove per net migliaio",
+    "value": "rove 36 (35 1/4 i(n) 35 1/2)"
+   },
+   {
+    "page": "014",
+    "from": "Valencia",
+    "to": "Venice",
+    "what": "wool: charges per 4 rove",
+    "value": "duchati 1 1/2"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Valencia",
+    "what": "copper: migliaio grosso in quintals of 120 lb",
+    "value": "q(u)int(ar)i(?) 11 di lb 120"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Valencia",
+    "what": "copper: cost, sale price, profit",
+    "value": "duc(ati) 62 → s 105; pro x p(er) c(ent)o"
+   },
+   {
+    "page": "031",
+    "from": "balanza",
+    "to": "Vinegia",
+    "what": "weight",
+    "value": "lb 4[2]5"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Majorca",
+  "count": 5,
+  "examples": [
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "100 lb of Majorca",
+    "value": "q(u)intar j° lb j°"
+   },
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "100 canne (cloth length)",
+    "value": "can(n)e 102"
+   },
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "silver mark",
+    "value": "chome q(ue)llo di barzalona / o jª pichola chosa piu"
+   },
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "wax by weight",
+    "value": "q(uintar)i 15 lb 83 = q(uintar)i 16 lb 5"
+   },
+   {
+    "page": "017",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "quartera of grain (identical)",
+    "value": "e una chon quella di barzalona"
+   }
+  ]
+ },
+ {
   "a": "Florence",
   "b": "Seville",
   "count": 5,
@@ -827,36 +911,141 @@
  },
  {
   "a": "Barcelona",
-  "b": "Majorca",
+  "b": "Venice",
+  "count": 4,
+  "examples": [
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "light pounds per quintal",
+    "value": "Libre 140 sottili o circha = j° q(u)intare"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "ounces per pound",
+    "value": "oncie 16 o pocho piu = libre una"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "weight for silver and jewels, Venice heavier",
+    "value": "maggiore 12 1/2 p(er) c(ent)o"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "light hundredweight of spices",
+    "value": "il c(ent)o lb 74"
+   }
+  ]
+ },
+ {
+  "a": "Majorca",
+  "b": "Venice",
+  "count": 4,
+  "examples": [
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Majorca",
+    "what": "silver mark (8 oz), Venice heavier",
+    "value": "maggiore 2 p(er) c(ent)o"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Majorca",
+    "what": "stamped silver: cost and sale per mark, profit",
+    "value": "duca(ti) 5 3/4 → reali 6 3/4; pro 12 p(er) c(ent)o"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Majorca",
+    "what": "rates of the ducat and the real",
+    "value": "duchato s 15; reale s 14 d 7"
+   },
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Venice",
+    "what": "100 lb of Majorca",
+    "value": "lb 140"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Bruges",
   "count": 4,
   "examples": [
    {
     "page": "015",
-    "from": "Maiolicha",
-    "to": "Barzalona",
-    "what": "weight (quintar of 100 lb = 117 at Barcelona)",
-    "value": "lb 100 = 117"
+    "from": "Bruges",
+    "to": "Barcelona",
+    "what": "exchange: scudo reckoned in grossi (exchange rate)",
+    "value": "grossi 22"
    },
    {
     "page": "015",
-    "from": "Maiolicha",
-    "to": "Barzalona",
-    "what": "price of wax (cera): p 15 lb 82 at Majorca = p 16 lb 5 at Barcelona",
-    "value": "p 15 lb 82 -> p 16 lb 5"
+    "from": "Bruges",
+    "to": "Barcelona",
+    "what": "scudo at the merchandise rate",
+    "value": "grossi 24"
    },
    {
     "page": "015",
-    "from": "Maiolicha",
-    "to": "Barzalona",
-    "what": "count of goods (100 of Majorca = 102 at Barcelona)",
-    "value": "100 = 102"
+    "from": "Bruges",
+    "to": "Barcelona",
+    "what": "franc at the merchandise rate",
+    "value": "d 36"
    },
    {
-    "page": "017",
-    "from": "Maiolica",
-    "to": "Barzalona",
-    "what": "weight reckoning",
-    "value": null
+    "page": "015",
+    "from": "Bruges",
+    "to": "Barcelona",
+    "what": "pounds of Bruges to one Barcelona quintal",
+    "value": "lb 95 ... q(u)intare uno"
+   }
+  ]
+ },
+ {
+  "a": "Bruges",
+  "b": "Paris",
+  "count": 4,
+  "examples": [
+   {
+    "page": "015",
+    "from": "Bruges",
+    "to": "Paris",
+    "what": "franc at the exchange rate, reckoned for Paris",
+    "value": "grossi 33"
+   },
+   {
+    "page": "049",
+    "from": "Bruggia",
+    "to": "Parigi",
+    "what": "noble in carlini",
+    "value": "n° 202"
+   },
+   {
+    "page": "056",
+    "from": "Parigi",
+    "to": "Bruggia",
+    "what": "usance",
+    "value": "dì x vista"
+   },
+   {
+    "page": "056",
+    "from": "Bruggia",
+    "to": "Parigi",
+    "what": "usance (return)",
+    "value": "mesi j alla fatta"
    }
   ]
  },
@@ -1051,57 +1240,29 @@
  },
  {
   "a": "Barcelona",
-  "b": "Venice",
+  "b": "Naples",
   "count": 3,
   "examples": [
    {
     "page": "014",
-    "from": "Vinegra",
-    "to": "Barzalona",
-    "what": "weight (libra 140 sottil = 1 quintale)",
-    "value": "140 lb = 1 quintale"
+    "from": "Naples",
+    "to": "Barcelona",
+    "what": "gigliati per mark of silver and its value",
+    "value": "Gigliati 59; circha s 96 barzalonesi"
    },
    {
     "page": "014",
-    "from": "Vinegra",
-    "to": "Barzalona",
-    "what": "weight (16 once = 1 libbra)",
-    "value": "16 once = 1 lb"
+    "from": "Naples",
+    "to": "Barcelona",
+    "what": "quintal (cantaro)",
+    "value": "q(u)intari due(?)"
    },
    {
     "page": "014",
-    "from": "Vinegra",
-    "to": "Barzalona",
-    "what": "weight (peso greater by 12½%)",
-    "value": "+12½%"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Bruges",
-  "count": 3,
-  "examples": [
-   {
-    "page": "015",
-    "from": "Bruggia",
-    "to": "Barzalona",
-    "what": "weight (lb 95 of Bruges = 1 quintar of Barcelona)",
-    "value": "lb 95 = 1 quintaro"
-   },
-   {
-    "page": "015",
-    "from": "Bruggia",
-    "to": "Barzalona",
-    "what": "charge by land per pond",
-    "value": "ß 65"
-   },
-   {
-    "page": "015",
-    "from": "Bruggia",
-    "to": "Barzalona",
-    "what": "charge by sea per pound",
-    "value": "ß 41"
+    "from": "Barcelona",
+    "to": "Naples",
+    "what": "length of a piece of cloth",
+    "value": "can(n)e 5 1/2 = ca(nne) 11 1/2 i(n) 12"
    }
   ]
  },
@@ -1270,34 +1431,6 @@
     "to": "Bologna",
     "what": "usance",
     "value": "dì x vista"
-   }
-  ]
- },
- {
-  "a": "Bruges",
-  "b": "Paris",
-  "count": 3,
-  "examples": [
-   {
-    "page": "049",
-    "from": "Bruggia",
-    "to": "Parigi",
-    "what": "noble in carlini",
-    "value": "n° 202"
-   },
-   {
-    "page": "056",
-    "from": "Parigi",
-    "to": "Bruggia",
-    "what": "usance",
-    "value": "dì x vista"
-   },
-   {
-    "page": "056",
-    "from": "Bruggia",
-    "to": "Parigi",
-    "what": "usance (return)",
-    "value": "mesi j alla fatta"
    }
   ]
  },
@@ -1529,27 +1662,6 @@
     "to": "Barcelona",
     "what": "quintals to one carica of 12 rove",
     "value": "q(u)intari 1 3/5"
-   }
-  ]
- },
- {
-  "a": "Valencia",
-  "b": "Venice",
-  "count": 2,
-  "examples": [
-   {
-    "page": "014",
-    "from": "Valenza",
-    "to": "Vinegra",
-    "what": "weight (36 of Valencia per migliaio)",
-    "value": "36"
-   },
-   {
-    "page": "031",
-    "from": "balanza",
-    "to": "Vinegia",
-    "what": "weight",
-    "value": "lb 4[2]5"
    }
   ]
  },
@@ -2093,16 +2205,16 @@
   ]
  },
  {
-  "a": "Montpellier",
-  "b": "Venice",
+  "a": "Barbary",
+  "b": "Majorca",
   "count": 1,
   "examples": [
    {
-    "page": "014",
-    "from": "Vinegra",
-    "to": "Monpolieri",
-    "what": "weight (marscio greater by 2%)",
-    "value": "+2%"
+    "page": "017",
+    "from": "Barbary",
+    "to": "Majorca",
+    "what": "Barbary quintal in Majorcan pounds",
+    "value": "q(u)intare barberescho che lb 117 di Maiolicha"
    }
   ]
  },
@@ -2114,9 +2226,9 @@
    {
     "page": "017",
     "from": "Tortosa",
-    "to": "Maiolica",
-    "what": "weight (cantar)",
-    "value": "7 1/4"
+    "to": "Majorca",
+    "what": "cafís of grain",
+    "value": "q(u)artini(?) 7 1/2"
    }
   ]
  },
@@ -2127,10 +2239,52 @@
   "examples": [
    {
     "page": "017",
-    "from": "Marsilia",
-    "to": "Maiolica",
-    "what": "weight (cantar)",
-    "value": "7 1/4"
+    "from": "Marseille",
+    "to": "Majorca",
+    "what": "five setiers (of grain)",
+    "value": "q(u)artini(?) 7 1/2"
+   }
+  ]
+ },
+ {
+  "a": "Majorca",
+  "b": "Sicily",
+  "count": 1,
+  "examples": [
+   {
+    "page": "017",
+    "from": "Sicily",
+    "to": "Majorca",
+    "what": "general salma of 16 tomoli",
+    "value": "q(u)artini 3 3/4"
+   }
+  ]
+ },
+ {
+  "a": "Ibiza",
+  "b": "Majorca",
+  "count": 1,
+  "examples": [
+   {
+    "page": "017",
+    "from": "Ibiza",
+    "to": "Majorca",
+    "what": "modí of salt",
+    "value": "q(u)artini(?) 10 1/2; weighs q(u)intari 33 i(n) 34"
+   }
+  ]
+ },
+ {
+  "a": "Majorca",
+  "b": "Minorca",
+  "count": 1,
+  "examples": [
+   {
+    "page": "017",
+    "from": "Minorca",
+    "to": "Majorca",
+    "what": "wool quintal of 4 rove",
+    "value": "lb 104 di Maiolicha"
    }
   ]
  },
@@ -2142,9 +2296,9 @@
    {
     "page": "017",
     "from": "Minorca",
-    "to": "Fiorenza",
-    "what": "weight (quintale -> libbre)",
-    "value": "lib. 100 netto"
+    "to": "Florence",
+    "what": "quintal of Minorcan wool, net",
+    "value": "lb cento venti netto"
    }
   ]
  },
