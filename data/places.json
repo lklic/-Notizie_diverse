@@ -5,7 +5,7 @@
   "lon": 11.2558,
   "region": "Tuscany",
   "kind": "city",
-  "count": 38,
+  "count": 41,
   "pages": [
    "005",
    "010",
@@ -13,6 +13,7 @@
    "017",
    "018",
    "021",
+   "022",
    "023",
    "024",
    "025",
@@ -55,11 +56,11 @@
    "Firenze / firenze"
   ],
   "roles": {
-   "origin": 5,
-   "destination": 2,
-   "market": 16,
-   "pivot": 11,
-   "mentioned": 4
+   "origin": 6,
+   "destination": 3,
+   "market": 15,
+   "mentioned": 6,
+   "pivot": 11
   }
  },
  {
@@ -104,18 +105,18 @@
   ],
   "originals": [
    "Barzalona",
-   "Barzalona / abarzalona / 'nbarzalona",
-   "Barzalona / abonzalona / mbonzalona",
    "Barzalonetta[?]",
    "Inbarçalona / barçalona",
-   "abarzalona / fi barzona"
+   "abarzalona / fi barzona",
+   "adbonzalonesi (Barzalonesi)",
+   "barzalo(na)"
   ],
   "roles": {
-   "market": 21,
+   "market": 22,
    "destination": 3,
    "mentioned": 2,
-   "pivot": 4,
-   "origin": 2
+   "origin": 2,
+   "pivot": 3
   }
  },
  {
@@ -124,12 +125,13 @@
   "lon": 10.4017,
   "region": "Tuscany",
   "kind": "city",
-  "count": 24,
+  "count": 26,
   "pages": [
    "010",
    "012",
    "018",
    "021",
+   "022",
    "023",
    "024",
    "025",
@@ -153,18 +155,18 @@
   ],
   "originals": [
    "Inpisa",
-   "Jnpisa",
    "Pisa",
    "Pisa[na] / porto Pisano",
    "apisa / Jnpisa / pisano",
-   "di pisa[?]"
+   "di pisa[?]",
+   "dipisa / episa"
   ],
   "roles": {
-   "destination": 1,
+   "destination": 3,
    "market": 9,
-   "mentioned": 7,
+   "origin": 4,
    "pivot": 5,
-   "origin": 2
+   "mentioned": 5
   }
  },
  {
@@ -173,10 +175,11 @@
   "lon": 8.9463,
   "region": "Liguria",
   "kind": "city",
-  "count": 22,
+  "count": 23,
   "pages": [
    "012",
    "013",
+   "018",
    "023",
    "024",
    "031",
@@ -205,7 +208,7 @@
    "Gienova / gienova"
   ],
   "roles": {
-   "mentioned": 3,
+   "mentioned": 4,
    "market": 12,
    "origin": 2,
    "pivot": 5
@@ -378,8 +381,8 @@
    "melanesi"
   ],
   "roles": {
-   "origin": 4,
-   "mentioned": 3,
+   "origin": 5,
+   "mentioned": 2,
    "market": 10,
    "pivot": 2
   }
@@ -390,7 +393,7 @@
   "lon": -0.3763,
   "region": "Spain",
   "kind": "city",
-  "count": 18,
+  "count": 19,
   "pages": [
    "005",
    "007",
@@ -412,17 +415,57 @@
   ],
   "originals": [
    "Valenza",
-   "Valenza / dbalenza",
    "Vall(e)nza / Valenza",
    "balanza",
    "v(alenz)a",
-   "valenza"
+   "valenza",
+   "valenza / davignona[?]"
   ],
   "roles": {
    "mentioned": 1,
    "destination": 3,
-   "market": 11,
+   "market": 12,
    "origin": 3
+  }
+ },
+ {
+  "name": "Venice",
+  "lat": 45.4408,
+  "lon": 12.3155,
+  "region": "Italy",
+  "kind": "city",
+  "count": 19,
+  "pages": [
+   "014",
+   "015",
+   "021",
+   "022",
+   "031",
+   "032",
+   "033",
+   "034",
+   "035",
+   "036",
+   "037",
+   "039",
+   "040",
+   "045",
+   "050",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Invinegia",
+   "Vinegia",
+   "avengia",
+   "avinegia",
+   "d(i) vinegia",
+   "romania"
+  ],
+  "roles": {
+   "market": 11,
+   "mentioned": 4,
+   "origin": 4
   }
  },
  {
@@ -431,10 +474,9 @@
   "lon": 14.2681,
   "region": "Italy",
   "kind": "city",
-  "count": 18,
+  "count": 17,
   "pages": [
    "014",
-   "021",
    "023",
    "025",
    "032",
@@ -460,85 +502,8 @@
   ],
   "roles": {
    "market": 13,
-   "origin": 3,
+   "origin": 2,
    "pivot": 2
-  }
- },
- {
-  "name": "Venice",
-  "lat": 45.4408,
-  "lon": 12.3155,
-  "region": "Italy",
-  "kind": "city",
-  "count": 17,
-  "pages": [
-   "014",
-   "015",
-   "031",
-   "032",
-   "033",
-   "034",
-   "035",
-   "036",
-   "037",
-   "039",
-   "040",
-   "045",
-   "050",
-   "051",
-   "052"
-  ],
-  "originals": [
-   "Invinegia",
-   "Vinegia",
-   "avengia",
-   "avinegia",
-   "d(i) vinegia",
-   "romania"
-  ],
-  "roles": {
-   "market": 11,
-   "mentioned": 3,
-   "origin": 3
-  }
- },
- {
-  "name": "Catalonia",
-  "lat": 41.7,
-  "lon": 1.7,
-  "region": "Catalonia",
-  "kind": "region",
-  "count": 16,
-  "pages": [
-   "005",
-   "006",
-   "019",
-   "020",
-   "021",
-   "023",
-   "024",
-   "034",
-   "038",
-   "040",
-   "042",
-   "047",
-   "052",
-   "059"
-  ],
-  "originals": [
-   "Calonza",
-   "Chatalogna",
-   "achalca",
-   "argatalogma[?] / dischatalogna",
-   "chalonh",
-   "chatalameschi"
-  ],
-  "roles": {
-   "mentioned": 4,
-   "destination": 1,
-   "origin": 7,
-   "market": 3,
-   "pivot": 1
   }
  },
  {
@@ -620,12 +585,51 @@
   }
  },
  {
+  "name": "Catalonia",
+  "lat": 41.7,
+  "lon": 1.7,
+  "region": "Catalonia",
+  "kind": "region",
+  "count": 14,
+  "pages": [
+   "005",
+   "006",
+   "019",
+   "020",
+   "021",
+   "023",
+   "024",
+   "034",
+   "038",
+   "040",
+   "042",
+   "047",
+   "052",
+   "059"
+  ],
+  "originals": [
+   "Calonza",
+   "Chatalogna",
+   "argatalogma[?] / dischatalogna",
+   "chatalaneschi",
+   "chatalogna",
+   "chatalognia"
+  ],
+  "roles": {
+   "mentioned": 2,
+   "destination": 1,
+   "origin": 7,
+   "market": 3,
+   "pivot": 1
+  }
+ },
+ {
   "name": "Alexandria",
   "lat": 31.2001,
   "lon": 29.9187,
   "region": "Egypt",
   "kind": "city",
-  "count": 14,
+  "count": 13,
   "pages": [
    "021",
    "022",
@@ -650,44 +654,43 @@
   ],
   "roles": {
    "origin": 4,
-   "market": 6,
-   "mentioned": 2,
+   "destination": 1,
+   "mentioned": 1,
+   "market": 5,
    "pivot": 2
   }
  },
  {
-  "name": "London",
-  "lat": 51.5074,
-  "lon": -0.1278,
-  "region": "England",
+  "name": "Gaeta",
+  "lat": 41.2134,
+  "lon": 13.5713,
+  "region": "Italy",
   "kind": "city",
-  "count": 12,
+  "count": 11,
   "pages": [
-   "022",
-   "025",
-   "028",
-   "029",
-   "035",
-   "040",
+   "010",
+   "014",
+   "018",
+   "034",
+   "039",
    "041",
    "042",
-   "049",
-   "050",
+   "043",
+   "053",
    "055",
-   "056"
+   "063"
   ],
   "originals": [
-   "London[a]",
-   "Londra",
-   "elondruo",
-   "londra",
-   "ɉlondia / bondria / allabnghra"
+   "Gaeta",
+   "chaeta / ghaeta",
+   "gaeta",
+   "ghacta",
+   "ghaeta"
   ],
   "roles": {
-   "pivot": 2,
-   "origin": 3,
    "destination": 1,
-   "market": 6
+   "market": 8,
+   "mentioned": 2
   }
  },
  {
@@ -726,12 +729,75 @@
   }
  },
  {
+  "name": "London",
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "region": "England",
+  "kind": "city",
+  "count": 11,
+  "pages": [
+   "025",
+   "028",
+   "029",
+   "035",
+   "040",
+   "041",
+   "042",
+   "049",
+   "050",
+   "055",
+   "056"
+  ],
+  "originals": [
+   "London[a]",
+   "Londra",
+   "londra",
+   "ɉlondia / bondria / allabnghra"
+  ],
+  "roles": {
+   "origin": 3,
+   "destination": 1,
+   "market": 6,
+   "pivot": 1
+  }
+ },
+ {
+  "name": "Seville",
+  "lat": 37.3891,
+  "lon": -5.9845,
+  "region": "Spain",
+  "kind": "city",
+  "count": 10,
+  "pages": [
+   "018",
+   "023",
+   "032",
+   "037",
+   "040",
+   "048",
+   "052",
+   "055"
+  ],
+  "originals": [
+   "Cibilia",
+   "Cibilia / sibilia",
+   "Insibiha / disibilia",
+   "Sibilia",
+   "disibilia",
+   "d’sivilla"
+  ],
+  "roles": {
+   "market": 9,
+   "origin": 1
+  }
+ },
+ {
   "name": "Flanders",
   "lat": 51.05,
   "lon": 3.73,
   "region": "Low Countries",
   "kind": "region",
-  "count": 11,
+  "count": 10,
   "pages": [
    "022",
    "024",
@@ -753,41 +819,10 @@
    "fiandra / fiomgho / ɉlonda"
   ],
   "roles": {
-   "origin": 3,
-   "market": 5,
-   "mentioned": 3
-  }
- },
- {
-  "name": "Gaeta",
-  "lat": 41.2134,
-  "lon": 13.5713,
-  "region": "Italy",
-  "kind": "city",
-  "count": 10,
-  "pages": [
-   "010",
-   "014",
-   "034",
-   "039",
-   "041",
-   "042",
-   "043",
-   "053",
-   "055",
-   "063"
-  ],
-  "originals": [
-   "Gaeta",
-   "chaeta / ghaeta",
-   "gaeta",
-   "ghacta",
-   "ghaeta"
-  ],
-  "roles": {
    "destination": 1,
-   "market": 8,
-   "mentioned": 1
+   "market": 4,
+   "origin": 2,
+   "mentioned": 3
   }
  },
  {
@@ -945,36 +980,6 @@
   }
  },
  {
-  "name": "Seville",
-  "lat": 37.3891,
-  "lon": -5.9845,
-  "region": "Spain",
-  "kind": "city",
-  "count": 9,
-  "pages": [
-   "018",
-   "023",
-   "032",
-   "037",
-   "040",
-   "048",
-   "052",
-   "055"
-  ],
-  "originals": [
-   "Cibilia",
-   "Cibilia / sibilia",
-   "Insibiha / disibilia",
-   "Sibilia",
-   "disibilia",
-   "d’sivilla"
-  ],
-  "roles": {
-   "market": 8,
-   "origin": 1
-  }
- },
- {
   "name": "Germany",
   "lat": 50.5,
   "lon": 10.0,
@@ -1054,17 +1059,17 @@
   ],
   "originals": [
    "Damascho",
-   "Domaskho / ddomaskho / abdomaskho",
+   "Domascho / domascho",
    "almaschio",
    "damaghuiesa[?]",
    "damascho / damaschin",
    "damasso"
   ],
   "roles": {
-   "pivot": 3,
+   "market": 3,
    "mentioned": 2,
    "origin": 1,
-   "market": 2
+   "pivot": 2
   }
  },
  {
@@ -1180,63 +1185,6 @@
   }
  },
  {
-  "name": "Perpignan",
-  "lat": 42.6986,
-  "lon": 2.8956,
-  "region": "France",
-  "kind": "city",
-  "count": 6,
-  "pages": [
-   "010",
-   "021",
-   "025",
-   "026",
-   "030",
-   "050"
-  ],
-  "originals": [
-   "Di Perlugio",
-   "p(er)l[i]mnera",
-   "p(er)pignano",
-   "p(er)pignano / p(er)pignanj",
-   "pirpigniano(?) / p(er)pigniano",
-   "ppanony brionelli"
-  ],
-  "roles": {
-   "market": 3,
-   "origin": 2,
-   "mentioned": 1
-  }
- },
- {
-  "name": "France",
-  "lat": 47.0,
-  "lon": 2.5,
-  "region": "France",
-  "kind": "region",
-  "count": 6,
-  "pages": [
-   "010",
-   "021",
-   "025",
-   "028",
-   "040",
-   "052"
-  ],
-  "originals": [
-   "Fra(n)cia",
-   "Francia",
-   "Fre[n]ce",
-   "francia",
-   "usfrane"
-  ],
-  "roles": {
-   "origin": 1,
-   "mentioned": 3,
-   "market": 2
-  }
- },
- {
   "name": "Levant",
   "lat": 34.0,
   "lon": 36.0,
@@ -1262,6 +1210,34 @@
    "destination": 1,
    "mentioned": 4,
    "origin": 1
+  }
+ },
+ {
+  "name": "Cyprus",
+  "lat": 35.0,
+  "lon": 33.4,
+  "region": "Levant",
+  "kind": "island",
+  "count": 6,
+  "pages": [
+   "021",
+   "024",
+   "038",
+   "039",
+   "052"
+  ],
+  "originals": [
+   "Cipri",
+   "cipi",
+   "cipri",
+   "di sipri",
+   "lisola dazipri"
+  ],
+  "roles": {
+   "market": 2,
+   "origin": 2,
+   "mentioned": 1,
+   "pivot": 1
   }
  },
  {
@@ -1292,55 +1268,79 @@
   }
  },
  {
-  "name": "Cyprus",
-  "lat": 35.0,
-  "lon": 33.4,
-  "region": "Levant",
-  "kind": "island",
+  "name": "Perpignan",
+  "lat": 42.6986,
+  "lon": 2.8956,
+  "region": "France",
+  "kind": "city",
   "count": 5,
   "pages": [
-   "020",
-   "024",
-   "038",
-   "039",
-   "052"
+   "010",
+   "025",
+   "026",
+   "030",
+   "050"
   ],
   "originals": [
-   "Cipri",
-   "cipri",
-   "di sipri",
-   "lippiano[?]",
-   "lisola dazipri"
+   "Di Perlugio",
+   "p(er)l[i]mnera",
+   "p(er)pignano",
+   "p(er)pignano / p(er)pignanj",
+   "pirpigniano(?) / p(er)pigniano"
   ],
   "roles": {
-   "mentioned": 2,
+   "market": 3,
    "origin": 1,
-   "market": 1,
-   "pivot": 1
+   "mentioned": 1
   }
  },
  {
-  "name": "Romania (Byzantine Levant)",
-  "lat": 40.5,
-  "lon": 26.5,
-  "region": "Aegean",
+  "name": "France",
+  "lat": 47.0,
+  "lon": 2.5,
+  "region": "France",
   "kind": "region",
   "count": 5,
   "pages": [
-   "021",
-   "038",
-   "050",
-   "053"
+   "010",
+   "025",
+   "028",
+   "040",
+   "052"
   ],
   "originals": [
-   "di romania",
-   "peromomia / thomania",
-   "romania",
-   "romanìa"
+   "Fra(n)cia",
+   "Francia",
+   "Fre[n]ce",
+   "francia"
   ],
   "roles": {
-   "market": 4,
-   "origin": 1
+   "origin": 1,
+   "mentioned": 2,
+   "market": 2
+  }
+ },
+ {
+  "name": "Ibiza",
+  "lat": 38.9067,
+  "lon": 1.4206,
+  "region": "Balearics",
+  "kind": "island",
+  "count": 5,
+  "pages": [
+   "017",
+   "018",
+   "038"
+  ],
+  "originals": [
+   "Eviza",
+   "d'Ieviza",
+   "d'Iviza[?]",
+   "deviza",
+   "dieviza"
+  ],
+  "roles": {
+   "origin": 5
   }
  },
  {
@@ -1436,26 +1436,26 @@
   }
  },
  {
-  "name": "Ibiza",
-  "lat": 38.9067,
-  "lon": 1.4206,
-  "region": "Balearics",
-  "kind": "island",
+  "name": "Romania (Byzantine Levant)",
+  "lat": 40.5,
+  "lon": 26.5,
+  "region": "Aegean",
+  "kind": "region",
   "count": 4,
   "pages": [
-   "017",
-   "018",
-   "038"
+   "021",
+   "038",
+   "050",
+   "053"
   ],
   "originals": [
-   "Bya / di loya",
-   "Eviza",
-   "d'Ieviza",
-   "d'Iviza[?]"
+   "di romania",
+   "romania",
+   "romanìa"
   ],
   "roles": {
-   "origin": 3,
-   "market": 1
+   "market": 3,
+   "origin": 1
   }
  },
  {
@@ -1655,6 +1655,27 @@
   }
  },
  {
+  "name": "Tunis",
+  "lat": 36.8065,
+  "lon": 10.1815,
+  "region": "North Africa",
+  "kind": "city",
+  "count": 3,
+  "pages": [
+   "017",
+   "022",
+   "033"
+  ],
+  "originals": [
+   "tunizi"
+  ],
+  "roles": {
+   "origin": 1,
+   "market": 1,
+   "mentioned": 1
+  }
+ },
+ {
   "name": "Marseille",
   "lat": 43.2965,
   "lon": 5.3698,
@@ -1674,6 +1695,71 @@
   "roles": {
    "mentioned": 1,
    "origin": 1,
+   "market": 1
+  }
+ },
+ {
+  "name": "Caffa (Feodosia)",
+  "lat": 45.0319,
+  "lon": 35.3824,
+  "region": "Black Sea",
+  "kind": "city",
+  "count": 3,
+  "pages": [
+   "021",
+   "037",
+   "040"
+  ],
+  "originals": [
+   "Chaffa",
+   "In chaffa",
+   "chaffa"
+  ],
+  "roles": {
+   "destination": 1,
+   "market": 2
+  }
+ },
+ {
+  "name": "Turkey",
+  "lat": 39.0,
+  "lon": 35.0,
+  "region": "Anatolia",
+  "kind": "region",
+  "count": 3,
+  "pages": [
+   "021",
+   "031",
+   "038"
+  ],
+  "originals": [
+   "turchescho",
+   "turchesco",
+   "turchiessi"
+  ],
+  "roles": {
+   "origin": 3
+  }
+ },
+ {
+  "name": "Syria",
+  "lat": 35.0,
+  "lon": 38.0,
+  "region": "Levant",
+  "kind": "region",
+  "count": 3,
+  "pages": [
+   "021",
+   "038",
+   "053"
+  ],
+  "originals": [
+   "soria",
+   "soriana",
+   "soriani"
+  ],
+  "roles": {
+   "origin": 2,
    "market": 1
   }
  },
@@ -1845,25 +1931,6 @@
   }
  },
  {
-  "name": "Tunis",
-  "lat": 36.8065,
-  "lon": 10.1815,
-  "region": "North Africa",
-  "kind": "city",
-  "count": 2,
-  "pages": [
-   "017",
-   "033"
-  ],
-  "originals": [
-   "tunizi"
-  ],
-  "roles": {
-   "origin": 1,
-   "mentioned": 1
-  }
- },
- {
   "name": "Algiers",
   "lat": 36.7538,
   "lon": 3.0588,
@@ -1898,6 +1965,65 @@
   ],
   "roles": {
    "origin": 2
+  }
+ },
+ {
+  "name": "Beirut",
+  "lat": 33.8938,
+  "lon": 35.5018,
+  "region": "Levant",
+  "kind": "city",
+  "count": 2,
+  "pages": [
+   "020",
+   "035"
+  ],
+  "originals": [
+   "Baruti",
+   "baruti"
+  ],
+  "roles": {
+   "market": 1,
+   "origin": 1
+  }
+ },
+ {
+  "name": "Istanbul (Constantinople)",
+  "lat": 41.0082,
+  "lon": 28.9784,
+  "region": "Anatolia",
+  "kind": "city",
+  "count": 2,
+  "pages": [
+   "021",
+   "039"
+  ],
+  "originals": [
+   "costantinopoli",
+   "ghostantinopoli"
+  ],
+  "roles": {
+   "market": 2
+  }
+ },
+ {
+  "name": "Chios",
+  "lat": 38.368,
+  "lon": 26.136,
+  "region": "Aegean",
+  "kind": "island",
+  "count": 2,
+  "pages": [
+   "021",
+   "039"
+  ],
+  "originals": [
+   "Scio",
+   "asno"
+  ],
+  "roles": {
+   "market": 1,
+   "mentioned": 1
   }
  },
  {
@@ -1999,25 +2125,6 @@
   }
  },
  {
-  "name": "Turkey",
-  "lat": 39.0,
-  "lon": 35.0,
-  "region": "Anatolia",
-  "kind": "region",
-  "count": 2,
-  "pages": [
-   "031",
-   "038"
-  ],
-  "originals": [
-   "turchescho",
-   "turchesco"
-  ],
-  "roles": {
-   "origin": 2
-  }
- },
- {
   "name": "Tuscany",
   "lat": 43.4,
   "lon": 11.2,
@@ -2093,45 +2200,6 @@
   "roles": {
    "origin": 1,
    "mentioned": 1
-  }
- },
- {
-  "name": "Caffa (Feodosia)",
-  "lat": 45.0319,
-  "lon": 35.3824,
-  "region": "Black Sea",
-  "kind": "city",
-  "count": 2,
-  "pages": [
-   "037",
-   "040"
-  ],
-  "originals": [
-   "In chaffa",
-   "chaffa"
-  ],
-  "roles": {
-   "market": 2
-  }
- },
- {
-  "name": "Syria",
-  "lat": 35.0,
-  "lon": 38.0,
-  "region": "Levant",
-  "kind": "region",
-  "count": 2,
-  "pages": [
-   "038",
-   "053"
-  ],
-  "originals": [
-   "soria",
-   "soriana"
-  ],
-  "roles": {
-   "origin": 1,
-   "market": 1
   }
  },
  {
@@ -2386,74 +2454,6 @@
   }
  },
  {
-  "name": "Istanbul (Constantinople/Pera)",
-  "lat": 41.0082,
-  "lon": 28.9784,
-  "region": "Anatolia",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "missopontinopoli"
-  ],
-  "roles": {
-   "pivot": 1
-  }
- },
- {
-  "name": "Thessaloniki (Salonika)",
-  "lat": 40.6401,
-  "lon": 22.9444,
-  "region": "Aegean",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "ssalomonchi"
-  ],
-  "roles": {
-   "origin": 1
-  }
- },
- {
-  "name": "Cordoba",
-  "lat": 37.8882,
-  "lon": -4.7794,
-  "region": "Spain",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "dordovera"
-  ],
-  "roles": {
-   "mentioned": 1
-  }
- },
- {
-  "name": "Calais",
-  "lat": 50.9513,
-  "lon": 1.8587,
-  "region": "France",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "gallesono / di gallo"
-  ],
-  "roles": {
-   "mentioned": 1
-  }
- },
- {
   "name": "Cagliari",
   "lat": 39.2238,
   "lon": 9.1217,
@@ -2655,23 +2655,6 @@
   ],
   "roles": {
    "market": 1
-  }
- },
- {
-  "name": "Beirut",
-  "lat": 33.8938,
-  "lon": 35.5018,
-  "region": "Levant",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "Baruti"
-  ],
-  "roles": {
-   "origin": 1
   }
  },
  {
@@ -2879,23 +2862,6 @@
   }
  },
  {
-  "name": "Istanbul (Constantinople)",
-  "lat": 41.0082,
-  "lon": 28.9784,
-  "region": "Anatolia",
-  "kind": "city",
-  "count": 1,
-  "pages": [
-   "039"
-  ],
-  "originals": [
-   "costantinopoli"
-  ],
-  "roles": {
-   "market": 1
-  }
- },
- {
   "name": "Mytilene (Lesbos)",
   "lat": 39.11,
   "lon": 26.555,
@@ -2910,23 +2876,6 @@
   ],
   "roles": {
    "market": 1
-  }
- },
- {
-  "name": "Chios",
-  "lat": 38.368,
-  "lon": 26.136,
-  "region": "Aegean",
-  "kind": "island",
-  "count": 1,
-  "pages": [
-   "039"
-  ],
-  "originals": [
-   "asno"
-  ],
-  "roles": {
-   "mentioned": 1
   }
  },
  {

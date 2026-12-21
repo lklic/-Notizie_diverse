@@ -42,6 +42,48 @@
   ]
  },
  {
+  "a": "Barcelona",
+  "b": "Florence",
+  "count": 10,
+  "examples": [
+   {
+    "page": "005",
+    "from": "Florence",
+    "to": "Barcelona",
+    "what": "Florentine cloth with allowances",
+    "value": "ca(nne) 17 7/8"
+   },
+   {
+    "page": "012",
+    "from": "Florence",
+    "to": "Barcelona",
+    "what": "braccio di lavoro",
+    "value": "palmi tre"
+   },
+   {
+    "page": "012",
+    "from": "Florence",
+    "to": "Barcelona",
+    "what": "pound",
+    "value": "libre 1 1/5 = lb una"
+   },
+   {
+    "page": "012",
+    "from": "Barcelona",
+    "to": "Florence",
+    "what": "quintal of wool",
+    "value": "lb 140 i(n) 142 netta"
+   },
+   {
+    "page": "018",
+    "from": "Barcelona",
+    "to": "Florence",
+    "what": "exchange: s 30 barcelonesi vs florins",
+    "value": "s xxx barzalo(nesi) ... picchola chosa meno d(i) fl due"
+   }
+  ]
+ },
+ {
   "a": "Florence",
   "b": "Genoa",
   "count": 10,
@@ -80,48 +122,6 @@
     "to": "Genova",
     "what": "oil measure (ogno = staia 24)",
     "value": "staia 24"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Florence",
-  "count": 9,
-  "examples": [
-   {
-    "page": "005",
-    "from": "Florence",
-    "to": "Barcelona",
-    "what": "Florentine cloth with allowances",
-    "value": "ca(nne) 17 7/8"
-   },
-   {
-    "page": "012",
-    "from": "Florence",
-    "to": "Barcelona",
-    "what": "braccio di lavoro",
-    "value": "palmi tre"
-   },
-   {
-    "page": "012",
-    "from": "Florence",
-    "to": "Barcelona",
-    "what": "pound",
-    "value": "libre 1 1/5 = lb una"
-   },
-   {
-    "page": "012",
-    "from": "Barcelona",
-    "to": "Florence",
-    "what": "quintal of wool",
-    "value": "lb 140 i(n) 142 netta"
-   },
-   {
-    "page": "018",
-    "from": "Florence",
-    "to": "Barcelona",
-    "what": "measure conversion",
-    "value": "2¼"
    }
   ]
  },
@@ -181,10 +181,10 @@
    },
    {
     "page": "018",
-    "from": "Valenza",
+    "from": "Valencia",
     "to": "Florence",
-    "what": "measure (carisso)",
-    "value": "otto (8)"
+    "what": "grain: 1 cafisso in staia",
+    "value": "staia otto"
    },
    {
     "page": "024",
@@ -248,6 +248,48 @@
     "to": "Barcelona",
     "what": "dicina (ten) of mene",
     "value": "lb 18 on(ce) 9"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Damascus",
+  "count": 8,
+  "examples": [
+   {
+    "page": "020",
+    "from": "Damascus",
+    "to": "Barcelona",
+    "what": "quintal (goods that do not lose weight, 5 per cent tare)",
+    "value": "rove 17 lb 12"
+   },
+   {
+    "page": "020",
+    "from": "Damascus",
+    "to": "Barcelona",
+    "what": "hundred of pesi (1/6 rotl)",
+    "value": "oncie 9 di q(u)intare"
+   },
+   {
+    "page": "020",
+    "from": "Damascus",
+    "to": "Barcelona",
+    "what": "saggi to one ounce of the mark",
+    "value": "saggi 6 2/3 = oncia 1"
+   },
+   {
+    "page": "020",
+    "from": "Barcelona",
+    "to": "Damascus",
+    "what": "ounces of the mark to a hundred of pesi",
+    "value": "Oncie 10 1/3"
+   },
+   {
+    "page": "020",
+    "from": "Damascus",
+    "to": "Barcelona",
+    "what": "picco (cloth length)",
+    "value": "palmi 2 4/5"
    }
   ]
  },
@@ -552,10 +594,10 @@
   "examples": [
    {
     "page": "018",
-    "from": "Sibilia",
+    "from": "Seville",
     "to": "Florence",
-    "what": "measure",
-    "value": "torna ventidue (22)"
+    "what": "grain: 1 cafisso in staia",
+    "value": "staia ventidue"
    },
    {
     "page": "023",
@@ -584,48 +626,6 @@
     "to": "Firenze",
     "what": "exchange usance",
     "value": "g xpp̄ vista"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Valencia",
-  "count": 5,
-  "examples": [
-   {
-    "page": "018",
-    "from": "Valenza",
-    "to": "Barcelona",
-    "what": "capacity measure (robe / arroba)",
-    "value": "12 robe ch(e) 30; larger by 12"
-   },
-   {
-    "page": "018",
-    "from": "Valenza",
-    "to": "Barcelona",
-    "what": "large measure",
-    "value": "ch(e) 36 allardo"
-   },
-   {
-    "page": "018",
-    "from": "Valenza",
-    "to": "Barcelona",
-    "what": "measure (carisso) to convert",
-    "value": "quartetti 2½"
-   },
-   {
-    "page": "018",
-    "from": "Valenza",
-    "to": "Barcelona",
-    "what": "freight/charge on goods up to delivery",
-    "value": null
-   },
-   {
-    "page": "031",
-    "from": "balanza",
-    "to": "Barzalona",
-    "what": "weight",
-    "value": "lb 300"
    }
   ]
  },
@@ -1046,6 +1046,41 @@
     "to": "Parigi",
     "what": "usance (return)",
     "value": "mesi j alla fatta"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Valencia",
+  "count": 4,
+  "examples": [
+   {
+    "page": "018",
+    "from": "Valencia",
+    "to": "Barcelona",
+    "what": "charicha of Valencia larger than Barcelona's",
+    "value": "lb x in circha d(i) valenza"
+   },
+   {
+    "page": "018",
+    "from": "Valencia",
+    "to": "Barcelona",
+    "what": "silver mark of Valencia larger",
+    "value": "2 p(er) c(ent)o"
+   },
+   {
+    "page": "018",
+    "from": "Valencia",
+    "to": "Barcelona",
+    "what": "grain: 1 cafisso in quartini",
+    "value": "q(u)artini 2 1/2"
+   },
+   {
+    "page": "031",
+    "from": "balanza",
+    "to": "Barzalona",
+    "what": "weight",
+    "value": "lb 300"
    }
   ]
  },
@@ -1666,23 +1701,44 @@
   ]
  },
  {
-  "a": "Florence",
-  "b": "Ibiza",
+  "a": "Gaeta",
+  "b": "Genoa",
   "count": 2,
   "examples": [
    {
     "page": "018",
-    "from": "Iviza",
-    "to": "Florence",
-    "what": "salt measure via Pisa",
-    "value": "90 e 92 di sale (80)"
+    "from": "Genoa",
+    "to": "Gaeta",
+    "what": "100 Genoese mine (sense doubtful)",
+    "value": "una vendita"
+   },
+   {
+    "page": "055",
+    "from": "Genova",
+    "to": "Gaeta",
+    "what": "exchange usance",
+    "value": "g 15 vista, s'à padovese"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Seville",
+  "count": 2,
+  "examples": [
+   {
+    "page": "018",
+    "from": "Seville",
+    "to": "Barcelona",
+    "what": "rove making one charicha",
+    "value": "Rove x"
    },
    {
     "page": "018",
-    "from": "Iviza",
-    "to": "Florence",
-    "what": "freight/price of salt (nolo)",
-    "value": "due di firenze"
+    "from": "Seville",
+    "to": "Barcelona",
+    "what": "grain: 1 cafisso in quartini",
+    "value": "quartini sette"
    }
   ]
  },
@@ -1704,6 +1760,27 @@
     "to": "Vinegia",
     "what": "weight: cantaro querni",
     "value": "700 lb"
+   }
+  ]
+ },
+ {
+  "a": "Constantinople",
+  "b": "Florence",
+  "count": 2,
+  "examples": [
+   {
+    "page": "021",
+    "from": "Constantinople (Romania)",
+    "to": "Florence / Pisa",
+    "what": "the cantar (chintare) of Romania, net of all wastage",
+    "value": "lb 140"
+   },
+   {
+    "page": "053",
+    "from": "Costantinopoli",
+    "to": "Firenze",
+    "what": "weight (cantaro grosso = Florence pounds)",
+    "value": "lib. 145"
    }
   ]
  },
@@ -2309,24 +2386,38 @@
   "examples": [
    {
     "page": "018",
-    "from": "Iviza",
+    "from": "Ibiza",
     "to": "Barcelona",
-    "what": "salt measure (modno)",
-    "value": "quaretmi 12"
+    "what": "salt: 1 modino in quartini",
+    "value": "quartini 12 d(i) barzalona"
    }
   ]
  },
  {
-  "a": "Barcelona",
-  "b": "Seville",
+  "a": "Genoa",
+  "b": "Ibiza",
   "count": 1,
   "examples": [
    {
     "page": "018",
-    "from": "Sibilia",
-    "to": "Barcelona",
-    "what": "dry measure (fanega/selemini)",
-    "value": "12 fanega; 1 fanega = 12 selemini"
+    "from": "Ibiza",
+    "to": "Genoa",
+    "what": "salt: 1 modino in Genoese mine",
+    "value": "mine 10 1/2 i(n) 11"
+   }
+  ]
+ },
+ {
+  "a": "Ibiza",
+  "b": "Pisa",
+  "count": 1,
+  "examples": [
+   {
+    "page": "018",
+    "from": "Ibiza",
+    "to": "Pisa",
+    "what": "salt: 1 modino in Florentine staia of 80 lb",
+    "value": "staia 50 i(n) 52"
    }
   ]
  },
@@ -2345,16 +2436,30 @@
   ]
  },
  {
-  "a": "Constantinople",
-  "b": "Romania (Byzantine Levant)",
+  "a": "Beirut",
+  "b": "Damascus",
   "count": 1,
   "examples": [
    {
-    "page": "021",
-    "from": "Romania",
-    "to": "Costantinopoli",
-    "what": "goods that sell well",
-    "value": null
+    "page": "020",
+    "from": "Beirut",
+    "to": "Damascus",
+    "what": "quintal of Beirut against that of Damascus",
+    "value": "maggiore 1/5"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Tunis",
+  "count": 1,
+  "examples": [
+   {
+    "page": "022",
+    "from": "Florence",
+    "to": "Tunis",
+    "what": "gold florin in giudetti(?)",
+    "value": "el fiorino doro vale giudetti(?) 26 1/2"
    }
   ]
  },
@@ -3157,20 +3262,6 @@
   ]
  },
  {
-  "a": "Constantinople",
-  "b": "Florence",
-  "count": 1,
-  "examples": [
-   {
-    "page": "053",
-    "from": "Costantinopoli",
-    "to": "Firenze",
-    "what": "weight (cantaro grosso = Florence pounds)",
-    "value": "lib. 145"
-   }
-  ]
- },
- {
   "a": "Avignon",
   "b": "Carpentras",
   "count": 1,
@@ -3489,20 +3580,6 @@
     "to": "London",
     "what": "exchange usance",
     "value": "mesi tre fatta, s'à pancese"
-   }
-  ]
- },
- {
-  "a": "Gaeta",
-  "b": "Genoa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Gaeta",
-    "what": "exchange usance",
-    "value": "g 15 vista, s'à padovese"
    }
   ]
  },
