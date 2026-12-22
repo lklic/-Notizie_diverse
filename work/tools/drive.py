@@ -15,10 +15,10 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 WORK = os.path.join(ROOT, 'work')
 PY = os.path.expanduser('~/venvs/kraken/bin/python')   # numpy/PIL/kraken venv
 SA = os.path.expanduser('~/.local/bin/sa') if os.path.exists(os.path.expanduser('~/.local/bin/sa')) else 'sa'
-MAX_INFLIGHT = {'fable': 3, 'astra': 3, 'opus': 2}
-FABLE_PER_DAY = int(os.environ.get('FABLE_PER_DAY', 10))
-ASTRA_PER_DAY = int(os.environ.get('ASTRA_PER_DAY', 30))
-OPUS_PER_DAY = int(os.environ.get('OPUS_PER_DAY', 16))
+MAX_INFLIGHT = {'fable': 10, 'astra': 8, 'opus': 4}   # 2026-12-22: user asked to max out (double usage until Jan 3)
+FABLE_PER_DAY = int(os.environ.get('FABLE_PER_DAY', 400))
+ASTRA_PER_DAY = int(os.environ.get('ASTRA_PER_DAY', 400))
+OPUS_PER_DAY = int(os.environ.get('OPUS_PER_DAY', 200))
 DRY = '--dry' in sys.argv; NOSUB = '--no-submit' in sys.argv
 
 def log(*a):
@@ -167,6 +167,22 @@ for i, n in enumerate(LEAVES):
         if not ex('readings', fam, f'{n}.json'): todo.append((2 + (0 if ex('readings', 'fable' if fam == 'astra' else 'astra', f'{n}.json') else 1), fam, f'read-{fam}-{n}', p_read(n, fam)))
 todo.sort(key=lambda t: (t[0], t[2][-3:]))
 
+
+CLAUDE_SEATS = ['claude:main', 'claude:andrea', 'claude:mirko', 'claude:alessandro', 'claude:gianni']   # 2026-12-22: user: leave gianmarco and remo alone
+_seat_load = {}
+def pick_seat():
+    if not _seat_load:
+        try:
+            for ln in subprocess.run([SA, 'accounts'], capture_output=True, text=True).stdout.splitlines():
+                d = json.loads(ln); a = d.get('account')
+                if a in CLAUDE_SEATS and d.get('available') == 'yes':
+                    r, m = (int(x) for x in d['running'].split('/')); _seat_load[a] = [r, m]
+        except Exception: pass
+        if not _seat_load: _seat_load.update({a: [0, 2] for a in CLAUDE_SEATS})
+    a = min(_seat_load, key=lambda k: _seat_load[k][0] / max(_seat_load[k][1], 1))
+    _seat_load[a][0] += 1
+    return a + '!'
+
 cap = {'fable': FABLE_PER_DAY, 'astra': ASTRA_PER_DAY, 'opus': OPUS_PER_DAY}
 for pri, fam, label, prompt in todo:
     if NOSUB: break
@@ -176,9 +192,9 @@ for pri, fam, label, prompt in todo:
     if any(j.get('state') not in ('failed', 'cancelled') for j in same): continue   # already submitted (running or done)
     if inflight[fam] >= MAX_INFLIGHT[fam] or sub_today[fam] >= cap[fam]: continue
     if fam == 'opus':
-        cmd = [SA, 'submit', '-b', 'claude', '-m', 'opus', '-e', 'high', '-C', ROOT, '-l', label, '-t', '60', '-']
+        cmd = [SA, 'submit', '-b', pick_seat(), '-m', 'opus', '-e', 'high', '-C', ROOT, '-l', label, '-t', '60', '-']
     elif fam == 'fable':
-        cmd = [SA, 'submit', '-b', 'claude', '-m', 'claude-fable-5-2', '-e', 'high', '-C', ROOT, '-l', label, '-t', '180' if label.startswith('hand') else '90', '-']
+        cmd = [SA, 'submit', '-b', pick_seat(), '-m', 'claude-fable-5-2', '-e', 'high', '-C', ROOT, '-l', label, '-t', '180' if label.startswith('hand') else '90', '-']
     else:
         cmd = [SA, 'submit', '-b', 'codex', '-m', 'gpt-6.3-astra', '-e', 'xhigh' if not label.startswith('read') else 'high', '-a', 'write', '-C', ROOT, '-l', label, '-t', '90', '-']
     if DRY: log('DRY submit', label); inflight[fam] += 1; sub_today[fam] += 1; continue
