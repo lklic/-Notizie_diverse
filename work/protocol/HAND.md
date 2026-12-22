@@ -1,4 +1,4 @@
-# Hand-atlas protocol (run once, after every leaf has a settled consensus)
+# Hand-atlas protocol (run once, when most leaves have a settled consensus; use every leaf in work/consensus/merged/)
 
 Goal: a reference sheet of this scribe's letterforms, abbreviations and numerals, so that a final review pass
 reads every doubtful word with knowledge gathered from the whole book.

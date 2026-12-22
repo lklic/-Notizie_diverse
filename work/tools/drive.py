@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 WORK = os.path.join(ROOT, 'work')
 PY = os.path.expanduser('~/venvs/kraken/bin/python')   # numpy/PIL/kraken venv
 SA = os.path.expanduser('~/.local/bin/sa') if os.path.exists(os.path.expanduser('~/.local/bin/sa')) else 'sa'
-MAX_INFLIGHT = {'fable': 10, 'astra': 8, 'opus': 4}   # 2026-12-22: user asked to max out (double usage until Jan 3)
+MAX_INFLIGHT = {'fable': 14, 'astra': 8, 'opus': 4}   # 2026-12-22: user asked to max out (double usage until Jan 3)
 FABLE_PER_DAY = int(os.environ.get('FABLE_PER_DAY', 400))
 ASTRA_PER_DAY = int(os.environ.get('ASTRA_PER_DAY', 400))
 OPUS_PER_DAY = int(os.environ.get('OPUS_PER_DAY', 200))
@@ -149,7 +149,7 @@ if ALL_SETTLED and not ex('reference', 'CONCORDANCE.phase2'):
 
 # ---------------------------------------------------------------- choose work
 todo = []   # (priority, family, label, prompt)
-if ALL_SETTLED and not ex('reference', 'HAND.md'):
+if sum(settled(n) for n in LEAVES) >= 25 and not ex('reference', 'HAND.md'):   # 2026-12-22: start the hand atlas early (enough settled leaves)
     todo.append((0, 'fable', 'hand-fable-all', p_hand()))
 for i, n in enumerate(LEAVES):
     if ALL_SETTLED and ALL_TRANSLATED and ex('reference', 'HAND.md') and not ex('review', f'{n}.json'):
