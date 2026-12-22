@@ -1,0 +1,479 @@
+{
+  "page": "034",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "Grossi d(i) firenze sono a lengha d once 11 d 12",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lengha(?) d'once",
+            "legha(?) d once"
+          ],
+          "chosen": "lengha d once",
+          "why": "After the l loop, the hooked e is followed by two low strokes before the eye of gh, as in en in provenza (6). I keep R1's n and R2's bare d. The d runs into o without an apostrophe."
+        }
+      ],
+      "flag": "The denari sign has an extra loop or retracing. The following 12 is clear."
+    },
+    {
+      "n": 2,
+      "text": "Grossi d(i) pisa e d(i) siena vecchi a on(ce) 11 d 12",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "After the open e there are two short teeth before the loop and deep return of h. The same group is clearer in 13."
+    },
+    {
+      "n": 3,
+      "text": "Grossi d(i) gienova on(ce) 11 d 5",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The 5 has an open upper curve and a single pointed turn into a left-slanting tail."
+    },
+    {
+      "n": 4,
+      "text": "Grossi d(i) papa a once 11 d 2",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 5,
+      "text": "Grossi di provenza a once 11",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 6,
+      "text": "Grossi di provenza nuovi on(ce) 10 d 18",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 7,
+      "text": "Grossi d(i) vinegia e soldini a onc(e) 11 d 6",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The dark 6 has the long rising hook of the last digit in 28."
+    },
+    {
+      "n": 8,
+      "text": "Bolognini d(i) bolognia d(i) ferrara e d(i) papa onc(e) 9 d 19",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bolognia",
+            "bologna"
+          ],
+          "chosen": "bolognia",
+          "why": "Three short downstrokes separate the lower g loop from the closed a. The first two make n and the last i. Compare the longer run in Bolognini immediately to the left."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Aghontani d anchona once 11 d 10",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "d'anchona",
+            "d anchona"
+          ],
+          "chosen": "d anchona",
+          "why": "The cross-stroke of the looped d continues into a. There is no separate mark above the join. The open c before h in anchona contrasts with the small closed eye of gh in Aghontani."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Aghontani d urbino a once 11 d 8",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "d'urbino",
+            "d urbino"
+          ],
+          "chosen": "d urbino",
+          "why": "The d leads directly into the two strokes of u, then a short hooked r and tall b. As in 9 there is no apostrophe."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Reali d(i) barzalona a once 10 d 20",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 12,
+      "text": "Reali d(i) chastiglia once 10 d 22",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chastilia(?)",
+            "chastiglia"
+          ],
+          "chosen": "chastiglia",
+          "why": "A small loop drops below the minim after st and exits high into the separate tall l. This is the reduced g with a high rightward stroke also seen in gienova (23)."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Charlini di napoli vecchi a once 11 d 3",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The two c strokes between e and looped h match 2. Two changes of direction before the long foot distinguish 3 from 2 in 4 and 29."
+    },
+    {
+      "n": 14,
+      "text": "Charlini di napoli nuovi once 11",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 15,
+      "text": "Charlini di cicilia a once 10 d 20",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "cicilia",
+            "[...]lia"
+          ],
+          "chosen": "cicilia",
+          "why": "After the i of di, two successive pairs each have a short hooked stroke and a minim before the high loop of l. The clear -ia and the Cicilia entry at 10 d 20 in LEXICON §1.2 support this reading."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "+ Lavorasi p(er) orafi",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Centred heading with a cross. The stroke across p is below the line."
+    },
+    {
+      "n": 17,
+      "text": "A firenze e a pisa a once 10 d 12",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 18,
+      "text": "A siena once 9 d 12",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 19,
+      "text": "A bolognia once 9 d 19",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bolognia",
+            "bologna"
+          ],
+          "chosen": "bolognia",
+          "why": "Three distinct arches follow the second loop of g before a. Compare the two strokes of n between a and o in melano below."
+        }
+      ],
+      "flag": "The same 9 d 19 appears with Bolognini in 8."
+    },
+    {
+      "n": 20,
+      "text": "A melano once 7",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "A separate horizontal filler follows 7."
+    },
+    {
+      "n": 21,
+      "text": "A vinegia once 11",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 22,
+      "text": "A perugia a once 8",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 23,
+      "text": "A gienova once 11",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The A starts left of the box and joins the low loop of g. Both are visible in the wider view."
+    },
+    {
+      "n": 24,
+      "text": "A vignione e p(er) tutta provenza on(ce) 11",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "A vignone",
+            "Avignone"
+          ],
+          "chosen": "A vignione",
+          "why": "The large A joins the name just as in 19 and 23. The name occurs without A in 34 and 36. Three minims stand between the g loop and o here, giving ni."
+        }
+      ],
+      "flag": "Both readers omit the i after gn. The entry stroke of v makes a double loop like the v of gienova above."
+    },
+    {
+      "n": 25,
+      "text": "A parigi e p(er) tutta francia a onc(e) 11",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 26,
+      "text": "In ninghilterra(?) e ffiandra once 11",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "n ninghilterra(?)",
+            "In inghilterra"
+          ],
+          "chosen": "In ninghilterra(?)",
+          "why": "The large I and a separate n with a low sweeping return begin this line. Five further minims in groups of three and two precede gh. I retain the apparent extra n, though the long join makes the division less certain."
+        }
+      ],
+      "flag": "The I beside fragment 27 is transcribed here once."
+    },
+    {
+      "n": 27,
+      "text": "",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "I",
+            ""
+          ],
+          "chosen": "",
+          "why": "The narrow strip is beside the lower curve of I. In the full line the loop rises to the head of the same initial in 26."
+        }
+      ],
+      "flag": "Fragment of the region around line 26. No independent text."
+    },
+    {
+      "n": 28,
+      "text": "Chatalognia e spagnia a once 10 d 16",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Chatalognia",
+            "Chatalogna"
+          ],
+          "chosen": "Chatalognia",
+          "why": "The g has a round lower loop. From its right edge to a there are three downstrokes of ni, as in 19."
+        },
+        {
+          "options": [
+            "spagnia",
+            "spagna"
+          ],
+          "chosen": "spagnia",
+          "why": "A low angular g is followed by three teeth and then the separate oval of a with its long exit stroke. The sequence matches the first name on this line."
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "text": "Napoli ghaeta e sermona once 11 d 2",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e",
+            ""
+          ],
+          "chosen": "",
+          "why": "The long final i of Napoli is followed by a clean gap, then the closed eye and tall loop of gh as in 9–10. No e intervenes."
+        },
+        {
+          "options": [
+            "scremona(?)",
+            "sermona(?)"
+          ],
+          "chosen": "sermona",
+          "why": "The tall first stroke matches long s in spagnia above. The open e with a horizontal exit and the hooked r match er in perugia (22). The next three minims go straight into o, leaving no extra e for scremona."
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "text": "+ q(u)ando(?) si vende ariento",
+      "conf": 0.81,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "qomes(?)",
+            "q(uante)(?) once(?)"
+          ],
+          "chosen": "q(u)ando(?)",
+          "why": "The crossed q is followed by the oval and three low strokes of an as in ffiandra (26). An open left foot, high loop and small right oval can make do, as in d once (1). The foot is unusually open. This is the alternative in R2's note."
+        },
+        {
+          "options": [
+            "lavora d'ariento",
+            "vende ariento"
+          ],
+          "chosen": "vende ariento",
+          "why": "After si the looped v, low en and looped d with an e exit recur in 31. Compare the very different l and sequence of low letters in Lavorasi (16). The next word begins with one large a attached to r, with no preceding d."
+        }
+      ],
+      "flag": "Centred heading with a cross."
+    },
+    {
+      "n": 31,
+      "text": "A firenze e a pisa si vende a on(ce) 11 d 12",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lavora",
+            "vende"
+          ],
+          "chosen": "vende",
+          "why": "The initial loop has a lower right bowl like v in gienova (23). The low en ends at a distinct two-loop d and short e, exactly as in the heading."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "text": "A vinegia e a gienova a once 11 d 14",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The last digit has a bar projecting to the right across a straight descending stem. The 9s in 8 and 19 have curved tails without this bar."
+    },
+    {
+      "n": 33,
+      "text": "Siena perugia Roma napoli bolognia e altre terre a once 12",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bolognia",
+            "bologna"
+          ],
+          "chosen": "bolognia",
+          "why": "The lower g loop is followed by three descending strokes before the oval and high exit of a. This repeats the ni in 8 and 19."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "text": "Vignione a on(ce) 10 d 22 // marcho d(i) chorte che on(ce) 8 // che on(ce) 12 d 4(?) fano(?)",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "di co(m)mune(?)",
+            "Vignione(?)"
+          ],
+          "chosen": "Vignione",
+          "why": "The sweeping entry ending in a little eye matches v in vinegia (21). The i and low loop of g with a high exit lead to ni, open o and ne. Compare 24 and the identical start of 36 after chorte d(i)."
+        },
+        {
+          "options": [
+            "[...]",
+            "4(?)"
+          ],
+          "chosen": "4(?)",
+          "why": "A hooked left arm meets a small triangle with a long oblique stem. There is no separate upright 1. The arm is on the opposite side from the 4 in 32, so the value remains provisional."
+        }
+      ],
+      "flag": "The paired waves after 10 d each have the turn of 2 in 12, here joined. Both readers give fanno. I can distinguish only one n between the compressed a and the o with a high terminal flourish. The sentence continues in 35."
+    },
+    {
+      "n": 35,
+      "text": "1 lb d(i) firenze // e l marcho d(i) tria(?) d(i) parigi e piu che quello d(i) chorte d(i)",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "tria",
+            "trio(?)"
+          ],
+          "chosen": "tria(?)",
+          "why": "A short r follows crossed t, then a tick marks i. The dark last bowl has a small rise and long rightward exit like final a in Siena (33). The o of marcho just before it ends abruptly. Ink fills the bowl, leaving the vowel doubtful."
+        }
+      ],
+      "flag": "The small stroke before piu resembles the e after the double slash. The last d leads into the name on 36."
+    },
+    {
+      "n": 36,
+      "text": "Vignione x(?) p(er)(?) c(ent)o(?) //",
+      "conf": 0.62,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "di co(m)mune(?) x",
+            "Vignione(?)"
+          ],
+          "chosen": "Vignione x(?)",
+          "why": "The opening repeats 34 stroke for stroke, including the high exit of g over ni. After the final sweep a separate sign crosses itself with a right loop and fine descending tail. It could also be p."
+        },
+        {
+          "options": [
+            "c(ent)o(?)",
+            "x(?)"
+          ],
+          "chosen": "c(ent)o(?)",
+          "why": "The next stroke turns back below the line as in p(er) in 24–25, though its upper bowl is open. It leads into a short upright with a long horizontal and a small raised open o. This favours c(ent)o, with x earlier in the group."
+        }
+      ],
+      "flag": "The final // lies beyond the box. The order and value of the signs after Vignione remain uncertain."
+    }
+  ],
+  "hand_notes": "The v can begin with a long sloping stroke ending in a small eye (21, 34, 36) or have two stacked loops resembling b (23–24, 30–31). The reduced g in 12, 23, 34 and 36 has a low loop and a high rightward exit. In gh the small eye closes, while ch has an open hook (both in 9). After g, ni gives three minims before a or o (8, 19, 24, 28, 33). The e of er can look like an open c with a long level exit (22, 29). A short i may be undotted or marked with a separate oblique tick. The last i can descend well below the baseline. The 2 often has a long level foot. Two may be joined in a continuous wave (34).",
+  "page_note": "Coin fineness occupies 1–15. Crosses introduce the goldsmiths' list (16) and silver sales (30). The weight comparison starts after the first // in 34 and runs through 36. Box 27 has no independent text. Options are ordered R1, R2 throughout. I use d(i) for a lone d standing for di before a consonant, di where the i has its own stroke, and bare d before vowels. I supply no apostrophes, including in e l. I keep d and lb for the units, on(ce) for barred on, onc(e) where a c stroke remains, once for the full form, p(er) for the per sign and che where the small e stroke is visible. I retain // as a divider. The high stroke attached to g in Vignione is part of the letter. For a check on 34–36, if 12 court ounces and 4 denari make 1 Florentine pound, the 8-ounce court mark is 192 × 288 / 292 = 189.37 Florentine denari. The Paris mark of 208 in LEXICON §2.2 (p. 201) would be 9.84% heavier, consistent with a possible x p(er) c(ent)o. The same source gives 199 for Vignone, so its figures cannot establish either doubtful reading."
+}

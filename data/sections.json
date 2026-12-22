@@ -32,6 +32,8 @@
    "018",
    "021",
    "022",
+   "025",
+   "026",
    "043",
    "045",
    "047",
@@ -62,7 +64,6 @@
    "015",
    "019",
    "020",
-   "023",
    "024",
    "041",
    "042",
@@ -73,23 +74,14 @@
   ]
  },
  {
-  "key": "coinage-assay",
-  "label": "Coinage assays",
+  "key": "metrology-cambio",
+  "label": "Metrology & cambio",
   "pages": [
-   "025",
-   "033",
-   "034"
-  ]
- },
- {
-  "key": "spice-gazetteer",
-  "label": "Spice & drug notes",
-  "pages": [
-   "026",
-   "031",
-   "038",
-   "051",
-   "052"
+   "023",
+   "032",
+   "036",
+   "037",
+   "040"
   ]
  },
  {
@@ -102,13 +94,21 @@
   ]
  },
  {
-  "key": "metrology-cambio",
-  "label": "Metrology & cambio",
+  "key": "spice-gazetteer",
+  "label": "Spice & drug notes",
   "pages": [
-   "032",
-   "036",
-   "037",
-   "040"
+   "031",
+   "038",
+   "051",
+   "052"
+  ]
+ },
+ {
+  "key": "coinage-assay",
+  "label": "Coinage assays",
+  "pages": [
+   "033",
+   "034"
   ]
  },
  {
