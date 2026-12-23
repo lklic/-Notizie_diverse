@@ -1,0 +1,436 @@
+{
+ "page": "060",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Anchora che lordine che vieta no(n) potersi fare sichurta [del: [...]] a forestieri no(n)",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lordine",
+      "l'ordine"
+     ],
+     "chosen": "lordine",
+     "why": "Notation only: written joined (chelordine); the edition prints elisions joined and without apostrophe (dogni, dan(n)i, sintenda, dellan(n)o on this leaf). Applied to the whole leaf."
+    },
+    {
+     "options": [
+      "bieta(?)",
+      "dicta"
+     ],
+     "chosen": "vieta",
+     "why": "Neither. First letter is the tall looped sign with the bowl below and to the right, the one shared by v and b (same sign as in nuovo l.5, gravato l.7, privata l.17); it is not d, whose bowl comes first with the ascender bent back to the left (compare lordine just before). Then i, e, crossed t, a. R1 saw the letters correctly; the word is vieta: 'the ordinance that forbids insuring foreigners'. No c before the t."
+    },
+    {
+     "options": [
+      "sichureta",
+      "sichurta"
+     ],
+     "chosen": "sichurta",
+     "why": "After h: two minims (u), then the r as v-stroke plus hook, then t, a. The 'e' is the hook of the r, not a letter."
+    }
+   ],
+   "flag": "A short oblique pen stroke stands above the line between lordine and che; it is not text. The cancelled group before 'a forestieri' is a solid blot of one or two letters."
+  },
+  {
+   "n": 2,
+   "text": "13",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 3,
+   "text": "abbia luogho p(er) quella marchatantia che ssi chonducessino o traessonsi di pisa",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "merchatantia",
+      "marchatantia"
+     ],
+     "chosen": "marchatantia",
+     "why": "After the m: an open bowl whose top runs over as an arch into a stem (the a of this hand), then two strokes for r and the tick of c before h: bowl + four strokes. mer- would give bowl + three."
+    },
+    {
+     "options": [
+      "da",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "The 8-shaped d with its exit stroke (the di ligature) runs straight into the p of pisa; no bowl of an a between them. Compare da q(u)inci in l.5, where the a is written."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "14",
+   "conf": 0.99,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 5,
+   "text": "Anchora che qualunque forestiero verra di nuovo da q(u)inci innanzi ad a",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "verra",
+      "venira(?)"
+     ],
+     "chosen": "verra",
+     "why": "Low wavy initial v, then five strokes and a: e reduced to a minim + two r (two strokes each). venira needs six strokes and shows no i mark. Same word in l.7 (che verra), there with the tall v."
+    },
+    {
+     "options": [
+      "nuobo",
+      "nuovo"
+     ],
+     "chosen": "nuovo",
+     "why": "Tall looped v/b sign; the word decides (nuovo), as on earlier leaves."
+    },
+    {
+     "options": [
+      "quin(?) in nanzi",
+      "quinci innanzi"
+     ],
+     "chosen": "q(u)inci innanzi",
+     "why": "The q is crossed and no u is written (as in qualunq(u)e l.15, q(u)atrocento l.14, against the uncrossed qualunque of this line); the five strokes after it are i, n, c and a final i that drops below the line and curls left. innanzi is written In + nanzi with a gap here and in l.13; word division is normalised."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "bitare in pisa sia essente dogni gravezza p(er) tempo dan(n)i venti che chomi",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dogni",
+      "d'o(n)gni"
+     ],
+     "chosen": "dogni",
+     "why": "The bar over the do-ligature of dogni adds no letter (established for this hand); the g is written. The arc over dani is a real nasal bar: dan(n)i."
+    },
+    {
+     "options": [
+      "nchomi(?)",
+      "chomi"
+     ],
+     "chosen": "chomi",
+     "why": "Between the two h loops there is the e of che and one rising tick, the c of ch; no two-minim n. The word runs on into l.7: chomi|nci."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "nci il di che verra e p(er) questa chagione non possi essere gravato ne",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "berra",
+      "verra"
+     ],
+     "chosen": "verra",
+     "why": "Tall looped v/b sign after che; the verb is verra (the day he comes), as in l.5."
+    },
+    {
+     "options": [
+      "grabato",
+      "gravato"
+     ],
+     "chosen": "gravato",
+     "why": "Same tall sign; gravato goes with gravezza in l.6."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "in persona ne in beni ne egli ne sua famiglia sotto pena di lire .",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      ".",
+      ""
+     ],
+     "chosen": ".",
+     "why": "Two separate points follow lire with a blank between them for the sum, never filled in. The first lies inside this box, the second is box 9."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": ".",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Second of the two points framing the blank left for the amount of the fine; no figure was written."
+  },
+  {
+   "n": 10,
+   "text": "Questo non sintenda p(er) passaggi ghabelle ordinarie",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 11,
+   "text": "15",
+   "conf": 0.99,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 12,
+   "text": "Anchora oltre a questo e sichuro p(er) tempo dan(n)i venti p(r)edetti da ogni",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "predetti",
+      "p(re)detti"
+     ],
+     "chosen": "p(r)edetti",
+     "why": "Notation: the p carries the looped flourish under it and an e is written before the d, so only the r is supplied. Same form in l.17; in l.22 predette is written out in full."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "debito obrighagione o chontratto fatto in qualunque tempo innanzi",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "oblighazione(?)",
+      "obrighagione"
+     ],
+     "chosen": "obrighagione",
+     "why": "After ob: three low strokes, the two of r and an i; no tall l. After gha the letter has a closed head and a closed loop below the line, like the g of chagione (ll.7, 15, 17); the z of innanzi at the end of this line has no head and a much larger open loop."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "a di xxj di dicenbre dellan(n)o mille q(u)atrocento dicianove cioe a[...]° p[...]°",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "a di",
+      "adj"
+     ],
+     "chosen": "a di",
+     "why": "Notation: a + the 8-shaped di ligature with a long tail; printed as two words with i, like the other final i of the leaf."
+    },
+    {
+     "options": [
+      "q(u)atrocento",
+      "quatrocento"
+     ],
+     "chosen": "q(u)atrocento",
+     "why": "Notation: crossed q followed directly by a; no u is written. Between o and t there are four strokes (c, e, n), so cento, not ciento."
+    },
+    {
+     "options": [
+      "diciannobe(?)",
+      "dicenove"
+     ],
+     "chosen": "dicianove",
+     "why": "Neither. The 8-shaped sign is the di ligature (as in dicenbre and di in this line); then c, i, a bowl whose top arches over into a stem (a), two minims (n), o, the tall v/b sign, e. One n only; too many strokes for dicenove, too few for diciannove. The year is 1419 in any case."
+    },
+    {
+     "options": [
+      "no[...]",
+      "cioe(?)"
+     ],
+     "chosen": "cioe",
+     "why": "Two minims, o, e with a long tongue: identical with the cioe exemplars of the hand atlas, where c + i look like n."
+    },
+    {
+     "options": [
+      "a[...]º p[...]º",
+      "a[...]° p(re)d[...]°"
+     ],
+     "chosen": "a[...]° p[...]°",
+     "why": "Not resolved; both groups end in a raised ring, printed °. Group 1: one closed bowl, a loop rising a little above it and a long tail swept down to the left, then four even minims with the ring over the last and a dash after it. Group 2: p joined by a thin stroke from the foot of its descender to an 8-shaped letter, then three minims and a long j with the ring above."
+    }
+   ],
+   "flag": "The date is firm: xxj di dicenbre 1419. The two closing groups are open. Possible, not proven: group 1 'a di iiij°' (the tail is like that of a di at the head of the line, but only one bowl is written) or 'ann°'; group 2 'p(ro)sim°' (the 8-shaped letter as the round s before i) rather than R2's p(re)d-. 'cioe anno prossimo' would suit the sense, but the ink does not decide it."
+  },
+  {
+   "n": 15,
+   "text": "E in qualunq(u)e luogho p(er) qualunque chagione chon scrittura o sanza publicha",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "publica",
+      "publicha"
+     ],
+     "chosen": "publicha",
+     "why": "After publi there is the tick of c and the looped h with its tail to the lower left before the a; the scribe's regular ch before a."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "16",
+   "conf": 0.99,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 17,
+   "text": "o privata e p(er) questa chagione non puo essere molestato sotto pena p(r)edetta",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pribata",
+      "privata"
+     ],
+     "chosen": "privata",
+     "why": "Tall looped v/b sign; privata pairs with publicha in l.15."
+    },
+    {
+     "options": [
+      "preditta(?)",
+      "p(re)detta"
+     ],
+     "chosen": "p(r)edetta",
+     "why": "p with the flourish under it and a written e, as in p(r)edetti l.12. The vowel between d and tt is a narrow stroke, the reduced e of this hand; predetti l.12 and predette l.22 show the e clearly."
+    }
+   ],
+   "flag": "A point stands between o and privata. sotto opens with the round barred S."
+  },
+  {
+   "n": 18,
+   "text": "ne in persona ne in beni",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 19,
+   "text": "17",
+   "conf": 0.99,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 20,
+   "text": "E questo non sintenda p(er) quello si dovesse [del: [...]] ad alchuno fiorentino o sotto",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "debesse(?)",
+      "dovesse"
+     ],
+     "chosen": "dovesse",
+     "why": "After si comes the three-lobed do ligature (the loop of the d lying over the o, as in dogni l.6), then the low wavy v, e, ss, e. There is no second tall letter for a b."
+    }
+   ],
+   "flag": "One blotted letter is cancelled before ad alchuno. sotto runs on into l.21: sotto|posto."
+  },
+  {
+   "n": 21,
+   "text": "posto del chomune di firenze",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 22,
+   "text": "E tutte le predette chose si debbano intendere e hosservare a buona fede",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "hosserbare(?)",
+      "hosservare"
+     ],
+     "chosen": "hosservare",
+     "why": "Tall looped v/b sign after r; the verb is osservare. The h is the looped letter with a tail to the lower left and has no c tick before it, so e hosservare, not chosservare (hogni beside ogni occurs in this hand)."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "18",
+   "conf": 0.99,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 24,
+   "text": "Sappiendo che tutto [del: e fa[...]] e fatto solennemente p(er) gli opportuni chonsigli",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e fa[...]",
+      "eff[..]"
+     ],
+     "chosen": "e fa[...]",
+     "why": "Under the stroke: e, one looped shaft with a descender, a bowl and a further short stroke; the same outline as the e fa- written again immediately after. There is one shaft, not two."
+    },
+    {
+     "options": [
+      "solenne mente",
+      "solennemente"
+     ],
+     "chosen": "solennemente",
+     "why": "Same letters; the scribe leaves a gap after solenne with the tongue of the e drawn out. Word division is normalised."
+    },
+    {
+     "options": [
+      "gli",
+      "li"
+     ],
+     "chosen": "gli",
+     "why": "Between p(er) and the tall l there is a small closed bowl on the line, the reduced g of this hand; plain li has no bowl. The same g + l + i closes chonsigli."
+    }
+   ],
+   "flag": "The initial looks like a B (stem with two bowls and a bar from the left); it is taken as the barred S, since only Sappiendo makes a word. chonsigli has an i between long s and the bowl of the g, so not chonsoli."
+  },
+  {
+   "n": 25,
+   "text": "del popolo e chomune di firenze /",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "A long thin oblique stroke follows firenze and closes the text; printed / as elsewhere in the edition."
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Same quick mercantesca as the commodity leaves, here in continuous prose. (1) The tall looped v/b sign (loop above, bowl below right) stands for v in vieta, nuovo, verra (l.7), gravato, privata, hosservare, dicianove; the low wavy v opens verra (l.5) and stands inside dovesse and gravezza. Real b: abbia, abitare, beni, debito, obrighagione, debbano, publicha, dicenbre. (2) r is v-stroke plus hook; the hook imitates an e (sichurta). (3) Medial a is an open bowl whose top arches over into a stem (marchatantia, dicianove); count bowl + strokes against e. (4) Medial e can shrink to a minim (verra l.5, p(r)edetta l.17). (5) Crossed q with no u written: q(u)inci, qualunq(u)e, q(u)atrocento; uncrossed qu in full: qualunque, quella, questo. (6) p with a flourish under it and the vowel written: p(r)edetti, p(r)edetta; p with the stroke through the descender: p(er); predette and persona written out. (7) di is the 8-shaped ligature, also inside dicenbre and dicianove; do is a three-lobed ligature (dogni, dovesse). The bar over dogni adds no letter; the arc over dani is a nasal bar. (8) cioe looks like 'noe' (c + i as two minims), as in the atlas. (9) Reduced g, a small closed bowl on the line before tall l: gli, chonsigli, famiglia. Full g with closed loop below: chagione, obrighagione; z has no head and a large open loop (innanzi, gravezza, sanza). (10) cento here has four strokes between o and t (no i). (11) Section initials: X-shaped A of Anchora, large round E with a bar, Q of Questo, barred S that looks like B (Sappiendo), round barred S inside the line (sotto l.17). Marginal 13 to 18 with the z-shaped 3, barred 4, sigma 5. (12) In- is the J-shaped I followed by an n with a long tail: in persona, in beni, in qualunque, innanzi.",
+ "page_note": "Not a commodity list: the end of a summary of Florentine provisions in favour of foreigners trading and settling at Pisa, items numbered 13 to 18 in the margin (boxes 2, 4, 11, 16, 19, 23), each opening with Anchora or a large E, then a closing clause (l.24-25) on their passage through the councils of the Popolo and Comune of Florence. Item 13: the ordinance forbidding insurance for foreigners does not apply to goods brought to or taken from Pisa. Item 14: twenty years' exemption from every gravezza for a foreigner who comes to live in Pisa; the fine is left blank between two points (l.8-9). Items 15-16: safe-conduct for twenty years from debts and contracts made before 21 December 1419. The lower two thirds of the page are blank (show-through only). Run-on lines: a|bitare 5-6, chomi|nci 6-7, sotto|posto 20-21. Notation settled for the whole leaf, as close to the ink as possible: no apostrophes or accents, elisions printed joined (lordine, dogni, dan(n)i, sintenda, dellan(n)o); word division normalised where the scribe joins or splits (che lordine, no(n) potersi, innanzi, solennemente, a di); the tall v/b sign printed v or b as the word requires; q(u) where the q is crossed and no u is written; p(r)e- where the flourished p is followed by a written e, p(er) for the crossed p; final i printed i, j kept only in the roman numeral xxj; raised ring printed °; the bar over dogni not expanded; the closing stroke printed /. Still open: the two groups after cioe at the end of l.14."
+}

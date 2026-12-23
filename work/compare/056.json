@@ -1,0 +1,707 @@
+{
+ "page": "056",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 29,
+  "mean_agreement": 0.982,
+  "lines_identical": 14,
+  "n_diffs": 17
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Melano",
+    "fable": "+ Melano"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.97
+   },
+   "notes": {
+    "fable": "section heading, centred"
+   },
+   "htr": "Me lano",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "Da melano [del: pa(?)] a parigi e bruggia mesi due alla fatta e ssi p(er) averso",
+    "fable": "Da melano [del: p] a parigi e bruggia mesi due alla fatta e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Short cancellation before a parigi. A descending p-like stroke survives.",
+    "fable": "after 'melano' a p struck through at bowl height (not the scribe's p(er), which has a loop under the descender): false start of 'parigi', cancelled. The following 'a' is the majuscule-type a with a thin rising ascender (looks like 'd'): 'a parigi', less likely 'd(i) parigi'. 'bruggia' has two g; final i of parigi is i-longa"
+   },
+   "htr": "⁊ amelano qr apariq ebinggia mesi die alla fatta issi pangeso",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "pa(?)]",
+     "fable": "p]"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L02_d1.jpg",
+     "astra": "pa(?)]",
+     "fable": "p]"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "Da melano a vignone e monpolieri d(ì) x vista e ssi p(er) averso",
+    "fable": "Da melano a vigniona e monpolieri dì x vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "'avigniona' written as one word, short v + dotted i; g followed by three minims (gni), or 'vignona'. 'monpolieri' ends in i-longa"
+   },
+   "htr": "donmelano ariginona E monpolianz q̃ ꝑ iusta essi ꝓcineuso",
+   "agreement": 0.975,
+   "diffs": [
+    {
+     "astra": "vignone",
+     "fable": "vigniona"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L03_d1.jpg",
+     "astra": "vignone",
+     "fable": "vigniona"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "Da melano a Roma d(ì) x vista e ssi p(er) averso",
+    "fable": "Da melano a Roma dì x vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "stray dot under the x"
+   },
+   "htr": "Tonmelano arboma q ꝑ uista essi paruerso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Da melano a bologna d(ì) x vista e ssi p(er) averso",
+    "fable": "Da melano a bolognia dì x vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "g + three minims + a: 'bolognia' (or 'bologna')"
+   },
+   "htr": "dennelaino abolognia s̃ ꝑ uistor essi ꝓgiueeso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L05_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "Da melano a perugia e Siena d(ì) x vista e ssi p(er) averso",
+    "fable": "Da melano a forenza(?) e Siena dì x vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.75
+   },
+   "notes": {
+    "fable": "place name: f + o + 2-shaped r + e + n + z (looped descender) + a; no separate i visible between f and o, so 'forenza' as seen, i.e. Fiorenza (alt. 'fiorenza', 'firenza'). Initial 'a' again the tall d-like form"
+   },
+   "htr": "gormelano apeengia e sicina q̃ ꝑ uisiar essi ꝑ plocreso",
+   "agreement": 0.907,
+   "diffs": [
+    {
+     "astra": "perugia",
+     "fable": "forenza(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L06_d1.jpg",
+     "astra": "perugia",
+     "fable": "forenza(?)"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "+ Bologna",
+    "fable": "+ Bolognia"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "section heading; g + three minims (gni), or 'Bologna'"
+   },
+   "htr": "Bclogma",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "Bologna",
+     "fable": "Bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L07_d1.jpg",
+     "astra": "Bologna",
+     "fable": "Bolognia"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "Da bologna [del: a[...]] a parigi e bruggia mesi due alla fatta e ssi p(er) averso",
+    "fable": "Da bolognia [del: p] a parigi e bruggia mesi due alla fatta e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Small inked-out group before a parigi, possibly ap.",
+    "fable": "same cancelled p as in line 2, here crossed out with an X-like stroke and blotted; then tall d-like 'a' + parigi. 'bruggia' with accent-like tick on the i"
+   },
+   "htr": "Tabolognnia ꝑ apauigi ebungoia mesi due alla fatta eissi ꝑgrucreso",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "astra": "a[...]]",
+     "fable": "p]"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L08_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "file": "work/disputes/056/L08_d2.jpg",
+     "astra": "a[...]]",
+     "fable": "p]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "Da bologna a barzalona mesi due alla fatta e ssi p(er) averso",
+    "fable": "Da bolognia a barzalona mesi due alla fatta e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.92
+   },
+   "notes": {},
+   "htr": "dabologna abaugilona mesi dua alla fatta efi ꝑgi uaeso",
+   "agreement": 0.991,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L09_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Da bologna a Roma d(ì) x vista e ssi p(er) averso",
+    "fable": "Da bolognia a Roma dì x vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.93
+   },
+   "notes": {},
+   "htr": "Tabolognia e toma q ꝑ uista essi yaloarso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L10_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Da bologna a perugia d(ì) x vista e ssi p(er) averso",
+    "fable": "Da bolognia a perugia dì x vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "'aperugia' one word; x with short tail"
+   },
+   "htr": "dabologna apernqia l̾ x uista essi ꝓpi ucreso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L11_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Da bologna a firrara(?) d(ì) 3 vista e ssi p(er) averso",
+    "fable": "Da bolognia a ferrara(?) dì 3 vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The stroke after f looks like i. Ferrara or firara also possible. The ending looks like -ara.",
+    "fable": "place name: f + e + r + 2-shaped r + a + r + a, no z-descender (contrast 'forenza' in line 6 with looped z) so 'ferrara' rather than 'firenza'; numeral is Arabic 3 (z-like form)"
+   },
+   "htr": "Tabolognia a frurara q ⁊ uista essi ꝓauareso",
+   "agreement": 0.968,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "astra": "firrara(?)",
+     "fable": "ferrara(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L12_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "file": "work/disputes/056/L12_d2.jpg",
+     "astra": "firrara(?)",
+     "fable": "ferrara(?)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "Da bologna a luccha(?) d(ì) 5 vista e ssi p(er) averso",
+    "fable": "Da bolognia a lucha dì 5 vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Closely spaced strokes before the looped h, possibly lucha.",
+    "fable": "Arabic 5 (open, ç-like form)"
+   },
+   "htr": "dabologina aluncha q̃s uista essi ꝑ aiucreso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L13_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "+ Vignone",
+    "fable": "+ Vigniona"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "section heading; tall looped V, g with long connecting stroke then three minims: 'Vigniona' (or 'Vignona')"
+   },
+   "htr": "⁊ uoig mone",
+   "agreement": 0.842,
+   "diffs": [
+    {
+     "astra": "Vignone",
+     "fable": "Vigniona"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L14_d1.jpg",
+     "astra": "Vignone",
+     "fable": "Vigniona"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "Da vignone a monpolieri d(ì) 2 vista e ssi p(er) averso",
+    "fable": "Da vigniona a monpolieri dì 2 vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.87
+   },
+   "notes": {
+    "fable": "Arabic 2 (z-like); 'vista' with tall b-like v"
+   },
+   "htr": "daoignone A⁊moupolian sꝰ ⁊ uisto essi ꝑane ese",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "vignone",
+     "fable": "vigniona"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L15_d1.jpg",
+     "astra": "vignone",
+     "fable": "vigniona"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "Da vignone a parigi e bruggia mese uno alla fatta e ssi p(er) averso",
+    "fable": "Da vignione a parigi e bruggia mese uno alla fatta e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.86
+   },
+   "notes": {
+    "fable": "here the name ends in -e with a flourish ('vignione'), unlike -a in lines 15 and 17; 'uno' with tall b-like initial V"
+   },
+   "htr": "dedoiginont apauigi ebiiggia mese uno alla fata essi ꝓgiloeeso",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "vignone",
+     "fable": "vignione"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L16_d1.jpg",
+     "astra": "vignone",
+     "fable": "vignione"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Da vignone a barzalona d(ì) x vista e ssi p(er) averso",
+    "fable": "Da vigniona a barzalona dì x vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Tadoigiona aboniclona c̃ ꝑ uista essi ꝑgi uerso",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "vignone",
+     "fable": "vigniona"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/056/L17_d1.jpg",
+     "astra": "vignone",
+     "fable": "vigniona"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "+ Monpolieri",
+    "fable": "+ Monpolieri"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "section heading, ends in long i with tail"
+   },
+   "htr": "⁊ Monpolicre",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Da Monpolieri a bruggia d(ì) 40(?) fatta e ssi p(er) averso",
+    "fable": "Da monpolieri a bruggia dì 40 fatta e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The first digit has a closed loop with a vertical stem and a bar extending to the zero. It resembles 9.",
+    "fable": "numeral Arabic: first digit has a bowl at left, straight stem and a bar running right into the 0, read 4 ('40'); '90' the less likely alternative. No 'alla' before 'fatta'"
+   },
+   "htr": "Taoyonpoliaui abenggia d ro fatta efsi ꝑcinerso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "Da Monpolieri a parigi mese uno fatta e ssi p(er) averso",
+    "fable": "Da monpolieri a parigi mese uno fatta e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "no 'alla' before 'fatta'"
+   },
+   "htr": "damonpolieni apanigi mest uno fatta ⁊ssi ꝑgine rso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "Da Monpolieri a barzalona d(ì) xij vista e ssi p(er) averso",
+    "fable": "Da monpolieri a barzalona dì xij(?) vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.62
+   },
+   "notes": {
+    "astra": "Two short joined strokes after x.",
+    "fable": "numeral: x followed by two minims joined at the top, the second descending below the line (short i + long j), no dots: 'xij'; alternative 'xv'"
+   },
+   "htr": "Tamonpolimi abouzalona s̃ xn bista esse ꝑab cuiso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "+ parigi",
+    "fable": "+ parigi"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "section heading; tick above the final i"
+   },
+   "htr": "⁊ poabio",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Da parigi a bruggia d(ì) x vista / e da bruggia a parigi mese j° alla fatta",
+    "fable": "Da parigi a bruggia dì x vista / e da bruggia a parigi mese j° alla fatta"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.87
+   },
+   "notes": {
+    "astra": "One written line with two directions separated by an oblique stroke. The j has a small circle above it.",
+    "fable": "two usances in one line, separated by a faint oblique stroke; 'j' with a small superscript o (uno). No 'e ssi p(er) averso' here"
+   },
+   "htr": "d apaniqi abunggia d̃ ꝑ uista, elabengeria ciparigi mrse iͦ allafotta",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Da parigi a londra mese uno fatta e ssi p(er) averso",
+    "fable": "Da parigi a londra mese uno fatta e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Tapanigi alondia mese dno foitta essi ꝓabcuiso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "+ Bruggia",
+    "fable": "+ Bruggia"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "fable": "section heading"
+   },
+   "htr": "⁊ dingoio",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "Da bruggia a Roma mese uno fatta e ssi p(er) averso",
+    "fable": "Da bruggia a Roma mese uno fatta e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.92
+   },
+   "notes": {
+    "fable": "grey smudge above 'e ssi', not text"
+   },
+   "htr": "Sabenggia A boma mese uno fatta essi ꝓ aucreso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "+ Barzalona",
+    "fable": "+ Barzalona"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.95
+   },
+   "notes": {
+    "fable": "section heading"
+   },
+   "htr": "⁊ borpalona",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Da barzalona a parigi e bruggia d(ì) xxx vista e ssi p(er) averso",
+    "fable": "Da barzalona a parigi e bruggia dì xxx vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Dark retracing on a before parigi. Three connected x forms.",
+    "fable": "the 'a' before parigi is heavily inked/retouched (possibly written over another letter); b of bruggia blotted"
+   },
+   "htr": "Et abaualona epaugi ebenogia d xxx uista essi ꝓadcrso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "Da barzalona a valenza(?) d(ì) x vista e ssi p(er) averso(?)",
+    "fable": "Da barzalona a valenza dì x(?) vista e ssi p(er) averso"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "Ink blot on the opening of valenza. The number has a short detached stroke above its left side. The last letters are faint and slanted.",
+    "fable": "paler ink and looser ductus than the lines above (added later?). Black ink blot over the v of 'valenza'. The numeral is in much darker ink, a closed-loop x with a tick/dot at upper left and tail to lower left: read 'x', apparently retouched or written over; 'ix' or Arabic 4 not excluded"
+   },
+   "htr": "d abauailona dualeng i o uistar esi yamimho",
+   "agreement": 1.0,
+   "diffs": []
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+  "page": "056",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Melano",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 2,
+      "text": "Da melano [del: p] a parigi e bruggia mesi due alla fatta e ssi p(er) averso",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["[del: p]", "[del: pa(?)]"],
+          "chosen": "[del: p]",
+          "why": "The hooked entry, straight descender and small right bowl fit the p of parigi just beyond. The horizontal cancellation projects past the bowl without a distinct a stem."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Da melano a vignione e monpolieri dì x vista e ssi p(er) averso",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["vigniona", "vignone"],
+          "chosen": "vignione",
+          "why": "Three minims follow the loop of g before o, then two for n. The last bowl has a high tongue like the e in the heading on line 14."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Da melano a Roma dì x vista e ssi p(er) averso",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 5,
+      "text": "Da melano a bolognia dì x vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["bolognia", "bologna"],
+          "chosen": "bolognia",
+          "why": "Three downstrokes intervene between the returning g and the bowl of a. The third turns up into a, as in line 7."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Da melano a perugia e Siena dì x vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["forenza(?)", "perugia"],
+          "chosen": "perugia",
+          "why": "The high stroke belongs to the preceding a. The low p with its straight descender, open e, hooked r and closed g with one minim before a match perugia on line 11. Compare the tall crossed f on line 12."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "+ Bolognia",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["Bolognia", "Bologna"],
+          "chosen": "Bolognia",
+          "why": "The large heading separates three evenly spaced minims after g from the final a and its low sweep."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Da bolognia [del: p(?)] a parigi e bruggia mesi due alla fatta e ssi p(er) averso",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": ["bolognia", "bologna"],
+          "chosen": "bolognia",
+          "why": "The compressed third minim is visible just before the small final bowl. The sequence matches the heading above."
+        },
+        {
+          "options": ["[del: p]", "[del: a[...]]"],
+          "chosen": "[del: p(?)]",
+          "why": "A narrow vertical descender survives beside the diagonal deletion. The short group fits the cancelled p in the identical phrase on line 2, though the crossing obscures the bowl."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Da bolognia a barzalona mesi due alla fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["bolognia", "bologna"],
+          "chosen": "bolognia",
+          "why": "There are three legs from g to a, against two for the plain n between o and a in barzalona on this line."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Da bolognia a Roma dì x vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["bolognia", "bologna"],
+          "chosen": "bolognia",
+          "why": "Two deep minims and a shorter third lead from the looped g into a. The third has its own foot before the bowl."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Da bolognia a perugia dì x vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["bolognia", "bologna"],
+          "chosen": "bolognia",
+          "why": "The g is followed by three short strokes. The last joins a in the same way as the single i of perugia farther right."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Da bolognia a ferrara(?) dì 3 vista e ssi p(er) averso",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": ["bolognia", "bologna"],
+          "chosen": "bolognia",
+          "why": "Three minims follow g. The last is short and curls up into the slightly open a, whose raised stem and trailing stroke recur on line 13."
+        },
+        {
+          "options": ["ferrara(?)", "firrara(?)"],
+          "chosen": "ferrara(?)",
+          "why": "The short stroke under the f bar ends free below and joins the following group at the top, favouring a narrow e as in mese. The vowel could also be i. Two turns before the first a favour rr."
+        }
+      ],
+      "flag": "The numeral has a second bend and a low foot, Arabic 3. Compare the flat 2 on line 15."
+    },
+    {
+      "n": 13,
+      "text": "Da bolognia a luccha dì 5 vista e ssi p(er) averso",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["bolognia", "bologna"],
+          "chosen": "bolognia",
+          "why": "The g loop is followed by three complete minims before the distinct sloping bowl of a."
+        },
+        {
+          "options": ["lucha", "luccha(?)"],
+          "chosen": "luccha",
+          "why": "Between the tall l and the loop of h are four short downstrokes. Two joined at the foot give u, then two close ticks give cc."
+        }
+      ],
+      "flag": "The two texts also differ on luccha, outside the listed crop. The open head and leftward tail of the figure support 5."
+    },
+    {
+      "n": 14,
+      "text": "+ Vignione",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["Vigniona", "Vignone"],
+          "chosen": "Vignione",
+          "why": "After the long horizontal return from g there are three minims before o and two after it. The long final stroke leaves high above a short lower lip, the form of e."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Da vignione a monpolieri dì 2 vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["vigniona", "vignone"],
+          "chosen": "vignione",
+          "why": "Three separate downstrokes precede o after g. The final open letter has a horizontal tongue over a plainly visible lower curve, as in the e of the heading."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Da vignione a parigi e bruggia mese uno alla fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["vignione", "vignone"],
+          "chosen": "vignione",
+          "why": "The slight break after the descending g makes the next three minims particularly clear. The last letter has the high exit of e."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Da vignione a barzalona dì x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["vigniona", "vignone"],
+          "chosen": "vignione",
+          "why": "Three minims lie between g and o. The final tongue projects above the foot of e, distinct from the rising stem and falling tail of the a in barzalona."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "+ Monpolieri",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 19,
+      "text": "Da Monpolieri a bruggia dì 40 fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The short stem and bar running right from the closed loop into 0 identify 40. The same form occurs in the hand atlas at 018:39. Fatta follows directly."
+    },
+    {
+      "n": 20,
+      "text": "Da Monpolieri a parigi mese uno fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 21,
+      "text": "Da Monpolieri a barzalona dì xij vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Two joined strokes follow x, the second dropping lower. This matches xij at 024:8 in the hand atlas. The tall loop of v is visible separately in vista."
+    },
+    {
+      "n": 22,
+      "text": "+ parigi",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 23,
+      "text": "Da parigi a bruggia dì x vista / e da bruggia a parigi mese j° alla fatta",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "A light oblique stroke divides the two directions on one line. A detached ring stands above the long j."
+    },
+    {
+      "n": 24,
+      "text": "Da parigi a londra mese uno fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 25,
+      "text": "+ Bruggia",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 26,
+      "text": "Da bruggia a Roma mese uno fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 27,
+      "text": "+ Barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 28,
+      "text": "Da barzalona a parigi e bruggia dì xxx vista e ssi p(er) averso",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The a before parigi is heavily retraced. Three looped crosses are joined by their lower returns."
+    },
+    {
+      "n": 29,
+      "text": "Da barzalona a valenza dì x(?) vista e ssi p(er) averso(?)",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "A blot touches v but its lower loop and the following alenza with a broad descending z are visible. The dark figure has the right loop of x, a short diagonal tail and a detached tick high at left. The tick may be a false start. In the shared reading averso a second oblique stroke beside long s could be a second s or retracing."
+    }
+  ],
+  "hand_notes": "The three minims after g in bolognia and vignione contrast with the two of n after o in vignione. In the latter the final e can close into a small bowl, with the tongue leaving above a lower lip. The a of barzalona has a separate stem and falling exit. A slender upright can rise from the preposition a before p. Compare a parigi on lines 2 and 8 with a perugia on line 6. The 8-shaped dì has a descending return of variable length. The x loops on the right, while the 4 of 40 has its bowl on the left and a bar reaching the zero.",
+  "page_note": "Seven indented headings marked + introduce exchange terms. Line 23 gives both directions explicitly. The last line has paler, more sloping writing and a dark numeral. I use dì throughout for the looped di ligature with descending final stroke, p(er) for the crossed p, e for the conjunction signs and j° for the long unit with a raised ring. Monpolieri has the looped, sweeping M in lines 18–21 and ordinary minim m in lines 3 and 15. Decision options are in R1, R2 order. Differences in notation, case and confidence alone are recorded outside the decision count."
+}

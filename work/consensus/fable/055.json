@@ -1,0 +1,1003 @@
+{
+ "page": "055",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "27",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Folio number inside a penned loop (fragment box)."
+  },
+  {
+   "n": 2,
+   "text": "+ Ap(r)esso scriverremo i tempi delle",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "tenpi",
+      "tempi"
+     ],
+     "chosen": "tempi",
+     "why": "After t: one c-shaped e, then three evenly spaced minims, then the p descender. e + three minims = em; tenpi would have only two. The scribe's e is a single stroke here (cf. lettere in 4, firenze passim). An exception to his usual n before p, like tempo on leaf 022."
+    },
+    {
+     "options": [
+      "scriveremo",
+      "scriverremo"
+     ],
+     "chosen": "scriverremo",
+     "why": "Between the bowl of the tall v and the final -emo (c-shaped e + three minims + o) there are four strokes, the last with a long shoulder: e-r-r, too many for a single r. Syncopated Florentine future in -rr-. Vowels are bare minims, so e/a is decided by the word."
+    },
+    {
+     "options": [
+      "Ap(r)esso(?)",
+      "Apresso"
+     ],
+     "chosen": "Ap(r)esso",
+     "why": "X-shaped A, then p with a looped return stroke through its descender, then e-ss-o: no r is written as a letter, the stroke on p carries it. Reading certain; the (?) is dropped."
+    }
+   ],
+   "flag": "Heading of the whole leaf; continues in box 4. The i before tempi is the tall J-form."
+  },
+  {
+   "n": 3,
+   "text": "+ Firenze",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Section heading, right column."
+  },
+  {
+   "n": 4,
+   "text": "lettere del chanbio",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbio",
+      "chambio"
+     ],
+     "chosen": "chanbio",
+     "why": "After ch: closed bowl + three strokes before b. In this hand a is bowl + separate stem, so bowl + three strokes = a + n; am would need four (HAND §2.7, n before p and b)."
+    },
+    {
+     "options": [
+      "del(?)",
+      "del"
+     ],
+     "chosen": "del",
+     "why": "d + small e + looped l written joined to chanbio (delchanbio); the long sweep underneath is the tail of the h."
+    }
+   ],
+   "flag": "End of the heading begun in box 2. A pale diagonal stroke follows chanbio (closing slash), not printed."
+  },
+  {
+   "n": 5,
+   "text": "Da gienova a barzalona di xx vista e ssi di la",
+   "conf": 0.86,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "gienova(?)",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "g, then four strokes (i, e, n-n), closed o, tall b-like v, a. Four strokes, not the three of genova."
+    }
+   ],
+   "flag": "First entry of the left column, which has no heading of its own: these are the Genoa terms."
+  },
+  {
+   "n": 6,
+   "text": "Da firenze a pisa di 3 vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 7,
+   "text": "Da g(ienov)a a firenze di 8 vista e ssi p(er) averso",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Da firenze a perugia di 5 vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 9,
+   "text": "Da g(ienov)a a pisa di 5 vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Da firenze a roma di x vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 11,
+   "text": "Da g(ienov)a a luccha di 5 vista e ssi p(er) averso",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    },
+    {
+     "options": [
+      "luccha(?)",
+      "lucha"
+     ],
+     "chosen": "luccha",
+     "why": "Between the looped l and the h (8-shaped, tail below the line) there are four minims: u (two) + c + c. lucha would have three. Same count in 46."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Da firenze a napoli e ghaesta(?) di x",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ghaeta(?)",
+      "ghaeta(?)"
+     ],
+     "chosen": "ghaesta(?)",
+     "why": "Own reading. After gha-e there is a tall stroke descending below the line, in paler ink, immediately before the short t: the same s+t group as in vista. Clean ghaeta without it stands in 19, 63 and 65. Probably a slip (vista is the next word of the entry, in box 14) or a pen drag; printed as written, with (?)."
+    }
+   ],
+   "flag": "Unanimous 'ghaeta(?)' changed to 'ghaesta(?)': the extra long stroke is in the ink. The intended name is Gaeta. Entry continues in box 14. The a before napoli is the tall crossed variant."
+  },
+  {
+   "n": 13,
+   "text": "Da g(ienov)a a vinegia di x vista e ssi p(er) averso",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "vista e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continuation of box 12."
+  },
+  {
+   "n": 15,
+   "text": "Da g(ienov)a [del: [...]] a melano di 5 vista e ssi p(er) averso",
+   "conf": 0.85,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ],
+   "flag": "A short group after g(ienov)a is blotted out with a thick bar and cannot be read."
+  },
+  {
+   "n": 16,
+   "text": "Da firenze a barzalona mesi due alla",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continues in box 18."
+  },
+  {
+   "n": 17,
+   "text": "Da g(ienov)a a [del: [...]] roma di x vista e ssi p(er) averso",
+   "conf": 0.84,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    },
+    {
+     "options": [
+      "Roma(?)",
+      "roma"
+     ],
+     "chosen": "roma",
+     "why": "After a the first letter(s) of the name are cancelled with a heavy bar and a new R (tall stem with 2-shaped shoulder) is written above the cancellation; -oma follows on the line. The name is certain."
+    }
+   ],
+   "flag": "The initial r stands above the line over the cancelled letter(s); strictly a [del: [...]]\\r\\oma."
+  },
+  {
+   "n": 18,
+   "text": "fatta e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continuation of box 16."
+  },
+  {
+   "n": 19,
+   "text": "Da g(ienov)a a napoli e ghaeta di x vista e ssi p(er) averso",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Da firenze a bolognia di 3 vista e ssi p(er) averso",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bologna"
+     ],
+     "chosen": "bolognia",
+     "why": "Unanimous 'bologna' corrected: after g there are three minims before the a (n + i), as in the scribe's usual -gni- (HAND §5 bolognia). Both readers gave the modern spelling."
+    },
+    {
+     "options": [
+      "averso(?)",
+      "averso"
+     ],
+     "chosen": "averso",
+     "why": "Same p(er) averso as in every other entry; the open vowel is the scribe's e."
+    }
+   ],
+   "flag": "Unanimous reading corrected: bolognia, not bologna."
+  },
+  {
+   "n": 21,
+   "text": "Da g(ienov)a a palermo di x vista e da paler",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ],
+   "flag": "Word divided paler|mo, continues in box 23."
+  },
+  {
+   "n": 22,
+   "text": "Da firenze a vinegia di 5 vista e da vinegia",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continues in box 24. Matches Pegolotti: Venice 5 days after sight, 20 days back."
+  },
+  {
+   "n": 23,
+   "text": "mo a gienova di xx vista",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "After g: a hooked stroke followed by three minims, then an open u-like o before the tall v. Four strokes = i-e-n-n; genova would have three."
+    }
+   ],
+   "flag": "Continuation of box 21."
+  },
+  {
+   "n": 24,
+   "text": "a firenze di xx fatta",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ffirenze(?)",
+      "firenze"
+     ],
+     "chosen": "firenze",
+     "why": "One f: a single stem with the usual narrow looped descender; its head is flooded with ink, which gives the look of a doubled letter. No second shaft."
+    }
+   ],
+   "flag": "Continuation of box 22."
+  },
+  {
+   "n": 25,
+   "text": "Da g(ienov)a a bolognia di x vista e ssi p(er) averso",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    },
+    {
+     "options": [
+      "bologna",
+      "bologna"
+     ],
+     "chosen": "bolognia",
+     "why": "Unanimous 'bologna' corrected: after g there are three minims before the a (n + i), as in the scribe's usual -gni- (HAND §5 bolognia). Both readers gave the modern spelling."
+    }
+   ],
+   "flag": "Unanimous reading corrected: bolognia, not bologna."
+  },
+  {
+   "n": 26,
+   "text": "Da firenze a melano di x vista e ssi p(er) averso",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 27,
+   "text": "Da g(ienov)a a vignione di x vista e ssi p(er) averso",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    },
+    {
+     "options": [
+      "vignone",
+      "vignone"
+     ],
+     "chosen": "vignione",
+     "why": "Unanimous 'vignone' corrected: g is followed by n (two minims) and a separate i before o, i.e. vignione (HAND §5 vignione / avignione). Both readers gave the modern spelling."
+    }
+   ],
+   "flag": "Unanimous reading corrected: vignione, not vignone. Written avignione; the a is the preposition (cf. e vignione 59, vignione a firenze 30)."
+  },
+  {
+   "n": 28,
+   "text": "Da firenze a vignione di xxx fatta e da",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vignone"
+     ],
+     "chosen": "vignione",
+     "why": "Unanimous 'vignone' corrected: g is followed by n (two minims) and a separate i before o, i.e. vignione (HAND §5 vignione / avignione). Both readers gave the modern spelling."
+    }
+   ],
+   "flag": "Unanimous reading corrected: vignione. Continues in box 30."
+  },
+  {
+   "n": 29,
+   "text": "Da g(ienov)a a monpolieri di x vista e da mon",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    },
+    {
+     "options": [
+      "monpolieri(?)",
+      "monpolieri"
+     ],
+     "chosen": "monpolieri",
+     "why": "m (three minims), o, n (two minims), p, o, looped l, i-e-r-i with the last i dropping below the line. Clear."
+    }
+   ],
+   "flag": "Word divided mon|polieri, continues in box 31."
+  },
+  {
+   "n": 30,
+   "text": "vignione a firenze di 45 fatta",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vignone"
+     ],
+     "chosen": "vignione",
+     "why": "Unanimous 'vignone' corrected: g is followed by n (two minims) and a separate i before o, i.e. vignione (HAND §5 vignione / avignione). Both readers gave the modern spelling. This is the clearest instance: n and i are visibly separate."
+    }
+   ],
+   "flag": "Unanimous reading corrected: vignione. Continuation of box 28. 45 in Arabic figures."
+  },
+  {
+   "n": 31,
+   "text": "polieri a gienova j° mese la fatta",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova jº",
+      "gienova j°"
+     ],
+     "chosen": "gienova j°",
+     "why": "After g a hooked stroke and three minims before the open o: gienova. The numeral is a long j with a small raised ring, printed j° as in HAND §4.4."
+    },
+    {
+     "options": [
+      "la(?)",
+      "la"
+     ],
+     "chosen": "la",
+     "why": "Looped l + a joined to fatta (lafatta); no a before it, so la fatta, not alla fatta."
+    }
+   ],
+   "flag": "Continuation of box 29. A point follows polieri; the a before gienova is the tall crossed variant."
+  },
+  {
+   "n": 32,
+   "text": "Da firenze a monpolieri di 45 fatta e ssi p(er) averso",
+   "conf": 0.86,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "monpolieri(?)",
+      "monpolieri"
+     ],
+     "chosen": "monpolieri",
+     "why": "The m is malformed (its last stroke runs into a long descending tail, so the start looks like 'oz'), but -onpolieri is clear and the name is not in doubt."
+    }
+   ],
+   "flag": "Tall crossed a before monpolieri. 45 in Arabic figures."
+  },
+  {
+   "n": 33,
+   "text": "Da g(ienov)a a valenza di 30 vista e ssi p(er) averso",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ],
+   "flag": "30 in Arabic figures."
+  },
+  {
+   "n": 34,
+   "text": "Da firenze a parigi e bruggia due",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continues in box 36."
+  },
+  {
+   "n": 35,
+   "text": "Da g(ienov)a a parigi e bruggia di x vista e",
+   "conf": 0.91,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ],
+   "flag": "Continues in box 37."
+  },
+  {
+   "n": 36,
+   "text": "mesi alla fatta e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continuation of box 34."
+  },
+  {
+   "n": 37,
+   "text": "di la a gienova mesi due alla fatta",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "Cramped: small g without a long descender, then a run of minims before the o. The count is not clean here; decided by the three clearer instances on the leaf (5, 23, 31), all with four strokes."
+    }
+   ],
+   "flag": "Continuation of box 35."
+  },
+  {
+   "n": 38,
+   "text": "Da firenze a londra tre fatti alla fatta e ssi p(er) averso",
+   "conf": 0.84,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "fatti(?)",
+      "fatti(?)"
+     ],
+     "chosen": "fatti",
+     "why": "The letters are plain: f with its bar, a, tt, and a final i hooking below the line. Not mesi. The doubt is about sense, not ink, so the (?) is dropped and the slip is flagged."
+    }
+   ],
+   "flag": "Scribal slip: 'tre fatti alla fatta' for 'tre mesi alla fatta' (cf. 39 '3 mesi fatta', 74 'mesi tre alla fatta'). Not corrected by the scribe; printed as written."
+  },
+  {
+   "n": 39,
+   "text": "Da g(ienov)a a londra 3 mesi fatta e ssi p(er) averso",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "+ Vinegia",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Section heading, right column."
+  },
+  {
+   "n": 41,
+   "text": "Da g(ienov)a a sibilia di xx vista e da sibilia",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ],
+   "flag": "The long thin stroke before xx is the lead-in of vista in the line below (box 42), not a numeral: xx, not lxx. Continues in box 42."
+  },
+  {
+   "n": 42,
+   "text": "a g(ienov)a di xxx vista",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(enov)a",
+      "g(ienov)a"
+     ],
+     "chosen": "g(ienov)a",
+     "why": "Notation plus spelling of the expansion: g + raised a. The four written-out forms on this leaf (5, 23, 31, 37) have four strokes between g and o (i, e, n-n), i.e. gienova, so the suspension is expanded g(ienov)a."
+    }
+   ],
+   "flag": "Continuation of box 41."
+  },
+  {
+   "n": 43,
+   "text": "Da v(inegi)a a melano di x vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 44,
+   "text": "Da v(inegi)a a pisa di xx fatta e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 45,
+   "text": "+ pisa",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Section heading, left column; ordinary minuscule p."
+  },
+  {
+   "n": 46,
+   "text": "Da v(inegi)a a luccha di xx fatta e ssi p(er) averso",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "luccha(?)",
+      "lucha"
+     ],
+     "chosen": "luccha",
+     "why": "Four clear minims between l and h (u + c + c), as in 11."
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "text": "Da pisa a perugia di 8 vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 48,
+   "text": "Da v(inegi)a a roma di x vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 49,
+   "text": "Da pisa a siena di 3 vista e ssi di la",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "siena(?)",
+      "siena"
+     ],
+     "chosen": "siena",
+     "why": "Long s, then four minims (i, e, n-n) and a: siena."
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "text": "Da v(inegi)a a perugia di x vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 51,
+   "text": "Da v(inegi)a a bolognia di 15 fatta e da bolognia",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bologna"
+     ],
+     "chosen": "bolognia",
+     "why": "Unanimous 'bologna' corrected: after g there are three minims before the a (n + i), as in the scribe's usual -gni- (HAND §5 bolognia). Both readers gave the modern spelling. Both instances in the line."
+    }
+   ],
+   "flag": "Unanimous reading corrected (twice): bolognia. Continues in box 53."
+  },
+  {
+   "n": 52,
+   "text": "Da pisa a bolognia di 5 vista e ssi di la",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bologna"
+     ],
+     "chosen": "bolognia",
+     "why": "Unanimous 'bologna' corrected: after g there are three minims before the a (n + i), as in the scribe's usual -gni- (HAND §5 bolognia). Both readers gave the modern spelling."
+    }
+   ],
+   "flag": "Unanimous reading corrected: bolognia. A descender from the line above runs into the 5."
+  },
+  {
+   "n": 53,
+   "text": "a vinegia di 5 vista",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continuation of box 51."
+  },
+  {
+   "n": 54,
+   "text": "Da pisa a melano di x vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 55,
+   "text": "Da pisa a roma di x vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 56,
+   "text": "Da v(inegi)a a parigi e bruggia mesi due a",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Word divided a|lla, continues in box 57."
+  },
+  {
+   "n": 57,
+   "text": "lla fatta e ssi p(er) averso",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continuation of box 56."
+  },
+  {
+   "n": 58,
+   "text": "",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No text: blank paper after box 57 (fragment box)."
+  },
+  {
+   "n": 59,
+   "text": "Da pisa a monpolieri e vignione me",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vignone"
+     ],
+     "chosen": "vignione",
+     "why": "Unanimous 'vignone' corrected: g is followed by n (two minims) and a separate i before o, i.e. vignione (HAND §5 vignione / avignione). Both readers gave the modern spelling."
+    },
+    {
+     "options": [
+      "monpolieri(?)",
+      "monpolieri"
+     ],
+     "chosen": "monpolieri",
+     "why": "Clear: m-o-n-p-o-l-i-e-r-i."
+    }
+   ],
+   "flag": "Unanimous reading corrected: vignione. Word divided me|si, continues in box 61."
+  },
+  {
+   "n": 60,
+   "text": "Da v(inegi)a a barzalona mesi due fatta e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 61,
+   "text": "si uno fatta e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continuation of box 59."
+  },
+  {
+   "n": 62,
+   "text": "Da v(inegi)a a londra mesi tre fatta e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 63,
+   "text": "Da pisa a napoli e ghaeta di x",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continues in box 66. Tall crossed a before napoli."
+  },
+  {
+   "n": 64,
+   "text": "",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No text: only the long tail of the x of box 63 (fragment box)."
+  },
+  {
+   "n": 65,
+   "text": "Da v(inegi)a ghaeta e napoli di 15 vista e ssi p(er) averso",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No a is written before ghaeta (the preposition is missing or absorbed in the entry loop of the g). The e is the 2-shaped tironian sign."
+  },
+  {
+   "n": 66,
+   "text": "vista e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continuation of box 63."
+  },
+  {
+   "n": 67,
+   "text": "Da v(inegi)a a vignione mesi due fatta e ssi p(er) averso",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vignone"
+     ],
+     "chosen": "vignione",
+     "why": "Unanimous 'vignone' corrected: g is followed by n (two minims) and a separate i before o, i.e. vignione (HAND §5 vignione / avignione). Both readers gave the modern spelling."
+    }
+   ],
+   "flag": "Unanimous reading corrected: vignione. a and v are joined."
+  },
+  {
+   "n": 68,
+   "text": "Da pisa a parigi e bruggia mesi due",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Continues in box 70."
+  },
+  {
+   "n": 69,
+   "text": "Da v(inegi)a a monpolieri mesi due fatta e ssi p(er) averso",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "monpolieri(?)",
+      "monpolieri"
+     ],
+     "chosen": "monpolieri",
+     "why": "Clear: m-o-n-p-o-l-i-e-r-i after the tall crossed a."
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "text": "fatta e ssi p(er) averso",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "fatta",
+      "a(?) fatta"
+     ],
+     "chosen": "fatta",
+     "why": "The small closed loop left of the stem sits on the crossbar and runs straight into it: it is the entry hook of the f bar, closed up (HAND §2.6: the hook 'can look like a c'). An a in this hand has its own stem (cf. a firenze in 24), and there is none; nor is there a second shaft for ff. Formula as in 60, 62, 67, 69 'mesi due fatta'."
+    }
+   ],
+   "flag": "Continuation of box 68. If the loop were taken as a letter the reading would be 'a fatta'."
+  },
+  {
+   "n": 71,
+   "text": "+ Napoli",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Section heading, right column."
+  },
+  {
+   "n": 72,
+   "text": "Da pisa a barzalona di xxx vista e ssi di la",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 73,
+   "text": "Da napoli a palermo di x vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 74,
+   "text": "Da pisa a londra mesi tre alla fatta e ssi di la",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 75,
+   "text": "Da napoli a roma di 8 vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  }
+ ],
+ "hand_notes": "Day sign: the 8-shaped d + i ligature (ascender loops back and drops in a long tail below the line), always before the number of days; the same ligature opens 'di la', written as one group. Tall v is b-shaped (looped ascender + bowl) in vista, averso, vinegia, valenza, gienova, vignione; a low u-form v also occurs (vista in 7, 9, 11). g + raised a with a flourish = g(ienov)a; v + raised a = v(inegi)a. Written out, gienova has four strokes between g and o. -gni-: bolognia and vignione always have three minims after g (n + i); the i is not dotted. luccha: four minims between l and h (u, c, c). h after c/g is a low 8-shaped loop with a tail curling left under the line. n before b in chanbio (bowl + three strokes), n before p in monpolieri, but tempi with three minims after e. p(er): p with a large looped stroke through and under the descender; Ap(r)esso has p with a looped return stroke for the r. Conjunction e: c-shaped with tongue, or the 2/z-shaped tironian sign joined to ssi (essi) and before napoli (65). Tall crossed a (looks like a d or a cross) before napoli, parigi, monpolieri, roma, gienova. Initial r of roma is the majuscule-form R (stem, bar, 2-shaped shoulder), joined to the preceding a. f has a narrow looped descender; its bar projects left and its entry hook can close into a small loop (70). Arabic figures 3, 5 (sigma-like), 8, 15, 30, 45 beside roman x, xx, xxx; j° = uno. Entry initial D is a large looped letter. Cancellation by a thick bar or blot (15, 17); in 17 the corrected letter is written above.",
+ "page_note": "Leaf numbered 27. A table of usance (terms of bills of exchange) under the heading 'Apresso scriverremo i tempi delle lettere del chanbio' (boxes 2 + 4), in two columns of entries 'Da X a Y di N vista / mesi N fatta e ssi p(er) averso (or: e ssi di la)'. Left column: Genoa terms without a heading (5-42), then + pisa (45-74). Right column: + Firenze (3-38), + Vinegia (40-69), + Napoli (71-75). Run-on entries: 12-14, 16-18, 21-23 (paler|mo), 22-24, 28-30, 29-31 (mon|polieri), 34-36, 35-37, 41-42, 51-53, 56-57 (a|lla), 59-61 (me|si), 63-66, 68-70. Boxes 58 and 64 are empty fragments. ONE NOTATION, as close to the ink as possible, applied to every line where the readers differed only in notation: (1) no accents are printed, because the scribe writes none: di, ssi, di la (not dì, ssì, di là); (2) the day sign is the d + i ligature and is printed di, never d(i) or d(ì), and likewise 'di la'; it means dì (days) before a number; (3) g + raised a is g(ienov)a, never g(enov)a, because the written-out form on this leaf is gienova; v + raised a is v(inegi)a; (4) p with the looped stroke is p(er); Ap(r)esso; (5) long j with raised ring is j°; (6) the majuscule-form R is the scribe's ordinary initial r and is printed roma; headings Firenze, Vinegia, Napoli keep the capital, pisa is a minuscule p; (7) words written joined are separated (abarzalona = a barzalona, essi = e ssi, dila = di la, lafatta = la fatta), the doubled s of ssi is kept; (8) (?) is kept only where the ink itself is in doubt. Readings changed against both readers: bolognia (20, 25, 51 twice, 52) and vignione (27, 28, 30, 59, 67), each with three minims after g; ghaesta(?) in 12. Scribal slips left as written: 'tre fatti alla fatta' for 'tre mesi' in 38; ghaesta in 12; no a before ghaeta in 65."
+}

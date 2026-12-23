@@ -1,0 +1,821 @@
+{
+  "page": "055",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "27",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Folio number within a curved enclosing stroke."
+    },
+    {
+      "n": 2,
+      "text": "+ Ap(r)esso scriveremo i tenpi delle",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "tenpi",
+            "tempi"
+          ],
+          "chosen": "tenpi",
+          "why": "After the barred t, the open e has a short tongue. Two full minims follow before p drops. Compare the extra minim in -emo just to the left."
+        },
+        {
+          "options": [
+            "Ap(r)esso(?)",
+            "Apresso"
+          ],
+          "chosen": "Ap(r)esso",
+          "why": "The p has a low return to the left, then a written e before the two long s strokes. The r is supplied as in Ap(r)esso on 016:4."
+        },
+        {
+          "options": [
+            "scriveremo",
+            "scriverremo"
+          ],
+          "chosen": "scriveremo",
+          "why": "Between the two open e forms after tall v there is one fork and its hook, as in -ere of lettere below. A second r would need another fork."
+        }
+      ],
+      "flag": "Left-column heading continued in 4. The tall J-shaped letter before tenpi is the article i."
+    },
+    {
+      "n": 3,
+      "text": "+ Firenze",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Right-column heading. The enlarged initial has a single hooked head and a hollow shaft under a long bar."
+    },
+    {
+      "n": 4,
+      "text": "lettere del chanbio",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbio",
+            "chambio"
+          ],
+          "chosen": "chanbio",
+          "why": "Three strokes between the bowl and tall b give the stem of a and two legs of n. The short i follows b."
+        }
+      ],
+      "flag": "Completes 2. A small e and a tall looped l intervene between d and ch. A slash closes the heading."
+    },
+    {
+      "n": 5,
+      "text": "Da gienova a barzalona di xx vista e ssi di la",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The full g has a short hump before e, also visible after the reduced g in 23, 31 and 37."
+    },
+    {
+      "n": 6,
+      "text": "Da firenze a pisa di 3 vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 7,
+      "text": "Da g(ienov)a a firenze di 8 vista e ssi p(er) averso",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The low loop of g carries a separate raised a. The full form just above has the short i between g and open e."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Da firenze a perugia di 5 vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 9,
+      "text": "Da g(ienov)a a pisa di 5 vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The long rightward stroke belongs to g. The a sits above it, as in 7. Supply the middle from 5."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Da firenze a roma di x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 11,
+      "text": "Da g(ienov)a a luccha di 5 vista e ssi p(er) averso",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "A closed lower loop and a flat return under raised a repeat the contraction in 9. The spelling comes from 5 and 23."
+        },
+        {
+          "options": [
+            "luccha(?)",
+            "lucha"
+          ],
+          "chosen": "luccha",
+          "why": "Four strokes follow the foot of l before the high h loop. Two make u and the last two are hooked c strokes. Compare 46."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Da firenze a napoli e ghaesta(?) di x",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "Both readers give ghaeta with doubt. The arched pair before the last a has the long left leg of st as in vista in 14. Compare the single crossed t in 19 and 63. Continues in 14."
+    },
+    {
+      "n": 13,
+      "text": "Da g(ienov)a a vinegia di x vista e ssi p(er) averso",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The small bowl and trailing stroke above the hooked g form a. The baseline a belongs to the destination. Expand as in 7."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes 12."
+    },
+    {
+      "n": 15,
+      "text": "Da g(ienov)a [del: [...]] a melano di 5 vista e ssi p(er) averso",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The lower g and raised a are both intact. The dark patch is below the a, beyond the g. The full form in 5 supplies the missing letters."
+        }
+      ],
+      "flag": "The solid cancellation beneath the raised a leaves no recoverable letters. Its original extent is unclear."
+    },
+    {
+      "n": 16,
+      "text": "Da firenze a barzalona mesi due alla",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continues in 18."
+    },
+    {
+      "n": 17,
+      "text": "Da g(ienov)a a roma(?) di x vista e ssi p(er) averso",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The low g has its own raised a, clear of the blot farther right. The contraction matches 7 and 9."
+        }
+      ],
+      "flag": "The two upper hooks and the ending -oma match roma in 10 and 55. Heavy ink obscures the base of the initial."
+    },
+    {
+      "n": 18,
+      "text": "fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes 16."
+    },
+    {
+      "n": 19,
+      "text": "Da g(ienov)a a napoli e ghaeta di x vista e ssi p(er) averso",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "Here g has two lobes like the full g in 5. The raised a above the return closes the same contraction."
+        }
+      ],
+      "flag": "The compressed group after napoli has a looped h with a leftward tail and a single crossed t as in 63."
+    },
+    {
+      "n": 20,
+      "text": "Da firenze a bolognia di 3 vista e ssi p(er) averso",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give bologna. I count three minims after the loop of g before the bowl of a, as in 25 and 52. The open first bowl in averso joins the tall v."
+    },
+    {
+      "n": 21,
+      "text": "Da g(ienov)a a palermo di x vista e da paler",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "A looped g under a detached a. The reverse route in 23 gives the name in full with a short stroke before e."
+        }
+      ],
+      "flag": "The final paler continues with mo in 23."
+    },
+    {
+      "n": 22,
+      "text": "Da firenze a vinegia di 5 vista e da vinegia",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continues in 24. The 5 here and xx there distinguish sight from date on the two routes."
+    },
+    {
+      "n": 23,
+      "text": "mo a gienova di xx vista",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "genova",
+            "gienova"
+          ],
+          "chosen": "gienova",
+          "why": "Between the low loop of g and the detached open e is a short downstroke, like the i in 5 and 31. The next two minims belong to n."
+        }
+      ],
+      "flag": "Initial mo completes paler in 21."
+    },
+    {
+      "n": 24,
+      "text": "a ffirenze(?) di xx fatta",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ffirenze(?)",
+            "firenze"
+          ],
+          "chosen": "ffirenze(?)",
+          "why": "Two strongly inked parallel strokes below the common bar and a broad dark head after a favour ff. The joined foot also occurs in the looped single f of 32, so doubling remains doubtful."
+        }
+      ],
+      "flag": "Completes 22. The long tail from the day sign in 22 reaches the head of the f in fatta."
+    },
+    {
+      "n": 25,
+      "text": "Da g(ienov)a a bolognia di x vista e ssi p(er) averso",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The g has a particularly flat top with a separate small a above it. The expanded form is on the preceding line, 23."
+        }
+      ],
+      "flag": "Both readers give bologna. Three minims separate g from the final a, as in 20."
+    },
+    {
+      "n": 26,
+      "text": "Da firenze a melano di x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 27,
+      "text": "Da g(ienov)a a vignione di x vista e ssi p(er) averso",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "Low g and raised a repeat 25. No internal vowel is written in the contraction. Compare the full spelling in 23."
+        }
+      ],
+      "flag": "Both readers give vignone. There are three strokes after the g loop before o, then two before e. Only one a precedes v."
+    },
+    {
+      "n": 28,
+      "text": "Da firenze a vignione di xxx fatta e da",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give vignone. Three legs after g before o agree with the repetition in 30. Continues in 30."
+    },
+    {
+      "n": 29,
+      "text": "Da g(ienov)a a monpolieri di x vista e da mon",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The long level return under the raised a comes from the g. Line 31 spells out the same place on the return route."
+        }
+      ],
+      "flag": "The final mon continues with polieri in 31. The hooked final i of the first occurrence descends beside the r."
+    },
+    {
+      "n": 30,
+      "text": "vignione a firenze di 45 fatta",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Completes 28. Both readers give vignone. The three strokes before o contrast with the two of n after it. The barred 4 and open 5 match 32."
+    },
+    {
+      "n": 31,
+      "text": "polieri a gienova j° mese la fatta",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "genova jº",
+            "gienova j°"
+          ],
+          "chosen": "gienova j°",
+          "why": "A small arch drops to the right of g before the separate e, as in 23. The numeral has a long left-curving foot and a detached raised ring."
+        }
+      ],
+      "flag": "Initial polieri completes mon in 29. A point follows the falling i. The vowel after l has a closed bowl and a low exit into fatta."
+    },
+    {
+      "n": 32,
+      "text": "Da firenze a monpolieri di 45 fatta e ssi p(er) averso",
+      "conf": 0.92,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The long curling stroke after a belongs to the initial m of monpolieri. The remaining letters match 29 and 69. The 4 and 5 touch."
+    },
+    {
+      "n": 33,
+      "text": "Da g(ienov)a a valenza di 30 vista e ssi p(er) averso",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The double-loop g with a raised a matches 19. The preceding return entry in 31 gives the full spelling."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "text": "Da firenze a parigi e bruggia due",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continues in 36. Two descending loops in bruggia recur in 35, 56 and 68."
+    },
+    {
+      "n": 35,
+      "text": "Da g(ienov)a a parigi e bruggia di x vista e",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The short g has a level extension under the turned-up tail of a. The return in 37 spells out the name."
+        }
+      ],
+      "flag": "Continues in 37."
+    },
+    {
+      "n": 36,
+      "text": "mesi alla fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes 34."
+    },
+    {
+      "n": 37,
+      "text": "di la a gienova mesi due alla fatta",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "genova",
+            "gienova"
+          ],
+          "chosen": "gienova",
+          "why": "A distinct short hump leads out of the g loop before the open e. The two following minims form n, as in 5 and 31."
+        }
+      ],
+      "flag": "Completes 35."
+    },
+    {
+      "n": 38,
+      "text": "Da firenze a londra tre fatti(?) alla fatta e ssi p(er) averso",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "The first group after tre has a crossed f, a bowl, two short t strokes and a final descending hook. The last letter is less clear than the a of the following fatta. No mesi is visible here, despite the London entries in 39, 62 and 74."
+    },
+    {
+      "n": 39,
+      "text": "Da g(ienov)a a londra 3 mesi fatta e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "Raised a above the curved top of the low g. The full name directly above in 37 supplies the interior."
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "text": "+ Vinegia",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 41,
+      "text": "Da g(ienov)a a sibilia di xx vista e da sibilia",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "The high a has a long hooked exit above g. The return in 42 repeats the sign. Use the spelling in 37."
+        }
+      ],
+      "flag": "Continues in 42. The long sweep runs from the day sign into the first of two x forms."
+    },
+    {
+      "n": 42,
+      "text": "a g(ienov)a di xxx vista",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "g(enov)a",
+            "g(ienov)a"
+          ],
+          "chosen": "g(ienov)a",
+          "why": "After the preposition, g and the small raised a repeat the departure sign in 41. The same return formula has the full name in 23."
+        }
+      ],
+      "flag": "Completes 41. Three adjacent x loops on the return route."
+    },
+    {
+      "n": 43,
+      "text": "Da v(inegi)a a melano di x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 44,
+      "text": "Da v(inegi)a a pisa di xx fatta e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 45,
+      "text": "+ pisa",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The heading uses the small p with a narrow descender seen in pisa in 47."
+    },
+    {
+      "n": 46,
+      "text": "Da v(inegi)a a luccha di xx fatta e ssi p(er) averso",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "luccha(?)",
+            "lucha"
+          ],
+          "chosen": "luccha",
+          "why": "The four short strokes after l divide into two for u and two close ticks before the loop and long lower sweep of h, just as in 11."
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "text": "Da pisa a perugia di 8 vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 48,
+      "text": "Da v(inegi)a a roma di x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 49,
+      "text": "Da pisa a siena di 3 vista e ssi di la",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "A long s, a short upright, the open e and two close minims precede the final a of siena."
+    },
+    {
+      "n": 50,
+      "text": "Da v(inegi)a a perugia di x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 51,
+      "text": "Da v(inegi)a a bolognia di 15 fatta e da bolognia",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers twice give bologna. In both instances the loop of g is followed by three strokes before a. Continues in 53."
+    },
+    {
+      "n": 52,
+      "text": "Da pisa a bolognia di 5 vista e ssi di la",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give bologna. The three strokes before the final a repeat 51. The long return from the day sign reaches the head of 5."
+    },
+    {
+      "n": 53,
+      "text": "a vinegia di 5 vista",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes 51."
+    },
+    {
+      "n": 54,
+      "text": "Da pisa a melano di x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 55,
+      "text": "Da pisa a roma di x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 56,
+      "text": "Da v(inegi)a a parigi e bruggia mesi due a",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The final a continues with lla in 57."
+    },
+    {
+      "n": 57,
+      "text": "lla fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Initial lla completes alla from 56."
+    },
+    {
+      "n": 58,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Blank fragment to the right of 57. Faint show-through only."
+    },
+    {
+      "n": 59,
+      "text": "Da pisa a monpolieri e vignione me",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give vignone. The g loop is followed by three short strokes before o and two after it. Final me continues with si in 61."
+    },
+    {
+      "n": 60,
+      "text": "Da v(inegi)a a barzalona mesi due fatta e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 61,
+      "text": "si uno fatta e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Initial si completes mesi from 59."
+    },
+    {
+      "n": 62,
+      "text": "Da v(inegi)a a londra mesi tre fatta e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 63,
+      "text": "Da pisa a napoli e ghaeta di x",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The tail of x extends into 64. Continues in 66."
+    },
+    {
+      "n": 64,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Only the end of the stroke from x in 63."
+    },
+    {
+      "n": 65,
+      "text": "Da v(inegi)a ghaeta e napoli di 15 vista e ssi p(er) averso",
+      "conf": 0.93,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The raised a belongs to v. No separate preposition is visible before the loop of gh. A 2-shaped conjunction precedes napoli."
+    },
+    {
+      "n": 66,
+      "text": "vista e ssi p(er) averso",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes 63."
+    },
+    {
+      "n": 67,
+      "text": "Da v(inegi)a a vignione mesi due fatta e ssi p(er) averso",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give vignone. There are three minims before o after the broad lower loop of g, as in 59."
+    },
+    {
+      "n": 68,
+      "text": "Da pisa a parigi e bruggia mesi due",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continues in 70."
+    },
+    {
+      "n": 69,
+      "text": "Da v(inegi)a a monpolieri mesi due fatta e ssi p(er) averso",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 70,
+      "text": "fatta e ssi p(er) averso",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "a(?)"
+          ],
+          "chosen": "",
+          "why": "The small loop turns directly into the crossbar of the tall f, as in the atlas initial F of Fustani. It lacks the separate stem and exit of a. The two sides of the shaft meet at a pointed foot."
+        }
+      ],
+      "flag": "Completes 68. The looped initial is transcribed as a single f."
+    },
+    {
+      "n": 71,
+      "text": "+ Napoli",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 72,
+      "text": "Da pisa a barzalona di xxx vista e ssi di la",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 73,
+      "text": "Da napoli a palermo di x vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 74,
+      "text": "Da pisa a londra mesi tre alla fatta e ssi di la",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 75,
+      "text": "Da napoli a roma di 8 vista e ssi p(er) averso",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    }
+  ],
+  "hand_notes": "The full g of gienova in 5 has two lobes. In 23, 31 and 37 a low loop replaces them, with a short hump before open e in all four spellings. In contractions a raised a sits above the extended return of g or just above v. In bolognia and vignione three minims intervene between g and the next vowel. The two legs of the second n in vignione give a local comparison. In luccha the two ticks after u precede the high loop and descending sweep of h. The st of vista has a long falling left leg and a short right leg under one arch. A figure-eight di can extend its tail into the following numeral, especially in 41 and 52. The looped x joins to the next by its lower return. The horizontal arm on 4 is especially clear in 30.",
+  "page_note": "Folio 27. The two columns are numbered across the page by height. Read 2 with 4 above the Genoa routes, then the Pisa heading at 45 in the left column. The right column has headings at 3, 40 and 71. The numbered boxes retain word breaks and continuations. I write di for the figure-eight ligature with a returning stroke, meaning days before numerals and also used in di la. I add no accents to di, la or ssi. I use e for the conjunction signs, p(er) for the crossed p and j° for the long numeral with raised ring. Raised final a is retained outside the supplied letters in g(ienov)a and v(inegi)a. The Genoa expansion follows the full spellings in 5, 23, 31 and 37. The contraction alone cannot distinguish the two spellings. Place names within entries are lower case, including the tall r of roma. Decision options follow R1, R2 order. The empty choice in 70 means no independent word before fatta."
+}

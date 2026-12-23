@@ -1,0 +1,90 @@
+{
+  "page": "036",
+  "reviewer": "gpt-6.3-astra",
+  "changes": [
+    {
+      "n": 4,
+      "old": "seria d 2 p(er) lb di genovini / e lla p(ro)vigione /",
+      "new": "seria d 2 p(er) lb di genovini / e lla p(r)ovigione /",
+      "conf": 0.85,
+      "why": "The return from the p rises into a small, separately inked oval before the high loop of v. The o is written, as in the same ligature in p(r)ovigione at 010:8, 012:26 and 059:16."
+    },
+    {
+      "n": 9,
+      "old": "charichare in ischafa s 40(?) il c(ent)o di saccha ch(e) ragiona il saccho",
+      "new": "charichare in ischafa s 50(?) il c(ent)o di saccha ch(e) ragiona il saccho",
+      "conf": 0.75,
+      "why": "The flat head turns down on the left, curls inward and ends in a long oblique tail like 5 in 023:54 and 029:50. The apparent closure involves the left edge of 0 and the tail of enpoli above. There is no separate rightward crossbar as in 4 on lines 1 and 7 or 40 at 015:7 and 018:39. At 50 soldi, 50 × 12 / (100 × 3) gives exactly d 2 per staio. Keep doubt given the touching strokes and the possibility of rounding 1.6 up from 40 soldi."
+    },
+    {
+      "n": 12,
+      "old": "lb 3 s 10 d(e)l c(ent)o delle saccha tocchane d 3 staio in tutto s 2 d 1 st(ai)o",
+      "new": "lb 3 s 10 d(e)l c(ent)o delle saccha tocchane d 3 staio in tutto s 2 d 1 sta(io)",
+      "conf": 0.9,
+      "why": "The small bowl after the joined st has a distinct right downstroke curling back at the foot. This is the a of barred sta on line 5 and of the full staio earlier on this line."
+    },
+    {
+      "n": 14,
+      "old": "chafa d 2 st(ai)o / Nolo fino a signa ragionalo s 30 d(e)l migliaio",
+      "new": "chafa d 2 sta(io) / Nolo fino a signa ragionalo s 30 d(e)l migliaio",
+      "conf": 0.94,
+      "why": "The last letter under the bar has a small oval and a heavy descending right stem, a close match for the a in sta(io) on line 5. The final o of ragionalo on this line lacks that stem."
+    },
+    {
+      "n": 19,
+      "old": "Ecci(?) poi le spese delle saccha q(u)el(?) si loghorano che cchi togliele(?) la",
+      "new": "Ecci(?) poi le spese delle saccha q(u)el si loghorano che cchi togliele(?) la",
+      "conf": 0.89,
+      "why": "The crossed q is followed by a low e and one looped l before the long s of si. Compare q(u)el vagliono at 029:5 and q(u)el vi si mette at 052:26. The unusual syntax leaves the letterforms clear."
+    },
+    {
+      "n": 20,
+      "old": "cho(n)dotta di sale s'a(?) chonperare le saccha e loghoransi sopra di lui /",
+      "new": "cho(n)dotta di sale s'a chonperare le saccha e loghoransi sopra di lui /",
+      "conf": 0.9,
+      "why": "The looped shaft has the hooked foot of the long s in sale immediately before it. The exit of sale stops short of the shaft, leaving it unbarred, unlike f in fa on line 31. A small a follows before chonperare. Compare vi s'a(?) a ma(n)dare at 017:38."
+    },
+    {
+      "n": 22,
+      "old": "piu [del: s[...]] salvo //",
+      "new": "piu [del: salvo(?) //] salvo //",
+      "conf": 0.78,
+      "why": "The long s with its hooked foot, the next tall loop at the position of l and two parallel slashes surviving across the cancellation match the spacing of salvo // written again alongside. The horizontal strokes obscure the low letters."
+    },
+    {
+      "n": 26,
+      "old": "chosto spianato(?) ff venti piccholi(?) il centinaio dell'olla // E di nolo ragionale che li(?)",
+      "new": "chosto spacciato(?) ff venti piccholi(?) il centinaio dell'olla // E di nolo ragionale che li(?)",
+      "conf": 0.79,
+      "why": "After the loop of p comes a small open bowl, then a cluster of short arches before clear ato. The order and spacing match spacciato in the salt account at 024:30 and spacciato(?) at 018:9–10. An independent i before the first a is hard to find. Faint ink in the middle makes the count of cci strokes uncertain."
+    },
+    {
+      "n": 29,
+      "old": "lle ciento olle venghono a essere pondi · otto viene di spesa di nolo · fiordin(?) p[...]ti",
+      "new": "lle ciento olle venghono a essere pondi · otto viene di spesa di nolo · fra due ponti",
+      "conf": 0.96,
+      "why": "The crossbar of f leads into a short r and a, then a looped d, u and the rising exit of e. Compare the same run in the salt entry in pisa fra due | ponti at 059:27–28. After p the faint open o and n lead into crossed t and a long final i. The same freight route reads tra due ponti in pisa at 024:33, also compare 018:13–14. Here in pisa follows on line 30."
+    },
+    {
+      "n": 30,
+      "old": "in pisa le ciento olle ff q(u)atro in circha / o / ff q(u)atro e q(u)arto(?) il piu alto",
+      "new": "in pisa le ciento olle ff q(u)atro in circha / o / ff q(u)atro e q(u)arto il piu alto",
+      "conf": 0.94,
+      "why": "After crossed q and a there is a low r before the raised t and final o, as in q(u)arto at 018:4. In both instances of q(u)atro earlier on this line the raised t comes first. The upper estimate is four and a quarter."
+    }
+  ],
+  "checked": [
+    "1–4. The extra short arch in gieno | va agrees with gienova earlier in line 1. In genovini on line 4 the g runs directly into e. The line break sen | seria accounts for seria. Keep crescie(?) because the low strokes before and after the long s are crowded, though the final e has a clear projecting tongue.",
+    "1–4. Two upright strokes give 11 and the barred 4 gives d 14. The Gienovini and Fiorini popolini finenesses in LEXICON §1.2 give 11 once 14 denari and 11 once 12 denari, a difference of 2. The written deduction d 21 − d 2 = d 19 checks, with a long-tailed 9. Senseria d 2 per lb is a separate expense.",
+    "5–8. The 80 repeats with a double loop and oval in each rate. The low 2, extra bend of 3 and barred 4 distinguish s 2 d 3, s 3 d 3 and s 4 d 2, respectively 27, 39 and 50 denari. Keep enpitura sª 100. The raised a resembles the signs at 035:105–106 and the hundred recurs on lines 9 and 12.",
+    "8–9, 13–14. Keep pesare(?) with a crowded vowel after p and an unbarred long s. The ending resembles the -are of charichare and chonperare, with no long final i for pisane. Charichare has strokes beyond charicha, and charichatura has a distinct t and ura. The single f in ischafa recurs in is | chafa.",
+    "10–12. Three staia per sack give 300 staia. The cancellation leaves part of a first shaft and two lobes consistent with 18(?). The interlinear 20 is clear and d 20 is heavily inked on line 11. The split mi | gliaio matches migliaio on line 14. Unloading lb 3 s 10 = 70 soldi gives 840 / 300 = 2.8 denari, reckoned as 3. Empoli adds to 2 + 20 + 3 = 25 denari = s 2 d 1.",
+    "13–18. Ragionalo ends in a looped l and closed o. Both 30s have the bent 3 and oval zero. At 1,000 lb per migliaio and 80 lb per staio, freight of s 20 and s 30 would give d 19.2 and d 28.8. The written d 20 and d 30 work with 12 staia to the migliaio. Signa gives 2 + 30 + 1 = 33 denari = s 2 d 9. Florence adds 10 for 43 denari = s 3 d 7. The three rates exceed these costs by 2, 6 and 7 denari before the sack expenses.",
+    "19–22. Ecci(?) and ed ecci(?) show similar high joins before the last descending i. The low v in ed evi at 040:17 leaves evi a possible alternative. Poi has a closed o. Togliele(?) shows a second l loop and narrow exit before separate la, but the join is cramped. Salinbacche has short strokes for cc before h. A loop survives the blot after spagho without enough body to recover the deletion. The paired l loops in sugella(?) are clearer than the vowel after g. Piu is distinct before the cancellation on line 22.",
+    "23, 31. Both statements give one Florentine channa for palmi 9 2/5 di vignione. The descending 9, low numerator 2 and open, angled 5 below the fraction bar agree in both places.",
+    "24–27. Keep dera(?) as the d runs into e with no secure extra i like the one in diera at 059:23,25. The tall initial of iera after da on line 27 has no f crossbar. Chostare has -are after the crossed t. Ragionale ends in l and a projecting e, distinct from the final o on line 14.",
+    "26–27. The two ff signs precede venti and venticinq(u)e, each per hundred olle. Piccholi(?) has support from ff 7 1/2 i(n) 8 piccholi in the salt account at 024:32, but the o between h and l is indistinct. Keep che li(?) because a short raised stroke between the l loop and trailing i resembles the t in venti.",
+    "24–25, 28–30. Ciento olle yield about q(u)atrocento staia of lb ottanta, hence about 32,000 lb. The looped d of pondi with its i exit agrees with singular pondo above. Eight pondi imply about 50 staia or 4,000 lb each. At grossi otto each, the total is 64 grossi. Four florins would imply 16 grossi per florin, with no fixed exchange stated here. Keep both q(u)atro forms and alto, where the tall l goes straight into t and o."
+  ],
+  "note": "Checked all 31 lines against the leaf, including all 17 concordance candidates and nine translator doubts. The parallel salt entries clarify the delivery point on lines 29–30. The overlap on line 9 still permits 40, and the per-staio reckoning elsewhere is approximate."
+}

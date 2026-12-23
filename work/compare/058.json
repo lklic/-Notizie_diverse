@@ -1,0 +1,1261 @@
+{
+ "page": "058",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 43,
+  "mean_agreement": 0.984,
+  "lines_identical": 11,
+  "n_diffs": 45
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Ap(r)esso(?) si fara nota di leggie fatta an(n)o 1420 delle p(er)sone(?) fore",
+    "fable": "+ Ap(re)sso si fara nota d(i) legge fatta an(n)o 1420 delle p(er)sone fore"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "‘fore’ continues in box 2. A short stroke follows the p in the first word. The end of ‘p(er)sone’ looks almost like -o.",
+    "fable": "'d(i) legge': d with descending abbreviation stroke directly followed by 'legge' (could be meant as 'della legge'). Year in Arabic digits 1420, the third digit a z-shaped 2. Word continues on line 2 (fore|stiere)."
+   },
+   "htr": "t ꝑpesso si fenra nota dlegoiee fatta ano igio dolle ꝑsone fore",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "leggie",
+     "fable": "legge"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L01_d1.jpg",
+     "astra": "leggie",
+     "fable": "legge"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "stiere venissono abitare a pisa e simile delle merchatantie",
+    "fable": "stiere venissono abitare a pisa // E simile delle merchatantie"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "'stiere' or 'stieri' (final letter with trailing stroke)."
+   },
+   "htr": "suore uainssono abitare axisa, e simile dellucrichat antie",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "//"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L02_d1.jpg",
+     "astra": "",
+     "fable": "//"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "che in pisa si metteran(n)o e trarran(n)o(?) chom(?) aran(n)o(?) a passare e",
+    "fable": "che Jn pisa si mettera(n)no e trara(n)no chomencando(?) a passare e"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The two groups before ‘a passare’ run together internally, especially ‘chom arano’ with a final flourish.",
+    "fable": "Tironian-like sign before 'trara(n)no' read as 'e'. 'chomencando' has a long overline/flourish over the ending: 'chome(n)ciando' or 'chomi(n)ciando' possible. 'a passare' letters clear, sense unclear."
+   },
+   "htr": "che iypisa dimretarano ⁊ trauans homenemo apossane e",
+   "agreement": 0.937,
+   "diffs": [
+    {
+     "astra": "chom(?) aran(n)o(?)",
+     "fable": "chomencando(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L03_d1.jpg",
+     "astra": "chom(?) aran(n)o(?)",
+     "fable": "chomencando(?)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "primo chapitolo chominciando(?) detta leggie adi xxj di dicembre anno p(re)d(ett)o(?)",
+    "fable": "p(r)imo chapitolo chomincando(?) detta legge adi xvj d(i) dicenbre Miiii° xviiij //"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The day has two looped x's and a descending final stroke. The last contraction is very small.",
+    "fable": "Year written M + four minims + superscript o (= Mcccc°). Final numeral: x, looped v, then three minims and j as I count them = xviiij (19); 'xviij' (18) not fully excluded. Day 'xvj'."
+   },
+   "htr": "ꝑimno coipitolo chomitand dita leggre ad xei ddacnbre mhint̃ ꝑuini /",
+   "agreement": 0.844,
+   "diffs": [
+    {
+     "astra": "chominciando(?)",
+     "fable": "chomincando(?)"
+    },
+    {
+     "astra": "leggie",
+     "fable": "legge"
+    },
+    {
+     "astra": "xxj",
+     "fable": "xvj"
+    },
+    {
+     "astra": "dicembre anno p(re)d(ett)o(?)",
+     "fable": "dicenbre Miiii° xviiij //"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L04_d1.jpg",
+     "astra": "chominciando(?)",
+     "fable": "chomincando(?)"
+    },
+    {
+     "file": "work/disputes/058/L04_d2.jpg",
+     "astra": "leggie",
+     "fable": "legge"
+    },
+    {
+     "file": "work/disputes/058/L04_d3.jpg",
+     "astra": "xxj",
+     "fable": "xvj"
+    },
+    {
+     "file": "work/disputes/058/L04_d4.jpg",
+     "astra": "dicembre anno p(re)d(ett)o(?)",
+     "fable": "dicenbre Miiii° xviiij //"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "1 Che alchuna merchatantia che ssi chonducesse in pisa di levante",
+    "fable": "+ Se alchuna merchatantia che ssi chonducesse Jn pisa d(i) levante"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Short 1-like stroke inside the initial C. There is also a separate marginal 1 outside the box.",
+    "fable": "Line opens with a C-shaped paraph enclosing a small '1' (chapter number); a separate '1' also stands further left in the margin, outside the box. First word 'Se' with a tall S."
+   },
+   "htr": "Cherilchuna mauchatantia heffichondunesse In pisa di leuante",
+   "agreement": 0.96,
+   "diffs": [
+    {
+     "astra": "1 Che",
+     "fable": "+ Se"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L05_d1.jpg",
+     "astra": "1 Che",
+     "fable": "+ Se"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "o di ponente intendendo levante Roma o da indi in giu e l pone(n)te",
+    "fable": "o di ponente . Jntendendo levante Roma o da Jndi Jn giu / e l pone(n)te"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "odiponante In tandando lo uointe. Ioma oda indi In guui / elponete",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "."
+    },
+    {
+     "astra": "",
+     "fable": "/"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L06_d1.jpg",
+     "astra": "",
+     "fable": "."
+    },
+    {
+     "file": "work/disputes/058/L06_d2.jpg",
+     "astra": "",
+     "fable": "/"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "Gienova e da indi in giu overo dalchuna isola p(er) mare p(er) la via",
+    "fable": "Gienova e da Jndi Jn giu . overo dalchuna Jsola p(er) mare p(er) la via"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "sienoua eda dadi dygui. Quoro dalchuna qsola ꝑmane ꝓrabia",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "."
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L07_d1.jpg",
+     "astra": "",
+     "fable": "."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "di porto pisano o di foce darno e ritraessesi p(er) mare infra un an(n)o",
+    "fable": "di porto pisano o d(i) foce darno . E estraessesi p(er) mare \\o t(er)ra(?)\\ Jnfra uno a(n)no"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.75
+   },
+   "notes": {
+    "fable": "Small insertion written below 'p(er) mare' (between lines 8 and 9): 'o' + t with a long horizontal bar, read 'o t(er)ra'. 'uno a(n)no': initial u/v in its b-like form, macron over 'ano'."
+   },
+   "htr": "diponto pisemo odifone darno. Eeitcaessosi ꝑmoec dn fia unciño",
+   "agreement": 0.914,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "."
+    },
+    {
+     "astra": "ritraessesi",
+     "fable": "estraessesi"
+    },
+    {
+     "astra": "",
+     "fable": "\\o t(er)ra(?)\\"
+    },
+    {
+     "astra": "un",
+     "fable": "uno"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L08_d1.jpg",
+     "astra": "",
+     "fable": "."
+    },
+    {
+     "file": "work/disputes/058/L08_d2.jpg",
+     "astra": "ritraessesi",
+     "fable": "estraessesi"
+    },
+    {
+     "file": "work/disputes/058/L08_d3.jpg",
+     "astra": "",
+     "fable": "\\o t(er)ra(?)\\"
+    },
+    {
+     "file": "work/disputes/058/L08_d4.jpg",
+     "astra": "un",
+     "fable": "uno"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "dal di dell entrata p(er) mandarla e mandassesi a Gienova o da inde",
+    "fable": "dal d(i) dellentrata p(er) mandarela e mandassesi a Gienova o da Jnde"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'dal d(i)' = dal di (day). 'mandarela' (mandarla)."
+   },
+   "htr": "dalq dellontrata ꝓmandaila emandassesi asuencua odci In de",
+   "agreement": 0.984,
+   "diffs": [
+    {
+     "astra": "dell entrata",
+     "fable": "dellentrata"
+    },
+    {
+     "astra": "mandarla",
+     "fable": "mandarela"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L09_d1.jpg",
+     "astra": "dell entrata",
+     "fable": "dellentrata"
+    },
+    {
+     "file": "work/disputes/058/L09_d2.jpg",
+     "astra": "mandarla",
+     "fable": "mandarela"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "in giu o a Roma o da inde in su no(n) si debbe paghare alchuna gha",
+    "fable": "Jn giu o a Roma o da Jnde Jnsu no(n) si debbe paghare alchuna gha"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "‘gha’ continues in box 11.",
+    "fable": "'debbe' or 'debba'. Word continues on line 11 (gha|bella)."
+   },
+   "htr": "In qui ociloma odoitide insu nõsidebbe paghane alchima shoi",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "in su",
+     "fable": "Jnsu"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L10_d1.jpg",
+     "astra": "in su",
+     "fable": "Jnsu"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "bella o dazio p(er) lentrata o p(er) lusita(?)",
+    "fable": "bella o dazio p(er) lentrata o p(er) luscita"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "The first word completes ‘ghabella’ from box 10. Possibly ‘luscita’."
+   },
+   "htr": "bella odario ꝑlantrata o plusata",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "lusita(?)",
+     "fable": "luscita"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L11_d1.jpg",
+     "astra": "lusita(?)",
+     "fable": "luscita"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "2 Salvo che se la merchatantia mutasse signiore si debba paghare",
+    "fable": "2 Salvo che se la merchatantia mutasse signore si debba paghare"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Marginal 2 is in the same box.",
+    "fable": "Marginal chapter number 2 is inside this box; the S of 'Salvo' has a long horizontal lead-in stroke."
+   },
+   "htr": "⁊ Baluo hese lamarchatantia mutasse signioie sidebba pashare",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "signiore",
+     "fable": "signore"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L12_d1.jpg",
+     "astra": "signiore",
+     "fable": "signore"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "la ghabella delusita(?) e sse infra lan(n)o no(n) si traesse o traessesi p(er) mare",
+    "fable": "la ghabella delluscita . E sse Jnfra la(n)no no(n) si traesse . o traessesi p(er) mare"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Possibly ‘deluscita’. The s joins the following minim."
+   },
+   "htr": "lashabella delusata. Esse infralriño nõsitraesse. otioiessesi ꝑmorre.",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "delusita(?)",
+     "fable": "delluscita ."
+    },
+    {
+     "astra": "",
+     "fable": "."
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L13_d1.jpg",
+     "astra": "delusita(?)",
+     "fable": "delluscita ."
+    },
+    {
+     "file": "work/disputes/058/L13_d2.jpg",
+     "astra": "",
+     "fable": "."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "a[...] a p(er) rimanere(?) tra Genova e Roma overo si traesse p(er) terra p(er) man",
+    "fable": "a(?) a p(er) rimanere(?) tra Genova e Roma overo si traesse p(er) terra p(er) man"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "There is a long descending stroke after the first a, possibly ‘an’. Uncertain division before ‘rimanere’. ‘man’ continues in box 15.",
+    "fable": "Opening is hard: an a-like sign with a long descending tail, then 'a' + crossed p (p(er)), then 'rimanere' / 'rimanare'. Possibly a false start. Here 'Genova' without i. Word continues on line 15 (man|darela)."
+   },
+   "htr": "Moipuimonare tasienouar e boma ouaro sitraesso ꝑteria ꝓman",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "darla a q(u)alunque parte si paghi la ghabella dentrata e dusita(?)",
+    "fable": "darela a q(u)alunque parte si paghi la ghabella dentrata e duscita"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "‘dusita’ possibly ‘duscita’.",
+    "fable": "'parte' rather than 'porto'."
+   },
+   "htr": "deuila aqalinque parte sipaghi loghabella danticita e duisata",
+   "agreement": 0.984,
+   "diffs": [
+    {
+     "astra": "darla",
+     "fable": "darela"
+    },
+    {
+     "astra": "dusita(?)",
+     "fable": "duscita"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L15_d1.jpg",
+     "astra": "darla",
+     "fable": "darela"
+    },
+    {
+     "file": "work/disputes/058/L15_d2.jpg",
+     "astra": "dusita(?)",
+     "fable": "duscita"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "chome innanzi alla p(re)sente p(r)ovigione si doveva",
+    "fable": "chome Jnnanzi alla p(re)sente p(ro)vigione si doveva"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.92
+   },
+   "notes": {},
+   "htr": "chome Iy nanri alaꝑesante ꝑoingione sidoue ua",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "3",
+    "fable": "3"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Marginal number for box 18.",
+    "fable": "Marginal chapter number (fragment)."
+   },
+   "htr": "2",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "Anchora che dalchuna merchatantia chondotta in pisa o p(er) mare o p(er) terra",
+    "fable": "Anchora che dalchuna merchatantia chondotta Jn pisa o p(er) mare o p(er) terra"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.93
+   },
+   "notes": {
+    "astra": "The numeral is separate in box 17.",
+    "fable": "Large looping initial A."
+   },
+   "htr": "Anchoua chedalchumna morchatantia chondotta In pisa oꝑmare oytorra",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "la quale si traesse di pisa in q(u)alunque tempo p(er) chondurerla(?) in lon",
+    "fable": "la quale si traesse di pisa Jn q(u)alunque tempo p(er) chonducerla Jn lon"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Possibly ‘chondurrela’. ‘lon’ continues in box 20.",
+    "fable": "Word continues on line 20 (lon|bardia)."
+   },
+   "htr": "laiquala sitiaesse dipisa ingalunque tonpo ꝓ chonduneula In Ron",
+   "agreement": 0.985,
+   "diffs": [
+    {
+     "astra": "chondurerla(?)",
+     "fable": "chonducerla"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L19_d1.jpg",
+     "astra": "chondurerla(?)",
+     "fable": "chonducerla"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "bardia overo che p(er) transito avesse a passare p(er) lonbardia p(er) chondure",
+    "fable": "bardia overo che p(er) transito avesse a passare p(er) lonbardia p(er) chonduce"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The final word continues in box 21.",
+    "fable": "Word continues on line 21 (chonduce|rsi)."
+   },
+   "htr": "bardia ouaio cheꝑ transito auesse apassarie ꝑlonbarda ꝑchondune",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "chondure",
+     "fable": "chonduce"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L20_d1.jpg",
+     "astra": "chondure",
+     "fable": "chonduce"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "rsi in nellamagnia(?) o i(n) altra parte del mondo non si debba paghare",
+    "fable": "rsi Jn nella magnia o i(n) naltra parte del mondo non si debba paghare"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The beginning continues ‘chondure’ from box 20. The word after ‘in’ may divide ‘ne llamagnia’.",
+    "fable": "'o i(n)naltra' with macron over the i."
+   },
+   "htr": "isi in nellamignia omnaltia parte delmondo nonsidebla pahare",
+   "agreement": 0.985,
+   "diffs": [
+    {
+     "astra": "nellamagnia(?)",
+     "fable": "nella magnia"
+    },
+    {
+     "astra": "altra",
+     "fable": "naltra"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L21_d1.jpg",
+     "astra": "nellamagnia(?)",
+     "fable": "nella magnia"
+    },
+    {
+     "file": "work/disputes/058/L21_d2.jpg",
+     "astra": "altra",
+     "fable": "naltra"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "alchuna ghabella p(er) lusita(?)",
+    "fable": "alchuna ghabella p(er) luscita"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Possibly ‘luscita’."
+   },
+   "htr": "alchuna, ehabella ꝑlusata",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "lusita(?)",
+     "fable": "luscita"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L22_d1.jpg",
+     "astra": "lusita(?)",
+     "fable": "luscita"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "4",
+    "fable": "4"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Marginal number for box 24.",
+    "fable": "Marginal chapter number (fragment)."
+   },
+   "htr": "e",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Anchora che dalchuna merchatantia che ssi chonducesse in pisa di lon",
+    "fable": "Anchora che dalchuna merchatantia che ssi chonducesse Jn pisa d(i) lon"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "The numeral is separate in box 23. ‘lon’ continues in box 25.",
+    "fable": "Word continues on line 25 (lon|bardia)."
+   },
+   "htr": "Enchore che dolchima, merichotontia chessichondunesse Aypisor alon",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "bardia o daltra parte p(er) lonbardia la quale si traesse di pisa p(er)",
+    "fable": "bardia o daltra parte p(er) lonbardia la quale . si traesse di pisa p(er)"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.92
+   },
+   "notes": {},
+   "htr": "bcridia odaltia parte ꝑ lonbaridia laquale. siticiesse dipisa ꝑ",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "."
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L25_d1.jpg",
+     "astra": "",
+     "fable": "."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "mare infra q(u)atro mesi dal di che fia entrata in pisa p(er) chondurerla(?)",
+    "fable": "mare Jnfra q(u)atro mesi dal d(i) che fia entrata Jn pisa p(er) chonducerla"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The crossed q is followed by ‘atro’. The last word has the same difficult ending as in box 19.",
+    "fable": "'q(u)atro' with crossed q."
+   },
+   "htr": "maue infra qoitro mefi dols hefia entrata inpisar ꝑchonduneila",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "chondurerla(?)",
+     "fable": "chonducerla"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L26_d1.jpg",
+     "astra": "chondurerla(?)",
+     "fable": "chonducerla"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "in q(u)alunque parte del mondo no(n) si debba paghare alchuna ghabella",
+    "fable": "Jn q(u)alunque parte del mondo no(n) si debba paghare alchuna ghabella"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.93
+   },
+   "notes": {},
+   "htr": "ineailunque parte del mondo nõsi debba pashare alchumna ghabella",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "o dazio dentrata o dusita(?)",
+    "fable": "o dazio dentrata o duscita"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Possibly ‘duscita’."
+   },
+   "htr": "odario danticta odusata",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "dusita(?)",
+     "fable": "duscita"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L28_d1.jpg",
+     "astra": "dusita(?)",
+     "fable": "duscita"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "5",
+    "fable": "5"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Marginal number for box 30.",
+    "fable": "Marginal chapter number (fragment)."
+   },
+   "htr": "5",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "E se non si ritraesse in ne q(u)atro mesi dettj debba paghare la meta della",
+    "fable": "E Se non si estraesse . Jn ne q(u)atro mesi detti debba paghare la meta della"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The numeral is separate in box 29.",
+    "fable": "Large initial E with a long horizontal stroke; the S of 'Se' in its tall b-like form."
+   },
+   "htr": "E benonsi utraesse. In negateo mesi dotti aella pashare ameta della",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "ritraesse",
+     "fable": "estraesse ."
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L30_d1.jpg",
+     "astra": "ritraesse",
+     "fable": "estraesse ."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "ghabella p(er) lentrata e intera quella della usita(?) e sse si traesse p(er)",
+    "fable": "ghabella p(er) lentrata E Jntera quella della uscita e sse si traesse p(er)"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Possibly ‘uscita’, as in box 22."
+   },
+   "htr": "chabella ꝓlantrota e dn tea quella della ufuta, esse sitraesse ꝑ",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "usita(?)",
+     "fable": "uscita"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L31_d1.jpg",
+     "astra": "usita(?)",
+     "fable": "uscita"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "terra durante e q(u)atro mesi o ppoj si debba paghare tutta la ghabella dellen",
+    "fable": "terra durante e q(u)atro mesi . o ppoi si debba paghare tutta la ghabella dellen"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "‘dellen’ continues in box 33.",
+    "fable": "Word continues on line 33 (dellen|trata)."
+   },
+   "htr": "teuua durcinte eꝗcitro mesi oppoi sidebba paghare tutta lashabella de lon",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "."
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L32_d1.jpg",
+     "astra": "",
+     "fable": "."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "trata e dellusita(?)",
+    "fable": "trata e delluscita"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Continuation of box 32. Possibly ‘delluscita’."
+   },
+   "htr": "trata edellusata",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "dellusita(?)",
+     "fable": "delluscita"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L33_d1.jpg",
+     "astra": "dellusita(?)",
+     "fable": "delluscita"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "6",
+    "fable": "6"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Marginal number for box 35.",
+    "fable": "Marginal chapter number (fragment)."
+   },
+   "htr": "6",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "Salvo che p(er) le p(re)dette chose o alchune di q(u)elle che di sopra sono scritte(?) in",
+    "fable": "Salvo che p(er) le p(re)dette chose o alchune d(i) q(ue)lle . che di sopra sono scritte Jn"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The numeral is separate in box 34. Very compressed letters after the long s in ‘scritte’.",
+    "fable": "'alchune' or 'alchuna'. S of 'Salvo' with horizontal lead-in stroke. 'Jn' joins 'nalchuna' on line 36."
+   },
+   "htr": "Saluo heꝑle pedotte chose oalchune aqelle hedisopia sono sautte In",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "."
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L35_d1.jpg",
+     "astra": "",
+     "fable": "."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "n alchuna parte della p(r)ovisione(?) no(n) sintenda ne sia dato o ffatto beni",
+    "fable": "nalchuna parte della p(ro)visione no(n) sintenda ne sia dato o ffatto beni"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The first n follows ‘in’ in box 35. A heavy stroke obscures part of ‘provisione’. ‘beni’ continues in box 37.",
+    "fable": "Word continues on line 37 (beni|fizio)."
+   },
+   "htr": "nalchuna porrte alla ꝑpuifione nõsintonda nesia dorto offoitto beni",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "n alchuna",
+     "fable": "nalchuna"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L36_d1.jpg",
+     "astra": "n alchuna",
+     "fable": "nalchuna"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "ficio alchuno a pan(n)j di lana e q(u)alj si rimanghino chome al p(re)sente sono",
+    "fable": "fizio alchuno a pa(n)ni d(i) lana e q(u)ali si rimanghino chome al p(re)sente sono"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The opening completes ‘benificio’ from box 36."
+   },
+   "htr": "fino alchuno apai aloina eqali sirimanghino soma alpescinte sono",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "ficio",
+     "fable": "fizio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L37_d1.jpg",
+     "astra": "ficio",
+     "fable": "fizio"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "E(?) anchora che q(u)ando si chondurera(?) merchatantia in pisa che abbia termine",
+    "fable": "Anchora che q(u)ando si chonducera merchatantia Jn pisa che abbia termine"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The marginal 7 is outside the numbered box. The large initial is followed by what looks like a separate a.",
+    "fable": "Marginal chapter number 7 stands to the left, outside this box."
+   },
+   "htr": "⁊ cinchoua chequndo fichonduneia, morchoitenntia, inpoisa cheaibbia termine",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "E(?)",
+     "fable": ""
+    },
+    {
+     "astra": "chondurera(?)",
+     "fable": "chonducera"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L38_d1.jpg",
+     "astra": "E(?)",
+     "fable": ""
+    },
+    {
+     "file": "work/disputes/058/L38_d2.jpg",
+     "astra": "chondurera(?)",
+     "fable": "chonducera"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "di potersi ritrarre chon alchuno benificio si debba sodare ap(r)esso(?) [del: p(er) l(?)] della",
+    "fable": "di potersi estrarre chon alchuno benifizio si debba sodare ap(re)sso [del: p(er) l] della"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The crossed p before double s and the small deletion before ‘della’ are difficult. A descender and a tall loop remain visible under the cancellation.",
+    "fable": "Struck-through 'p(er) l' before 'della'. 'sodare' (give surety)."
+   },
+   "htr": "dipotorsi utiqure chonalchimo lonifino sidebba sodcire apefso ꝑli della",
+   "agreement": 0.962,
+   "diffs": [
+    {
+     "astra": "ritrarre",
+     "fable": "estrarre"
+    },
+    {
+     "astra": "benificio",
+     "fable": "benifizio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L39_d1.jpg",
+     "astra": "ritrarre",
+     "fable": "estrarre"
+    },
+    {
+     "file": "work/disputes/058/L39_d2.jpg",
+     "astra": "benificio",
+     "fable": "benifizio"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "readings": {
+    "astra": "ghabella p(er) lo signiore d(e)ssa(?) merchatantia o altri(?) p(er) lluj p(er) sofficentj(?)",
+    "fable": "ghabella p(er) lo signore dessa merchatantia o altri(?) p(er) llui p(er) sofficenti"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "An ink blot covers the end of ‘altri’, possibly ‘altro’. The last word may read ‘sofficientj’.",
+    "fable": "Ink blot over the end of 'altri'. 'sofficenti' / 'sofficienti'."
+   },
+   "htr": "chhabella y lcsigniore dessa morchatantia, oaltist ꝓllui yeboffinent",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "signiore",
+     "fable": "signore"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L40_d1.jpg",
+     "astra": "signiore",
+     "fable": "signore"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "readings": {
+    "astra": "mallevadorj che no(n) possano esse(re)(?) se no(n) o fiorentinj o pisanj stantj in pisa di pa",
+    "fable": "mallevadori che no(n) possano ess(er)e se no(n) o fiorentini o pisani stanti Jn pisa di pa"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "A loop runs under the double s in ‘esse’. ‘pa’ continues in box 42.",
+    "fable": "Word continues on line 42 (pa|ghare)."
+   },
+   "htr": "malleuadoui chenoposscino ese senõ ofiorontini opiscini scoucti inpisa apar",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 42,
+   "readings": {
+    "astra": "ghare la debita(?) ghabella che paghare si dovesse p(er) alchuno avenimento",
+    "fable": "ghare la debita ghabella che paghare si dovesse p(er) alchuno avenimento"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The opening completes ‘paghare’ from box 41. The first vowel of ‘debita’ is indistinct."
+   },
+   "htr": "chene lalebita ghaibella chepãshcure sicbuesse pal chuno a uenime nto",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 43,
+   "readings": {
+    "astra": "o di tempo o di chaso",
+    "fable": "o di tempo o di chaso //"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.92
+   },
+   "notes": {},
+   "htr": "oditenpo odichoso/",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "//"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/058/L43_d1.jpg",
+     "astra": "",
+     "fable": "//"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,823 @@
+{
+ "page": "052",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ domascho",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "A domascho si vende ogni chosa a una moneta si chiama daremo che vale",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "daremo",
+      "darremo(?)"
+     ],
+     "chosen": "daremo",
+     "why": "d-a + the tall majuscule-form R (stem, bar, looped foot) + e-m-o; the tall stroke R2 counts as a first r is part of that one letter (same R in rodi l.13, ruotolo l.5). One r only"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "il duchato 18 i(n) 24 daremi e piu e meno sechondo i bisogni vi sono",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "i(n)(?)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "single minim under a tilde between two figures = the range sign i(n) (HAND 4.2); no n is written"
+    },
+    {
+     "options": [
+      "daremi",
+      "darremi(?)"
+     ],
+     "chosen": "daremi",
+     "why": "as l.2: tall R, one r"
+    },
+    {
+     "options": [
+      "i",
+      "il"
+     ],
+     "chosen": "i",
+     "why": "J-shaped I followed directly by the b of bisogni; only one tall letter (the b) follows, there is no l. Compare Il duchato at the head of the line, where J and looped l are both present"
+    },
+    {
+     "options": [
+      "vi",
+      "ve"
+     ],
+     "chosen": "vi",
+     "why": "swoosh-v ending in its own small bowl, then a plain minim, then long s: same group as the agreed vi si of ll.22 and 28; the e of this hand has a tongue (vende)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Vendensi tutte spezie grosse a un peso che si chiama chantaro",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ad un",
+      "a lon(?)"
+     ],
+     "chosen": "a un",
+     "why": "a + the tall looped letter that ends in its own bowl (the scribe's tall u/v, as in uno l.13, una l.29) + n (two minims) + peso. No d is written (R1); the 'lo' of R2 is loop + bowl of that one letter (HAND 2.5)"
+    },
+    {
+     "options": [
+      "chantareo(?)",
+      "chantaro"
+     ],
+     "chosen": "chantaro",
+     "why": "the 'e' is the hook of the two-stroke r; identical outline in chantaro l.5 where both readers agree (HAND 2.4)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Torna in vinegia detto chantaro lb 582 // torna il ruotolo di detto",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 6,
+   "text": "chantare in vinegia lb 5 oncie 10 1/4 // e a detto ruotolo si",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "o + four minims (n, c, i) + e. cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    }
+   ],
+   "flag": "unanimous 'once' changed to 'oncie' (stroke count). 582 lb / 100 ruotoli = lb 5 oncie 10 scarse: figures consistent"
+  },
+  {
+   "n": 7,
+   "text": "vende ogni spezieria sottile",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 8,
+   "text": "A(?) cientinaio di picchi si vende tutte chose sottili che vi si mettono il cien",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "vi",
+      "ve"
+     ],
+     "chosen": "vi",
+     "why": "v with bowl + plain minim + long s, as l.3 and the agreed vi si of ll.22, 28"
+    },
+    {
+     "options": [
+      "pichi",
+      "picchi(?)"
+     ],
+     "chosen": "picchi",
+     "why": "p with closed bowl + three minims (i, c, c) + looped h: one stroke more than pichi of l.11 (p + two minims + h). Two ticks before h = cch (HAND 2.8)"
+    },
+    {
+     "options": [
+      "centinaio",
+      "cientinaio"
+     ],
+     "chosen": "cientinaio",
+     "why": "cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    },
+    {
+     "options": [
+      "cen",
+      "cien"
+     ],
+     "chosen": "cien",
+     "why": "same count; the word runs on into l.9"
+    }
+   ],
+   "flag": "initial: upright stem with cross-bar and a large loop at the foot, the same sign as l.26; it is not the X-shaped A of ll.2, 22, 28 nor the J-shaped I of l.31. Sense requires A; I(n) cannot be excluded. Unanimous centinaio changed to cientinaio"
+  },
+  {
+   "n": 9,
+   "text": "tinaio di picchi torna oncie 8 d 20 in vinegia",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pichi",
+      "picchi(?)"
+     ],
+     "chosen": "picchi",
+     "why": "ligatured p (looped descender, no bowl of its own) + shoulder + three minims + h, as in l.8"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    }
+   ],
+   "flag": "unanimous 'once' changed to 'oncie'"
+  },
+  {
+   "n": 10,
+   "text": "Vendensi a saggi fregi doro / p(er)le / che saggi sette sono in vinegia oncie una",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "doro",
+      "d'oro"
+     ],
+     "chosen": "doro",
+     "why": "notation: no apostrophes, elision printed joined as written"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    }
+   ],
+   "flag": "unanimous 'once' changed to 'oncie'"
+  },
+  {
+   "n": 11,
+   "text": "Vendensi tele e chanovacci a cientinaio di pichi che ciento pichi sono",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanovani(?)",
+      "chameloni(?)"
+     ],
+     "chosen": "chanovacci",
+     "why": "ch + a (bowl+stem) + n + o + tall v (loop + bowl; here the o runs into its ascender) + a + two minims + long i. R1 has the strokes right; R2 takes the tall v for l. -ani and -acci are the same strokes in this hand and 'tele e chanovacci' is the scribe's formula (HAND 2.7, 6): chanovacci"
+    },
+    {
+     "options": [
+      "centinaio",
+      "cientinaio"
+     ],
+     "chosen": "cientinaio",
+     "why": "cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    },
+    {
+     "options": [
+      "cento",
+      "ciento"
+     ],
+     "chosen": "ciento",
+     "why": "two strokes + closed e + n + t + o: five strokes before t"
+    }
+   ],
+   "flag": "chanovacci: neither reader's word, decided by stroke identity + formula; unanimous cento/centinaio changed to ciento/cientinaio"
+  },
+  {
+   "n": 12,
+   "text": "in vinegia braccia ottantaq(u)atro",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ottanta q(u)atro(?)",
+      "ottantaquatro"
+     ],
+     "chosen": "ottantaq(u)atro",
+     "why": "written as one word (no gap after ottanta); the q has the hooked stroke through its descender and no u is written: q(u) (HAND 2.12). Letters after q: a-t-r-o, the 'e' before o being the hook of r"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Chantare 1 1/3 di domascho torna in rodi chantare uno",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "C(?) chantare",
+      "+ Chantare"
+     ],
+     "chosen": "Chantare",
+     "why": "the opening sign is the lying oval with an inner tick = the scribe's majuscule C, identical to the C of the heading Cipri (l.30) and detached before h (HAND 2.14). It is the initial of the word, not a paragraph cross and not a second c"
+    }
+   ],
+   "flag": "fraction: denominator has the second bend and tail of the 3 (cf. 3 1/2 l.32, 631 l.38), so 1 1/3, not 1 1/2"
+  },
+  {
+   "n": 14,
+   "text": "Daremi 4 di domascho vagliono bisanti uno di cipri",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Daremi",
+      "Darremi(?)"
+     ],
+     "chosen": "Daremi",
+     "why": "as ll.2-3: D + a + tall R + emi"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Trasi di soria chotoni e spezierie assai / drapperia di seta / fregi doro /",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Trasi",
+      "Traesi"
+     ],
+     "chosen": "Trasi",
+     "why": "cross-shaped T, two-stroke r, a, long s, i: nothing stands between a and s; the supposed e is the hook of r. Same word at l.33"
+    },
+    {
+     "options": [
+      "drapperie",
+      "drapperia"
+     ],
+     "chosen": "drapperia",
+     "why": "last letter is a closed bowl + stem with the exit stroke at the baseline (a); spezierie in the same line ends in the open e with mid-height tongue"
+    },
+    {
+     "options": [
+      "doro",
+      "d'oro"
+     ],
+     "chosen": "doro",
+     "why": "notation: no apostrophe"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "perle e altre gioie",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 17,
+   "text": "Mettevisi pan(n)i di firenze / di lonbardia / di linghuadocho / tele / chanovacci /",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Mettonsi",
+      "Mettevisi"
+     ],
+     "chosen": "Mettevisi",
+     "why": "after tt an open e with tongue (not the closed o of mettono l.8), then three minims (u-form v + i), then si. Medial v as two minims also in polvere l.33. Same word l.35"
+    },
+    {
+     "options": [
+      "chanovani(?)",
+      "chameloni(?)"
+     ],
+     "chosen": "chanovacci",
+     "why": "clearest instance: ch, a, n, o, tall v with bowl, a, two minims, long i. See l.11"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "oglio / mele / e mandorle",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 19,
+   "text": "Zafferano vi si mette el forte vi va di chatalognia",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vi",
+      "ve"
+     ],
+     "chosen": "vi",
+     "why": "as ll.3, 8, 22, 28"
+    },
+    {
+     "options": [
+      "vi va",
+      "volea(?)"
+     ],
+     "chosen": "vi va",
+     "why": "swoosh-v with its bowl (R2's 'vo'), minim i, tall v = loop + bowl (R2's 'le'), a"
+    },
+    {
+     "options": [
+      "chatalogna",
+      "chatalognia"
+     ],
+     "chosen": "chatalognia",
+     "why": "three minims between g and a: gn + i, as in every -gn- word on the leaf (HAND 2.9)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Nocielle / chastagnie / zolfo / agharigho / rame / stagnio / [del: [...]] in verghe / ferro /",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chastagne",
+      "chastagnie"
+     ],
+     "chosen": "chastagnie",
+     "why": "g + three minims + e"
+    },
+    {
+     "options": [
+      "agharicho(?)",
+      "arsenicho"
+     ],
+     "chosen": "agharigho",
+     "why": "a + closed bowl + looped h (= gh, as in luogh- l.37, linghuadocho) + a + two-stroke r + i + again closed bowl + h + o. No long s, no n: not arsenicho. The last group has the same closed bowl as the first, so -gho rather than -cho (Pegolotti's agarigo)"
+    },
+    {
+     "options": [
+      "stagno / [del: [...]]",
+      "stagnio"
+     ],
+     "chosen": "stagnio / [del: [...]]",
+     "why": "g + three minims + o = stagnio (R2); a thin slash is visible between the o and the heavy round blot, which covers one or two letters (R1)"
+    },
+    {
+     "options": [
+      "Nocelle",
+      "Nocielle"
+     ],
+     "chosen": "Nocielle",
+     "why": "o + two strokes + e + ll + e; cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    }
+   ],
+   "flag": "'in verghe' belongs in sense to stagnio: the scribe seems to have closed the item with a slash, begun another and blotted it. Unanimous Nocelle changed to Nocielle (lower confidence than the other cie- forms)"
+  },
+  {
+   "n": 21,
+   "text": "Mercie di melano / ariento vivo / sale nitro / ciera / e choralli",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Merce",
+      "azerie(?)"
+     ],
+     "chosen": "Mercie",
+     "why": "initial = bowl + arch + tail curling left, the scribe's M (same letter opens Mettevisi ll.17, 35; HAND 2.14 warns it is read 'oz'). Then e, r, c, i, e: two minims between r and the final e"
+    },
+    {
+     "options": [
+      "nitro(?)",
+      "niteo(?)"
+     ],
+     "chosen": "nitro",
+     "why": "t + two-stroke r + o; the 'e' is the hook of r"
+    },
+    {
+     "options": [
+      "cera",
+      "ciera"
+     ],
+     "chosen": "ciera",
+     "why": "cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    }
+   ],
+   "flag": "unanimous cera changed to ciera"
+  },
+  {
+   "n": 22,
+   "text": "A domascho in soria vi si vende tutte spezierie a chantara",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 23,
+   "text": "",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "fragment box: only the tail of the i of choralli (l.21); no text"
+  },
+  {
+   "n": 24,
+   "text": "Torna in vinegia lb 582 // in gienova lb 550 // il detto chantare",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "a minim stands between the g and the e (g, i, e, n, o, tall v, a); the scribe's gie- (HAND 5)"
+    }
+   ],
+   "flag": "unanimous genova changed to gienova (also ll.27, 29, 38)"
+  },
+  {
+   "n": 25,
+   "text": "e ruotoli ciento /",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "cento",
+      "ciento"
+     ],
+     "chosen": "ciento",
+     "why": "cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    }
+   ],
+   "flag": "unanimous cento changed to ciento"
+  },
+  {
+   "n": 26,
+   "text": "A(?) domascho in soria q(u)el vi si mette cioe chose sottili a 100 di pichi miglionsi(?)",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "q(ue)l",
+      "q(u)el"
+     ],
+     "chosen": "q(u)el",
+     "why": "q with stroke through the descender, then e and l written out: only u is supplied"
+    },
+    {
+     "options": [
+      "pichi",
+      "picchi(?)"
+     ],
+     "chosen": "pichi",
+     "why": "ligatured p + shoulder + two minims + h: one stroke fewer than ll.8-9"
+    },
+    {
+     "options": [
+      "m[...]lionsi",
+      "miglioresi(?)"
+     ],
+     "chosen": "miglionsi(?)",
+     "why": "M (bowl + arch + pale tail, as in Mercie) + i + low hanging oval + tall l (= gl, exactly as in vagliono l.14) + i + o + n (two arched minims) + long s + i. No r/e before si, so not miglioresi"
+    }
+   ],
+   "flag": "initial as in l.8 (looped stem with cross-bar). Last word: letters read m-i-gl-i-o-n-s-i with fair confidence but the word is not identified (context expects a verb such as 'vendonsi'); left as written with (?)"
+  },
+  {
+   "n": 27,
+   "text": "Torna il c° de detti pichi in vinegia oncie 8 d 20 // e in gienova onc(ie) 8 d 8",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "c(entinai)o de",
+      "c(ent)o"
+     ],
+     "chosen": "c° de",
+     "why": "c with raised o over a long stroke, printed c° (expansion cento / centinaio left open, cf. l.8-9 'il cientinaio di picchi'); then d-e and a second d are both written: de detti (R1). Between the second d and tt one short stroke, e or i (de ditti possible)"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    },
+    {
+     "options": [
+      "onc(e)",
+      "once"
+     ],
+     "chosen": "onc(ie)",
+     "why": "second instance is abbreviated: o-n-c + descending loop"
+    },
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "as l.24"
+    }
+   ],
+   "flag": "unanimous once/genova changed to oncie/gienova"
+  },
+  {
+   "n": 28,
+   "text": "A domascho vi si vende a saggio / tornano li 7 saggi in vinegia",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 29,
+   "text": "oncie una // e in gienova tornano detti 7 saggi d 22 1/2",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "cie-spelling: c is one hooked minim on this leaf (cipri = 2 strokes before p, saracinati = 4 before a, cioe = 2 before o); here there are two strokes before the e, i.e. c+i+e, the scribe's usual cie-/gie- (HAND 2.7, 5)"
+    },
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "as l.24"
+    }
+   ],
+   "flag": "unanimous once/genova changed to oncie/gienova"
+  },
+  {
+   "n": 30,
+   "text": "+ Cipri",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 31,
+   "text": "In cipri a due monete bisanti bianchi e bisanti saracinati",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 32,
+   "text": "Il saracinato vale 3 1/2 di bianchi e ragionasi",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "sentence breaks off after 'e ragionasi' (nothing follows on the line). 3 1/2 bianchi per saracinato agrees with Pegolotti"
+  },
+  {
+   "n": 33,
+   "text": "Trasi di cipri / zuccheri / polvere di zuccheri / cienere da vetri(?) / cianbellotti /",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Trasi",
+      "Traesi"
+     ],
+     "chosen": "Trasi",
+     "why": "as l.15"
+    },
+    {
+     "options": [
+      "zuccheri(?)",
+      "zucheri"
+     ],
+     "chosen": "zuccheri",
+     "why": "z + four minims (u, c, c) + h, in both instances"
+    },
+    {
+     "options": [
+      "cenere da vetri(?)",
+      "cennare(?) damatei(?)"
+     ],
+     "chosen": "cienere da vetri(?)",
+     "why": "first word c-i-e-n-e-r-e (closed e before r, as the e of ciento; perhaps one minim too many); second: d, a (bowl+stem), two minims (medial v, as in polvere), e, crossed t, hooked r, long i"
+    },
+    {
+     "options": [
+      "ciambellotti",
+      "cianbellotti"
+     ],
+     "chosen": "cianbellotti",
+     "why": "after the bowl of a only three strokes before b (stem + n); the scribe writes n before b (lonbardia ll.17, 35)"
+    }
+   ],
+   "flag": "'da vetri' is read letter by letter and fits (soda ash for glass) but stays doubtful. Unanimous ciambellotti changed to cianbellotti"
+  },
+  {
+   "n": 34,
+   "text": "chotoni filati / bocchaccini(?) / e alchuna spezieria /",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "bochamini(?)",
+      "bochacini(?)"
+     ],
+     "chosen": "bocchaccini(?)",
+     "why": "b-o + two ticks + h (= cch) + a + a run of about seven minims with a short last stroke: only minims, no r, no long s. Boccaccini is meant (R2); one c more or less cannot be excluded (HAND 6)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Mettevisi pan(n)i di firenze no(n) fini / di lonbardia / di linghuadocho / mercie",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Mettonsi",
+      "Mettevisi"
+     ],
+     "chosen": "Mettevisi",
+     "why": "as l.17: open e + three minims + si"
+    },
+    {
+     "options": [
+      "merce",
+      "azerie(?)"
+     ],
+     "chosen": "mercie",
+     "why": "M as in ll.17, 21; e + r + c + i + e (four strokes between the two e)"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "di melano e alchuno frutto",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "milano",
+      "melano"
+     ],
+     "chosen": "melano",
+     "why": "the vowel after m has a tongue drawn out to the l (e); melano also ll.21, 39"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Il chantare di cipri torna in piu luoghio(?) [del: [...]] cioe in vinegia lb 750 // in",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "luogho(?)",
+      "luoghi"
+     ],
+     "chosen": "luoghio(?)",
+     "why": "after gh (h complete, with its tail) there is a short hooked stroke and then a closed o: R2's luoghi leaves out the o, R1's luogho the stroke. Printed as written; 'luoghi' is what the sense wants"
+    }
+   ],
+   "flag": "one short word struck out with a thick bar after luogh-; illegible"
+  },
+  {
+   "n": 38,
+   "text": "gienova lb 710 // in firenze lb 656 // in roma lb 631 // in napoli lb 661 //",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "as l.24"
+    }
+   ],
+   "flag": "656: last digit retraced/overwritten in dark ink, reads 6 (Pegolotti: cantaro di Cipri = 655-660 lb in Firenze). Unanimous genova changed to gienova"
+  },
+  {
+   "n": 39,
+   "text": "in bolognia lb 627 // in melano lb 668 // in vignione lb 570 // in mon",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g + three minims + a"
+    },
+    {
+     "options": [
+      "vignione(?)",
+      "vignone"
+     ],
+     "chosen": "vignione",
+     "why": "g + three minims + o + n + e"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "polieri lb 570 // in barzalona lb 554 // in sibilia lb 590 // e in parigi lb 448 //",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "poleri(?)",
+      "polieri"
+     ],
+     "chosen": "polieri",
+     "why": "l + minim i + e + hooked r + long i; continues mon- of l.39"
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Same quick mercantesca as the earlier leaves. c = one hooked minim; before e the scribe writes c+i+e throughout this leaf (oncie, ciento, cientinaio, ciera, mercie, cienere, nocielle) and g+i+e in gienova: the readers' 'once/cento/genova' drop a stroke that is there. gn is always followed by i (chatalognia, bolognia, chastagnie, stagnio, vignione). r = v-stroke + hook that imitates an e (chantaro, nitro, Trasi, q(u)atro, vetri); majuscule-form R inside the line for daremo/daremi, rodi, ruotolo, ragionasi, rame. v/u: low form is a swoosh ending in its own small bowl (vi, vinegia, vende); tall form is loop + bowl and looks like 'lo', 'b' or 'le' (un, uno, una, vi va, chanovacci, gienova, vivo); medial v can be two plain minims (polvere, Mettevisi, vetri). vi = v + plain minim. Entry initials: X-shaped A (ll.2, 22, 28); a second sign, stem + cross-bar + loop at the foot (ll.8, 26), probably also A; M = bowl + arch + tail curling left, read 'oz/az' by one reader (Mettevisi, Mercie, miglionsi); C = lying oval with inner tick (Chantare l.13, Cipri l.30); cross-shaped T with curved foot (Torna, Trasi); J-shaped I. gl = low oval + tall l (vagliono, miglionsi). gh = closed bowl + looped h (agharigho, luogh-, linghuadocho, verghe); cch = two ticks + h (picchi ll.8-9, bocchaccini, zuccheri) against ch = one tick (pichi ll.11, 26, 27). n before b (lonbardia, cianbellotti). Final a: closed bowl, exit at the baseline (drapperia); final e: open, tongue at mid-height run on into a dash. Figures: 5 sigma-shaped, 2 a plain z, 3 a z with second bend and tail, 4 barred, 9 closed head with plain tail; 1/2 = stroke over bar with tick below; i(n) = minim under tilde between figures; c with raised o; denari = d with looped flourish; q with crossed descender = q(u).",
+ "page_note": "Two sections, '+ domascho' (ll.1-29) and '+ Cipri' (ll.30-40), one hand; l.23 is an empty fragment box; run-on lines 3, 6-7, 9, 12, 16, 18, 25, 29, 36, 38-40 (cien|tinaio ll.8-9, mon|polieri ll.39-40). Notation settled for the whole leaf, as close to the ink as possible: no apostrophes or accents (doro, cioe, piu); capitals only for enlarged entry initials, place names lower case, the tall R inside a line printed r; i(n) for the range sign between figures; q(u) where the q carries the stroke and no u (ottantaq(u)atro, q(u)el); c° for c with raised o (expansion cento/centinaio left open); onc(ie) only where the word is abbreviated (l.27), oncie elsewhere as written; d for the denari sign, lb for the libbre sign; di printed in full for the d-ligature; the tall looped letter printed u or v as the word requires. Spellings are the scribe's and are not normalised: cie-/gie- (oncie, ciento, cientinaio, ciera, mercie, gienova), -gni- (bolognia, chatalognia, stagnio), picchi (ll.8-9) beside pichi (ll.11, 26, 27). Against both readers, on stroke count: every once/cento/centinaio/cera/genova/Nocelle -> oncie/ciento/cientinaio/ciera/gienova/Nocielle, ciambellotti -> cianbellotti, and chanovacci for the readers' chanovani/chameloni. Figures all checked on the image: 582, 5 oncie 10 1/4, 8 d 20 (twice), 1 1/3, 550, 8 d 8, 7, d 22 1/2, 3 1/2, 750, 710, 656 (last digit retraced), 631, 661, 627, 668, 570 (twice), 554, 590, 448. Remaining doubts: the initial of ll.8 and 26, miglionsi(?) l.26, da vetri(?) l.33, bocchaccini(?) l.34, luoghio(?) l.37."
+}

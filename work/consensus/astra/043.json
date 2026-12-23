@@ -1,0 +1,595 @@
+{
+  "page": "043",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "21",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Folio number at upper right, enclosed by a curved pen stroke."
+    },
+    {
+      "n": 2,
+      "text": "+ Sardignia",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 3,
+      "text": "Trasi di sardignia pionbo alchuni pellami e lani grosse assai grascia",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Traesi",
+            "Trasi"
+          ],
+          "chosen": "Trasi",
+          "why": "The detached cross is T. The fork of r and the bowl and stem of a run straight into long s, as in 28 and 31–32."
+        },
+        {
+          "options": [
+            "Sardignia",
+            "sardigna"
+          ],
+          "chosen": "sardignia",
+          "why": "Three short downstrokes follow the loop of g before the final a, matching -gnia in the heading."
+        },
+        {
+          "options": [
+            "grascia(?)",
+            "grasia(?)"
+          ],
+          "chosen": "grascia",
+          "why": "Between long s and the final a are two joined strokes for ci, as in o(n)cia in 18. The list of provisions continues in 4."
+        }
+      ],
+      "flag": "The last stroke of lani is long and ticked, as in 21."
+    },
+    {
+      "n": 4,
+      "text": "chome formaggio charne di porcho sevo grano chavalli e altre chose",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sevo(?)",
+            "sebo"
+          ],
+          "chosen": "sevo",
+          "why": "The upper loop leans left of the small lower bowl, as in nuovi in 8. The shared v/b form allows either, with sevo supported by the commodity lists in LEXICON."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Mettevisi(?) alchune spezierie e merce minute di pochi danari /",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Mettensi",
+            "Mettivisi(?)"
+          ],
+          "chosen": "Mettevisi(?)",
+          "why": "After the two crossed t shafts I count an open stroke like the e in Mettevisi in 29 and three more like low vi in 21. The first stroke could be i."
+        },
+        {
+          "options": [
+            "/",
+            ""
+          ],
+          "chosen": "/",
+          "why": "A detached rising slash follows the falling i of danari, visible at the right edge of the full line."
+        }
+      ],
+      "flag": "The upper part of the box repeats the end of 4."
+    },
+    {
+      "n": 6,
+      "text": "+ Roma",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 7,
+      "text": "A Roma chorrono ff di chamera che ssintende ff romani gienovini [del: ducati(?)]",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "fi(orini)",
+            "ff"
+          ],
+          "chosen": "ff",
+          "why": "After chorrono two shafts descend from a common crossbar. The first head is tall and the second low and looped."
+        },
+        {
+          "options": [
+            "fi(orini)",
+            "ff"
+          ],
+          "chosen": "ff",
+          "why": "The sign before romani repeats the two descending shafts and low right loop of the first ff."
+        },
+        {
+          "options": [
+            "ginovini",
+            "genovini(?)"
+          ],
+          "chosen": "gienovini",
+          "why": "Between g and o are a short i, an open e and two legs of n. Compare the clearer gieno- in 24 and the compressed one in 25."
+        }
+      ],
+      "flag": "Two parallel long s strokes follow che. The deletion preserves initial d, a low bowl and the crossed t with a trailing stroke. Its middle is obscured."
+    },
+    {
+      "n": 8,
+      "text": "ff di firenze nuovi",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fi(orini)",
+            "ff"
+          ],
+          "chosen": "ff",
+          "why": "At the left of the continuation the two feet under one bar are especially distinct, as in 7."
+        }
+      ],
+      "flag": "Continues the list in 7."
+    },
+    {
+      "n": 9,
+      "text": "p(er) napoli si chanbia ff j° di chamera chontro a tanti charlini e simile si cha(n)bia p(er) ghaeta //",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fi(orini) j°",
+            "ff 1°"
+          ],
+          "chosen": "ff j°",
+          "why": "The two-stem sign is followed by a separate long stroke with a left hook and a small raised ring. Compare 10 and 16."
+        },
+        {
+          "options": [
+            "//",
+            ""
+          ],
+          "chosen": "//",
+          "why": "Two parallel obliques follow ghaeta just inside the right margin."
+        }
+      ],
+      "flag": "Only the second chanbia has a nasal bar. The final town recurs in 14 and 28."
+    },
+    {
+      "n": 10,
+      "text": "p(er) melano si chanbia ff j° di chamera chontra ff di s 32 dinperiali luno",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fi(orini) j°",
+            "ff 1°"
+          ],
+          "chosen": "ff j°",
+          "why": "The same shared bar, pair of feet, hooked j and high ring as in 9 are visible."
+        },
+        {
+          "options": [
+            "fi(orini)",
+            "ff di"
+          ],
+          "chosen": "ff di",
+          "why": "After the second ff a small figure-eight di joins the high loop of the soldi sign. The long lower swash belongs to s."
+        }
+      ],
+      "flag": "The 3 has a second bend and descends, while 2 has a level foot. The p has a plain descender, with low strokes for er and a darkened, ticked i before ali."
+    },
+    {
+      "n": 11,
+      "text": "E da melano a Roma p(er) lo simile",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 12,
+      "text": "p(er) firenze / siena / luccha / e perugia si chanbia ff di chamera chontro a ff di sugiello /",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "fi(orini)",
+            "ff"
+          ],
+          "chosen": "ff",
+          "why": "The sign after chanbia has two descending shafts and the high left loop seen in 9."
+        },
+        {
+          "options": [
+            "fi(orini)",
+            "ff"
+          ],
+          "chosen": "ff",
+          "why": "The a ends before the two shafts. The short head on the right shares the bar with the taller f."
+        },
+        {
+          "options": [
+            "sugiello /",
+            "sugello(?)"
+          ],
+          "chosen": "sugiello /",
+          "why": "A short hump intervenes between the hanging g and the e before double l. A detached oblique follows o."
+        }
+      ],
+      "flag": "In luccha four low strokes intervene between l and h, two for u and two for cc."
+    },
+    {
+      "n": 13,
+      "text": "Ariento vi si vende a legha di fine",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The large crossed A is followed by a looped r, a short i, open e and the two legs of n before t."
+    },
+    {
+      "n": 14,
+      "text": "+ Napoli e ghaeta",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 15,
+      "text": "A Napoli la moneta loro sono gigliato di peso che a chanbio e merchatantia",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Gigliato ends in a closed bowl after t. Compare the falling last stroke of gigliati in 16."
+    },
+    {
+      "n": 16,
+      "text": "li x sintendono ff j° e chanbiansi p(er) ogni parte oncie(?) e gigliati chontro",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "fi(orini) j°",
+            "ff 1°"
+          ],
+          "chosen": "ff j°",
+          "why": "The shared bar crosses two descending stems. The separate j curves left at the foot and has a detached ring above."
+        },
+        {
+          "options": [
+            "oncia(?) 60",
+            "once(?) e"
+          ],
+          "chosen": "oncie(?) e",
+          "why": "After o come four strokes for n-ci and a retraced ending with the high tongue of e over a lower tail. The next sign is the crossed e of 17–18 attached to the first g. There is no separate zero."
+        }
+      ],
+      "flag": "The looped x after li also occurs in 20. The rates in 16–18 imply 60 gigliati per oncia, as in the parallel in LEXICON, p. 95. That value is implicit here."
+    },
+    {
+      "n": 17,
+      "text": "a moneta di quella terra 10 charlini sono 5 tari e j° tari e 20",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "j°",
+            "1"
+          ],
+          "chosen": "j°",
+          "why": "The small raised ring touches the top of the long hooked stroke. Both features recur in 16. The 1 in 10 here is short."
+        }
+      ],
+      "flag": "The apparent mark over moneta is the end of the long tail of x in 16."
+    },
+    {
+      "n": 18,
+      "text": "grani e 30 tari sono un o(n)cia di ff 6",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "un'onc(i)a",
+            "un o(n)ca(?)"
+          ],
+          "chosen": "un o(n)cia",
+          "why": "The bar over o supplies the nasal. Two short strokes remain before the stemmed a, matching the ci pair in oncie above."
+        },
+        {
+          "options": [
+            "fi(orini)",
+            "ff"
+          ],
+          "chosen": "ff",
+          "why": "The paired shafts follow the sweeping return of di. The next graph is a separate 6 with a high arc and closed base."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Il chognio del grecho torna in pisa barili 7 chornuti che sono botte una",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chorenti",
+            "chornuti(?)"
+          ],
+          "chosen": "chornuti",
+          "why": "After the forked r come four short strokes in two pairs before the crossed t and ticked i. The same nu sequence recurs after 7 in 20."
+        }
+      ],
+      "flag": "Both readers give chogno. I count three minims after g and before o, as in regnio in 21. The e of botte has a horizontal tongue like the endings in 24–26."
+    },
+    {
+      "n": 20,
+      "text": "napoletana e q(u)esti barili 7 chornuti tornano in firenze barili x 1/2 fiore(n)tini /",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chorenti",
+            "chornuti(?)"
+          ],
+          "chosen": "chornuti",
+          "why": "The same r hook as in tornano precedes a top-joined pair and two further minims before t. The four strokes support nu again."
+        },
+        {
+          "options": [
+            "/",
+            ""
+          ],
+          "chosen": "/",
+          "why": "A separate fine oblique stands to the right of the much longer final i."
+        }
+      ],
+      "flag": "Both readers supply e in q(ue)sti, but an open e is visible between crossed q and st. In fiorentini a high return over e joins t, with no room for a full n. The looped x matches 16 and the two ticks flanking the fraction bar match 23."
+    },
+    {
+      "n": 21,
+      "text": "Vendevisi in tutto il regnio pan(n)i lani e tele a una misura si chiama",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vendensi",
+            "Vendevisi"
+          ],
+          "chosen": "Vendevisi",
+          "why": "The open e after d is followed by three low strokes for vi before the long s. Compare the last part of 5."
+        },
+        {
+          "options": [
+            "a",
+            "ad"
+          ],
+          "chosen": "a",
+          "why": "After a the high loop has its bowl on the right, exactly the initial u of una in 19 and 24. Only n and a follow it."
+        }
+      ],
+      "flag": "Both readers give regno. There are three short downstrokes for ni between the loop of g and the open final o, as in chognio in 19."
+    },
+    {
+      "n": 22,
+      "text": "channa che palmi 8 torna in firenze 8/9 di chan(n)a innanzi meno che",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The stacked 8 has two loops. The 9 below has a plain long tail. The comparison continues with ppiu in 23."
+    },
+    {
+      "n": 23,
+      "text": "ppiu Ragionali che lla chan(n)a di firenze sia palmi 9 1/2 di detti palmi",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Ragionasi",
+            "Ragionali(?)"
+          ],
+          "chosen": "Ragionali",
+          "why": "The tall loop returns to the baseline and only i descends, as in napoli in 9 and barili in 19. Long s would have its own descending shaft, as in chanbiansi in 16."
+        },
+        {
+          "options": [
+            "di",
+            "d(e)"
+          ],
+          "chosen": "di",
+          "why": "The first figure-eight has the short right exit of di before sugiello in 12. The next d has a separate open e joined to tt."
+        }
+      ],
+      "flag": "The opening pp has two stems with two heads. Two adjacent tall loops give lla. After 9 there is a tick on each side of the bar. Keep 9 1/2 alongside the approximate 8/9 of 22."
+    },
+    {
+      "n": 24,
+      "text": "Botte una di vino di napoli tiene barili 7 dolio di gienova",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers print genova. A short hump after g precedes an unmistakable open e with a horizontal tongue, then n-o. Compare 25."
+    },
+    {
+      "n": 25,
+      "text": "Botte una di vino di napoli tiene barili 10 di vino di gienova",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Gienova(?)",
+            "genova"
+          ],
+          "chosen": "gienova",
+          "why": "The little stroke immediately after the g loop is followed by three more before o. The same ie-n sequence is more open in 24."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Botte una di vino di napoli tiene rove 44 i(n) 45 di valenza",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The ticked i of di is on a dark patch before vino. No earlier letters are secure. The three 4s have right bars, the 5 has an open head and the intervening minim has an arched nasal mark."
+    },
+    {
+      "n": 27,
+      "text": "Libre 100 di zafferano di barletta torna in vinegia lb 106",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The crossed lb precedes a joined 10 and a distinct high-curved 6. The same joined 10 begins 100 on the left."
+    },
+    {
+      "n": 28,
+      "text": "Trasi di napoli e ghaeta ogli assai nocelle chastagnie vini e saponi duri",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Traesi",
+            "Trasi"
+          ],
+          "chosen": "Trasi",
+          "why": "The r hook leads to one bowl and stem for a, followed immediately by the shaft of s. Compare 3 and 32."
+        },
+        {
+          "options": [
+            "chastagnie",
+            "chastagne"
+          ],
+          "chosen": "chastagnie",
+          "why": "Three minims intervene between the g loop and the open e with its long tongue. The third is i, as in sardignia."
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "text": "Mettevisi in tutta puglia pan(n)i assai dongni ragione e spezierie",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give dogni. The three-lobed do is followed by a distinct two-legged n before the loop of g, then ni. Compare the shorter ogni in 16."
+    },
+    {
+      "n": 30,
+      "text": "merce e armadure di melano",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continues the list in 29."
+    },
+    {
+      "n": 31,
+      "text": "T",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "This is the detached initial of Trasi, continued in 32."
+    },
+    {
+      "n": 32,
+      "text": "rasi di chalavria vini assai / fustani / [del: formaggio] formento / formaggio /",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "raesi",
+            "rasi"
+          ],
+          "chosen": "rasi",
+          "why": "The forked r, a with a short upright, long s and ticked i reproduce 28. The T is in 31."
+        }
+      ],
+      "flag": "The medial v in chalavria is low. The cancelled word has a barred f, two lower g loops and a tick before final o, matching formaggio repeated after formento."
+    },
+    {
+      "n": 33,
+      "text": "charne insalata e frutte p(er) levante",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "le bonte(?)",
+            "levante"
+          ],
+          "chosen": "levante",
+          "why": "The loop after le has the lower right bowl of tall v. The following bowl has a stem and two legs of n before t. This gives ant, with a final e drawn out to the right."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "text": "Mettesi in Chalavria(?) pan(n)i e alchune merce",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[del: ch(?)] Chalavria",
+            "[...] chalabria"
+          ],
+          "chosen": "Chalavria(?)",
+          "why": "The broad C with an inside tick before h matches Channe (012, line 2) and Chasse (022, line 24) in HAND. A tail from 33 touches it. There is no separate cancellation. The tall v/b is ambiguous, with low v in 32 favoring v."
+        },
+        {
+          "options": [
+            "alchuna",
+            "alchune"
+          ],
+          "chosen": "alchune",
+          "why": "The final loop has a long upper tongue and a short lower stroke, like merce alongside it and alchune in 5."
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "text": "La salma di puglia torna a maiolicha q(u)art(ier)e(?) 3 3/4",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "quart(ier)e(?)",
+            "quarte(?)"
+          ],
+          "chosen": "q(u)art(ier)e(?)",
+          "why": "A sweep crosses q, followed by art and a small terminal loop with a diagonal return. The ending looks suspended. The Puglia–Maiolica parallel in LEXICON supports quartiere, but the expansion remains doubtful."
+        }
+      ],
+      "flag": "The tall loop in maiolicha is l, with short strokes before h. The numerator repeats the stepped 3 to its left despite the stain. The denominator is a barred 4 as in 26. The figure is preserved independently of the parallel rate of 364 per 100."
+    }
+  ],
+  "hand_notes": "The cross-shaped T stands apart from rasi in 3, 28 and 31–32. The large C of 34 has a short upright inside its broad curve and touches the return of the n above. In -li only i falls below the baseline (9, 19, 23). In -si the shaft of s also descends (5, 16, 21). Low vi has three short strokes in 21, while v has a high loop in 8 and 29. Three minims after the loop of g give -gni- before a, o or e in 3, 19, 21 and 28. The e joined to gigliati in 16 has the long horizontal entry and two open arcs seen before j° in 17. The looped x trails off to the right in 16 and 20. Both 20 and 23 have the half sign with one short stroke on either side of the bar.",
+  "page_note": "Folio 21 has three cross-marked headings, Sardignia, Roma and Napoli e ghaeta. Box 31 contains the T belonging to 32. I keep the florin sign as ff, the hooked unit with a raised ring as j°, the looped ten as x, and Arabic figures as digits. I use s and lb for the money and weight signs, di for the figure-eight ligature with an exit stroke, and parentheses for supplied letters. Joined elisions have no added apostrophes. Separate oblique marks are / or //. Each options pair gives R1 first and R2 second. The 37 decisions follow the order of the dispute crops. Flags also record corrections to shared readings and doublings omitted from the dispute list."
+}

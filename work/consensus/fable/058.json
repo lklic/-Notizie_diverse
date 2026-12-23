@@ -1,0 +1,715 @@
+{
+ "page": "058",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ Ap(r)esso si fara nota di leggie fatta an(n)o 1420 delle p(er)sone fore",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "leggie",
+      "legge"
+     ],
+     "chosen": "leggie",
+     "why": "between the second g and the final e with its long tongue there is one more short stroke (i); scribe's regular gie- spelling (HAND 2.7, 5)"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "stiere venissono abitare a pisa // e simile delle merchatantie",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "//"
+     ],
+     "chosen": "//",
+     "why": "two clear oblique strokes after pisa, closing the title clause"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "che in pisa si metteran(n)o e trarran(n)o chomaran(n)o a passare e",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chom(?) aran(n)o(?)",
+      "chomencando(?)"
+     ],
+     "chosen": "chomaran(n)o",
+     "why": "ch-o-m, then bowl+stem a, forked r, a, n, o under the same curling nasal bar as metteran(n)o / trarran(n)o; no c and no d ascender (contrast chomincando with its looped d on line 4). = chom(e) aran(n)o a passare, written as one word and kept joined like the other elisions"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "p(r)imo chapitolo chomincando detta leggie adi xxj di dicenbre Mcccc° xviiij //",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chominciando(?)",
+      "chomincando(?)"
+     ],
+     "chosen": "chomincando",
+     "why": "the hooked c is followed directly by the bowl of a; no minim for a second i. The word itself is certain"
+    },
+    {
+     "options": [
+      "leggie",
+      "legge"
+     ],
+     "chosen": "leggie",
+     "why": "as line 1: a stroke stands between gg and the final e"
+    },
+    {
+     "options": [
+      "xxj",
+      "xvj"
+     ],
+     "chosen": "xxj",
+     "why": "two identical looped x's and a long j; the v of this hand in numerals is the tall b-shaped letter, as in xviiij at the end of this same line"
+    },
+    {
+     "options": [
+      "dicembre anno p(re)d(ett)o(?)",
+      "dicenbre Miiii° xviiij //"
+     ],
+     "chosen": "dicenbre Mcccc° xviiij //",
+     "why": "after dicenbre stands the tail-M (same letter as Ma, line 14) + four hooked minims (= cccc) + raised o, then x, tall v, three minims and a dotted long j, then //. No 'anno', no p or d. The four minims are printed cccc. xviij (one minim fewer) is not wholly excluded; 21 Dec. 1419 Florentine style falls in the Pisan year 1420, which would agree with 'an(n)o 1420' in line 1"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "1 Che alchuna merchatantia che ssi chonducesse in pisa di levante",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "1 Che",
+      "+ Se"
+     ],
+     "chosen": "1 Che",
+     "why": "the lying oval enclosing a short tick is this scribe's capital C (HAND 2.14), not a paraph with a numeral; the next letter is a looped h whose tail trails off to the lower left (dry pen), unlike the bar-crossed majuscule S of Salvo (12, 35) and Se (30). The '1' printed here is the chapter number standing in the margin just left of the box"
+    }
+   ],
+   "flag": "Chapter number 1 is in the margin outside the line box; printed here so that chapters 1-7 are all numbered."
+  },
+  {
+   "n": 6,
+   "text": "o di ponente . intendendo levante Roma o da indi in giu / e l pone(n)te",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": ".",
+     "why": "ink point visible on the line in the crop; kept (points and virgules are transcribed where inked)"
+    },
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "a single clear virgule after giu"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Gienova e da indi in giu . overo dalchuna isola p(er) mare p(er) la via",
+   "conf": 0.94,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": ".",
+     "why": "ink point visible on the line in the crop; kept (points and virgules are transcribed where inked)"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "di porto pisano o di foce darno . e ritraessesi p(er) mare infra un an(n)o",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": ".",
+     "why": "ink point visible on the line in the crop; kept (points and virgules are transcribed where inked)"
+    },
+    {
+     "options": [
+      "ritraessesi",
+      "estraessesi"
+     ],
+     "chosen": "ritraessesi",
+     "why": "before the t stand only a low hooked r and a minim; no tall long s / st ligature as estra- would need. Same opening in ritraesse (30) and ritrarre (39)"
+    },
+    {
+     "options": [
+      "",
+      "\\o t(er)ra(?)\\"
+     ],
+     "chosen": "",
+     "why": "not an insertion: the ring, bar and crossed vertical under 'mare' are the cross-stroke of the p of p(er) (bar starting with a ring/dot at the left and crossing the descender). The identical figure hangs under p(er) mare in line 7 and under 'o p(er) terra' in line 18; without it this p would carry no abbreviation at all"
+    },
+    {
+     "options": [
+      "un",
+      "uno"
+     ],
+     "chosen": "un",
+     "why": "tall u, n, then bowl+stem a, n, o under the bar: no separate o bowl between n and a"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "dal di dellentrata p(er) mandarla e mandassesi a Gienova o da inde",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dell entrata",
+      "dellentrata"
+     ],
+     "chosen": "dellentrata",
+     "why": "notation only: elided forms are printed joined as written (lentrata, dalchuna, darno, sintenda are so printed by both readers)"
+    },
+    {
+     "options": [
+      "mandarla",
+      "mandarela"
+     ],
+     "chosen": "mandarla",
+     "why": "the e-like loop after the v-stroke is the hook of the two-stroke r (HAND 2.4: do not add an e); same in darla (15)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "in giu o a Roma o da inde in su no(n) si debbe paghare alchuna gha",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "in su",
+      "Jnsu"
+     ],
+     "chosen": "in su",
+     "why": "notation only: two words, small in (not the J-form); printed separately like every other preposition + word"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "bella o dazio p(er) lentrata o p(er) luscita",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lusita(?)",
+      "luscita"
+     ],
+     "chosen": "luscita",
+     "why": "after the long s there are two short strokes before the crossed t (c + i, together a-like), not one minim; same count in all seven instances on the leaf (11, 13, 15, 22, 28, 31, 33)"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "2 Salvo che se la merchatantia mutasse signiore si debba paghare",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "signiore",
+      "signore"
+     ],
+     "chosen": "signiore",
+     "why": "three minims between g and o (n + i); the scribe's regular -gni- (HAND 2.9); same count on line 40"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "la ghabella deluscita . e sse infra lan(n)o no(n) si traesse . o traessesi p(er) mare",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "delusita(?)",
+      "delluscita ."
+     ],
+     "chosen": "deluscita .",
+     "why": "neither exactly: only one tall l loop here (contrast the two loops of delluscita, line 33), but two strokes (ci) between long s and t; point after it is inked"
+    },
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": ".",
+     "why": "ink point visible on the line in the crop; kept (points and virgules are transcribed where inked)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "ma p(er) rimanere tra Genova e Roma overo si traesse p(er) terra p(er) man",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "a[...] a",
+      "a(?) a"
+     ],
+     "chosen": "ma",
+     "why": "own reading: the opening is not 'a' + a tailed sign but one letter, the scribe's majuscule-form M (closed bowl + arch + long tail curling left under the line, HAND 2.14), identical to the M of Mcccc° on line 4; then a = 'ma p(er) rimanere', which is what the clause needs (exported by sea, but to stay between Genoa and Rome). Printed lower-case because it stands mid-sentence"
+    }
+   ],
+   "flag": "Both readers left the first word unread (a(?) / a[...]); I read ma. Genova here without i (Gienova on lines 7, 9)."
+  },
+  {
+   "n": 15,
+   "text": "darla a q(u)alunque parte si paghi la ghabella dentrata e duscita",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "darla",
+      "darela"
+     ],
+     "chosen": "darla",
+     "why": "as mandarla (9): the loop is the hook of r, not an e"
+    },
+    {
+     "options": [
+      "dusita(?)",
+      "duscita"
+     ],
+     "chosen": "duscita",
+     "why": "after the long s there are two short strokes before the crossed t (c + i, together a-like), not one minim; same count in all seven instances on the leaf (11, 13, 15, 22, 28, 31, 33)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "chome innanzi alla p(re)sente p(r)ovigione si doveva",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 17,
+   "text": "3",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 18,
+   "text": "Anchora che dalchuna merchatantia chondotta in pisa o p(er) mare o p(er) terra",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 19,
+   "text": "la quale si traesse di pisa in q(u)alunque tempo p(er) chonducerla in lon",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chondurerla(?)",
+      "chonducerla"
+     ],
+     "chosen": "chonducerla",
+     "why": "after u a single hooked minim (c), e, then the forked r before la; the same hooked c as in chonducesse (5, 24). Infinitive chonducere"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "bardia overo che p(er) transito avesse a passare p(er) lonbardia p(er) chonduce",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chondure",
+      "chonduce"
+     ],
+     "chosen": "chonduce",
+     "why": "u (two minims) + one hooked minim + e; the r follows at the head of line 21 (chonduce|rsi)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "rsi in nella magnia o i(n) naltra parte del mondo non si debba paghare",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "nellamagnia(?)",
+      "nella magnia"
+     ],
+     "chosen": "nella magnia",
+     "why": "notation only: written in one piece; divided as nella magnia (la Magna)"
+    },
+    {
+     "options": [
+      "altra",
+      "naltra"
+     ],
+     "chosen": "naltra",
+     "why": "after the i under its macron a full n (two minims) precedes altra: i(n) naltra, the same doubling as in | nalchuna (35-36)"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "alchuna ghabella p(er) luscita",
+   "conf": 0.94,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lusita(?)",
+      "luscita"
+     ],
+     "chosen": "luscita",
+     "why": "after the long s there are two short strokes before the crossed t (c + i, together a-like), not one minim; same count in all seven instances on the leaf (11, 13, 15, 22, 28, 31, 33)"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "4",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 24,
+   "text": "Anchora che dalchuna merchatantia che ssi chonducesse in pisa di lon",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 25,
+   "text": "bardia o daltra parte p(er) lonbardia la quale . si traesse di pisa p(er)",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": ".",
+     "why": "ink point visible on the line in the crop; kept (points and virgules are transcribed where inked)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "mare infra q(u)atro mesi dal di che fia entrata in pisa p(er) chonducerla",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chondurerla(?)",
+      "chonducerla"
+     ],
+     "chosen": "chonducerla",
+     "why": "as line 19"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "in q(u)alunque parte del mondo no(n) si debba paghare alchuna ghabella",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 28,
+   "text": "o dazio dentrata o duscita",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dusita(?)",
+      "duscita"
+     ],
+     "chosen": "duscita",
+     "why": "after the long s there are two short strokes before the crossed t (c + i, together a-like), not one minim; same count in all seven instances on the leaf (11, 13, 15, 22, 28, 31, 33)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "5",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 30,
+   "text": "E se non si ritraesse . in ne q(u)atro mesi detti debba paghare la meta della",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ritraesse",
+      "estraesse ."
+     ],
+     "chosen": "ritraesse .",
+     "why": "word as the first reader (low r + minim before t, no long s), point as the second (inked after the word)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "ghabella p(er) lentrata e intera quella della uscita e sse si traesse p(er)",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "usita(?)",
+      "uscita"
+     ],
+     "chosen": "uscita",
+     "why": "after the long s there are two short strokes before the crossed t (c + i, together a-like), not one minim; same count in all seven instances on the leaf (11, 13, 15, 22, 28, 31, 33)"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "terra durante e q(u)atro mesi . o ppoi si debba paghare tutta la ghabella dellen",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": ".",
+     "why": "ink point visible on the line in the crop; kept (points and virgules are transcribed where inked)"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "trata e delluscita",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dellusita(?)",
+      "delluscita"
+     ],
+     "chosen": "delluscita",
+     "why": "after the long s there are two short strokes before the crossed t (c + i, together a-like), not one minim; same count in all seven instances on the leaf (11, 13, 15, 22, 28, 31, 33); two tall l loops here"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "6",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 35,
+   "text": "Salvo che p(er) le p(re)dette chose o alchune di q(ue)lle . che di sopra sono scritte in",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": ".",
+     "why": "ink point visible on the line in the crop; kept (points and virgules are transcribed where inked)"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "nalchuna parte della p(r)ovisione no(n) sintenda ne sia dato o ffatto beni",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "n alchuna",
+      "nalchuna"
+     ],
+     "chosen": "nalchuna",
+     "why": "notation only: written joined; kept joined like naltra (21)"
+    }
+   ],
+   "flag": "Here provisione with a heavy tall long s, against p(r)ovigione with a looped g on line 16: both as written."
+  },
+  {
+   "n": 37,
+   "text": "ficio alchuno a pan(n)i di lana e q(u)ali si rimanghino chome al p(re)sente sono",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ficio",
+      "fizio"
+     ],
+     "chosen": "ficio",
+     "why": "f, i, hooked minim, i, o: nothing drops below the line, whereas z in this hand has a large looped descender (dazio, lines 11 and 28)"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "7 Anchora che q(u)ando si chonducera merchatantia in pisa che abbia termine",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "E(?)",
+      ""
+     ],
+     "chosen": "",
+     "why": "the large initial is the same X-shaped A as in lines 18 and 24, not an E; so Anchora, with no separate conjunction"
+    },
+    {
+     "options": [
+      "chondurera(?)",
+      "chonducera"
+     ],
+     "chosen": "chonducera",
+     "why": "u + hooked c + e + forked r + a, as chonducerla (19, 26)"
+    }
+   ],
+   "flag": "After the initial A the word seems to start again with a small a (A|anchora: one stroke more than in lines 18 and 24), a dittography of the initial; printed Anchora. Chapter number 7 stands in the margin outside the box and is printed here."
+  },
+  {
+   "n": 39,
+   "text": "di potersi ritrarre chon alchuno benificio si debba sodare ap(r)esso [del: p(er) l] della",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ritrarre",
+      "estrarre"
+     ],
+     "chosen": "ritrarre",
+     "why": "as ritraessesi (8): low r + minim before t, no long s"
+    },
+    {
+     "options": [
+      "benificio",
+      "benifizio"
+     ],
+     "chosen": "benificio",
+     "why": "as ficio (37): no descender for a z"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "ghabella p(er) lo signiore dessa merchatantia o altri(?) p(er) llui p(er) sofficenti",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "signiore",
+      "signore"
+     ],
+     "chosen": "signiore",
+     "why": "three minims between g and o, as line 12"
+    }
+   ],
+   "flag": "The end of altri lies under an ink blot (altri / altro)."
+  },
+  {
+   "n": 41,
+   "text": "mallevadori che no(n) possano ess(er)e se no(n) o fiorentini o pisani stanti in pisa di pa",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 42,
+   "text": "ghare la debita ghabella che paghare si dovesse p(er) alchuno avenimento",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 43,
+   "text": "o di tempo o di chaso //",
+   "conf": 0.96,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "//"
+     ],
+     "chosen": "//",
+     "why": "two oblique strokes (and a point) close the chapter"
+    }
+   ]
+  }
+ ],
+ "hand_notes": "p(er): besides the looped form, a p whose descender is crossed low down by a horizontal bar that starts with a ring or dot at the left and may end in a tick at the right (p(er) mare 7, 8; o p(er) terra 18); it hangs between the lines and looks like an inserted 'o t'. Capital C = lying oval enclosing a tick, detached from the following h (Che, 5); it is not a paraph with a numeral. Majuscule S = round bowl crossed by a bar from the left (Salvo 12, 35; Se 30). Large initial A = X-shape with a long lower sweep (Anchora 18, 24, 38). M = closed bowl + arch + tail curling left below the line, used for Mcccc° (4) and for ma at the head of line 14, where it looks like 'a' + a tailed sign. Roman numerals: x is a looped cross, v inside a numeral is the tall b-shaped letter, last unit a dotted long j; cccc of the year are four hooked minims with a raised o. c is a hooked minim: sc + i after long s gives two short strokes (uscita); chonduce-, benificio. z always has a large looped descender (dazio), so -ficio is not -fizio. r = v-stroke + hook that looks like e before l (mandarla, darla). gn + i before o (signiore, three minims). leggie with gie. Doubling after in: i(n) naltra, in | nalchuna, in nella magnia; e sse, che ssi, o ppoi, o ffatto, p(er) llui. Nasal bar curls back from the final o (an(n)o, metteran(n)o, trarran(n)o, chomaran(n)o, lan(n)o). Inked points and single/double virgules mark clause and chapter ends.",
+ "page_note": "Continuous prose, one hand: heading (1-4) and seven numbered chapters of the Florentine law on goods passing through Pisa (dated 21 Dec. Mcccc° xviiij; 'an(n)o 1420' in the heading, perhaps Pisan style). Chapter numbers 3-6 have their own boxes (17, 23, 29, 34), 2 is inside box 12; 1 and 7 stand in the margin outside any box and are printed at the head of lines 5 and 38. Notation settled for the leaf, keeping to what is written: (a) elided or doubled forms written in one piece are kept joined (dellentrata, lentrata, dalchuna, nalchuna, naltra, chomaran(n)o), other words are separated (in su, nella magnia); (b) the d with a descending tail is the di ligature and is printed di, not d(i); (c) the J-shaped i and the final long i are printed i (in, detti, pan(n)i), and capitals are kept only for enlarged initials and for Gienova/Genova and Roma as both readers have them; (d) the nasal bar is expanded as an(n)o, pan(n)i, pone(n)te; p with flourish and written vowel is p(r) (p(r)imo, ap(r)esso, p(r)ovigione, p(r)ovisione), p(re)sente/p(re)dette as both readers; crossed q + lle = q(ue)lle; ess(er)e for the loop under ss; (e) inked points, / and // are transcribed where present; (f) the year is printed Mcccc° (four hooked minims = cccc). No interlinear insertion on line 8: the mark under 'mare' is the cross-stroke of p(er)."
+}

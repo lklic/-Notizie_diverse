@@ -1,0 +1,858 @@
+{
+ "page": "042",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ E cho(n)sueto(?) di firenze chome vi si chanbia",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cho(n)sueto(?)",
+      "chosunto(?)"
+     ],
+     "chosen": "cho(n)sueto(?)",
+     "why": "[R1] after the long s there are three minims (feet counted on the enhanced crop), then a crossed t and o: s-u-e-t-o, the e a bare minim; 'sunto' needs four. An arch runs from the head of the h over the separately written o into the long s; taken as the nasal bar. The scribe uses the noun elsewhere ('chonsueto di p(r)egi' 030:27). Kept with (?): the arch could be a mere ligature (cf. chosi, line 13) and the third minim is not distinctive"
+    },
+    {
+     "options": [
+      "vi",
+      ""
+     ],
+     "chosen": "vi",
+     "why": "[R1] tall looped v + i stand before the long s of si; both syllables are written (same group in lines 2 and 3, there with the low wavy v)"
+    },
+    {
+     "options": [
+      "chanbia",
+      "schambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'"
+    }
+   ],
+   "flag": "First sign after the cross is a round E whose tongue is a detached hooked tick; 'El' is not supported (no tall l)."
+  },
+  {
+   "n": 2,
+   "text": "A firenze vi si ragiona ff di suggiello",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vi",
+      ""
+     ],
+     "chosen": "vi",
+     "why": "[R1] tall v + i, then long s + i, then r-a-g-i-o-n-a: R2's 'si ragiona' leaves two letters unread"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "P(er) pisa vi si chanbia ff chontro ff / e simile si chanbia da pisa a firenze",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vi",
+      ""
+     ],
+     "chosen": "vi",
+     "why": "[R1] low wavy v + i, then long s + i + ch: 'vi si chanbia'; R2 took the v for a round s and the long s for the s of 'schambia'"
+    },
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    },
+    {
+     "options": [
+      "chanbia",
+      "schambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "P(er) siena / luccha / e perugia ff chontro a ff / e simile da detti luoghi a firenze",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "luccha",
+      "lucha"
+     ],
+     "chosen": "luccha",
+     "why": "[R1] four minims between l and the looped h (u + two c-ticks); 'lucha' would have three. Not listed by the comparison tool, which ignores doubled letters"
+    },
+    {
+     "options": [
+      "parugia(?) ff",
+      "perugia f(iorini)"
+     ],
+     "chosen": "perugia ff",
+     "why": "[R2 for the word, R1 for the sign] the vowel after p is a bowl open at the lower right with no stem (e; the a of parigi/palermo is closed), then r in two strokes and u: p-e-r-u-g-i-a. ff kept as sign"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "P(er) roma si chanbia ff chontro a ff di chamera / e da roma a firenze p(er) el simile",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    }
+   ],
+   "flag": "Unanimous 'pel simile' changed to 'p(er) el simile': the p has the stroke looping through its descender, the same sign as p(er) firenze (20) and p(er) lo simile (22), where the plain p of this leaf (pisa, parigi, pesi, popolino) has a straight descender; after it stand e and a tall l. 'pel' remains possible if the loop is a flourish."
+  },
+  {
+   "n": 6,
+   "text": "P(er)",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Detached marginal initial of line 7 (napoli)."
+  },
+  {
+   "n": 7,
+   "text": "napoli ghaeta e tutta puglia si chanbia ff 300 chontro tante oncie",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "[R2] o + four minims + e with a long tongue (n, c, i); 'once' would have three"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "di charlini che vale oncie 48 i(n) 50 sechondo i tenpi e loncia vale",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "[R2] o + four minims + e, as in line 7"
+    },
+    {
+     "options": [
+      "lonca",
+      "l'oncia"
+     ],
+     "chosen": "loncia",
+     "why": "[R2 for the letters; joined as written] l + o + four minims + a: l-o-n-c-i-a; 'lonca' is one stroke short. Elision printed joined, as the ink has it"
+    }
+   ],
+   "flag": "Both readers marked vale(?): the letters are clear (looped h, closed e, tall b-shaped v, a, l, e with tongue), so the mark is dropped. The end of tenpi is overwritten in a blot (t-e-n and a descender are visible); read from the formula of lines 10, 19, 21, 26. Arithmetic agrees with the figures: ff 300 at ff 6 the oncia = oncie 50."
+  },
+  {
+   "n": 9,
+   "text": "ff 6 cioe charlini 60 // e simile si chanbia da detti luoghi a firenze",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    },
+    {
+     "options": [
+      "chanbia",
+      "schambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'"
+    }
+   ],
+   "flag": "cioe is c-i (two minims) + o + e with a long tongue; R1's (?) dropped."
+  },
+  {
+   "n": 10,
+   "text": "P(er) palermo e tutta cicilia si chanbia ff chontro a ff e sono meglio e peggio secho(n)do tenpi",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    },
+    {
+     "options": [
+      "secho(n)do",
+      "sechondo(?)"
+     ],
+     "chosen": "secho(n)do",
+     "why": "[R1] notation: after the h come a bowl and the two-lobed do ligature with no n-minims; a long stroke with a curled end lies over the word and supplies the n. The word is retraced but not in doubt"
+    }
+   ],
+   "flag": "cicilia = four minims + l-i-a (c-i-c-i); no i before tenpi here, unlike line 8."
+  },
+  {
+   "n": 11,
+   "text": "",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No text: left end of the cross-stroke of the P(er) of line 10."
+  },
+  {
+   "n": 12,
+   "text": "E simile si chanbia da detti luoghi a firenze",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia",
+      "schambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "P(er) melano si chanbia ff chontro lb di s 32 dinperiali luno e chosi da melano a firenze",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    },
+    {
+     "options": [
+      "lb",
+      "[del: lb(?)]"
+     ],
+     "chosen": "lb",
+     "why": "[R1] the sign after chontro is the compact looped lb with its own wavy bar through the upper loop; it is not a cancellation (compare the thick strike-out of line 27). Florins are exchanged against lire of imperiali, the florin reckoned at s 32"
+    },
+    {
+     "options": [
+      "dimperiali",
+      "d'inperiali"
+     ],
+     "chosen": "dinperiali",
+     "why": "[R2 for the letters; joined as written] three minims between d and p (i + n), the scribe's n before p; printed joined"
+    }
+   ],
+   "flag": "Leaf 044:17 has the same entry as 'ff chontro a ff di s 32 inperiali luno'; here the ink has lb, kept as written. The d of 'di s' is fused with the soldi sign. luno ends in an o with a stray descending tick."
+  },
+  {
+   "n": 14,
+   "text": "P(er) vignione si chanbia ff chontro a ff di chamera // e simile da vignione a firenze",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "Vignione"
+     ],
+     "chosen": "vignione",
+     "why": "[R2] three minims between g and o (n + i), the scribe's -gni-; lower case inside the line"
+    },
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    },
+    {
+     "options": [
+      "da vignone",
+      "d'avingnione"
+     ],
+     "chosen": "da vignione",
+     "why": "[neither] between the bowl of the a and the g stand four strokes: stem of a, v (two), i; a fifth and sixth for R2's extra n are not there. After the g three minims again (n + i), against R1"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No text: lower loop of the P(er) of line 14."
+  },
+  {
+   "n": 16,
+   "text": "P(er) monpolieri si chanbia ff chontro a franchi // e simile si chanbia da mo(n)polieri a firenze",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    },
+    {
+     "options": [
+      "chanbia",
+      "schambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'"
+    }
+   ],
+   "flag": "First name with the tailed M and n written; second with a bar over mo."
+  },
+  {
+   "n": 17,
+   "text": "barzalona si chanbia ff chontro a s di barzalonesi / e simile si chanbia p(er)",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] here 'si' has the round 8-shaped s, then c-tick + h + bowl + three strokes + b; no long s at all before ch. ff kept as sign"
+    },
+    {
+     "options": [
+      "chanbia",
+      "schambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R1] round s + i, then ch-a-n-b-i-a; no long s before the ch"
+    }
+   ],
+   "flag": "Opens with the marginal P(er) of box 18; the closing p(er) runs on into line 19 (valenza)."
+  },
+  {
+   "n": 18,
+   "text": "P(er)",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Detached marginal initial of line 17 (barzalona)."
+  },
+  {
+   "n": 19,
+   "text": "valenza che ogni ff vale s 15 i(n) 16 sechondo tenpi",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "f(iorino)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "E p(er) valenza e barzalona simile si chanbia p(er) firenze tanti s chontro a ff",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia",
+      "schambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "P(er) parigi si chanbia ff chontro a franchi sono meglio e peggio sechondo tenpi",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "E da parigi a firenze p(er) lo simile francho chontro a ff",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "francho",
+      "franchi"
+     ],
+     "chosen": "francho",
+     "why": "[R1] the word ends in a plain closed bowl after the h (o); franchi in line 21 ends in a stroke falling below the line"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "P(er) bruggia si chanbia ff chontro a tanti grossi // e simile da bruggia",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorini)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "a firenze tanti grossi chontra ff",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    }
+   ],
+   "flag": "chontra, not chontro: the last letter is a bowl with a stem and a tail leaving at the baseline (a); written so, R2's (?) dropped."
+  },
+  {
+   "n": 25,
+   "text": "P(er) londra si chanbia ff j° chontro a tanti starlini vale da starlini 36 i(n) 40 se",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia ff",
+      "schambia f(iorino)"
+     ],
+     "chosen": "chanbia ff",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'; the florin sign (two barred shafts, looped head) is kept as the sign ff, not expanded"
+    },
+    {
+     "options": [
+      "sterlini",
+      "starlini"
+     ],
+     "chosen": "starlini",
+     "why": "[R2] after the st ligature a closed bowl with its stem (a), then the v-shaped r: st-a-r-l-i-n-i; so also 015:19"
+    },
+    {
+     "options": [
+      "sterlini",
+      "starlini"
+     ],
+     "chosen": "starlini",
+     "why": "[R2] same letters as the first instance"
+    }
+   ],
+   "flag": "se|chondo is divided between lines 25 and 26."
+  },
+  {
+   "n": 26,
+   "text": "chondo tenpi // e simile si chanbia da londra a firenze tanti starlini chontro ff",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia",
+      "schambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R1] one long s only: s + i + c-tick + looped h, then bowl + three strokes + b (= an, not am); no second s for 'schambia'"
+    },
+    {
+     "options": [
+      "sterlini",
+      "starlini"
+     ],
+     "chosen": "starlini",
+     "why": "[R2] st + a (bowl and stem) + r, as twice in line 25"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "[R1] notation only: the sign is two barred shafts on one bar with a looped head; kept as ff, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "A firenze si vende [del: la libra dellariento(?)] lariento a legha di popolino che",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [],
+   "flag": "Readers agree. Under the thick cancellation 'la libra' is legible; of the second word only d, two tall loops and final -nto show, so dellariento stays marked."
+  },
+  {
+   "n": 28,
+   "text": "ttiene oncie 11 d 12 p(er) libra",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ttiene",
+      "tiene"
+     ],
+     "chosen": "ttiene",
+     "why": "[R1] two uprights under one bar before i-e-n-e: the initial doubling after che (che ttiene). Not listed by the comparison tool, which ignores doubled letters"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "[R2] o + four minims + e"
+    }
+   ],
+   "flag": "Agrees with Pegolotti: popolini a once 11 denari 12."
+  },
+  {
+   "n": 29,
+   "text": "La libra di firenze torna in gienova oncie 12 d 21 // torna in napoli",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "gienova(?) once",
+      "genova oncie"
+     ],
+     "chosen": "gienova oncie",
+     "why": "[R1 for gienova, R2 for oncie] after the low g four strokes before the o (i, hooked e, n), the scribe's gie-; oncie is o + four minims + e"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "onc(ie) 11 d 18 // torna in bolognia on(cie) 11 d 3 // torna in vignione on(cie) 11 d",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once",
+      "onci(?)"
+     ],
+     "chosen": "onc(ie)",
+     "why": "[neither; nearer R2] o + n + c, the last stroke falling far below the line into a hooked tail: no e is written. This is the suspended form of leaf 044:28 and is printed in the same way, onc(ie)"
+    },
+    {
+     "options": [
+      "bologna on(ce)",
+      "bolognia on(cie)"
+     ],
+     "chosen": "bolognia on(cie)",
+     "why": "[R2] three minims between g and a (n + i); the suspension is expanded after the scribe's full spelling oncie"
+    },
+    {
+     "options": [
+      "vignone on(ce)",
+      "vignione on(cie)"
+     ],
+     "chosen": "vignione on(cie)",
+     "why": "[R2] three minims between g and o, as in line 14; on(cie) as above"
+    }
+   ],
+   "flag": "The figure belonging to the last d (6) opens line 31. 3 has the second bend and the tail below the line."
+  },
+  {
+   "n": 31,
+   "text": "6 // e torna inn alessandria degitto pesi 112 di miglioresi",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "alessandria",
+      "nalessandria"
+     ],
+     "chosen": "inn alessandria",
+     "why": "[R2 for the letters] after the J-shaped I come an n with a looped tail and a second n before the a: the n is doubled before the vowel. Divided 'inn alessandria', as at 037:31"
+    }
+   ],
+   "flag": "miglioresi: plain closed o after gli; R1's (?) dropped (so also 037:31). The Genoese pound makes 103 1/3 pesi there (037:31), and oncie 12 d 21 of Genoa to the Florentine pound gives about 111: the 112 is consistent."
+  },
+  {
+   "n": 32,
+   "text": "Lavorasi a firenze a legha doncie 10 1/2 p(er) libra",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "donce",
+      "d'oncie"
+     ],
+     "chosen": "doncie",
+     "why": "[R2 for the letters; joined as written] d + o + four minims + e"
+    }
+   ],
+   "flag": "1/2 is the usual stroke over a bar with a tick below; R1's (?) dropped."
+  },
+  {
+   "n": 33,
+   "text": "Trasi di firenze pan(n)i assai e alchune mercie no(n) da ffare chonto",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "merce(?)",
+      "mercie(?)"
+     ],
+     "chosen": "mercie",
+     "why": "[R2] m + closed e + four strokes (r in two, c, i) + e with a long tongue; the scribe's mercie (044:12, 045:43). No tall or looped letter for 'marine'/'merze'; the mark is dropped"
+    }
+   ],
+   "flag": "pan(n)i: p-a-n-i under a bar curling back from the i (both readers wrote the n out). T is the cross-shaped capital."
+  },
+  {
+   "n": 34,
+   "text": "Mettevisi lane assai dinghilterra di sa(n) matteo e dogni sorta / e montonine",
+   "conf": 0.87,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "montonine: five minims between the second o and the e (n-i-n); R1's (?) dropped."
+  },
+  {
+   "n": 35,
+   "text": "chordovani e dossi di bue",
+   "conf": 0.85,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "chordovani: the o after d is inside the two-lobed do ligature, followed by the tall v; dossi likewise opens with the do ligature. R2's marks dropped."
+  },
+  {
+   "n": 36,
+   "text": "E mettevisi delle spezierie dogni ragione",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "spezierie",
+      "speziarie(?)"
+     ],
+     "chosen": "spezierie",
+     "why": "[R1] the vowel after zi has the same form as the final letter, a bowl whose tongue leaves at mid-height (e), not the baseline tail of a; the scribe's spezierie (021:30, 044:13)"
+    }
+   ],
+   "flag": "ragione has the majuscule-form r and ends in e with a long dash that reaches box 37."
+  },
+  {
+   "n": 37,
+   "text": "",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No text: end of the terminal stroke of line 36."
+  },
+  {
+   "n": 38,
+   "text": "+ pisa",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Centred section heading."
+  },
+  {
+   "n": 39,
+   "text": "A pisa venghono lane assai di chatalognia pellame chuoia di spagnia chuo",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chatalogna pellami(?)",
+      "chatalognia pellame"
+     ],
+     "chosen": "chatalognia pellame",
+     "why": "[R2] three minims between g and a (n + i); pellame ends in a bowl with a tongue drawn into a dash (e), not a stroke below the line"
+    },
+    {
+     "options": [
+      "spagna",
+      "spagnia"
+     ],
+     "chosen": "spagnia",
+     "why": "[R2] three minims between g and a"
+    }
+   ],
+   "flag": "chuo|ia is divided between lines 39 and 40."
+  },
+  {
+   "n": 40,
+   "text": "ia barbaresche zuccheri e assai merchatantie che ssi distribuischono a fir(en)ze",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "berberesche(?)",
+      "barbaresche"
+     ],
+     "chosen": "barbaresche",
+     "why": "[R2] both vowels are closed bowls with a stem (a); the e of -resche is the open hooked form"
+    }
+   ],
+   "flag": "Unanimous 'zucheri' changed to 'zuccheri': four minims stand between z and the loop of the h (u + two c-ticks), the same count as luccha in line 4; the scribe's usual zucchero. One tick more or less cannot be wholly excluded."
+  },
+  {
+   "n": 41,
+   "text": "il forte / in lonbardia / nella marcha e p(er) le circhustanze dattorno //",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vichinanze(?)",
+      "circhustanze"
+     ],
+     "chosen": "circhustanze",
+     "why": "[R2] c-i-r, looped h, u, then the st ligature (long shaft with a short stroke from its top), a-n-z-e; a long s is certainly there, which 'vichinanze' does not have. The scribe's word (007:5, 007:43)"
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Same hand and habits as 005-045. chanbia: c-tick + looped h + bowl + three strokes + b, 21 times, always after a single s (long s, or the round 8-shaped s in line 17). v: tall looped b-like form in vi (1, 2), vale, vende, venghono, mettevisi, gienova, chordovani; low wavy form in vi (3), valenza, vale (8 end, 19). The florin sign is two barred shafts on one bar, the first with a looped head; with j° for one florin (25). lb as a compact loop with a wavy bar through it (13), unlike the thick cancellation of 27. p(er): stroke looping through the descender and returning left, also inside the line (5, 17, 20, 22, 28, 32, 41); plain p has a straight descender. The looped h can throw its head-stroke forward into a following long s (chosi 13); in line 1 that arch lies over a separately written o. st ligature: slanting shaft with a short stroke from its top (starlini three times, circhustanze). cch = two ticks before the h (luccha, zuccheri: four minims with the u). oncie = o + four minims + e (7, 8, 28, 29, doncie 32; loncia 8); on under a tilde (30, twice) and o-n-c with a long hooked descender (30) for the suspended word. gn + i: vignione (three times), bolognia, chatalognia, spagnia; gie- in gienova. n before p and b: tenpi (e + n = three minims before p), inperiali, monpolieri, lonbardia, chanbia. e after p is open, with a tongue (perugia, peggio, pellame, inperiali); a is a closed bowl with its stem (parigi, palermo, barbaresche, starlini). Final e with the tongue drawn into a long dash (oncie, pellame, ragione, spezierie); final a with a baseline tail (chontra 24). Capitals: X-shaped A (2, 27, 39); round E with an inner or detached tongue (1, 12, 20, 22, 36); L with a level foot (29, 32); cross-shaped T (Trasi 33); tailed M (Mettevisi 34, 36, and monpolieri inside the line); majuscule-form r in ragione, lariento. Numerals: 3 with second bend and tail (300, 36, 32, d 3); looped q-like 4 (48, 40); sigma 5 (50, 15); i(n) as a minim under a hooked tilde (48 i(n) 50, 15 i(n) 16, 36 i(n) 40); 1/2 as stroke-bar-tick (32). The denari sign is d + second loop + swash; the soldi sign can fuse with a preceding d (di s 32).",
+ "page_note": "Leaf 042: the Florence chapter, in the working hand of the notebook, one hand, one cancellation (27). Heading (1); money of account (2); exchange usages from Florence, one entry per place, each opened by a marginal P(er): Pisa, Siena/Lucca/Perugia, Rome, Naples/Gaeta/Apulia, Palermo and Sicily, Milan, Avignon, Montpellier, Barcelona and Valencia, Paris, Bruges, London (3-26); silver: the popolino alloy and the Florentine pound in other mints (27-32); exports and imports (33-36). After a gap, a new heading '+ pisa' and the opening of the Pisa chapter (38-41). Boxes 6 and 18 are the detached marginal P(er) of lines 7 and 17; boxes 11, 15, 37 hold only the ends of pen strokes. Words divided across lines: se|chondo 25-26, chuo|ia 39-40; the figure after the last d of line 30 opens line 31. ONE NOTATION, as close to the ink as possible, wherever the readers differed only in notation (same rules as leaf 044): (1) signs are kept as signs and not expanded: ff, s, d, lb, j°, 1/2; (2) elisions and proclitics written joined stay joined: loncia, luno, dinperiali, doncie, degitto, dinghilterra, dogni, dattorno, lariento; only the doubled initial is divided (che ssi, da ffare, inn alessandria); (3) the nasal bar gives a bracketed n: pan(n)i, no(n), sa(n), mo(n)polieri, secho(n)do, cho(n)sueto(?); i(n) between two figures; suspended words take round brackets: on(cie), onc(ie), fir(en)ze, p(er); (4) che is printed in full; (5) enlarged entry initials are capitals (A, E, L, T, M and the marginal P(er)); everything inside the line, place names included, is lower case. The largest disagreement is one reading repeated 21 times: the ink has 'si chanbia' (one s; bowl + three strokes before b), and in lines 1-3 'vi si chanbia' / 'vi si ragiona' with the v written; 'si schambia' is not on the page. Readings where no reader is followed: da vignione (14), onc(ie) (30), and the unanimous pel simile -> p(er) el simile (5) and zucheri -> zuccheri (40). Checks: ff 300 at ff 6 the oncia = oncie 50 (7-9); popolino at oncie 11 d 12 as in Pegolotti (28); the Alexandria and Genoa figures for the pound agree with leaf 037. Milan (13) reads 'chontro lb di s 32', where leaf 044:17 has 'chontro a ff di s 32'; kept as written."
+}

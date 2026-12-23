@@ -1,0 +1,707 @@
+{
+ "page": "045",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "22",
+   "conf": 0.85,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "folio number in the upper right corner (fragment box); both figures are the z-shaped 2"
+  },
+  {
+   "n": 2,
+   "text": "+ Melano",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "section heading; enlarged M kept as capital"
+  },
+  {
+   "n": 3,
+   "text": "A melano si vende a lire d'inperiali e 'ntendesi il ff di s 32 vendensi a c(ent)o e a lb",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "f(iorino)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    },
+    {
+     "options": [
+      "vendensi",
+      "vendonsi"
+     ],
+     "chosen": "vendensi",
+     "why": "after d there is an open c-stroke (e) and two minims, no closed bowl; contrast the closed o of vendono (30, 31) and mettonsi (11)"
+    },
+    {
+     "options": [
+      "lb",
+      "lib(bre)"
+     ],
+     "chosen": "lb",
+     "why": "l-i-b under a bar = the lb sign (READER/HAND 4.5); kept as sign"
+    }
+   ],
+   "flag": "c(ent)o: low c/r-shaped letter with raised o, same sign as in 36 (p(er) c(ent)o) and 37; both readers had (?). 'Entendesi' is written as one word with enlarged E."
+  },
+  {
+   "n": 4,
+   "text": "Le libre 100 di melano tornano in firenze lb 98",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "same barred l-i-b sign as line 3; one notation for the sign"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Vendensi ariento a marcho tutto fine // e torna in gienova on(ce) 8 d 20",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "Vendonsi"
+     ],
+     "chosen": "Vendensi",
+     "why": "after d there is an open c-stroke (e) and two minims, no closed bowl; contrast the closed o of vendono (30, 31) and mettonsi (11)"
+    }
+   ],
+   "flag": "unit is o-n under a wavy overline: on(ce) (R2 had o(nce))"
+  },
+  {
+   "n": 6,
+   "text": "Vendensi fustani a pezza a tanti s di s 32 il ff",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "Vendonsi"
+     ],
+     "chosen": "Vendensi",
+     "why": "after d there is an open c-stroke (e) and two minims, no closed bowl; contrast the closed o of vendono (30, 31) and mettonsi (11)"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorino)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "A melano chapita quasi tutta la roba di tutta lonbardia p(er) mettere in gienova",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 8,
+   "text": "Trasene mercierie infinite d'ogni ragione / e armadure / acciai(?) /",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "mercierie(?) infinite",
+      "merciarie d'ifinite"
+     ],
+     "chosen": "mercierie infinite",
+     "why": "after the ticked i: open c-stroke (e), not a closed a-bowl, then r (2 strokes), i, e. 'infinite': the sign before 'finite' is J + n with looped descender, identical to 'In' of 'in gienova' in line 7; it is not the 8-shaped di ligature"
+    },
+    {
+     "options": [
+      "acciai(?)",
+      "e maj(?)"
+     ],
+     "chosen": "acciai(?)",
+     "why": "blotted bowl (a, cut by the descender of 'in' from line 7 and a slash) + three minims with a tick over the third (c-c-i) + a + long j; same word as in line 16 where it is clean; steel beside armour"
+    }
+   ],
+   "flag": "first letter of the last word is blotted; continues on 9"
+  },
+  {
+   "n": 9,
+   "text": "ferri lavorati / fustani / tele / pani assai e ffini /",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "continuation of 8. No nasal bar over 'pani' here (bar present in 10-12). 'effinj' has two f shafts: e ffini (R2), not e fini (R1)."
+  },
+  {
+   "n": 10,
+   "text": "Di chomo si trae pan(n)i assai e ffini",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 11,
+   "text": "Di moncia(?) si trae pan(n)i grossi infiniti / mettonsi a vinegia p(er) navichare i(n) levante",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "monna(?)",
+      "Moncia(?)"
+     ],
+     "chosen": "moncia(?)",
+     "why": "m-o + four undifferentiated minims + a, no i-tick: monna and moncia are the same outline; Moncia (Monza, a cloth town between Como and Verona in this list) is taken by sense, hence (?)"
+    },
+    {
+     "options": [
+      "infiniti",
+      "d'ifiniti"
+     ],
+     "chosen": "infiniti",
+     "why": "J + n with looped tail, as in line 8 and 'in gienova' line 7"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Da verona si trae pan(n)i d'ogni ragione e simile da mantova",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 13,
+   "text": "D'alessandria della paglia si trae / lino / tela / ghuadi assai // e anchora",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 14,
+   "text": "si trae ghuado d'alchune terre di la",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "continuation of 13; di ligature + la, sentence ends here"
+  },
+  {
+   "n": 15,
+   "text": "Da monferrato si trae zafferano assai / chanovaccio(?) e chanape",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cham[...]",
+      "chanovaccio(?)"
+     ],
+     "chosen": "chanovaccio(?)",
+     "why": "ch + a + n (bowl + three strokes) + one 8-shaped tall letter (the tall v; its lower bowl must do duty for the o) + a + c-c-i (three humps, tick on the last) + o. A d-reading (chandamio) gives no word; canvas beside hemp"
+    }
+   ],
+   "flag": "strictly the ink shows 'chanvaccio': no separate o is visible before the tall v"
+  },
+  {
+   "n": 16,
+   "text": "Da brescia si trae / acciai(?) / ferro / lino / zafferano e charte",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "armai(?)",
+      "acciai(?)"
+     ],
+     "chosen": "acciai(?)",
+     "why": "a + exactly three minims + a + long j; 'armai' would need r (two strokes) plus m (three). Same word as line 8, where the third minim carries an i-tick; steel beside iron at Brescia"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "+ Vignone",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "section heading"
+  },
+  {
+   "n": 18,
+   "text": "A vignone a ppiu monete valvi il ff di chamera s 29 / il ff chorrente",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "f(iorino)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorino)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    }
+   ],
+   "flag": "'appiu' has two p: a ppiu (R1). The amount of the ff chorrente opens line 19."
+  },
+  {
+   "n": 19,
+   "text": "s 24 / il francho s 30 / lo schudo dello re di francia s 34 e q(u)ando piu / la",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "continuation of 18; 'la' belongs to 20. q with a stroke through the descender and no u: q(u)ando. Majuscule-form R of 're' is the ordinary initial r."
+  },
+  {
+   "n": 20,
+   "text": "detta moneta d'argiento sono grossi di papa e di reina che vale l'uno s 2",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 21,
+   "text": "p(er) monpolieri si chanbia francho chontro a francho / il piu delle volte sono meglio",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chambia francho",
+      "chanbia franchi"
+     ],
+     "chosen": "chanbia francho",
+     "why": "bowl + three strokes before b = a-n (HAND 2.7); final letter is a plain closed bowl like the -o of chontro, no descending i"
+    },
+    {
+     "options": [
+      "francho",
+      "franchi"
+     ],
+     "chosen": "francho",
+     "why": "closed bowl o after the h, as in chontro beside it"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "quegli di monpolieri e sechondo i tenporali",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "temporali",
+      "tenporali"
+     ],
+     "chosen": "tenporali",
+     "why": "three strokes between t and the hooked lead-in of p: e + n; the scribe's usual n before p"
+    }
+   ],
+   "flag": "continuation of 21"
+  },
+  {
+   "n": 23,
+   "text": "p(er) barzalona si chanbia francho chontro a tanti s di barzalonesi",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chambia francho",
+      "chanbia franchi"
+     ],
+     "chosen": "chanbia francho",
+     "why": "bowl + three strokes before b = a-n (HAND 2.7); final letter is a plain closed bowl like the -o of chontro, no descending i"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "p(er) parigi si chanbia francho chontro a francho",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chambia francho",
+      "chanbia franchi"
+     ],
+     "chosen": "chanbia francho",
+     "why": "bowl + three strokes before b = a-n (HAND 2.7); final letter is a plain closed bowl like the -o of chontro, no descending i"
+    },
+    {
+     "options": [
+      "francho",
+      "franchi"
+     ],
+     "chosen": "francho",
+     "why": "closed bowl o, no descender"
+    }
+   ],
+   "flag": "'parigi' with one r (four strokes between the a-bowl and g), against R2 'parrigi'"
+  },
+  {
+   "n": 25,
+   "text": "p(er) altre parti ff di chamera chontro a ff che chorrono i tali paesi",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    },
+    {
+     "options": [
+      "i",
+      "i(n)"
+     ],
+     "chosen": "i",
+     "why": "a bare J with top hook and looped foot, identical to the article in 'i tenporali' (22); no n and no tilde, unlike 'in' of lines 7, 8, 34 or the i(n) sign of 11 and 38"
+    }
+   ],
+   "flag": "the sense wants 'in tali paesi'; the scribe wrote only i"
+  },
+  {
+   "n": 26,
+   "text": "A vignone si vende ogni merchatantia a ff chorrenti di s 24 il ff e a grossi",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    },
+    {
+     "options": [
+      "ff",
+      "f(iorino)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    }
+   ],
+   "flag": "'grossi' is blotted but secure: 12 grossi at s 2 (line 20) = s 24, the ff chorrente"
+  },
+  {
+   "n": 27,
+   "text": "12 il ff chorrente / e 'l ff di chamera s 29",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "f(iorino)"
+     ],
+     "chosen": "ff",
+     "why": "florin sign: two shafts on one bar, first with looped head, no further letters; kept as the sign `ff` (HAND 4.5), not expanded"
+    },
+    {
+     "options": [
+      "'l ff",
+      "il f(iorino)"
+     ],
+     "chosen": "'l ff",
+     "why": "enlarged E + l only, no i; then the ff sign"
+    }
+   ],
+   "flag": "continuation of 26"
+  },
+  {
+   "n": 28,
+   "text": "Charicha 1ª di vignone di q(u)intari 3 torna in gienova lb 384",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "single r in Charicha (R2 Charricha(?)); the lb sign is tangled but certain"
+  },
+  {
+   "n": 29,
+   "text": "Libra 1ª di vignone di q(u)intare torna in vinegia oncie 16 1/4",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [],
+   "flag": "both readers have 'once'; the word is o + four minims + e (n, c, i), the scribe's 'oncie' (HAND 2.7). Same in line 39."
+  },
+  {
+   "n": 30,
+   "text": "Charte di bonbagia si vendono a chasse che lisime 16 s'intende una chassa",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "risime(?)",
+      "lisime(?)"
+     ],
+     "chosen": "lisime",
+     "why": "tall looped l after che, then i, long s, i, m, e; lisima is an old Tuscan form of risma"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Tele si vendono a chorda che torna una chorda in gienova can(n)e 5 1/8",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pan(n)i(?)",
+      "canne"
+     ],
+     "chosen": "can(n)e",
+     "why": "first letter is a hooked c with no descender (not p); c-a-n-e under a long macron, the usual abbreviation; Pegolotti gives the Avignon corda of cloth in canne"
+    }
+   ],
+   "flag": "denominator has two closed loops: 8 rather than 6"
+  },
+  {
+   "n": 32,
+   "text": "Il chantare di vignone e tutt'uno chon quello di marsilia e chon quello d'arli",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 33,
+   "text": "Vendensi mele e mandorle a chariche di tre chantari",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "Vendonsi"
+     ],
+     "chosen": "Vendensi",
+     "why": "after d there is an open c-stroke (e) and two minims, no closed bowl; contrast the closed o of vendono (30, 31) and mettonsi (11)"
+    },
+    {
+     "options": [
+      "charriche(?)",
+      "charicha"
+     ],
+     "chosen": "chariche",
+     "why": "neither exactly: one r (five strokes between a-bowl and h, as in 28 and 38), and the last letter is a small loop with the tongue running off at mid-height like mele / mandorle on this line, not the bowl + stem a of charicha in 28 and 38"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "Libra 1ª d'ariento di marsilia sono inn alessandria a peso di bisanti / bisanti",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [],
+   "flag": "both readers have 'in alessandria'; after J + n-with-tail (the 'in' of lines 7, 8) a second n of two minims stands before the a: inn alessandria. Continues on 35."
+  },
+  {
+   "n": 35,
+   "text": "6 ka(rati) 21 che pesa 117 miglioresi",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "1[...]",
+      "k(arati)"
+     ],
+     "chosen": "ka(rati)",
+     "why": "tall stem + 2-shaped arm = k, then a under a curved overline; bisanti 6 carati 21 (24 carats to the besant) continues line 34"
+    },
+    {
+     "options": [
+      "migliaresi(?)",
+      "miglioresi"
+     ],
+     "chosen": "miglioresi",
+     "why": "after gl + i a plain closed bowl runs straight into r, no separate stem; a/o remains close"
+    }
+   ],
+   "flag": "continuation of 34; the 6 is pale but clear"
+  },
+  {
+   "n": 36,
+   "text": "E maggiore il peso di rea(?) che l'altro p(ro)venza 3 p(er) c(ent)o",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di rea(?)",
+      "d'Area(?)"
+     ],
+     "chosen": "di rea(?)",
+     "why": "the first sign is the di ligature (ascender arching back and coming down as the i); then r (two strokes), e, a with dash. No bowl for an a after the d. The name is not identified: Arli would need a tall l"
+    }
+   ],
+   "flag": "'direa' / 'darea': place or weight name unresolved (Arles expected from line 32; Hyères/Area or a 'peso di re' are guesses)"
+  },
+  {
+   "n": 37,
+   "text": "In vignone a c(ent)o grosso di q(u)intare che torna in vinegia lb 137",
+   "conf": 0.85,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "both readers marked c(ent)o doubtful; same sign as p(er) c(ent)o in 36, and 100 lb of Avignon = about 137 Venetian light lb fits the 355-360 Florentine lb for 300 in line 38"
+  },
+  {
+   "n": 38,
+   "text": "In vignone a una charicha che sono tre q(u)intari torna in fir(en)ze lb 355 i(n) 360",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 39,
+   "text": "In vignone si vende ariento a marcho che torna in gienova oncie 8 d 13",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "13",
+      "12(?)"
+     ],
+     "chosen": "13",
+     "why": "the last figure has a second bend in the stem and its tail falls below the foot of the 1 before running right: the scribe's 3. The 2 of '12' in line 27 has one bend and a foot on the line"
+    }
+   ],
+   "flag": "'oncie' (four minims) against both readers' 'once', as in line 29"
+  },
+  {
+   "n": 40,
+   "text": "Trasi di vignone / di marsilia e d'altre terre del paese / mele / mandorle / oglio / grana /",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "oglio",
+      "olio"
+     ],
+     "chosen": "oglio",
+     "why": "a low reduced g stands between o and the tall l (the gl form of meglio, quegli)"
+    }
+   ],
+   "flag": "continues on 41"
+  },
+  {
+   "n": 41,
+   "text": "lana grossa / agnine / becchine(?) / grano assai / chomino / charti di pechora / e boldroni //",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "grano",
+      "gromo(?)"
+     ],
+     "chosen": "grano",
+     "why": "g-r + bowl + three strokes + o: a-n and o-m are the same strokes; grano assai is the plain sense"
+    }
+   ],
+   "flag": "'becchine': b, e, then two or three ticks before the h (R1 becchine(?), R2 bechine(?)); goat skins beside agnine by sense. Blot under assai."
+  },
+  {
+   "n": 42,
+   "text": "Mettesi a vignone spezierie assai d'ogni ragione / oro / e ariento filato e ter(?)",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "sete(?)",
+      "e tire(?)"
+     ],
+     "chosen": "e ter(?)",
+     "why": "neither: c-shaped e, a crossed t, then three small strokes (e + r, or r + e / i-r-e). No long s, so not sete. The word runs on into line 43: ter|zanelli = terzanelli, a silk cloth, beside taffetta"
+    }
+   ],
+   "flag": "word divided across the line end: ter- (42) + zanelli (43)"
+  },
+  {
+   "n": 43,
+   "text": "zanelli di gienova / taffetta di bolognia / charti fini / mercie e armadure di melano //",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "zan[...]li",
+      "zendali(?)"
+     ],
+     "chosen": "zanelli",
+     "why": "z + a + n + e + two full-height loops (ll) + i; there is no d, so not zendali. Second half of terzanelli begun at the end of 42"
+    },
+    {
+     "options": [
+      "genova",
+      "Gienova"
+     ],
+     "chosen": "gienova",
+     "why": "four strokes between g and o (i, e, n), as in line 39"
+    },
+    {
+     "options": [
+      "bologna",
+      "Bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "three minims after g before the a: gn + i"
+    },
+    {
+     "options": [
+      "merce(?)",
+      "mercie(?)"
+     ],
+     "chosen": "mercie",
+     "why": "i-tick over the stroke before the final e"
+    }
+   ],
+   "flag": "continuation of 42"
+  }
+ ],
+ "hand_notes": "vend-e-nsi: the scribe writes vendensi (d + open e + n), four times on this leaf, beside vendono with a closed o. 'in' inside the line = J with looped foot + n whose last stroke drops in a long looped tail (in gienova 7, infinite 8, infiniti 11, inn alessandria 34); it has been taken for d'i-. A bare J with top hook is the article i (22, 25). Florin sign 'ff' always follows il / a / e 'l and never carries letters. c + raised o (c(ent)o) has a flat-headed c that looks like r (3, 36, 37). oncie = o + four minims + e (29, 39); on under a wavy overline = on(ce) (5). can(n)e = c-a-n-e under a long macron (31). ka(rati) = k (tall stem + 2-shaped arm) + a under a curved overline (35). 3 against 2: 3 has a second bend and a tail below the line even when the foot runs right (13 in 39; 12 in 27 for contrast). 8 as denominator: two closed loops (31). francho: final o is a small closed bowl after the h-tail. chanbia, tenporali, bonbagia, lonbardia: n before b/p. gienova, bolognia, mercie, argiento: the usual extra i. Reduced g before l in oglio, meglio, quegli, miglioresi. ll = two full-height loops (zanelli, quello). Final e with the tongue drawn into a dash (libre, lire, vende, mele, mandorle, chariche) against final a with bowl + stem (charicha). acciai = a + three minims (c, c, i) + a + long j (8, 16). Round majuscule S inside the line (Si trae 11, 14; Si chanbia 24; Sono 21). Cross-shaped T as entry initial (Trasene 8, Tele 31, Trasi 40).",
+ "page_note": "Leaf numbered 22. Two sections under headings: Melano (lines 3-16) and Vignone (lines 18-43), one hand. Indented continuation lines: 9 (of 8), 14 (of 13), 19-20 (of 18), 22 (of 21), 27 (of 26), 35 (of 34), 41 (of 40), 43 (of 42, with a word divided ter|zanelli). ONE NOTATION, kept as close to the ink as possible: the florin sign is given as `ff` throughout (never f(iorino)/f(iorini)); the barred l-i-b sign is `lb` throughout (never lib/lib(bre)); the word written out with a dash is `libre`; c + raised o is `c(ent)o`; crossed q without u is `q(u)`; j with raised a is `1ª`; `i(n)` only where the tilde sign is written (11, 38), plain `i` where it is not (25); `pan(n)i` only where the bar is written (10-12), `pani` in 9; `on(ce)` for the abbreviation, `oncie` where written out; elisions with apostrophe (d'ogni, e 'l, e 'ntendesi). Place names are lower case inside the line as the scribe writes them; capitals only for the enlarged entry initials and the two headings. Readings of mine that differ from BOTH readers: oncie (29, 39), inn alessandria (34), chariche (33), e ter|zanelli (42-43). Internal checks: ff di chamera s 29 in 18 and 27; ff chorrente s 24 in 18-19 and 26 = 12 grossi at s 2 (20, 26-27); a charicha of 3 quintari = 384 lb Genoa (28) and 355-360 lb Florence (38), consistent with 100 lb = 137 lb Venice (37)."
+}

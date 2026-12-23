@@ -1,0 +1,735 @@
+{
+  "page": "058",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Ap(r)esso si fara nota di leggie fatta an(n)o 1420 delle p(er)sone fore",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "leggie",
+            "legge"
+          ],
+          "chosen": "leggie",
+          "why": "Both g loops close below the body. A separate low shoulder intervenes before the tongued e, just as in line 4."
+        }
+      ],
+      "flag": "The short open e after the flourished p recurs in ap(r)esso on 39. In p(er)sone the last small loop has a high horizontal exit. The Arabic 4 has a bar and the 2 a low zigzag. fore continues on 2."
+    },
+    {
+      "n": 2,
+      "text": "stiere venissono abitare a pisa // e simile delle merchatantie",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "//"
+          ],
+          "chosen": "//",
+          "why": "Two fine parallel obliques cut across the end of the a flourish of pisa. The bar of e starts separately to their right."
+        }
+      ],
+      "flag": "stiere completes fore. The last letter has the extended tongue of e."
+    },
+    {
+      "n": 3,
+      "text": "che in pisa si metteran(n)o e traran(n)o chom(?) aran(n)o(?) a passare e",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chom(?) aran(n)o(?)",
+            "chomencando(?)"
+          ],
+          "chosen": "chom(?) aran(n)o(?)",
+          "why": "After chom I see a bowl with stem, a short arch, then the barred ano of the two preceding futures. The returning stroke rises from the last o. There is no upright d like that of -ando on 4. The division and the short r are less clear."
+        }
+      ],
+      "flag": "In traran(n)o I count the a stem and a single two-part r between the bowls. Compare the more extensive double r on 39. The descending 7-shaped sign before t is the conjunction."
+    },
+    {
+      "n": 4,
+      "text": "p(r)imo chapitolo chomincando(?) detta leggie adi xxj di dicenbre miiii° xviiij° // .",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chominciando(?)",
+            "chomincando(?)"
+          ],
+          "chosen": "chomincando(?)",
+          "why": "The compressed minims after cho lead to a hooked stroke immediately before the a bowl. I cannot isolate a further i there. The n in the first cluster is difficult to separate. The final d has a clear high loop."
+        },
+        {
+          "options": [
+            "leggie",
+            "legge"
+          ],
+          "chosen": "leggie",
+          "why": "A short up-and-down stroke follows the second descending g loop before the final e. Compare leggie on 1."
+        },
+        {
+          "options": [
+            "xxj",
+            "xvj"
+          ],
+          "chosen": "xxj",
+          "why": "Two low crosses with identical looped returns precede the long j. The tall double loop of v is visible farther right in the year."
+        },
+        {
+          "options": [
+            "dicembre anno p(re)d(ett)o(?)",
+            "dicenbre Miiii° xviiij //"
+          ],
+          "chosen": "dicenbre miiii° xviiij° // .",
+          "why": "Two legs before b after the e of dicenbre. Then the tailed m, four equal short strokes and a raised circle. After x and the tall v I count three short strokes and a long j with a small open ring above. Two oblique strokes and a separate point close the line."
+        }
+      ],
+      "flag": "The initial p has an underloop leading into imo. The date reads 21 December 1419. The heading on 1 has 1420."
+    },
+    {
+      "n": 5,
+      "text": "Che alchuna merchatantia che ssi chonducesse in pisa di levante",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1 Che",
+            "+ Se"
+          ],
+          "chosen": "Che",
+          "why": "The broad horizontal C contains its characteristic tick. The next letter has a loop and a fine descending return like the h in alchuna. Together with e these give Che. The separate numeral 1 is left of the box."
+        }
+      ],
+      "flag": "Marginal 1 outside the box. Compare the barred S of Salvo on 12 and 35."
+    },
+    {
+      "n": 6,
+      "text": "o di ponente . intendendo levante Roma o da indi in giu / e l pone(n)te",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": ".",
+          "why": "A round point sits clear of the terminal tongue of ponente and the high entry stroke of intendendo."
+        },
+        {
+          "options": [
+            "",
+            "/"
+          ],
+          "chosen": "/",
+          "why": "A single sloping stroke descends through the gap after giu. Neither the final minim nor the following e touches it."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Gienova e da indi in giu . overo dalchuna isola p(er) mare p(er) la via",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": ".",
+          "why": "A small isolated point stands midway between the last leg of giu and the opening bowl of overo."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "di porto pisano o di foce darno . e ritraessesi p(er) mare infra un an(n)o",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": ".",
+          "why": "There is a detached, slightly slanted point between the closed o of darno and the long entry bar of e."
+        },
+        {
+          "options": [
+            "ritraessesi",
+            "estraessesi"
+          ],
+          "chosen": "ritraessesi",
+          "why": "The low fork and one short minim before t match ri on 30 and 39. Compare the much taller shafts of ss and s later in this very word."
+        },
+        {
+          "options": [
+            "",
+            "\\o t(er)ra(?)\\"
+          ],
+          "chosen": "",
+          "why": "The apparent o below the line connects directly to the crossbar of p. That one stroke makes p(er), as in p(er) mare on 7 and 18. There are no independent letters for an insertion."
+        },
+        {
+          "options": [
+            "un",
+            "uno"
+          ],
+          "chosen": "un",
+          "why": "The looped initial u and two legs of n lead straight to the bowl and stem of a in barred ano. There is no intervening o."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "dal di dellentrata p(er) mandarla e mandassesi a Gienova o da inde",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dell entrata",
+            "dellentrata"
+          ],
+          "chosen": "dellentrata",
+          "why": "The foot of the second tall l runs on into the first e of entrata without a break. Compare the same sequence split across 32–33."
+        },
+        {
+          "options": [
+            "mandarla",
+            "mandarela"
+          ],
+          "chosen": "mandarla",
+          "why": "Between a and the tall l the pointed stroke and small return form a single r. There is no further e body. The same ending occurs on 15."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "in giu o a Roma o da inde insu no(n) si debbe paghare alchuna gha",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "in su",
+            "Jnsu"
+          ],
+          "chosen": "insu",
+          "why": "The three low strokes of in run directly into the long s. There is space on either side of the group. I keep it joined and use ordinary i."
+        }
+      ],
+      "flag": "The final high tongue of debbe contrasts with the low a in debba on 12. gha continues on 11."
+    },
+    {
+      "n": 11,
+      "text": "bella o dazio p(er) lentrata o p(er) luscita",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lusita(?)",
+            "luscita"
+          ],
+          "chosen": "luscita",
+          "why": "After the long s two short legs form an n-like arch before the barred t. They give ci as in the clearer uscita on 31."
+        }
+      ],
+      "flag": "bella completes gha."
+    },
+    {
+      "n": 12,
+      "text": "2 Salvo che se la merchatantia mutasse signiore si debba paghare",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "signiore",
+            "signore"
+          ],
+          "chosen": "signiore",
+          "why": "Three distinct low strokes separate the lower loop of g from the o. They give ni, also seen in signiore on 40."
+        }
+      ],
+      "flag": "Marginal 2 is in this box."
+    },
+    {
+      "n": 13,
+      "text": "la ghabella deluscita . e sse infra lan(n)o no(n) si traesse . o traessesi p(er) mare .",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "delusita(?)",
+            "delluscita ."
+          ],
+          "chosen": "deluscita .",
+          "why": "Only one tall l follows de, compared with the pair in ghabella just before it. The two legs between s and t are ci. A detached point precedes the barred e."
+        },
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": ".",
+          "why": "A distinct round point lies beyond the end of the e stroke and before the independent o."
+        }
+      ],
+      "flag": "There is also a small point below the end of the e flourish of mare, omitted by both readers."
+    },
+    {
+      "n": 14,
+      "text": "a[...] a p(er) rimanere tra Genova e Roma overo si traesse p(er) terra p(er) man",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "The first a has an attached high arch with a long sinuous descender. It may be a false start. A second a and a crossed p are distinct. The next word begins with the same low ri as ritraesse on 30 and ends in nere. Genova lacks the extra stroke seen on 7 and 9. man continues on 15."
+    },
+    {
+      "n": 15,
+      "text": "darla a q(u)alunque parte si paghi la ghabella dentrata e duscita",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "darla",
+            "darela"
+          ],
+          "chosen": "darla",
+          "why": "The small upturned hook belongs to the r and joins l at its foot, exactly as in mandarla on 9."
+        },
+        {
+          "options": [
+            "dusita(?)",
+            "duscita"
+          ],
+          "chosen": "duscita",
+          "why": "Between the looped long s and the t with a bar to its right are two separate short downstrokes for ci."
+        }
+      ],
+      "flag": "darla completes man."
+    },
+    {
+      "n": 16,
+      "text": "chome innanzi alla p(r)esente p(r)ovigione si doveva",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "A small open e follows the first abbreviated p and a distinct round o follows the second. The g has a lower loop here. Compare the tall s on 36."
+    },
+    {
+      "n": 17,
+      "text": "3",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal number for 18."
+    },
+    {
+      "n": 18,
+      "text": "Anchora che dalchuna merchatantia chondotta in pisa o p(er) mare o p(er) terra",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The large crossed A is followed immediately by the two legs of n. The numeral is in 17."
+    },
+    {
+      "n": 19,
+      "text": "la quale si traesse di pisa in q(u)alunque tempo p(er) chonducerla in lon",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chondurerla(?)",
+            "chonducerla"
+          ],
+          "chosen": "chonducerla",
+          "why": "After u there is a hooked minim followed by an open e, as in chonducesse on 24. The r before l has a visibly different, forked return."
+        }
+      ],
+      "flag": "lon continues on 20."
+    },
+    {
+      "n": 20,
+      "text": "bardia overo che p(er) transito avesse a passare p(er) lonbardia p(er) chonduce",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chondure",
+            "chonduce"
+          ],
+          "chosen": "chonduce",
+          "why": "The short stroke between u and the extended final e is the c of chonducesse on 5 and 24. The r begins the next line."
+        }
+      ],
+      "flag": "bardia completes lon. In the second lonbardia the i is the short downstroke at the exit of d. Compare the longer stroke at the start of this line and twice on 25. chonduce continues on 21."
+    },
+    {
+      "n": 21,
+      "text": "rsi in nellamagnia o i(n) naltra parte del mondo non si debba paghare",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "nellamagnia(?)",
+            "nella magnia"
+          ],
+          "chosen": "nellamagnia",
+          "why": "The return of in rises into ne. Two tall l loops follow, and the a runs directly into the m. The i in gnia has a tick. The continuous spelling preserves the letters without assuming a break before magnia."
+        },
+        {
+          "options": [
+            "altra",
+            "naltra"
+          ],
+          "chosen": "naltra",
+          "why": "Under the nasal bar are a short i and the two legs of a written n before the a. I retain that n attached to altra, as in nalchuna on 36."
+        }
+      ],
+      "flag": "rsi completes chonduce. The first dispute crop stops at in. The rest of the group is visible in the second crop and the full leaf."
+    },
+    {
+      "n": 22,
+      "text": "alchuna ghabella p(er) luscita",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lusita(?)",
+            "luscita"
+          ],
+          "chosen": "luscita",
+          "why": "The little arch after s has two feet, the first heavy and the second rising to t. Compare ci on 11 and 31."
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "4",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal number for 24."
+    },
+    {
+      "n": 24,
+      "text": "Anchora che dalchuna merchatantia che ssi chonducesse in pisa di lon",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The numeral is in 23. The enlarged A precedes n as on 18. lon continues on 25."
+    },
+    {
+      "n": 25,
+      "text": "bardia o daltra parte p(er) lonbardia la quale si traesse di pisa p(er)",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": "",
+          "why": "The dark tip is exactly on the tapering tongue of the e in quale. Compare the pen ends on levante on 5 and q(u)elle on 35. I see no independent point."
+        }
+      ],
+      "flag": "bardia completes lon."
+    },
+    {
+      "n": 26,
+      "text": "mare infra q(u)atro mesi dal di che fia entrata in pisa p(er) chonducerla",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chondurerla(?)",
+            "chonducerla"
+          ],
+          "chosen": "chonducerla",
+          "why": "The single hooked c before e has the same shape as on 19 and 24. A separate low r with a rising hook follows e just before the tall l."
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "text": "in q(u)alunque parte del mondo no(n) si debba paghare alchuna ghabella",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 28,
+      "text": "o dazio dentrata o duscita",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dusita(?)",
+            "duscita"
+          ],
+          "chosen": "duscita",
+          "why": "The double leg of ci stands between the long hooked s and the short upright t. The same group ends line 15."
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "text": "5",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal number for 30."
+    },
+    {
+      "n": 30,
+      "text": "E Se non si ritraesse in ne q(u)atro mesi detti debba paghare la meta della",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ritraesse",
+            "estraesse ."
+          ],
+          "chosen": "ritraesse",
+          "why": "A forked r and single low i precede t, as in ritraessesi on 8. Both differ from the high s of si. The thick tip at the end of e follows its hairline as on 25 and 35."
+        }
+      ],
+      "flag": "The numeral is in 29. Both opening letters have long horizontal bars. The final a of debba is open with a low upturned exit."
+    },
+    {
+      "n": 31,
+      "text": "ghabella p(er) lentrata e intera quella della uscita e sse si traesse p(er)",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "usita(?)",
+            "uscita"
+          ],
+          "chosen": "uscita",
+          "why": "Here the word stands alone. The tall initial u and long s are followed by two short joined legs before t. Compare the two legs of ci in ficio on 37."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "text": "terra durante e q(u)atro mesi . o ppoi si debba paghare tutta la ghabella dellen",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": ".",
+          "why": "There is a free point between the upright final i of mesi and the round o. The raised tick farther right belongs to ppoi."
+        }
+      ],
+      "flag": "dellen continues on 33."
+    },
+    {
+      "n": 33,
+      "text": "trata e delluscita",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dellusita(?)",
+            "delluscita"
+          ],
+          "chosen": "delluscita",
+          "why": "The two high loops of ll are distinct here. The low arch between s and t again has two legs for ci."
+        }
+      ],
+      "flag": "trata completes dellen."
+    },
+    {
+      "n": 34,
+      "text": "6",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal number for 35."
+    },
+    {
+      "n": 35,
+      "text": "Salvo che p(er) le p(r)edette chose o alchune di q(u)elle che di sopra sono scritte in",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": "",
+          "why": "The thin horizontal from the final e runs directly into the thick tip, as on 25. There is no gap of the kind seen before the point after traesse on 13."
+        }
+      ],
+      "flag": "The numeral is in 34. In q(u)elle an open e is visible between the crossed q and the two l loops. In scritte a low hooked c, forked r and short i lead to two barred stems. The construction in nalchuna spans 35–36."
+    },
+    {
+      "n": 36,
+      "text": "nalchuna parte della p(r)ovisione no(n) sintenda ne sia dato o ffatto beni",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "n alchuna",
+            "nalchuna"
+          ],
+          "chosen": "nalchuna",
+          "why": "The two legs of the initial n abut the bowl of a. The preceding line already has a complete in. Compare i(n) naltra on 21."
+        }
+      ],
+      "flag": "A small o follows the looped p. Despite the heavy ink, a high head and hooked foot distinguish the long s in p(r)ovisione from the low g on 16. beni continues on 37."
+    },
+    {
+      "n": 37,
+      "text": "ficio alchuno a pan(n)i di lana e q(u)ali si rimanghino chome al p(r)esente sono",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ficio",
+            "fizio"
+          ],
+          "chosen": "ficio",
+          "why": "After fi there are two short joined strokes with an i mark before o. The only descender belongs to f. The z of dazio on 28 has a conspicuous lower loop."
+        }
+      ],
+      "flag": "ficio completes beni. Compare the full word on 39."
+    },
+    {
+      "n": 38,
+      "text": "E(?) anchora che q(u)ando si chonducera merchatantia in pisa che abbia termine",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "E(?)",
+            ""
+          ],
+          "chosen": "E(?)",
+          "why": "The large crossed initial resembles A on 18 and 24, but here a small open bowl with its own stem precedes the two legs of n. I read the separate initial provisionally as E. A repeated initial A is possible."
+        },
+        {
+          "options": [
+            "chondurera(?)",
+            "chonducera"
+          ],
+          "chosen": "chonducera",
+          "why": "The stroke after u is the same short hooked c found in chonducesse on 24. The fork of r comes only after the open e."
+        }
+      ],
+      "flag": "Marginal 7 outside the box."
+    },
+    {
+      "n": 39,
+      "text": "di potersi ritrarre chon alchuno benificio si debba sodare ap(r)esso [del: p(er) l] della",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ritrarre",
+            "estrarre"
+          ],
+          "chosen": "ritrarre",
+          "why": "The first two signs are a low r with a short hook and a minim i. There is no s shaft between them and t. Compare the two other ri- forms on 8 and 30."
+        },
+        {
+          "options": [
+            "benificio",
+            "benifizio"
+          ],
+          "chosen": "benificio",
+          "why": "The fi is followed by a low two-legged ci with a dot on the second leg. There is no descending z loop. Compare 37 and dazio on 11."
+        }
+      ],
+      "flag": "An open e is visible after the flourished p of ap(r)esso. Beneath the cancellation a loop crosses the p descender and runs up to the surviving l ascender."
+    },
+    {
+      "n": 40,
+      "text": "ghabella p(er) lo signiore dessa merchatantia o altri(?) p(er) llui p(er) sofficienti",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "signiore",
+            "signore"
+          ],
+          "chosen": "signiore",
+          "why": "Even in the faded ink the g loop is followed by three short strokes for ni before the round o, as on 12."
+        }
+      ],
+      "flag": "A small open e follows d in dessa. A blot touches the end of altri, but the long dropping stroke and oblique tick favor i. Both main readings have one fewer i in the last word. After the barred ff I count three short strokes before e, matching the ici of benificio immediately above."
+    },
+    {
+      "n": 41,
+      "text": "mallevadori che no(n) possano ess(er)e se no(n) o fiorentini o pisani stanti in pisa di pa",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The abbreviation loop crosses the feet of both s shafts and rises toward the separate final e of ess(er)e. pa continues on 42."
+    },
+    {
+      "n": 42,
+      "text": "ghare la debita ghabella che paghare si dovesse p(er) alchuno avenimento",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "ghare completes pa. A small open e is tucked between d and the high loop of b in debita."
+    },
+    {
+      "n": 43,
+      "text": "o di tempo o di chaso // .",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "//"
+          ],
+          "chosen": "//",
+          "why": "Two oblique strokes converge below the level of the final o. A small detached point stands to their right, as at the close of 4."
+        }
+      ],
+      "flag": "The closing point follows the paired strokes."
+    }
+  ],
+  "hand_notes": "A single short shoulder between gg and e gives leggie on 1 and 4. Three short strokes between g and o give signiore on 12 and 40. The n-shaped pair after long s in uscita recurs for ci in benificio, where the second stroke is marked on 37 and 39. The z of dazio on 11 and 28 has a lower loop. The low fork of ri in ritraessesi, ritraesse and ritrarre also opens rimanere on 14. The hook of r can suggest an extra e before l in mandarla on 9 and 14–15. Compare the short c of chonducesse on 5 and 24 with chonducerla on 19 and 26. The left end of the bar of p(er) sometimes closes into a small oval, particularly on 8 and 18. The wide C of Che encloses a tick. The large crossed A normally stands apart from nchora. The day and year on 4 distinguish the low looped return of x from tall two-loop v.",
+  "page_note": "A heading in four lines introduces seven numbered provisions concerning Pisa. I retain both the Arabic 1420 in the heading and the opening date xxj di dicenbre miiii° xviiij° on 4. The four short strokes after m stand for the hundreds in 1419. The marginal 1 and 7 fall outside the numbered boxes and are recorded in the flags on 5 and 38. The 2 shares box 12. Boxes 17, 23, 29 and 34 contain the other marginal numerals. Words are left split at the original line ends. I use i for the J-shaped initial and descending final i in words, j for the final unit of a lowercase Roman numeral, and ° for a raised ring. I write di for the d with an i exit, s for long s, e for the medial barred or Tironian conjunction and + for the opening cross. Only supplied letters go in parentheses. A nasal bar supplies (n) after a written n in an(n)o and pan(n)i. I use p(er) for the crossed p and p(r) before a written vowel in ap(r)esso, p(r)imo, p(r)esente, p(r)edette, p(r)ovigione and p(r)ovisione. I use q(u) where the following vowel is visible. Detached points and slashes are retained. The thickened ends of continuous pen strokes are omitted. The 45 decisions follow the crop order, with R1 first and R2 second in each pair. The flags also cover readings outside those pairs."
+}

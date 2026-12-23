@@ -1,0 +1,946 @@
+{
+  "page": "049",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "24",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Folio number in the open frame at upper right. The second digit has a rightward bar."
+    },
+    {
+      "n": 2,
+      "text": "+ parigi",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Cross and heading. The final i sweeps down into the next line."
+    },
+    {
+      "n": 3,
+      "text": "A parigi si fan(n)o i paghamenti a franchi e a schudo e vagliono 12 1/2 meglio che",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "schudo",
+            "schudi"
+          ],
+          "chosen": "schudo",
+          "why": "A small closed bowl completes the d-o ligature, as in schudo in L30. The final stroke of schudi drops in L27 and L32."
+        }
+      ],
+      "flag": "The two ticks across the fraction bar match L42. Nine franchi for eight shields in L4 gives exactly 12 1/2 per hundred."
+    },
+    {
+      "n": 4,
+      "text": "franchi / el francho vale s 16 di parigini / vagliono 8 ▽ 9 franchi p(er) tutta",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "▽",
+            "(schudi)"
+          ],
+          "chosen": "▽",
+          "why": "Three straight sides meet in a point below the line between the double loop of 8 and the tailed 9. This is the shield sign."
+        }
+      ],
+      "flag": "The 16 soldi to a francho recurs in L15."
+    },
+    {
+      "n": 5,
+      "text": "parte vi si chanbiano franchi chontro alle monete chorrono in q(u)e(?) paesi",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chambiano",
+            "schanbiano"
+          ],
+          "chosen": "chanbiano",
+          "why": "The listed crop falls on franchi chontro. Farther left the only tall s belongs to si. A c tick leads into h, then the bowl and three strokes of an precede b."
+        },
+        {
+          "options": [
+            "alle monete chorrono ma p(er)o(?) pochi",
+            "alla moneta che chorreono in q(uest)o(?) paesi(?)"
+          ],
+          "chosen": "alle monete chorrono in q(u)e(?) paesi",
+          "why": "Open e after ll and a tongued e after t. No che intervenes. The two r hooks recur in L23. Three minims lead to a crossed q with a small tongued vowel. The last word has p, a, e, long s and dotted i."
+        }
+      ],
+      "flag": "The q has its bowl on the left of the shaft, unlike p(er)o in L30. The last vowel of the abbreviation is nearly closed."
+    },
+    {
+      "n": 6,
+      "text": "p(er) dove si chanbiasse",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chambiasse",
+            "schanbiasse"
+          ],
+          "chosen": "chanbiasse",
+          "why": "One long s before i, then the low c and tailed h. Three downstrokes follow the bowl before b, and two long shafts follow ia."
+        }
+      ],
+      "flag": "Both readers give dire. The d carries a second closed bowl on its right as in doro in L23. Two low connected strokes give v before the final e. The clause continues paesi p(er) dove."
+    },
+    {
+      "n": 7,
+      "text": "P(er) bruggia si chanbia j° francho chontro a tanti grossi di grossi 33 il francho /",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chambia",
+            "schanbia"
+          ],
+          "chosen": "chanbia",
+          "why": "The only s is followed by i and the single tick of ch. After the a stem there are two low legs before the looped b. Compare the larger initial in L32."
+        }
+      ],
+      "flag": "Two stepped 3s as in L24 and L35."
+    },
+    {
+      "n": 8,
+      "text": "che da grossi 34 i(n) 36 si chanbia il francho sechondo tenpi",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chambia",
+            "schanbia"
+          ],
+          "chosen": "chanbia",
+          "why": "The same si and ch as L7. The h tail turns under the word and three short strokes between bowl and b give an."
+        },
+        {
+          "options": [
+            "tempj",
+            "tenpi"
+          ],
+          "chosen": "tenpi",
+          "why": "After the open e there are two legs before p. The last stroke is a dotted falling i like the first grossi in L7."
+        }
+      ],
+      "flag": "A barred minim separates 34 and 36. The 4 has a rightward cross-stroke and the 6 a high curved back."
+    },
+    {
+      "n": 9,
+      "text": "A parigi tutte spezie vi si vendono a libra cio e a cientinaio",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "cio e(?)",
+            "cioe"
+          ],
+          "chosen": "cio e",
+          "why": "The low two-stroke ci meets a small o. A pen lift and short space precede an open e with a long horizontal tongue."
+        }
+      ],
+      "flag": "Both readers give centinaio in L9–11. The ci pair seen in cio recurs before the open e and the two legs of n. Compare ciento in L42."
+    },
+    {
+      "n": 10,
+      "text": "Che torna il cientinaio di parigi in vinegia lb 164",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "+"
+          ],
+          "chosen": "",
+          "why": "The wide oval with an inner stroke supplies C to the following he. Compare Chorona and Chanbiasi in L26 and L32. There is no separate cross."
+        },
+        {
+          "options": [
+            "vinegia",
+            "bruggia"
+          ],
+          "chosen": "vinegia",
+          "why": "One descending g loop follows the low strokes of ine. The tall initial leans left. Bruggia has two adjacent loops below the line in L22–23."
+        }
+      ],
+      "flag": "Both give centinaio. The opening ci stands apart from en as in L9. The 6 in 164 rises well above its bowl and the 4 has a crossbar."
+    },
+    {
+      "n": 11,
+      "text": "E torna detto cientinaio in gienova lb 160",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "genova",
+            "gienova"
+          ],
+          "chosen": "gienova",
+          "why": "The crop shows the amount. To its left the low g is followed by a distinct short shoulder before e, then n, o and tall v. Compare L12–13."
+        }
+      ],
+      "flag": "Both give centinaio. A separate two-stroke ci precedes en as in L9–10. The barred opening E runs into t."
+    },
+    {
+      "n": 12,
+      "text": "Vendensi seta a libra torna in vinegia oncie 16 3/4 // e in gienova on(cie) 16 1/4",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vendensi",
+            "Vendonsi"
+          ],
+          "chosen": "Vendensi",
+          "why": "An open stroke runs from d into the two legs of n. Compare the closed o against d in vendono in L9."
+        },
+        {
+          "options": [
+            "vinegia",
+            "bruggia"
+          ],
+          "chosen": "vinegia",
+          "why": "There is one hanging g with a preceding open e, matching L10. Compare the paired g loops in L22."
+        },
+        {
+          "options": [
+            "genova",
+            "gienova"
+          ],
+          "chosen": "gienova",
+          "why": "Left of the listed crop the loop of g turns up into a short i before a separate en group, as in L11."
+        }
+      ],
+      "flag": "Both give once. Four low strokes stand between o and the final e, giving n-ci. Later only on is written under a bar. The first fraction has a stepped 3 and both denominators show the loop and crossbar of 4."
+    },
+    {
+      "n": 13,
+      "text": "Vendensi oro e ariento sodo a marcho che torna in gienova onc(ie) … d … // e",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vendensi",
+            "Vendonsi"
+          ],
+          "chosen": "Vendensi",
+          "why": "The stroke out of d remains open before n. The same en sequence appears before the long s in L12 and L15."
+        },
+        {
+          "options": [
+            "genova",
+            "gienova"
+          ],
+          "chosen": "gienova",
+          "why": "Farther right than the listed crop, the full g has a hanging loop and a short i adjoining the separate hooked e before n. Compare L16."
+        },
+        {
+          "options": [
+            "… d(?) …",
+            "d(enari)"
+          ],
+          "chosen": "… d …",
+          "why": "The paired loops and low return match the weight sign in L14. Clear paper separates this d from both the suspended ounce sign and the double slash."
+        }
+      ],
+      "flag": "A terminal loop hangs from onc. No amounts are entered. The e after // continues into L14."
+    },
+    {
+      "n": 14,
+      "text": "Lavoransi a legha donc(ie) … d … /",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "d onc(e)(?) … d(?)",
+            "d'once d(enari)"
+          ],
+          "chosen": "donc(ie) … d …",
+          "why": "The round d joins o. After n and the c tick comes the descending suspension of L13. The second sign has the two loops and lower swash of denari."
+        }
+      ],
+      "flag": "The second unit is faint. A slash beyond the right edge of the box closes the unfilled space."
+    },
+    {
+      "n": 15,
+      "text": "Vendensi ogni chosa a lb e a s parigini che s 16 parigini fan(n)o j° francho",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vendensi",
+            "Vendonsi"
+          ],
+          "chosen": "Vendensi",
+          "why": "The d has an open exit into a shallow e and two n strokes. No separate round o closes before n. The pattern repeats in L35."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Oro e ariento filato vi si vende a libre di gienova",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "libre",
+            "libra"
+          ],
+          "chosen": "libre",
+          "why": "The small hook after r leads straight into a mid-height dash. The a of libra in L9 and L12 has a bowl and low returning stem."
+        },
+        {
+          "options": [
+            "genova",
+            "gienova"
+          ],
+          "chosen": "gienova",
+          "why": "After the low loop of g a separate short up-and-down stroke leads to the hooked e of en, as in L11. The tall v has a bowl to the right."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Trasi di francia pan(n)i fini / borsella / mellina / mostivolieri(?) / liere / vervi /",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "liere(?)",
+            "liera"
+          ],
+          "chosen": "liere",
+          "why": "After l, i and the open e comes the forked r. The last open curve has a tongue at mid-height like the ending of sargie below."
+        },
+        {
+          "options": [
+            "vervi(?)",
+            "lovieri"
+          ],
+          "chosen": "vervi",
+          "why": "The first two loops form the tall v seen in vale. The open e and hooked r are followed by two low v strokes and a falling i. The cloth list with mellina and choltrai also supports vervi."
+        }
+      ],
+      "flag": "The cross-shaped T belongs to Trasi. The two words after borsella open with a loop and a long returning tail like the m of monete in L23. Between st and vo in mostivolieri the low strokes are crowded."
+    },
+    {
+      "n": 18,
+      "text": "choltrai / cieloni / sargie / lavori di stagnio / e tele sottili di renzo",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "serugie(?)",
+            "sargie"
+          ],
+          "chosen": "sargie",
+          "why": "After long s the open bowl and stem resemble the a of chanella in L20. A single forked r as in borsella leads directly to g, i and a tongued e."
+        },
+        {
+          "options": [
+            "stagno",
+            "stagnio"
+          ],
+          "chosen": "stagnio",
+          "why": "Between the low g loop and the final o there are three descending strokes for ni."
+        },
+        {
+          "options": [
+            "Renzo(?)",
+            "renso"
+          ],
+          "chosen": "renzo",
+          "why": "The tall initial r leads to en and a crossing loop below the line like the z of verzino. There is no tall s shaft."
+        }
+      ],
+      "flag": "Both give celoni. Two linked short strokes form ci before a separate open e and the tall l. Compare the opening of cientinaio."
+    },
+    {
+      "n": 19,
+      "text": "Mettensi spezierie dogni ragione / verzino cholonbino mondo / belledi /",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "spezerie d ogni",
+            "spezierie d'ogni"
+          ],
+          "chosen": "spezierie dogni",
+          "why": "The z loop returns into a distinct minim before open e, as in both examples in L34. The d and o share a stroke. The bar spans ogni with all letters present."
+        }
+      ],
+      "flag": "Both give Mettonsi. The crossed tt leads to an open e and n as in Vendensi, with no o bowl. After the slash, v, e, r and looped z support verzino even though LEXICON §3.3 pairs colombino and belledi with ginger."
+    },
+    {
+      "n": 20,
+      "text": "chanella fine va buona chondizione / agnine(?) nere(?) picchole / ciedri in",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "Agnine nere(?) pichole"
+          ],
+          "chosen": "agnine(?) nere(?) picchole",
+          "why": "The upright alpha leads into a looped g, five short strokes and e. The next group has n, a cramped e and r and a closed vowel with a high tongue. After p there are three ticks for i-cc before h."
+        },
+        {
+          "options": [
+            "[...] pinchole(?) / cedi(?)",
+            "cedri"
+          ],
+          "chosen": "ciedri",
+          "why": "Beyond the slash the paired strokes of ci precede a separate e. The looped d has the small r hook of londra in L32 and is followed by a dropping i."
+        }
+      ],
+      "flag": "The two aligned disputes overlap. The first decision covers the group between slashes and the second covers the following noun. The final in runs on to chons(er)va."
+    },
+    {
+      "n": 21,
+      "text": "chons(er)va / oro e ariento filato / e stuoie assai /",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e stuoie(?)",
+            "esmoie(?)"
+          ],
+          "chosen": "e stuoie",
+          "why": "A small open e precedes the long and short shafts joined at the head as in stagnio. Two more low strokes give u, then o, an isolated i and a tongued e."
+        }
+      ],
+      "flag": "The crossed s in chons(er)va has a long lower return. The following tall v has a lower bowl to the right."
+    },
+    {
+      "n": 22,
+      "text": "+ Bruggia",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "A separate upright cross introduces the second heading. Paired g loops are particularly clear."
+    },
+    {
+      "n": 23,
+      "text": "A bruggia chorrono piu monete doro / e chanbiansi p(er) ogni parte della mo",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chorrono",
+            "chorreono"
+          ],
+          "chosen": "chorrono",
+          "why": "Two pointed strokes with little return hooks stand between the o bowls, as in L5. The second hook belongs to r."
+        },
+        {
+          "options": [
+            "d oro",
+            "d'oro"
+          ],
+          "chosen": "doro",
+          "why": "A single pen movement links the d to the small o tucked under its right side. There is no written separator."
+        },
+        {
+          "options": [
+            "chambiansi",
+            "schanbiansi"
+          ],
+          "chosen": "chanbiansi",
+          "why": "After the conjunction there is one low c leading into h. The only tall s is in final si. The a stem and two legs of n precede b."
+        }
+      ],
+      "flag": "The last two letters begin mo|neta, completed in L24."
+    },
+    {
+      "n": 24,
+      "text": "neta nuova che grossi 33 sintende francho j°",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continuation of L23. The two 3s have stepped, low feet. There is no fraction here, unlike L28."
+    },
+    {
+      "n": 25,
+      "text": "Nobili di fianda(?) a nuova moneta vagliono grossi 72 e d(i) moneta vechia vale g° 102",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "fianda(?)",
+            "fiandra"
+          ],
+          "chosen": "fianda(?)",
+          "why": "The d has only a tiny tick before a. The raised hook of dr in fiandra in L26 and londra in L32 is missing or compressed."
+        },
+        {
+          "options": [
+            "a",
+            "da"
+          ],
+          "chosen": "d(i)",
+          "why": "After e there is an unmistakable two-loop d. The next small bowl begins the long-tailed m of moneta, as in L26. No separate a is visible."
+        },
+        {
+          "options": [
+            "g(ross)o",
+            "g(rossi)"
+          ],
+          "chosen": "g°",
+          "why": "A low loop with a wavy exit and a detached raised ring precedes 102. The ring is much smaller and higher than the zero."
+        }
+      ],
+      "flag": "The 7 has a flat head and diagonal. Both 72 and 102 end in a single bend with a running foot."
+    },
+    {
+      "n": 26,
+      "text": "Chorona di fiandra a nuova moneta vale g° 36 2/3 e a vechia moneta g° 54",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "+"
+          ],
+          "chosen": "",
+          "why": "The detached oval enclosing a curved tick supplies C to horona, like the C before he in L10."
+        },
+        {
+          "options": [
+            "g(ross)o",
+            "g(rossi)"
+          ],
+          "chosen": "g°",
+          "why": "The small loop turns down on the right and carries a detached ring, matching L25. The 3 of 36 has a low second bend."
+        },
+        {
+          "options": [
+            "g(ross)o",
+            "g(rossi)"
+          ],
+          "chosen": "g°",
+          "why": "The same low g with a longer exit has a small open ring above. The next figures have the flag of 5 and crossbar of 4."
+        }
+      ],
+      "flag": "In the fraction the 2 has a flat foot above the bar. The 3 bends again and drops below it."
+    },
+    {
+      "n": 27,
+      "text": "Schudi overo chorone di francia a moneta nuova vale g° 40 alla(?) vechia g° 58 1/3",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "E"
+          ],
+          "chosen": "",
+          "why": "A single round S with a bar from the left stands before chudi. The next low tick leads straight into h. There is no second s."
+        },
+        {
+          "options": [
+            "g(ross)o",
+            "g(rossi)"
+          ],
+          "chosen": "g°",
+          "why": "A raised circle over the low loop identifies the same sign as in L26. A barred 4 and a full-size zero follow."
+        },
+        {
+          "options": [
+            "e alla",
+            "della"
+          ],
+          "chosen": "alla(?)",
+          "why": "One bowl with an upright stem precedes the paired l ascenders. It matches the alpha in L28 and at the start of agnine in L20. There is no separate e or looped d such as the one in della in L23."
+        },
+        {
+          "options": [
+            "g(ross)o",
+            "g(rossi)"
+          ],
+          "chosen": "g°",
+          "why": "The small ring sits above a low g just before the open 5 and double-loop 8. The stepped denominator matches L28."
+        }
+      ],
+      "flag": "The new-money rate of 40 is repeated in L31."
+    },
+    {
+      "n": 28,
+      "text": "Ffranchi di francia a nuova moneta grossi 33 1/3 a moneta vechia grossi 48 / e",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "nova",
+            "nuova"
+          ],
+          "chosen": "nuova",
+          "why": "Before the small round o and tall v the joined a and nu show the same run of short strokes as in L25–26. There are two more than n alone."
+        },
+        {
+          "options": [
+            "a",
+            "da"
+          ],
+          "chosen": "a",
+          "why": "The upright alpha after the fraction has one bowl. The next loop and returning tail form the m of moneta. There is no separate d and a."
+        }
+      ],
+      "flag": "Two shafts share the initial f bar. The 1/3 is present here in addition to the pair of 3s. The final e leads to vero."
+    },
+    {
+      "n": 29,
+      "text": "vero che llo francho val piu e simile il nobile e lla chorona di francia chi",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "che llo",
+            "ch'allo"
+          ],
+          "chosen": "che llo",
+          "why": "The vowel after h is open with a short tongue like the e in vero. Two tall l loops follow directly."
+        },
+        {
+          "options": [
+            "e lla",
+            "alla"
+          ],
+          "chosen": "e lla",
+          "why": "A low open e, like the vowel in che earlier in the line, precedes ll. The bowl and stem of a occur only after those loops."
+        }
+      ],
+      "flag": "The barred e runs through the round s of simile. The same kind of s opens sintende in L24 and L35."
+    },
+    {
+      "n": 30,
+      "text": "volesse chonperare a moneta p(er)o che lla moneta e trista(?) e llo schudo del Re",
+      "conf": 0.94,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "che lla",
+            "ch'alla"
+          ],
+          "chosen": "che lla",
+          "why": "After h the open e of L29 recurs before two tall l loops. The a of lla then joins m."
+        },
+        {
+          "options": [
+            "e llo",
+            "allo"
+          ],
+          "chosen": "e llo",
+          "why": "The opening curve has the shape of the conjunction before lla in L29. There is a separate final o after both l loops."
+        },
+        {
+          "options": [
+            "Re",
+            "do(?)"
+          ],
+          "chosen": "Re",
+          "why": "Compare the wide left foot, upright stem and right shoulder of r in ragione in L19 with the round d of del immediately before it. The small final vowel has the high exit of e."
+        }
+      ],
+      "flag": "The first t is crossed and the st ligature is clear. The r and i between them are compressed to a hook and short stroke."
+    },
+    {
+      "n": 31,
+      "text": "e agiustato a suo p(r)egio a grossi 40",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "al",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "The low a runs directly into the one tall shaft, a long s with a hooked descender. An l would require another ascender."
+        }
+      ],
+      "flag": "An open e precedes a and one low g with three short iu strokes before st. Both give pregio. The p has a long returning flourish under it and passes directly into e."
+    },
+    {
+      "n": 32,
+      "text": "Chanbiasi p(er) londra schudi di grossi 24 luno chontro a starlini sono il piu de",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Chambiasi",
+            "+ Chanbiasi"
+          ],
+          "chosen": "Chanbiasi",
+          "why": "The oval with an inner tick is C as in L26. The next letter is a looped h. The a bowl is followed by three strokes in all before b, giving an."
+        }
+      ],
+      "flag": "In starlini the short limb of st leads into a bowl and stem before the hooked r, as in the starlini form in LEXICON §2.5. Final de continues in L33."
+    },
+    {
+      "n": 33,
+      "text": "lle volte meglio que di bruggia e p(er) ogni altre parte si cha(n)bia chome fan(n)o mutazioni /",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "que(?)",
+            "qui"
+          ],
+          "chosen": "que",
+          "why": "The straight-tailed q precedes two short u strokes. The last hook exits to the right in a short tongue like e. It lacks the falling i of piu in L32."
+        },
+        {
+          "options": [
+            "altra",
+            "altre"
+          ],
+          "chosen": "altre",
+          "why": "A small open stroke follows the hooked r after lt. Compare the closed bowl and stem of a in the next word, parte."
+        },
+        {
+          "options": [
+            "cha(m)bia",
+            "scha(n)bia"
+          ],
+          "chosen": "cha(n)bia",
+          "why": "The only tall s belongs to si. A bar bridges ch and b over a. The full spellings in L5–8, L23 and L32 establish the nasal as n."
+        },
+        {
+          "options": [
+            "",
+            "/"
+          ],
+          "chosen": "/",
+          "why": "A separate pale diagonal continues down to the left beyond the darker falling i. It is fully visible in the right margin of the leaf."
+        }
+      ],
+      "flag": "Initial lle completes de|lle. The unexpected ending of altre is retained."
+    },
+    {
+      "n": 34,
+      "text": "A bruggia si vende ogni spezierie a libra salvo alchune spezierie grosse",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "spezerie",
+            "spezierie"
+          ],
+          "chosen": "spezierie",
+          "why": "After the crossing loop of z a short i leads into a separate open e before the r hook, as in L19."
+        },
+        {
+          "options": [
+            "spezerie",
+            "spezierie"
+          ],
+          "chosen": "spezierie",
+          "why": "The same stroke separates z and e here. Compare the zi and final e of spezie in L9."
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "text": "Vendensi a tanti grossi la libra che grossi 33 sintende j° francho",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vendensi",
+            "vendonsi"
+          ],
+          "chosen": "Vendensi",
+          "why": "The d has an open exit into the low en strokes, as in L12. The two-humped run ends at the long s followed by dotted i."
+        }
+      ],
+      "flag": "The 33 has two low stepped tails, as in L24. The short mark at the height of the last letter of che appears to be its tongue."
+    },
+    {
+      "n": 36,
+      "text": "Libre 400 di bruggia sono charicha una che torno in firenze circha di lb 530(?)",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "torna",
+            "torno(?)"
+          ],
+          "chosen": "torno",
+          "why": "The last stroke curls back up into a plain o. Compare the added upright and outward tail of the final a in una immediately to the left and torna in L10."
+        }
+      ],
+      "flag": "The middle digit of 530 has a darkened second bend and a tail below the following zero. The first is a flagged 5. This conversion is to Firenze, so its value per hundred cannot settle the Gienova figure in L42."
+    },
+    {
+      "n": 37,
+      "text": "Vendensi ghuado a un peso che lb 650 di bruggia",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Vendensi",
+            "Vendonsi"
+          ],
+          "chosen": "Vendensi",
+          "why": "The open link out of d runs into the same short en before si as in L35. Compare the closed form of do at the end of ghuado."
+        }
+      ],
+      "flag": "The hanging loop of p and tall s in peso recur in L41. The high back of 6, flagged 5 and detached zero give 650."
+    },
+    {
+      "n": 38,
+      "text": "Vino / oglio / mele vi si vende a tonello",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "oglio",
+            "olio"
+          ],
+          "chosen": "oglio",
+          "why": "A second, lower oval hangs off the approach to the tall l after the initial o. It is the same reduced g as in meglio in L33."
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "text": "Aringhe vi si vendono(?) al last° che ogni last° debbono ess(er) aringhe",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "al",
+            "alla"
+          ],
+          "chosen": "al",
+          "why": "Just two l ascenders occur between the two a bowls. The second begins last°, which recurs after ogni."
+        },
+        {
+          "options": [
+            "che ogni",
+            "ch'ogni"
+          ],
+          "chosen": "che ogni",
+          "why": "A separate hooked e intervenes between the tail of h and the o of ogni. Compare che in L37."
+        },
+        {
+          "options": [
+            "ess(er)",
+            "ess(ere)"
+          ],
+          "chosen": "ess(er)",
+          "why": "The double long s has a low return stroke like the one marking er in chons(er)va in L21. There is no separate final vowel."
+        }
+      ],
+      "flag": "The small loop against d in vendono is open at the foot, unlike L9. The line rises to the right and its last words sit beside L38. Both last signs have a short upright with a rightward bar under a raised o."
+    },
+    {
+      "n": 40,
+      "text": "xj m e mettessene aringhe 1100 p(er) balla",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "m(?)",
+            "m°"
+          ],
+          "chosen": "m",
+          "why": "The little group above the numeral has the loop and second arch of m. Its tail forms the bar over xj. There is no separate raised ring as in j° or g°."
+        },
+        {
+          "options": [
+            "a mattassine(?)",
+            "chontassene"
+          ],
+          "chosen": "mettessene",
+          "why": "After barred e the looped m with a long return matches Mettensi in L19. An open e, two crossed t strokes, another e, two long s shafts and ene follow. Compare mettesene in LEXICON §2.2."
+        }
+      ],
+      "flag": "The looped x joins a long final j. The raised m makes eleven thousand, consistent with ten lots of 1100. Two straight strokes and two bowls give 1100. The number completes L39."
+    },
+    {
+      "n": 41,
+      "text": "Ciera vi si vende a uno peso che libre 180 di bruggia",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Cera(?)",
+            "+ Lana"
+          ],
+          "chosen": "Ciera",
+          "why": "The wide oval with its inner upright matches the C of L32. A short i precedes the small e and forked r, then a with a long tail. Compare the open L of Libre below."
+        }
+      ],
+      "flag": "The high loop and low bowl after a give the tall initial u, followed by n and o. The numeral has the stacked loops of 8 between 1 and 0."
+    },
+    {
+      "n": 42,
+      "text": "Libre ciento di bruggia tornano in gienova lb 133(?) 1/2",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "genova",
+            "gienova"
+          ],
+          "chosen": "gienova",
+          "why": "The low g has a separate short shoulder before the open e and n. The tall letter before a has its bowl on the right, matching gienova in L13."
+        },
+        {
+          "options": [
+            "133(?)",
+            "132(?)"
+          ],
+          "chosen": "133(?)",
+          "why": "A blot covers the waist. The projecting middle stroke and low second turn resemble the darkened 3 of L36. The 2 in 102 in L25 has a single bend on the line. A correction cannot be excluded."
+        }
+      ],
+      "flag": "Both give cento. As in L9–11 a paired ci precedes en and crossed t. Only the units digit of the amount is doubtful. One short tick on each side of the bar is the same half as in L3."
+    }
+  ],
+  "hand_notes": "The broad C with an inner tick supplies the first letter before h in L10, L26 and L32 and before i in Ciera in L41. The barred round S in Schudi contrasts with the barred open e in L40. In si chanbia only si has a tall s. The a bowl is followed by its stem and two legs for n before b, confirmed by Chanbiasi in L32. The bar in L33 supplies the same n. The two r hooks of chorrono recur in L5 and L23. An extra shoulder separates the g loop from en in gienova. Compare one descending g in vinegia with two in bruggia. The d-o ligature closes a small second bowl in schudo, dove and doro. In Vendensi the link from d to n stays open. The returning limb of m can run well below the line, especially in monete and mettessene. The half has one short tick on either side of a horizontal rule in L3 and L42.",
+  "page_note": "Folio 24. The crosses introduce parigi (L2) and Bruggia (L22). Line breaks preserve mo|neta and de|lle. In L13–14 each … marks a space left for an amount. The slash at the end of L14 is outside the numbered crop. The right end of L39 rises beside L38 and the quantity follows at the left of L40. I retain ▽ for the shield and ° for a written raised o in j°, g° (grossi) and last° (lasto). The raised m over the numeral in L40 follows it in the transcription. I use lb, s and d for the unit signs, on(cie) and onc(ie) for the suspended forms of oncie, di for the ligature with a returning stroke and d(i) for a bare d standing for di. Joined elisions stay joined without added apostrophes. Falling final i is i in words and j in numerals. Each pair of options follows the sheet order R2, R1. Empty strings indicate an omitted sign or an alignment gap. The 71 decisions follow the crop order, with corrections to shared readings recorded in flags."
+}

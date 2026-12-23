@@ -1,0 +1,388 @@
+{
+ "page": "056",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ Melano",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "Da melano [del: p] a parigi e bruggia mesi due alla fatta e ssi p(er) averso",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "[del: pa(?)]",
+      "[del: p]"
+     ],
+     "chosen": "[del: p]",
+     "why": "hooked lead-in + straight descender = the scribe's plain p (same p as in parigi just after), struck through by a horizontal bar at letter height. The dark knot right of the stem is where the bar starts; no bowl + stem of an a can be made out. Not p(er): that has the loop through the descender (cf. p(er) averso)"
+    }
+   ],
+   "flag": "False start of parigi before the preposition, cancelled; the same slip recurs in l.8. If the knot is counted as a begun a the reading is [del: pa]. The a before parigi is the tall form with a rising ascender (d-like), as before roma, perugia, monpolieri, bruggia, valenza."
+  },
+  {
+   "n": 3,
+   "text": "Da melano a vignione e monpolieri di x vista e ssi p(er) averso",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vigniona"
+     ],
+     "chosen": "vignione",
+     "why": "three minims between g and o (n + i), so -gnio-, as R1 counts; but the last letter is e, as R2 has it: a c-stroke ending in a small foot at the baseline plus a tongue leaving from the TOP and drawn out into a dash, which here closes the eye. It is the same two-exit letter as the open final e of mese (ll.16, 20) and of this name in l.16. The certain final a of this leaf (bolognia x9, roma, barzalona, bruggia, ferrara) has one tail falling from the stem and no top stroke. Here the foot is faint but the top dash is clear. Written joined, avignione: a + low v with its own bowl + dotted i"
+    }
+   ],
+   "flag": "Neither reader's form: R1 is right on -gni-, R2 on the final -e."
+  },
+  {
+   "n": 4,
+   "text": "Da melano a roma di x vista e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Majuscule-form R joined to the tall a; printed roma (notation, see page_note). Stray dot under the x."
+  },
+  {
+   "n": 5,
+   "text": "Da melano a bolognia di x vista e ssi p(er) averso",
+   "conf": 0.94,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g + three minims (n + i) + a, counted on the enlarged crop; the scribe's constant -gni- spelling (HAND 2.9, leaf 055). Final a with a single falling tail"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Da melano a perugia e siena di x vista e ssi p(er) averso",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "perugia",
+      "forenza(?)"
+     ],
+     "chosen": "perugia",
+     "why": "after the tall a: hooked lead-in and a plain descender that does not rise above letter height and has no bar projecting left = p, not f (contrast the tall barred f of fatta, ferrara); then e (small closed loop), two-stroke r, u (two minims), g with a closed bowl AND a closed looped descender (a z has no bowl), one minim i, a. Same outline as the agreed aperugia of l.11"
+    }
+   ],
+   "flag": "Majuscule S in siena (bowl crossed by a bar), printed lower case."
+  },
+  {
+   "n": 7,
+   "text": "+ Bolognia",
+   "conf": 0.96,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Bologna",
+      "Bolognia"
+     ],
+     "chosen": "Bolognia",
+     "why": "clear in the heading: g + three even minims + a with baseline tail"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Da bolognia [del: p] a parigi e bruggia mesi due alla fatta e ssi p(er) averso",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g + three minims (n + i) + a, counted on the enlarged crop; the scribe's constant -gni- spelling (HAND 2.9, leaf 055). Final a with a single falling tail"
+    },
+    {
+     "options": [
+      "[del: a[...]]",
+      "[del: p]"
+     ],
+     "chosen": "[del: p]",
+     "why": "one letter only: a small closed lead-in loop and a descender slanting left, i.e. p, crossed out with two strokes in X; the loop R2 takes for an a is the entry hook of the p (open in the twin deletion of l.2). No second letter under the cross-strokes"
+    }
+   ],
+   "flag": "Same false start as l.2 (p of parigi before the preposition)."
+  },
+  {
+   "n": 9,
+   "text": "Da bolognia a barzalona mesi due alla fatta e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g + three minims (n + i) + a, counted on the enlarged crop; the scribe's constant -gni- spelling (HAND 2.9, leaf 055). Final a with a single falling tail"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Da bolognia a roma di x vista e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g + three minims (n + i) + a, counted on the enlarged crop; the scribe's constant -gni- spelling (HAND 2.9, leaf 055). Final a with a single falling tail"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Da bolognia a perugia di x vista e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g + three minims (n + i) + a, counted on the enlarged crop; the scribe's constant -gni- spelling (HAND 2.9, leaf 055). Final a with a single falling tail"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Da bolognia a ferrara di 3 vista e ssi p(er) averso",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g + three minims (n + i) + a, counted on the enlarged crop; the scribe's constant -gni- spelling (HAND 2.9, leaf 055). Final a with a single falling tail"
+    },
+    {
+     "options": [
+      "firrara(?)",
+      "ferrara(?)"
+     ],
+     "chosen": "ferrara",
+     "why": "tall barred f + three short strokes + a + one stroke + a, no descender anywhere (so not firenze / faenza): f-e-r-r-a-r-a with each r reduced to one stroke, as the r before the last a shows. The first stroke is a plain undotted minim; medial e and i are not distinguishable in this hand (HAND 2.2), so the vowel is printed as the name requires. The word itself is not in doubt, hence no (?)"
+    }
+   ],
+   "flag": "3 is the z-shape with a second bend and a tail (contrast the 2 of l.15). Letter-level alternatives: firrara, or ferara with one two-stroke r."
+  },
+  {
+   "n": 13,
+   "text": "Da bolognia a luccha di 5 vista e ssi p(er) averso",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g + three minims (n + i) + a, counted on the enlarged crop; the scribe's constant -gni- spelling (HAND 2.9, leaf 055). Final a with a single falling tail"
+    },
+    {
+     "options": [
+      "luccha(?)",
+      "lucha"
+     ],
+     "chosen": "luccha",
+     "why": "four minims between the l and the stem of the 8-shaped h (u = 2, c, c), counted on a contrast-stretched enlargement; lucha would have three. Same count as luccha on leaf 055"
+    }
+   ],
+   "flag": "5 is the sigma-shaped figure."
+  },
+  {
+   "n": 14,
+   "text": "+ Vignione",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vignone",
+      "Vigniona"
+     ],
+     "chosen": "Vignione",
+     "why": "three minims between g and o (n + i), so -gnio-, as R1 counts; but the last letter is e, as R2 has it: a c-stroke ending in a small foot at the baseline plus a tongue leaving from the TOP and drawn out into a dash, which here closes the eye. It is the same two-exit letter as the open final e of mese (ll.16, 20) and of this name in l.16. The certain final a of this leaf (bolognia x9, roma, barzalona, bruggia, ferrara) has one tail falling from the stem and no top stroke. In the heading the g runs on in a long connecting stroke before the three minims, and the tongue of the e is drawn far out"
+    }
+   ],
+   "flag": "Neither reader's form."
+  },
+  {
+   "n": 15,
+   "text": "Da vignione a monpolieri di 2 vista e ssi p(er) averso",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vigniona"
+     ],
+     "chosen": "vignione",
+     "why": "three minims between g and o (n + i), so -gnio-, as R1 counts; but the last letter is e, as R2 has it: a c-stroke ending in a small foot at the baseline plus a tongue leaving from the TOP and drawn out into a dash, which here closes the eye. It is the same two-exit letter as the open final e of mese (ll.16, 20) and of this name in l.16. The certain final a of this leaf (bolognia x9, roma, barzalona, bruggia, ferrara) has one tail falling from the stem and no top stroke. Clearest instance: closed eye, foot at the baseline, dash from the top"
+    }
+   ],
+   "flag": "Neither reader's form. 2 is the plain z on the line."
+  },
+  {
+   "n": 16,
+   "text": "Da vignione a parigi e bruggia mese uno alla fatta e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vignione"
+     ],
+     "chosen": "vignione",
+     "why": "three minims after g; final e in its open form (downstroke with foot + tongue from the top), identical to the e of mese in the same line. This unambiguous -e settles the closed-eye endings of ll.3, 14, 15, 17"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Da vignione a barzalona di x vista e ssi p(er) averso",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vigniona"
+     ],
+     "chosen": "vignione",
+     "why": "three minims between g and o (n + i), so -gnio-, as R1 counts; but the last letter is e, as R2 has it: a c-stroke ending in a small foot at the baseline plus a tongue leaving from the TOP and drawn out into a dash, which here closes the eye. It is the same two-exit letter as the open final e of mese (ll.16, 20) and of this name in l.16. The certain final a of this leaf (bolognia x9, roma, barzalona, bruggia, ferrara) has one tail falling from the stem and no top stroke. Contrast the final a of barzalona in this same line (peak + one falling tail)"
+    }
+   ],
+   "flag": "Neither reader's form."
+  },
+  {
+   "n": 18,
+   "text": "+ Monpolieri",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 19,
+   "text": "Da monpolieri a bruggia di 40 fatta e ssi p(er) averso",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "40: closed loop on a short stem with a bar running right into the 0 = the scribe's barred 4 (HAND 3); a 9 has a long plain tail and no bar. No alla before fatta. Majuscule-form M inside the line printed m."
+  },
+  {
+   "n": 20,
+   "text": "Da monpolieri a parigi mese uno fatta e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No alla before fatta."
+  },
+  {
+   "n": 21,
+   "text": "Da monpolieri a barzalona di xij vista e ssi p(er) averso",
+   "conf": 0.87,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "xij: x + two minims joined at the top, the second dropping below the line, no dots. Not xv: the v inside numerals is the tall b-shaped letter (HAND 3)."
+  },
+  {
+   "n": 22,
+   "text": "+ parigi",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Heading with ordinary minuscule p."
+  },
+  {
+   "n": 23,
+   "text": "Da parigi a bruggia di x vista / e da bruggia a parigi mese j° alla fatta",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Two terms in one line, divided by an oblique stroke; no 'e ssi p(er) averso', the return term being given expressly."
+  },
+  {
+   "n": 24,
+   "text": "Da parigi a londra mese uno fatta e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 25,
+   "text": "+ Bruggia",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 26,
+   "text": "Da bruggia a roma mese uno fatta e ssi p(er) averso",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Grey smudge above e ssi is not ink of the text."
+  },
+  {
+   "n": 27,
+   "text": "+ Barzalona",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 28,
+   "text": "Da barzalona a parigi e bruggia di xxx vista e ssi p(er) averso",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "The a before parigi is the tall crossed a, heavily retraced in dark ink; b of bruggia blotted."
+  },
+  {
+   "n": 29,
+   "text": "Da barzalona a valenza di x(?) vista e ssi p(er) averso",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [],
+   "flag": "Paler ink and looser ductus than the rest (added later, same hand?). Black blot over the v of valenza; a-l-e-n-z-a clear, so the name is printed without (?). The numeral is in much darker ink, retouched or written over: a bar from the left, a closed triangular loop on the right, a stroke falling to the lower left and a detached tick above left. Read x; ix cannot be excluded; not the barred 4 (the bar is on the wrong side)."
+  }
+ ],
+ "hand_notes": "Final e against final a on this leaf: e has TWO exits, a small foot at the baseline (end of the c-stroke) and a tongue from the top drawn into a dash; the eye may be open (mese; vignione l.16) or closed by the tongue (vignione ll.3, 14, 15, 17), and the closed form looks like an a with a bar. Final a has ONE exit: a tail falling from the peak of the stem (bolognia, barzalona, roma, ferrara) or leaving at the baseline (bruggia, vista). The small e of due is a mere hook with a dash. -gni-: three minims after g in every bolognia (9) and vignione (5); the i is dotted only in avignione l.3. luccha: four minims between l and the 8-shaped h. Preposition a before a place name: tall form, bowl + ascender rising to the right (d-like), joined to the name (aparigi, aroma, aperugia, amonpolieri, abruggia, avalenza), heavily retraced in l.28; ordinary low a before bolognia, barzalona, londra, luccha, ferrara, vignione. Plain p: hooked lead-in (sometimes a closed loop) + straight descender, the vowel in the place of the bowl (parigi, perugia); p(er) with a wide loop through and under the descender (p(er) averso). Tall barred f with a hooked head (fatta, ferrara). r inside a word often one stroke (ferrara). Initial r of roma is the majuscule-form R joined to the a; initial m of monpolieri is the majuscule-form M (bowl + arch + tail curling left under the line) also inside the line; S of siena is the barred majuscule. v: tall b-shaped in vista (ll.15-17, 21, 23, 28), uno, vignione, averso; low wavy form in vista (ll.3-6, 10-13) and averso (ll.2, 3, 15, 19, 20, 26). Day sign: the 8-shaped d + i ligature with a long tail below the line. Figures: 2 = z on the line (l.15); 3 = z with second bend and tail (l.12); 5 = sigma (l.13); 4 = closed loop, short stem, bar to the right, joined to the 0 (l.19). Roman x with a long lower return; xxx joined; xij = two minims joined at the top, the second long, undotted; j° with raised ring. Cancellation of a single letter by a bar (l.2) or an X (l.8). Entry initial D: large looped letter with a cross-stroke.",
+ "page_note": "Continuation of the usance table of leaf 055 (terms of bills of exchange), single column, seven sections under + headings: Melano (2-6), Bolognia (8-13), Vignione (15-17), Monpolieri (19-21), parigi (23-24), Bruggia (26), Barzalona (28-29). Entries run 'Da X a Y di N vista / mese (mesi) N (alla) fatta e ssi p(er) averso'; l.23 gives the two directions expressly instead. One hand; l.29 is in paler ink and a looser ductus with its numeral retouched in dark ink, probably added later. No run-on lines, no empty boxes. ONE NOTATION for the leaf, as close to the ink as possible and the same as on leaf 055: (1) the day sign is the d + i ligature and is printed di, never dì or d(ì); no accents are printed because the scribe writes none (di, ssi); (2) p with the looped stroke is p(er); (3) lower case inside the line also where the scribe uses a majuscule-form initial (roma, siena, monpolieri); the headings keep their capital (Melano, Bolognia, Vignione, Monpolieri, Bruggia, Barzalona), parigi has a minuscule p; (4) words written joined are separated (aparigi = a parigi, essi = e ssi, allafatta = alla fatta), the doubled s of ssi is kept; (5) j° for long j with raised ring, Roman numerals lower case, Arabic figures as digits; (6) the drawn-out final strokes are not printed, the oblique divider of l.23 is /; (7) (?) only where the ink is in doubt. The readers' differences d(ì) / dì and Roma, Siena, Monpolieri / monpolieri are notation only and are settled by (1) and (3). Spelling, by stroke count: bolognia everywhere (nine times, with R1); vignione everywhere (five times): R1's -gni- and R2's final -e are both right, R1's vigniona and R2's vignone both wrong, on the evidence of the open e of l.16 and of the a/e forms described in hand_notes; luccha with four minims (with R2). l.6 is perugia (with R2), not forenza: Florence has no entry in these sections because its terms stand under + Firenze on leaf 055. Figures checked on the image: x (ll.3-6, 10, 11, 17, 23), 3 (l.12), 5 (l.13), 2 (l.15), 40 (l.19), xij (l.21), j° (l.23), xxx (l.28), x(?) (l.29). Remaining doubt: the numeral of l.29; the letter under the two cancellations (ll.2, 8) is p, with a possible begun a in l.2."
+}

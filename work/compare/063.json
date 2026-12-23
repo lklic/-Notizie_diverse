@@ -1,0 +1,950 @@
+{
+ "page": "063",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 27,
+  "mean_agreement": 0.92,
+  "lines_identical": 3,
+  "n_diffs": 43
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "31",
+    "fable": "21"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Folio number with a long curved flourish.",
+    "fable": "fragment: folio number '21' inside a C-shaped bracket/flourish, top right corner"
+   },
+   "htr": "21",
+   "agreement": 0.5,
+   "diffs": [
+    {
+     "astra": "31",
+     "fable": "21"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L01_d1.jpg",
+     "astra": "31",
+     "fable": "21"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "Provvedimento alla ghalea",
+    "fable": "Provedimento allaghalea"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "heading; 'alla ghalea' written joined; ending -lea slightly ambiguous (looks like 'ghalra')"
+   },
+   "htr": "Niouramonto allogeilea",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "alla ghalea",
+     "fable": "allaghalea"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L02_d1.jpg",
+     "astra": "alla ghalea",
+     "fable": "allaghalea"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "Remi interamente al bisogno suo",
+    "fable": "Remi Interamente albisognio suo"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The initial resembles the R of ragioni in 7.",
+    "fable": "'albisognio' = g + 3 minims + o (gnio rather than gno)"
+   },
+   "htr": "Romm ytorcimante albisognnio suo",
+   "agreement": 0.968,
+   "diffs": [
+    {
+     "astra": "al bisogno",
+     "fable": "albisognio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L03_d1.jpg",
+     "astra": "al bisogno",
+     "fable": "albisognio"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "Ferri cioe(?) anchora",
+    "fable": "Ferri cioe anchore(?)"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The short group before anchora looks almost like noe. It recurs in 5.",
+    "fable": "'cioe' looks like 'rior' (c/e shaped like r); last word a-n-ch-o-r-e + final flourish, possibly 'anchorea'/'anchora'"
+   },
+   "htr": "Ierei nor anchora",
+   "agreement": 0.941,
+   "diffs": [
+    {
+     "astra": "anchora",
+     "fable": "anchore(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L04_d1.jpg",
+     "astra": "anchora",
+     "fable": "anchore(?)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Vele cioe(?) 3 latine e jª quadra",
+    "fable": "Vele cioe 3 latine e ja quadra"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "A single descending stroke with superscript a follows the e.",
+    "fable": "'ja' = j with superscript a (una); numeral 3 has z-like form with descender"
+   },
+   "htr": "Uela cioe ⁊ latine Ei quadea",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "L albero(?) e anten(n)e e anten(n)e di rispetto",
+    "fable": "Lalbero e ante(n)ne · e ante(n)ne dirispetto"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Possibly albro. Both occurrences of anten(n)e have a bar over the ending.",
+    "fable": "first 'e' is tironian (7-like), second is capital E form; both 'antenne' carry a macron; raised dot between the two phrases"
+   },
+   "htr": "Lallaro ꝯantant. Ecuitont dirispicto",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "L albero(?)",
+     "fable": "Lalbero"
+    },
+    {
+     "astra": "",
+     "fable": "·"
+    },
+    {
+     "astra": "di rispetto",
+     "fable": "dirispetto"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L06_d1.jpg",
+     "astra": "L albero(?)",
+     "fable": "Lalbero"
+    },
+    {
+     "file": "work/disputes/063/L06_d2.jpg",
+     "astra": "",
+     "fable": "·"
+    },
+    {
+     "file": "work/disputes/063/L06_d3.jpg",
+     "astra": "di rispetto",
+     "fable": "dirispetto"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "Taglie dogni ragioni",
+    "fable": "Taglie dipiu ragioni"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "aglie. diii Ragions",
+   "agreement": 0.85,
+   "diffs": [
+    {
+     "astra": "dogni",
+     "fable": "dipiu"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L07_d1.jpg",
+     "astra": "dogni",
+     "fable": "dipiu"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "Chorazze 150 e choppi(?) e chollari",
+    "fable": "Chorazze 150 e cheppi(?) e chollari"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The group ending in faint double p and i may also read cheppi.",
+    "fable": "'cheppi' in paler ink: c-h-e/a-p-p-i, could be 'chappi' or 'cieppi'; meaning unclear (armour item between corazze and collari?). 150 clear."
+   },
+   "htr": "Chorore ho ⁊cheppi Ec hallarei",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "choppi(?)",
+     "fable": "cheppi(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L08_d1.jpg",
+     "astra": "choppi(?)",
+     "fable": "cheppi(?)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "Balestra da ttorno e da girella 12 i(n)(?) 14",
+    "fable": "Balestra dattorno e dagirella 12 i(n) 14"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "Short stroke with a curved bar between the numbers. The final 4 has an open top and a descending stem.",
+    "fable": "'Balestra' could be 'Balestre' (final vowel with tail); 'i(n)' = i with mark above; 14 with old looped 4"
+   },
+   "htr": "holistra dcitorno idaguila ir ĩ ig",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "da ttorno",
+     "fable": "dattorno"
+    },
+    {
+     "astra": "da girella",
+     "fable": "dagirella"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L09_d1.jpg",
+     "astra": "da ttorno",
+     "fable": "dattorno"
+    },
+    {
+     "file": "work/disputes/063/L09_d2.jpg",
+     "astra": "da girella",
+     "fable": "dagirella"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Palvesi cº(?) se sono chattivi(?) voglionsi schambiare",
+    "fable": "Palvesi c° se sono chattivi volionsi schanbiare"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The quantity is an angular stroke with a raised circle. The strokes after chatt are compressed.",
+    "fable": "'c°' = cento; 'sesono' written close together; mid-word v in 'chattivi' looks like b; line slopes down to the right"
+   },
+   "htr": "aluifi c sesono chutibi uodliensi scferabicur",
+   "agreement": 0.946,
+   "diffs": [
+    {
+     "astra": "cº(?)",
+     "fable": "c°"
+    },
+    {
+     "astra": "voglionsi schambiare",
+     "fable": "volionsi schanbiare"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L10_d1.jpg",
+     "astra": "cº(?)",
+     "fable": "c°"
+    },
+    {
+     "file": "work/disputes/063/L10_d2.jpg",
+     "astra": "voglionsi schambiare",
+     "fable": "volionsi schanbiare"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Fornimento da chucina(?)",
+    "fable": "Fornimento dachucina"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The internal strokes after chu run together."
+   },
+   "htr": "omurento dachunna",
+   "agreement": 0.976,
+   "diffs": [
+    {
+     "astra": "da chucina(?)",
+     "fable": "dachucina"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L11_d1.jpg",
+     "astra": "da chucina(?)",
+     "fable": "dachucina"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Fornimento di chompagnia",
+    "fable": "Fornimento dichonpagnia"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "ending g + 3 minims + a: 'chonpagnia' (or 'chonpagna' with m-like n)"
+   },
+   "htr": "orminento derson paqnra",
+   "agreement": 0.936,
+   "diffs": [
+    {
+     "astra": "di chompagnia",
+     "fable": "dichonpagnia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L12_d1.jpg",
+     "astra": "di chompagnia",
+     "fable": "dichonpagnia"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "Dugento cinq(u)anta(?) chantari di bischotto e sicho(n)do(?) fa(?) di bisogno il viaggio",
+    "fable": "Dugiento ingenta(?) chantara dibischotto che(?) chosi(?) fa dibisognio Ilviaggio"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "After Dugento the first strokes look like in or cin followed by a large looped q and anta. The barred word after bischotto is cramped, as is the following fa or fia.",
+    "fable": "2nd word: three minims + g (large looped descender) + 'enta' -> 'in genta' / 'iij genta'; expected sense a second quantity (200 in 300 cantara?) but letters do not give 'trecento'. After 'dibischotto': 'ch' + minim, then 'chos' + overwritten/smudged blob with a long horizontal stroke above (macron or correction): 'che chosi' / 'ch(e) i(n) chors(o)'? 'Ilviaggio' looks like 'Ilmaggio' (vi = 3 minims)."
+   },
+   "htr": "Iuqionto anganta fantair. Asisoto isechod cfa aliseno almasso",
+   "agreement": 0.845,
+   "diffs": [
+    {
+     "astra": "Dugento cinq(u)anta(?) chantari di bischotto e sicho(n)do(?)",
+     "fable": "Dugiento ingenta(?) chantara dibischotto che(?) chosi(?)"
+    },
+    {
+     "astra": "di bisogno il viaggio",
+     "fable": "dibisognio Ilviaggio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L13_d1.jpg",
+     "astra": "Dugento cinq(u)anta(?) chantari di bischotto e sicho(n)do(?)",
+     "fable": "Dugiento ingenta(?) chantara dibischotto che(?) chosi(?)"
+    },
+    {
+     "file": "work/disputes/063/L13_d2.jpg",
+     "astra": "di bisogno il viaggio",
+     "fable": "dibisognio Ilviaggio"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "Vino quel fa di bisogno sechondo il viaggio e due(?) vedi(?) da ffornirti",
+    "fable": "Vino quelfa dibisognio sechondo Ilviaggio e dove vedi daffornirsi"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The two short words after viaggio are difficult. The phrase continues in 15.",
+    "fable": "'vedi': u-e + d with long tail (= di; same glyph ends 'provedi' L18 and 'vedi' L25), alt. 'vede'/'n'e'; 'daffornirsi' with ff; continues on line 15"
+   },
+   "htr": "umo quelsa abisognie sarspnco Almaggro Rdoire nes daffornret",
+   "agreement": 0.938,
+   "diffs": [
+    {
+     "astra": "quel fa di bisogno",
+     "fable": "quelfa dibisognio"
+    },
+    {
+     "astra": "il viaggio",
+     "fable": "Ilviaggio"
+    },
+    {
+     "astra": "due(?)",
+     "fable": "dove"
+    },
+    {
+     "astra": "da ffornirti",
+     "fable": "daffornirsi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L14_d1.jpg",
+     "astra": "quel fa di bisogno",
+     "fable": "quelfa dibisognio"
+    },
+    {
+     "file": "work/disputes/063/L14_d2.jpg",
+     "astra": "il viaggio",
+     "fable": "Ilviaggio"
+    },
+    {
+     "file": "work/disputes/063/L14_d3.jpg",
+     "astra": "due(?)",
+     "fable": "dove"
+    },
+    {
+     "file": "work/disputes/063/L14_d4.jpg",
+     "astra": "da ffornirti",
+     "fable": "daffornirsi"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "meglio // vino ch(e)(?) d[...]re vermiglio e biancho",
+    "fable": "meglio // vuolsi avere vermiglio e biancho"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Completes 14 before the two slashes. The tall loop after vino may be part of the preceding word. Possibly durare after it.",
+    "fable": "continuation of line 14 (indented); double slash as punctuation"
+   },
+   "htr": "maslio/ unoli Auare urenuglio ebicncho",
+   "agreement": 0.857,
+   "diffs": [
+    {
+     "astra": "vino ch(e)(?) d[...]re",
+     "fable": "vuolsi avere"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L15_d1.jpg",
+     "astra": "vino ch(e)(?) d[...]re",
+     "fable": "vuolsi avere"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "Olio una soma andando in levante fino a Ghaeta basta / e l resto(?) da",
+    "fable": "Olio una soma andando Ilevante fino aghaeta basta / e luso(?) da"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Continues in 17. The place name is repeated there.",
+    "fable": "decorated initial O; 'Ilevante' = i(n) levante (J + l + evante); 'aghaeta' first letter a/d-like; after the slash 'e' + tall C/L-like letter + 2 minims + letter with descender (long s or p) + o: 'luso' (l'uso) / 'Cupo' / 'Cuso' - very uncertain; continues on line 17"
+   },
+   "htr": "Nlio una soma andemas dladante fino achacta basta, Elurto da",
+   "agreement": 0.935,
+   "diffs": [
+    {
+     "astra": "in levante",
+     "fable": "Ilevante"
+    },
+    {
+     "astra": "a Ghaeta",
+     "fable": "aghaeta"
+    },
+    {
+     "astra": "l resto(?)",
+     "fable": "luso(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L16_d1.jpg",
+     "astra": "in levante",
+     "fable": "Ilevante"
+    },
+    {
+     "file": "work/disputes/063/L16_d2.jpg",
+     "astra": "a Ghaeta",
+     "fable": "aghaeta"
+    },
+    {
+     "file": "work/disputes/063/L16_d3.jpg",
+     "astra": "l resto(?)",
+     "fable": "luso(?)"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Ghaeta fornirti",
+    "fable": "ghaeta fornirsi"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Continuation of 16.",
+    "fable": "continuation of line 16 (indented); 'ghaeta' (Gaeta), e shaped like r so 'gharta' graphically possible"
+   },
+   "htr": "ssasta formrti",
+   "agreement": 0.933,
+   "diffs": [
+    {
+     "astra": "fornirti",
+     "fable": "fornirsi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L17_d1.jpg",
+     "astra": "fornirti",
+     "fable": "fornirsi"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "Ton(n)ina e sardelle sechondo il viaggio quel ti fa bisogno provedi(?)",
+    "fable": "Tonina e sardelle sechondo Ilviaggio quelch(e) fa bisognio provedi"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The last word has a tall loop in the middle, possibly probedi.",
+    "fable": "'Tonina' with 5 minims (not 'Tonnina'); 'quelchfa' written joined, che abbreviated; 'provedi' ends in d + long tail (alt. 'provede(re)')"
+   },
+   "htr": "onma ⁊saralle sachondo llmaggo qui lafa bisognno probec̃",
+   "agreement": 0.935,
+   "diffs": [
+    {
+     "astra": "il viaggio quel ti",
+     "fable": "Ilviaggio quelch(e)"
+    },
+    {
+     "astra": "bisogno",
+     "fable": "bisognio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L18_d1.jpg",
+     "astra": "il viaggio quel ti",
+     "fable": "Ilviaggio quelch(e)"
+    },
+    {
+     "file": "work/disputes/063/L18_d2.jpg",
+     "astra": "bisogno",
+     "fable": "bisognio"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Agli e cipolle assai e massimamente dagli",
+    "fable": "Agli e cipolle assai e massimamente dagli"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The initial A lies just to the left of the box and is visible in the adjoining crops.",
+    "fable": "initial m of 'massimamente' has a looped first stroke and a tail (looks like 'chon-'); 'dagli' = d'agli, vowel a/o ambiguous ('dogli')"
+   },
+   "htr": "gh cenpale assas tmassimamante dogl",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "Sale e salma(?) chome ne puoi(?) avere e quel ti fa bisogno",
+    "fable": "Sale e(?) salma chome nepuoi(?) avere e q(ue)lch(e) fa bisognio"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The sign before salma resembles the conjunction in 18, possibly 2. Salina is also possible.",
+    "fable": "glyph before 'salma' is identical to the tironian 'e' before 'sardelle' in L18, but sense suggests a numeral (1 or 2 salma); 'nepuoi' = n + e/o + connecting stroke + p(looped descender) + u-o-j: 'ne puoi' or 'non puoi'"
+   },
+   "htr": "Sale i salma chome napuoi aucre E geltifa bisognio",
+   "agreement": 0.925,
+   "diffs": [
+    {
+     "astra": "ne puoi(?)",
+     "fable": "nepuoi(?)"
+    },
+    {
+     "astra": "quel ti",
+     "fable": "q(ue)lch(e)"
+    },
+    {
+     "astra": "bisogno",
+     "fable": "bisognio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L20_d1.jpg",
+     "astra": "ne puoi(?)",
+     "fable": "nepuoi(?)"
+    },
+    {
+     "file": "work/disputes/063/L20_d2.jpg",
+     "astra": "quel ti",
+     "fable": "q(ue)lch(e)"
+    },
+    {
+     "file": "work/disputes/063/L20_d3.jpg",
+     "astra": "bisogno",
+     "fable": "bisognio"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "q(ue)l fa bisogno",
+    "fable": "q(ue)lfa bisognio"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Short continuation physically below 22, completing the cheese entry.",
+    "fable": "short indented continuation of line 22 (box 21 lies below the start of line 22)"
+   },
+   "htr": "ꝗylfa bisogie",
+   "agreement": 0.933,
+   "diffs": [
+    {
+     "astra": "q(ue)l fa bisogno",
+     "fable": "q(ue)lfa bisognio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L21_d1.jpg",
+     "astra": "q(ue)l fa bisogno",
+     "fable": "q(ue)lfa bisognio"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "Formaggio milano(?) e alchune pezze di sardescho potendone(?) avere",
+    "fable": "Formaggio anliamo(?) e alchune pezze disardescho potendone avere"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Read before 21. A descender from chome above crosses the tall letter in the second word, which could also read anbiano. The ending of potendone is compressed.",
+    "fable": "2nd word: a + 2 minims + tall looped letter (l/b/v) + i-a-m-o: 'anliamo' / 'aubiamo' / 'anviamo' (abbiamo? or a cheese name) - unresolved; 'potendone' vowel after d could be i/o; text continues in box 21"
+   },
+   "htr": "dimoggio aulicno zalchunt pige dsard scho pꝑotandent auai",
+   "agreement": 0.932,
+   "diffs": [
+    {
+     "astra": "milano(?)",
+     "fable": "anliamo(?)"
+    },
+    {
+     "astra": "di sardescho",
+     "fable": "disardescho"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L22_d1.jpg",
+     "astra": "milano(?)",
+     "fable": "anliamo(?)"
+    },
+    {
+     "file": "work/disputes/063/L22_d2.jpg",
+     "astra": "di sardescho",
+     "fable": "disardescho"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Una botte daceto",
+    "fable": "Una botte daceto"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.92
+   },
+   "notes": {},
+   "htr": "una botte dainoto",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Charne insalata sechondo il viaggio q(ue)l fa bisogno",
+    "fable": "Charne Insalata sechondo Ilviaggio q(ue)lfa bisognio"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.87
+   },
+   "notes": {
+    "fable": "'Insalata' written J + small n + salata; accent stroke over i of 'viaggio' and 'bisognio'"
+   },
+   "htr": "Charnt Asalata sorhonds dmaggio ꝗrlfa biognio",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "il viaggio q(ue)l fa bisogno",
+     "fable": "Ilviaggio q(ue)lfa bisognio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L24_d1.jpg",
+     "astra": "il viaggio q(ue)l fa bisogno",
+     "fable": "Ilviaggio q(ue)lfa bisognio"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Civaie(?) q(ue)l vedi(?) farti(?) bisogno",
+    "fable": "Erbaie(?) q(ue)l vedi farvi(?) bisognio"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The middle of the first word resembles a looped b. The ending before bisogno might be farvi.",
+    "fable": "first word E-r(dot above)-b-a-i/c-e: 'Erbaie' (erbaggi?) uncertain; 'farvi' = fa + r + 2 minims + long j, alt. 'farni'/'farne'"
+   },
+   "htr": "aiuaie qelued fam bisognio",
+   "agreement": 0.852,
+   "diffs": [
+    {
+     "astra": "Civaie(?)",
+     "fable": "Erbaie(?)"
+    },
+    {
+     "astra": "farti(?) bisogno",
+     "fable": "farvi(?) bisognio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L25_d1.jpg",
+     "astra": "Civaie(?)",
+     "fable": "Erbaie(?)"
+    },
+    {
+     "file": "work/disputes/063/L25_d2.jpg",
+     "astra": "farti(?) bisogno",
+     "fable": "farvi(?) bisognio"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "Ghomito / sotto ghomito e gli altri uficiali(?) t informeran(n)o q(ue)l fara di bisogno",
+    "fable": "Chomito / sotto chomito · e chaltri(?) e simili tinformaran(n)o q(ue)l sara dibisognio"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The initial resembles the G of Ghaeta. A bar spans the last minims of the verb. Continues in 27.",
+    "fable": "'chaltri' = ch-a-l-t-r-j (ch'altri?), alt. 'chalcj'; second 'e' is tironian; macron over 'an' of 'tinformarano'; continues on line 27"
+   },
+   "htr": "Ghomito / solo chomuto. Eolialtqi ufinoli tiiformarano ꝗrlfora abisognio",
+   "agreement": 0.832,
+   "diffs": [
+    {
+     "astra": "Ghomito",
+     "fable": "Chomito"
+    },
+    {
+     "astra": "ghomito",
+     "fable": "chomito ·"
+    },
+    {
+     "astra": "gli altri uficiali(?) t informeran(n)o",
+     "fable": "chaltri(?) e simili tinformaran(n)o"
+    },
+    {
+     "astra": "fara di bisogno",
+     "fable": "sara dibisognio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L26_d1.jpg",
+     "astra": "Ghomito",
+     "fable": "Chomito"
+    },
+    {
+     "file": "work/disputes/063/L26_d2.jpg",
+     "astra": "ghomito",
+     "fable": "chomito ·"
+    },
+    {
+     "file": "work/disputes/063/L26_d3.jpg",
+     "astra": "gli altri uficiali(?) t informeran(n)o",
+     "fable": "chaltri(?) e simili tinformaran(n)o"
+    },
+    {
+     "file": "work/disputes/063/L26_d4.jpg",
+     "astra": "fara di bisogno",
+     "fable": "sara dibisognio"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "della q(u)antita debbi torre sechondo il viaggio ch(e) debbi fare",
+    "fable": "della q(u)antita delle terre(?) sechondo Ilviaggio ch(e) debbi fare"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Continuation of 26. The two occurrences of debbi have tightly joined loops.",
+    "fable": "continuation of line 26 (indented); 'qantita' q with crossed looped descender; 'terre' vowel e/o ambiguous ('torre'); 'chedebbi' joined, final long tail after 'fare'"
+   },
+   "htr": "aella ꝗunlita dll torre soihpres Ilmoscie ca bl fani",
+   "agreement": 0.937,
+   "diffs": [
+    {
+     "astra": "debbi torre",
+     "fable": "delle terre(?)"
+    },
+    {
+     "astra": "il viaggio",
+     "fable": "Ilviaggio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/063/L27_d1.jpg",
+     "astra": "debbi torre",
+     "fable": "delle terre(?)"
+    },
+    {
+     "file": "work/disputes/063/L27_d2.jpg",
+     "astra": "il viaggio",
+     "fable": "Ilviaggio"
+    }
+   ]
+  }
+ ]
+}

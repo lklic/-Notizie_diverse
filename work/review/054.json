@@ -1,0 +1,78 @@
+{
+  "page": "054",
+  "reviewer": "gpt-6.3-astra",
+  "changes": [
+    {
+      "n": 2,
+      "old": "A monpolieri sono tre fiere che vi giettono(?) grande charestia e simile avignione",
+      "new": "A monpolieri sono tre fiere che vi giettono grande charestia e simile avignione",
+      "conf": 0.88,
+      "why": "After the g loop comes one i as in gittono on 6, then a short downstroke with a humped tongue running into the tt bar. That second group matches the e before tt in Rimettere on 9. The same sequence recurs on 11 and 18."
+    },
+    {
+      "n": 7,
+      "old": "inanzi e dura 8 di poi",
+      "new": "innanzi e dura 8 di poi",
+      "conf": 0.96,
+      "why": "The J-shaped i is followed by an n with a long descending return. Two more minims form a second n before the a bowl. The whole opening matches innanzi on 3 and at 008:17 and 043:22."
+    },
+    {
+      "n": 10,
+      "old": "A parigi sono due fiere q(u)ella dellanditta ch e p(er) san giovan(n)i di gugnio(?)",
+      "new": "A parigi sono due fiere q(u)ella dellanditta ch e p(er) san giovan(n)i di gugnio",
+      "conf": 0.89,
+      "why": "Excluding the return of the first g loop, there are two downstrokes between the two g letters and three after the second, with a tick above the last. Compare the three distinct strokes after g in giu at 058:6–7 and giudichare at 029:94. Both instances printed giugnio at 053:33 show the same short group as here."
+    },
+    {
+      "n": 11,
+      "old": "chomincia a mezzo gugnio(?) e dura tutto il mese e giettavi(?) charestia",
+      "new": "chomincia a mezzo gugnio e dura tutto il mese e giettavi charestia",
+      "conf": 0.88,
+      "why": "The month has two minims between the g loops, like the u of tutto on this line, then three for ni. In giettavi the i is followed by the two-part e joining the tt bar as in Rimettere on 9. Gittavi on 8 runs straight from i to tt."
+    },
+    {
+      "n": 14,
+      "old": "Laltra fiera si chomincia p(er) santo andrea ch e alusita di novenbre",
+      "new": "Laltra fiera si chomincia p(er) santo andrea ch e aluscita di novenbre",
+      "conf": 0.91,
+      "why": "The long s closes against its own shaft. A detached arch with two inked legs follows before the crossed t. This ci is identical to luscita at 058:11 and deluscita at 058:13. The single i between s and t in transito at 058:20 and 059:7 is a short hooked stroke."
+    },
+    {
+      "n": 17,
+      "old": "Sonvi due altre fiere Non fan(n)o virtu(?) que danari",
+      "new": "Sonvi due altre fiere Non fan(n)o virtu que danari",
+      "conf": 0.87,
+      "why": "The wave and small loop followed by a plain minim reproduce vi on 8 and 16. Compare verdu at 032:29, where an open e follows the loop. Here the next stroke is already the hooked r as in danari, followed by crossed t and two minims for u. This settles the letters even though the construction remains unusual."
+    },
+    {
+      "n": 18,
+      "old": "A bruggia e una ffiera di marzo e giettavi(?) grande charestia / e al gugnio(?)",
+      "new": "A bruggia e una ffiera di marzo e giettavi grande charestia / e al gugnio",
+      "conf": 0.88,
+      "why": "The stroke after i turns up and over into the shared tt bar, matching the e in the same position on 9 and the longer form on 11. The month repeats the two strokes of u between the g loops and the three of ni before o seen on 10–11. Compare giu with three strokes after g at 058:7."
+    },
+    {
+      "n": 27,
+      "old": "Vellutato piano cremisi(?) bra a d(anar)i f 3 al tenpo",
+      "new": "Vellutato piano cremusi bra a d(anar)i f 3 al tenpo",
+      "conf": 0.92,
+      "why": "Between the open e with its long tongue and the tall s there are five distinct downstrokes, three for m and two for u. Four would give mi. The same grouping occurs in cremusi at 030:28 and especially in Velutato di cremusi piano at 030:33."
+    }
+  ],
+  "checked": [
+    "L2 avignione starts with a bowl and stem joined to low vi. The g loop, three strokes of ni and final e tongue agree with avignione at 026:13.",
+    "L3 pentichosta has the same pe and en group before t as 027:5. L4 nostra has the joined st of nostrale at 022:20, and don(n)a has a nasal bar over the n. L5 santi begins with an unbarred long s and ends in crossed t and falling i.",
+    "L2 tre agrees with the three entries on 3–5. L3 has two double-loop 8s, L4 another 8, and L5 p(rim)o has a looped p and small o. L6 has 15 with a flagged 5 and L7 has 8. The 15 days concern the onset of charestia, distinct from the fair duration on 3.",
+    "L6 gittono and L8 Gittavi have a single i before tt, as in gitta at 053:28. L8 larghezza continues past the gh and e with two descending z loops and a. In portano the crossed t leads into a bowl and three strokes before o. L9 Rimettere has a full loop-footed R and i before mettere.",
+    "L10 dellanditta has paired l loops, d followed by a short i, two t shafts under one bar and a baseline exit from final a. L13 ongni has two low strokes between o and g, also seen at 037:3. L15 natale has a crossed t followed by a and tall l.",
+    "L10 due corresponds to the two Paris fairs through 16. L17 due altre is a separate pair. The uncrossed q in que is followed by two strokes and an e with a long tongue. There is no separate a before que. L18 una ffiera di marzo has a forked r and a single descending z loop before o, matching marzo at 053:31.",
+    "L19 spacciamento shows sp, an a bowl with stem, three short strokes with a tick on the last, and amento. Compare spacciati at 024:13.",
+    "L21 br[...] has a tall loop, low r and trailing stroke. The barred bra in the rows has a distinct final a. The heading gives no secure expansion. In 1434(?) the narrow third figure has a slight right foot but lacks the broad head of the table 3s. The paired-loop 4s also differ from the barred 4 in the table. Keep 1454 open.",
+    "L22 chermisi(?) has the descending h and a faint tick before s. Chermisi at 021:26 supports this spelling, but the cramped medial strokes do not rule out chermusi as at 030:31. The high price supports the colour alone.",
+    "L22 f 13 to 14 1/2 (+11.54%) has a stepped 3 and a looped 4 with a right bar. L23–24 f 5 to 5 1/2 (+10%) has two open-headed 5s. L25–26 f 6 1/2 to 7 (+7.69%) has an arched 6 and angular 7. The halves have a short tick on each side of the bar.",
+    "L27–30 f 3 to 3 1/3 (+11.11%). Box 29 gives the whole amount, 28 the numerator and 30 a full stepped 3 below the bar.",
+    "L31–33, 37 with 36, and 40–41 each give f 1 3/4 to 2 (+14.29%). The crossed 4 is clearest on 40 and each 2 has a level foot. L38–39 f 1 1/2 to 1 3/4 (+16.67%) repeats the half sign and crossed 4.",
+    "L34–35 f 1 1/3 to 1 3/5. The faint cash denominator has the two bends and foot of 30. The credit numerator is a stepped 3 below the leader from 33. The open head and leftward tail below the fraction bar match 5 on 24. Dividing 8/5 by 4/3 gives 6/5 (+20%). The proposed 1 2/3 would give +25%."
+  ],
+  "note": "All 11 concordance candidates and 14 translator doubts checked. The nine rows quote separate cash and credit prices. There is no stated common rate, total, fineness calculation or conversion chain. No figures changed. The qualification after drappi, the date and the precise colour spelling on 22 remain unresolved."
+}

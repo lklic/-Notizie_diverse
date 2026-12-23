@@ -1,0 +1,1412 @@
+{
+ "page": "050",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 37,
+  "mean_agreement": 0.956,
+  "lines_identical": 5,
+  "n_diffs": 72
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Bruggia",
+    "fable": "+ Bruggia"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.97
+   },
+   "notes": {
+    "fable": "section heading"
+   },
+   "htr": "⁊ eringgia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "Trasi di fiandra pan(n)i di piu ragioni cioe borsella / mellina / vervi(?) /",
+    "fable": "Trasi difiandra pan(n)j dipiu ragionj cioe borsella / mallina / vervj /"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Initial T stands apart like the T of Trasi in 12. Last name may read vervij.",
+    "fable": "large T initial in margin; 'cioe' fairly sure; place-names of cloth towns (Brussels, Malines, Wervicq)"
+   },
+   "htr": " uasi di Rondia pann apui uoisioni coe bousella, Mellina, Ueum",
+   "agreement": 0.967,
+   "diffs": [
+    {
+     "astra": "di fiandra",
+     "fable": "difiandra"
+    },
+    {
+     "astra": "di piu",
+     "fable": "dipiu"
+    },
+    {
+     "astra": "mellina",
+     "fable": "mallina"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L02_d1.jpg",
+     "astra": "di fiandra",
+     "fable": "difiandra"
+    },
+    {
+     "file": "work/disputes/050/L02_d2.jpg",
+     "astra": "di piu",
+     "fable": "dipiu"
+    },
+    {
+     "file": "work/disputes/050/L02_d3.jpg",
+     "astra": "mellina",
+     "fable": "mallina"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "liere(?) e altri panni del paese(?) / celoni(?) pelicceria(?) salvaticha e forte(?) dossi /",
+    "fable": "liera(?) edaltrj pannj dispacio(?) / celonj pilicceria(?) salvaticha e forte(?) dossi /"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The l in del runs into the p. The last phrase might have sorte for forte.",
+    "fable": "'liera' or 'liere' (Lier); 'dispacio' very unsure (d + tall letter + pac?o: 'di spaccio'?); 'pilicceria' minim count uncertain (pilicieria/piliceria); 'forte' could be 'sorte'; 'dossi' fairly clear"
+   },
+   "htr": "lione Roiltoi ponii delyoese, celoni pilimaia saluatirha ilforte defsi/.",
+   "agreement": 0.876,
+   "diffs": [
+    {
+     "astra": "liere(?) e altri",
+     "fable": "liera(?) edaltrj"
+    },
+    {
+     "astra": "del paese(?)",
+     "fable": "dispacio(?)"
+    },
+    {
+     "astra": "pelicceria(?)",
+     "fable": "pilicceria(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L03_d1.jpg",
+     "astra": "liere(?) e altri",
+     "fable": "liera(?) edaltrj"
+    },
+    {
+     "file": "work/disputes/050/L03_d2.jpg",
+     "astra": "del paese(?)",
+     "fable": "dispacio(?)"
+    },
+    {
+     "file": "work/disputes/050/L03_d3.jpg",
+     "astra": "pelicceria(?)",
+     "fable": "pilicceria(?)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "Vendunsi lana a saccho che chiodi 60 torna in genova lb",
+    "fable": "Vendonsi lana asaccho ch(e) chiovj 60 torna i(n) gienova lb"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The lb sign has a long terminal stroke but no following figure is visible.",
+    "fable": "line ends with 'lb' and no number (left blank by scribe)"
+   },
+   "htr": "uo andenist lana asanho chachioui bõ torna Incianoa lis",
+   "agreement": 0.944,
+   "diffs": [
+    {
+     "astra": "Vendunsi",
+     "fable": "Vendonsi"
+    },
+    {
+     "astra": "a saccho",
+     "fable": "asaccho"
+    },
+    {
+     "astra": "chiodi",
+     "fable": "chiovj"
+    },
+    {
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L04_d1.jpg",
+     "astra": "Vendunsi",
+     "fable": "Vendonsi"
+    },
+    {
+     "file": "work/disputes/050/L04_d2.jpg",
+     "astra": "a saccho",
+     "fable": "asaccho"
+    },
+    {
+     "file": "work/disputes/050/L04_d3.jpg",
+     "astra": "chiodi",
+     "fable": "chiovj"
+    },
+    {
+     "file": "work/disputes/050/L04_d4.jpg",
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Vendunsi pan(n)i a alla e lalla torna in firenze bra(ccia)(?) 1 1/6",
+    "fable": "Vendonsi pan(n)j a alla e lalla torna i(n) firenze bracc(ia) 1 1/6"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The length abbreviation immediately before 1 is compressed.",
+    "fable": "fraction written as 1 over 6 after the integer 1"
+   },
+   "htr": "Ucindonisi poñi a alla, clalla torna Iy ficane btace ⁊",
+   "agreement": 0.982,
+   "diffs": [
+    {
+     "astra": "Vendunsi",
+     "fable": "Vendonsi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L05_d1.jpg",
+     "astra": "Vendunsi",
+     "fable": "Vendonsi"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "Mittevisi(?) vino e frutte a(?) buona chondizione",
+    "fable": "Mettevisi vino e frutte e a(?) buona chondizione"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The short loop before buona could also read la.",
+    "fable": "'Mettevisi' or 'Mettonvisi' (minims); 'e a' could be read 'la'"
+   },
+   "htr": "m ettaloisi uino l fente da buona, chondiione",
+   "agreement": 0.952,
+   "diffs": [
+    {
+     "astra": "Mittevisi(?)",
+     "fable": "Mettevisi"
+    },
+    {
+     "astra": "",
+     "fable": "e"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L06_d1.jpg",
+     "astra": "Mittevisi(?)",
+     "fable": "Mettevisi"
+    },
+    {
+     "file": "work/disputes/050/L06_d2.jpg",
+     "astra": "",
+     "fable": "e"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "+ Londra",
+    "fable": "+ Londra"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.97
+   },
+   "notes": {
+    "fable": "section heading"
+   },
+   "htr": "Flondia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "A londra si vende a tante lb(?) s d di sterlini che sono quasi chome i grossi",
+    "fable": "J londra sivende atante lb s d disterlinj ch(e)sono quasi chome i grossi"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Three isolated money signs. The first is a single crossed loop.",
+    "fable": "initial 'J' (= I(n)/A); money signs lb, s, d in sequence; 'atante' or 'atanto'"
+   },
+   "htr": "I londia siuande atante gi I da distorelim chesono quasti chome dorof",
+   "agreement": 0.958,
+   "diffs": [
+    {
+     "astra": "A",
+     "fable": "J"
+    },
+    {
+     "astra": "si vende a tante",
+     "fable": "sivende atante"
+    },
+    {
+     "astra": "di sterlini che sono",
+     "fable": "disterlinj ch(e)sono"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L08_d1.jpg",
+     "astra": "A",
+     "fable": "J"
+    },
+    {
+     "file": "work/disputes/050/L08_d2.jpg",
+     "astra": "si vende a tante",
+     "fable": "sivende atante"
+    },
+    {
+     "file": "work/disputes/050/L08_d3.jpg",
+     "astra": "di sterlini che sono",
+     "fable": "disterlinj ch(e)sono"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "di bruggia sono p(er)o meglio i d(?) di bruggia alchuna chosa sechondo tempi",
+    "fable": "dibruggia sono p(er)o miglio(?) i [del: d..] dibruggia alchuna chosa sechondo tempj"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The mark following i is darker and more tangled than the d above.",
+    "fable": "'miglio' = meglio? (m-i-g/o-l-i-o); after it 'J' + a blotted/struck 'd?' before 'dibruggia'; 'tempj' with final flourish"
+   },
+   "htr": "dibenggia sono ꝑo meclio Ilpo abanggia alchunai chosa sarhones tonp",
+   "agreement": 0.943,
+   "diffs": [
+    {
+     "astra": "di bruggia",
+     "fable": "dibruggia"
+    },
+    {
+     "astra": "meglio",
+     "fable": "miglio(?)"
+    },
+    {
+     "astra": "",
+     "fable": "[del:"
+    },
+    {
+     "astra": "di bruggia",
+     "fable": "dibruggia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L09_d1.jpg",
+     "astra": "di bruggia",
+     "fable": "dibruggia"
+    },
+    {
+     "file": "work/disputes/050/L09_d2.jpg",
+     "astra": "meglio",
+     "fable": "miglio(?)"
+    },
+    {
+     "file": "work/disputes/050/L09_d3.jpg",
+     "astra": "",
+     "fable": "[del:"
+    },
+    {
+     "file": "work/disputes/050/L09_d4.jpg",
+     "astra": "di bruggia",
+     "fable": "dibruggia"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Vendunsi lane a chiovi(?) che chiodi 54 sono uno saccho che ssene(?) fa due pocchi(?)",
+    "fable": "Vendonsi lane achiovj ch(e) chiovj 54(?) sono uno saccho chessenefa(?) due poche"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The last digit in 54 has a loop and a cross stroke. The last word could read ponchi. The preceding line's final stroke descends through it.",
+    "fable": "number: first digit 5 certain, second looks like this hand's 4 (loop with crossed tail), not the z-shaped 2 — '54' (52 expected); 'chessenefa' = che se ne fa; alt. 'chessi mette i(n)'"
+   },
+   "htr": "U andeuisi lome achioni cheichilbi se sono uno sanho ceffanesa dic poche",
+   "agreement": 0.937,
+   "diffs": [
+    {
+     "astra": "Vendunsi",
+     "fable": "Vendonsi"
+    },
+    {
+     "astra": "a",
+     "fable": "achiovj ch(e)"
+    },
+    {
+     "astra": "che chiodi",
+     "fable": ""
+    },
+    {
+     "astra": "che ssene(?) fa",
+     "fable": "chessenefa(?)"
+    },
+    {
+     "astra": "pocchi(?)",
+     "fable": "poche"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L10_d1.jpg",
+     "astra": "Vendunsi",
+     "fable": "Vendonsi"
+    },
+    {
+     "file": "work/disputes/050/L10_d2.jpg",
+     "astra": "a",
+     "fable": "achiovj ch(e)"
+    },
+    {
+     "file": "work/disputes/050/L10_d3.jpg",
+     "astra": "che chiodi",
+     "fable": ""
+    },
+    {
+     "file": "work/disputes/050/L10_d4.jpg",
+     "astra": "che ssene(?) fa",
+     "fable": "chessenefa(?)"
+    },
+    {
+     "file": "work/disputes/050/L10_d5.jpg",
+     "astra": "pocchi(?)",
+     "fable": "poche"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Alle 12 dinghilterra sono chan(n)e 5 di genova",
+    "fable": "J alle(?) 12 dinghilterra sono chan(n)e 5 digienova"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.6
+   },
+   "notes": {
+    "fable": "after large initial J: 'lle'/'lla' with trailing stroke, no lb cross-bar (= alle, ells?); 'chan(n)e' has overarching abbreviation stroke as in line 37, alt. 'chome'; '5' is the G-shaped 5 of this hand"
+   },
+   "htr": "le ii dnchiltarra sonõ chꝯm̃t q agimola",
+   "agreement": 0.952,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "J"
+    },
+    {
+     "astra": "di genova",
+     "fable": "digienova"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L11_d1.jpg",
+     "astra": "",
+     "fable": "J"
+    },
+    {
+     "file": "work/disputes/050/L11_d2.jpg",
+     "astra": "di genova",
+     "fable": "digienova"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Trasi di londra e dinghilterra lani fini / peliccerie(?) / pan(n)i di s[...] / e di",
+    "fable": "Trasi dilondra edinghilterra lanj finj / pilicceria(?) / pan(n)j disex(?) / nel(?)"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Last cloth designation is very tightly joined, possibly saz or suz. The phrase continues with londra in 13.",
+    "fable": "'lanj' ends in descender (lane); 'disex' = d + long s + e + x (di Sex/Essex?), alt. 'dasex'; last word 3 letters, 'nel' / 'ed' / 'cel' — continues with 'londra' on next line"
+   },
+   "htr": "⁊ iasi alondia eanchiltana, Lani fun, pilumauie, poi asex / ca",
+   "agreement": 0.873,
+   "diffs": [
+    {
+     "astra": "di londra e dinghilterra",
+     "fable": "dilondra edinghilterra"
+    },
+    {
+     "astra": "peliccerie(?)",
+     "fable": "pilicceria(?)"
+    },
+    {
+     "astra": "di s[...]",
+     "fable": "disex(?)"
+    },
+    {
+     "astra": "e di",
+     "fable": "nel(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L12_d1.jpg",
+     "astra": "di londra e dinghilterra",
+     "fable": "dilondra edinghilterra"
+    },
+    {
+     "file": "work/disputes/050/L12_d2.jpg",
+     "astra": "peliccerie(?)",
+     "fable": "pilicceria(?)"
+    },
+    {
+     "file": "work/disputes/050/L12_d3.jpg",
+     "astra": "di s[...]",
+     "fable": "disex(?)"
+    },
+    {
+     "file": "work/disputes/050/L12_d4.jpg",
+     "astra": "e di",
+     "fable": "nel(?)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "londra / stagni / ottoni / e alle volte choiame(?) e sebo",
+    "fable": "londra / stagnj / ottonj / call[...]olte chojame(?) e ferro"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.45
+   },
+   "notes": {
+    "fable": "4th item unresolved: c-a-l-l-a/n-(tall loop+bowl: b/d/v)-o/e-c/i-l-t-e, e.g. 'callabolte' / 'calladeolte'; 'chojame' (cuoiame) fairly likely; 'ferro' fairly sure"
+   },
+   "htr": "londia /sioigni ottoni, eallabolte dodame ⁊ seuoo",
+   "agreement": 0.886,
+   "diffs": [
+    {
+     "astra": "e alle volte",
+     "fable": "call[...]olte"
+    },
+    {
+     "astra": "sebo",
+     "fable": "ferro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L13_d1.jpg",
+     "astra": "e alle volte",
+     "fable": "call[...]olte"
+    },
+    {
+     "file": "work/disputes/050/L13_d2.jpg",
+     "astra": "sebo",
+     "fable": "ferro"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "Mettunsi spezierie dogni ragione / allume di rocho(?) e minuto / cho",
+    "fable": "Mettonvisi spezierie dognj ragione / allume dirocho(?) e dj(?) minuto / cho"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The letters between allume and ocho overlap a descender. The last word continues as toni in 15.",
+    "fable": "'di rocho' has a blot on r; 'e dj minuto' — the small word after 'e' looks like 'oj'/'dj'; word 'cho|toni' split over line end"
+   },
+   "htr": "M ettauise sgeiicune dogni chasione, allume adtorho lozmnto, cho",
+   "agreement": 0.934,
+   "diffs": [
+    {
+     "astra": "Mettunsi",
+     "fable": "Mettonvisi"
+    },
+    {
+     "astra": "",
+     "fable": "dirocho(?) e"
+    },
+    {
+     "astra": "rocho(?) e",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L14_d1.jpg",
+     "astra": "Mettunsi",
+     "fable": "Mettonvisi"
+    },
+    {
+     "file": "work/disputes/050/L14_d2.jpg",
+     "astra": "",
+     "fable": "dirocho(?) e"
+    },
+    {
+     "file": "work/disputes/050/L14_d3.jpg",
+     "astra": "rocho(?) e",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "toni / ghuado / charte / e biancha(?)",
+    "fable": "toni / ghuado / charte(?) / e biancha(?)"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Continues cho from 14. The last stroke extends into box 16.",
+    "fable": "'charte' or 'charta'; last word b-i-a-n(?)-ch-a, possibly 'biacha' (biacca)"
+   },
+   "htr": "tomi / ohnado, chorrte, e bionchie",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "No separate text. Box 16 contains only the end of the flourish from 15.",
+    "fable": "no text: fragment box contains only the tail flourish of the last word of line 15"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "+ Alessandria degitto",
+    "fable": "+ Alissandria degitto"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.95
+   },
+   "notes": {
+    "fable": "section heading"
+   },
+   "htr": "I Ilissandia, dgnto",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "Alessandria",
+     "fable": "Alissandria"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L17_d1.jpg",
+     "astra": "Alessandria",
+     "fable": "Alissandria"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "In alessandria a ppiu pesi chome partitamente ap(re)sso diremo",
+    "fable": "Jnalissandria appiu pesi chome partitamente apresso ch(e)(?) diremo"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Two joined p shapes after a. A dark stroke crosses the start of the final verb.",
+    "fable": "'apresso' and following sign in paler ink; sign between 'apresso' and 'diremo' is a small looped abbreviation ('ch(e)' or 'q(ui)'); 'diremo' retraced darker"
+   },
+   "htr": "I nalessandua appui pese home partitamente aꝑesso ꝯctamo",
+   "agreement": 0.931,
+   "diffs": [
+    {
+     "astra": "In alessandria a ppiu",
+     "fable": "Jnalissandria appiu"
+    },
+    {
+     "astra": "",
+     "fable": "ch(e)(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L18_d1.jpg",
+     "astra": "In alessandria a ppiu",
+     "fable": "Jnalissandria appiu"
+    },
+    {
+     "file": "work/disputes/050/L18_d2.jpg",
+     "astra": "",
+     "fable": "ch(e)(?)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Pepe vi si vende ad un peso si chiama sporta / torna in vinegia gharbe",
+    "fable": "Pepe sivende aunpeso sichiama sporta / torna i(n) vinegia gharbe"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Gharbe continues with llata in 20.",
+    "fable": "last word split: 'gharbe|llata' continues on line 20"
+   },
+   "htr": "cy opa uisiuande aonpefo sichhama sponta, touna Iomnegia sharibe",
+   "agreement": 0.938,
+   "diffs": [
+    {
+     "astra": "vi si vende ad un peso si chiama",
+     "fable": "sivende aunpeso sichiama"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L19_d1.jpg",
+     "astra": "vi si vende ad un peso si chiama",
+     "fable": "sivende aunpeso sichiama"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "llata detta sporta lb 670 e torna in genova gharbellata lb 666 2/3",
+    "fable": "llata detta sporta lb 670 e torna i(n) gienova gharbellata lb 666 2/3"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Continues gharbe from 19. The denominator 3 extends down to 21.",
+    "fable": "'670': middle digit is 7-shaped (compare 170 in line 34), not the c-topped 5; 2/3 written 2 over 3"
+   },
+   "htr": "bata detta sporta libibio etaina Iosiioba shuiellata lisbll",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L20_d1.jpg",
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "In alessandria q(u)asi ogni spezieria grossa vi si vende a cha(n)tare forfore(?)",
+    "fable": "Jn nalessandria quasi ognj spezieria grossa sivende achantare forfori"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The first syllable of chantare is compressed. The final e of forfore is indistinct.",
+    "fable": "the '3' above 'forfori' belongs to the fraction 2/3 of line 20"
+   },
+   "htr": "Iy nolesseindria gasi ogui speueria trossa uisi uande achatare forfore",
+   "agreement": 0.942,
+   "diffs": [
+    {
+     "astra": "alessandria",
+     "fable": "nalessandria"
+    },
+    {
+     "astra": "vi si vende a cha(n)tare forfore(?)",
+     "fable": "sivende achantare forfori"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L21_d1.jpg",
+     "astra": "alessandria",
+     "fable": "nalessandria"
+    },
+    {
+     "file": "work/disputes/050/L21_d2.jpg",
+     "astra": "vi si vende a cha(n)tare forfore(?)",
+     "fable": "sivende achantare forfori"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "Torna il detto chantare in genova lb 133 1/3 e a vinegia lb 146",
+    "fable": "Torna ildetto chantare i(n) gienova lb 133 1/3 e avinegia lb 140"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "1/3 written 1 over 3"
+   },
+   "htr": "torna Ildeto hantare Ipianela lib̃ Liz eoi uinegia ls iqo",
+   "agreement": 0.958,
+   "diffs": [
+    {
+     "astra": "il detto",
+     "fable": "ildetto"
+    },
+    {
+     "astra": "genova",
+     "fable": "gienova"
+    },
+    {
+     "astra": "a vinegia",
+     "fable": "avinegia"
+    },
+    {
+     "astra": "146",
+     "fable": "140"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L22_d1.jpg",
+     "astra": "il detto",
+     "fable": "ildetto"
+    },
+    {
+     "file": "work/disputes/050/L22_d2.jpg",
+     "astra": "genova",
+     "fable": "gienova"
+    },
+    {
+     "file": "work/disputes/050/L22_d3.jpg",
+     "astra": "a vinegia",
+     "fable": "avinegia"
+    },
+    {
+     "file": "work/disputes/050/L22_d4.jpg",
+     "astra": "146",
+     "fable": "140"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Torna in messina a peso sottile r° 53",
+    "fable": "Torna i(n) messina apeso sottile r° 53"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "porna Insessina apeso sottile e S",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "a peso",
+     "fable": "apeso"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L23_d1.jpg",
+     "astra": "a peso",
+     "fable": "apeso"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Torna in chostantinopoli a lb grossa lb 82 grosse e lb 100 grosse",
+    "fable": "Torna i(n) ghostantinopolj alb grossa lb 82 grosse . e lb 100 a(?) grossa"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "First grosse is faint. The last clause continues in 25.",
+    "fable": "'grosse' in paler ink; before final 'grossa' a small o/a-like letter joined to it"
+   },
+   "htr": "torna In shoscantinopoli abi grossa lib de giossie e di io ogrossie",
+   "agreement": 0.943,
+   "diffs": [
+    {
+     "astra": "chostantinopoli a lb",
+     "fable": "ghostantinopolj alb"
+    },
+    {
+     "astra": "",
+     "fable": "."
+    },
+    {
+     "astra": "grosse",
+     "fable": "a(?) grossa"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L24_d1.jpg",
+     "astra": "chostantinopoli a lb",
+     "fable": "ghostantinopolj alb"
+    },
+    {
+     "file": "work/disputes/050/L24_d2.jpg",
+     "astra": "",
+     "fable": "."
+    },
+    {
+     "file": "work/disputes/050/L24_d3.jpg",
+     "astra": "grosse",
+     "fable": "a(?) grossa"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "ffan(n)o lb 140 sottili // torna in napoli r° 40 che sono lb 101",
+    "fable": "ffan(n)o lb 140 sottilj // torna i(n) napolj r° 40 ch(e)sono lb 101(?)"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The middle digit of 140 has the cross stroke seen in 146 in 22. The final 101 is in heavier ink.",
+    "fable": "last number retraced in dark ink, middle digit blotted: 1-0/1-1 ('101' or '111')"
+   },
+   "htr": "ffornẽ dis̃ igo setili/ toena qn napoh ero hesono bib iet",
+   "agreement": 0.991,
+   "diffs": [
+    {
+     "astra": "che sono",
+     "fable": "ch(e)sono"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L25_d1.jpg",
+     "astra": "che sono",
+     "fable": "ch(e)sono"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "In alessandria si vende alchuna spezieria a c° di meno che torna in",
+    "fable": "Jn nalissandria sivende alchuna spezieria a c° dimene(?) ch(e)torna i(n)"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The sign with raised o is the same as in 36. The place name follows in 27.",
+    "fable": "'a c°' = a cento (same sign as line 36), could be read 'a r°'; 'dimene' final letter o/e (di mene)"
+   },
+   "htr": "ynalesscindua swonde alchuna Igerionia, acͦ dimono chetorna ar",
+   "agreement": 0.938,
+   "diffs": [
+    {
+     "astra": "alessandria si vende",
+     "fable": "nalissandria sivende"
+    },
+    {
+     "astra": "di meno che torna",
+     "fable": "dimene(?) ch(e)torna"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L26_d1.jpg",
+     "astra": "alessandria si vende",
+     "fable": "nalissandria sivende"
+    },
+    {
+     "file": "work/disputes/050/L26_d2.jpg",
+     "astra": "di meno che torna",
+     "fable": "dimene(?) ch(e)torna"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "genova lb 250 // in vinegia lb 264 // in chostantinopoli lb 155 i(n) 156",
+    "fable": "gienova lb 250 // i(n) vinegia lb 264 // i(n) ghostantinopolj lb 155 i(n) 156"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.88
+   },
+   "notes": {},
+   "htr": "orianoba ls iso ꝰ abmnegia l̃ib ibe , In ghostom tinopoli li iss ⁊igo",
+   "agreement": 0.976,
+   "diffs": [
+    {
+     "astra": "genova",
+     "fable": "gienova"
+    },
+    {
+     "astra": "chostantinopoli",
+     "fable": "ghostantinopolj"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L27_d1.jpg",
+     "astra": "genova",
+     "fable": "gienova"
+    },
+    {
+     "file": "work/disputes/050/L27_d2.jpg",
+     "astra": "chostantinopoli",
+     "fable": "ghostantinopolj"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Vendensi q(u)asi ogni chosa che vi si mette a chantare gerui(?) salvo chose",
+    "fable": "Vendonsi quasi ognj chosa chela(?) simette achantare gieruj salvo(?) chose"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The name of the weight recurs in 29. The phrase ends with sottili there.",
+    "fable": "'chela simette' (che là si mette): letters after 'ch' = e-l-o/a; 'salvo' has round s with entry stroke (as 'sono' in line 37), alt. 'daltro'; last word 'chose' (ch with looped descender), not 'peso'"
+   },
+   "htr": "u andenisi ꝗsi ogui chosa chalisimete a chantare giouni Dolluo chose",
+   "agreement": 0.926,
+   "diffs": [
+    {
+     "astra": "Vendensi",
+     "fable": "Vendonsi"
+    },
+    {
+     "astra": "che vi si mette a chantare gerui(?)",
+     "fable": "chela(?) simette achantare gieruj"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L28_d1.jpg",
+     "astra": "Vendensi",
+     "fable": "Vendonsi"
+    },
+    {
+     "file": "work/disputes/050/L28_d2.jpg",
+     "astra": "che vi si mette a chantare gerui(?)",
+     "fable": "chela(?) simette achantare gieruj"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "sottili // torna detto chantare gerui(?) in genova lb 300 // in vinegia",
+    "fable": "sottilj // torna detto chantare gieruj i(n) gienova lb 300 // i(n) vinegia"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The last a has a long stroke ending in box 30. The amount follows in 31.",
+    "fable": "line slopes downward to the right"
+   },
+   "htr": "fettili / torna detto chontare giorni In sienooa lis poo / qn uinecria",
+   "agreement": 0.983,
+   "diffs": [
+    {
+     "astra": "gerui(?)",
+     "fable": "gieruj"
+    },
+    {
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L29_d1.jpg",
+     "astra": "gerui(?)",
+     "fable": "gieruj"
+    },
+    {
+     "file": "work/disputes/050/L29_d2.jpg",
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "No separate text. Box 30 contains only the end of the flourish from 29.",
+    "fable": "no text: fragment box holds only the end flourish of 'vinegia' (line 29)"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "lb 318 // in chostantinopoli lb 190 grosse // in messina cant(ara)(?) 1 r° 15 // in",
+    "fable": "lb 318 // i(n) ghostantinopolj lb 190 grosse // i(n) messina cant(ar)j(?) 1 r° 15 // i(n)"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The unit before 1 is compact, possibly cantari. The last in goes with napoli in 32.",
+    "fable": "word after 'messina' abbreviated with stroke (c/r-a-n-t-t-j: cantari/cantare)"
+   },
+   "htr": "ss ris/ Iyssostantinopoli lis igo gose ⁊ Iy missina conmi , e ic dn",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "chostantinopoli",
+     "fable": "ghostantinopolj"
+    },
+    {
+     "astra": "cant(ara)(?)",
+     "fable": "cant(ar)j(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L31_d1.jpg",
+     "astra": "chostantinopoli",
+     "fable": "ghostantinopolj"
+    },
+    {
+     "file": "work/disputes/050/L31_d2.jpg",
+     "astra": "cant(ara)(?)",
+     "fable": "cant(ar)j(?)"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "napoli r° 112 che sono lb 281 // e in p(ro)venza charriche(?) 1ª che sono q(u)intali 3",
+    "fable": "napolj r° 112 ch(e)sono lb 281 // e i(n) provenza(?) charicha ja ch(e)sono q(ui)ntalj 3"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "A small raised a above the single descending numeral after charriche.",
+    "fable": "place-name p(looped)-r-o-v-e-n-z-a; 'j' with superscript a (= una); 'charicha' or 'chariche'"
+   },
+   "htr": "napoh eͦ ur cesono Rã ⁊ si / ⁊ oipioucngi charriche i chesono quitomn ⁊",
+   "agreement": 0.959,
+   "diffs": [
+    {
+     "astra": "che sono",
+     "fable": "ch(e)sono"
+    },
+    {
+     "astra": "charriche(?) 1ª che sono",
+     "fable": "charicha ja ch(e)sono"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L32_d1.jpg",
+     "astra": "che sono",
+     "fable": "ch(e)sono"
+    },
+    {
+     "file": "work/disputes/050/L32_d2.jpg",
+     "astra": "charriche(?) 1ª che sono",
+     "fable": "charicha ja ch(e)sono"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Il chantare lendi(?) dalessandria torna in chostantinopoli a peso grosso lb",
+    "fable": "Jl chantare leuedj(?) dalissandria torna i(n) ghostantinopolj apeso grosso lb"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The short word after chantare has an unclear group of minims and a loop with a descending tail, possibly ledi. The lb amount starts 34.",
+    "fable": "'leuedj' (cantaro leuedi): l-e-u-e-d-j, minims ambiguous (lauedj/lunedj)"
+   },
+   "htr": "tlehantare lanq dalessandua tornai oz chostantinopoli apeso grossio lil",
+   "agreement": 0.943,
+   "diffs": [
+    {
+     "astra": "lendi(?) dalessandria",
+     "fable": "leuedj(?) dalissandria"
+    },
+    {
+     "astra": "chostantinopoli a peso",
+     "fable": "ghostantinopolj apeso"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L33_d1.jpg",
+     "astra": "lendi(?) dalessandria",
+     "fable": "leuedj(?) dalissandria"
+    },
+    {
+     "file": "work/disputes/050/L33_d2.jpg",
+     "astra": "chostantinopoli a peso",
+     "fable": "ghostantinopolj apeso"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "120 // in messina d(i) sottile r° 74 1/2(?) // in napoli lb 165 i(n) 170 // e in pro",
+    "fable": "120 // i(n) messina disottile(?) r° 74(?) 1/2(?) // i(n) napolj lb 165 i(n) 170 // e i(n) pro"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Only a short vertical stroke is clear below the fraction bar after 74. Pro continues in 35.",
+    "fable": "'disottile': d + sottile (al sottile?); second digit after 7 has a cross-tick like this hand's 4, could be 9 (74/79); fraction 1 over short stroke (1/2?); last word 'pro' continues 'venza' on line 35 (alt. reading 'gero')"
+   },
+   "htr": "rro / Anmissina deisettile iͦ ⁊q + Anapoli lal ibe acyo R n ꝑro",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "d(i) sottile",
+     "fable": "disottile(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L34_d1.jpg",
+     "astra": "d(i) sottile",
+     "fable": "disottile(?)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "venza q(u)intali(?) 1° r° 47 i(n) 48",
+    "fable": "venza q(ui)ntalj j r° 47 i(n) 48"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Continues pro from 34. The ending of the unit before 1° is very compressed.",
+    "fable": "first word completes 'pro|venza' (v-e-n-z-a, alt. 'ronza'); 'j' with superscript o (= uno)"
+   },
+   "htr": "uonia quia sͦ ec .7 d 48",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "1°",
+     "fable": "j"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L35_d1.jpg",
+     "astra": "1°",
+     "fable": "j"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "In alessandria si vendono tele e chaneboni(?) a c° di pichi e c° pichi",
+    "fable": "Jn nalissandria sivendono tele e chanevaccj(?) a c° dipichi e c° pichi"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The loop in the second textile name could be d rather than b. Both c° signs are a downstroke with a long horizontal and raised o.",
+    "fable": "'chanevaccj' (canovacci): ch-a-n-e/o-v-a-cc-j; c° = cento"
+   },
+   "htr": "n nalessondua siuandeono tele Rchaneuoni acͦ apucchi e cͦ purh ",
+   "agreement": 0.916,
+   "diffs": [
+    {
+     "astra": "alessandria si vendono",
+     "fable": "nalissandria sivendono"
+    },
+    {
+     "astra": "chaneboni(?)",
+     "fable": "chanevaccj(?)"
+    },
+    {
+     "astra": "di pichi",
+     "fable": "dipichi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L36_d1.jpg",
+     "astra": "alessandria si vendono",
+     "fable": "nalissandria sivendono"
+    },
+    {
+     "file": "work/disputes/050/L36_d2.jpg",
+     "astra": "chaneboni(?)",
+     "fable": "chanevaccj(?)"
+    },
+    {
+     "file": "work/disputes/050/L36_d3.jpg",
+     "astra": "di pichi",
+     "fable": "dipichi"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "sono in genova chan(n)e 24",
+    "fable": "sono i(n) gienova chan(n)e 24"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'sono' with round s and entry stroke; 'chan(n)e' with abbreviation arc"
+   },
+   "htr": "dono dy senoua chomen ⁊q",
+   "agreement": 0.979,
+   "diffs": [
+    {
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/050/L37_d1.jpg",
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ]
+  }
+ ]
+}

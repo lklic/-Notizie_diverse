@@ -1,0 +1,110 @@
+{
+  "page": "013",
+  "reviewer": "fable-5.2",
+  "changes": [
+    {
+      "n": 3,
+      "old": "Le ciento chan(n)e di gienova di chanovaci(?) torna in barzalona da 153 i(n) 155 cha",
+      "new": "Le ciento chan(n)e di gienova di chanovacci torna in barzalona da 153 i(n) 155 cha",
+      "conf": 0.9,
+      "why": "Stroke count: after the tall v (looped ascender + its own bowl on the right) comes the closed bowl of a and then four strokes, the last drawn far below the line (feet at x=1640, 1663, 1680, 1702 of the full image). That is stem of a + c + c + long i, the -acci of HAND §2.7/§6 (bowl + four strokes, last one descending), not -aci, which would have three. Same outline as chanovacci 024:39 and 026:52; concordance chanovacci x15 against this single chanovaci(?). Sense: the 10-palm canvas canna of l.4."
+    },
+    {
+      "n": 9,
+      "old": "La chassa dell oro filato e honcie(?) 60 d oro e in barzalona torna onc(ie) 54",
+      "new": "La chassa dell oro filato e honcie 60 d oro e in barzalona torna onc(ie) 54",
+      "conf": 0.86,
+      "why": "The sign before it is the full barred epsilon-e (HAND §4.8 form 2), and the h starts with its own looped ascender: there is no c tick between them, so not ch(e) oncie. After the h: an open bowl and exactly four minims before the long-tongued e (feet at x=1403, 1428, 1447, 1474), the count HAND §2.7 gives for oncie (o + four minims + e); channe would need five strokes after the bowl (compare channe in l.5). The scribe has hogni beside ogni (HAND §5). Arithmetic agrees: 60 x 10 2/3 / 12 = 53 1/3, text 54."
+    },
+    {
+      "n": 12,
+      "old": "Il chantare(?) di gienova e qui in barzalona q(u)intare 1 1/8 che q 56 [del: [...]] ruo(?)",
+      "new": "Il chantare di gienova e qui in barzalona q(u)intare 1 1/8 che q 56 [del: [...]] ruo(?)",
+      "conf": 0.88,
+      "why": "Count after the h: a small bowl and three strokes before the crossed t, i.e. a (bowl + stem) + n, HAND §2.1 (three strokes = an); chentare would leave two. Concordance: chantare x45, no chentare anywhere. The equation is that of the Genoese chantare: by l.17 it is 150 lb, by l.7 100 Genoese lb = 3 rove = 78 lb of Barcelona, so 117 lb = 1 1/8 quintals of 104 lb, exactly the figure written. ruo(?) is left marked, see checked."
+    },
+    {
+      "n": 14,
+      "old": "richo in nave p(er) barzalona da x(?) p(er) c(ent)o chon provigioni",
+      "new": "richo in nave p(er) barzalona da x p(er) c(ent)o chon provigioni",
+      "conf": 0.92,
+      "why": "The sign is the scribe's roman x: a stroke from the upper left, a closed loop at the upper right and a long lower return to the right, identical to the exemplars roman_012_12_x and roman_026_60_x (HAND §3). His 2 has no loop: compare 20 in the line above, 62 in l.26, and num-2_035_80_2, num-2_005_29_2. The same cost formula with x is at 012:12."
+    },
+    {
+      "n": 20,
+      "old": "Agnielline(?) an(n)o di spesa a gienova p(er) lo detto modo 10 p(er) c(ent)o",
+      "new": "Agnielline an(n)o di spesa a gienova p(er) lo detto modo 10 p(er) c(ent)o",
+      "conf": 0.93,
+      "why": "The doubt was the initial only. The same initial (tall stem, cross-stroke at mid-height, large loop returning from the foot on the left) opens the same word at 016:16 (Agnielline vi sono) and 028:79 (Agnielline di fiandra), both settled without a mark; it is the A of HAND §2.14 (tall looped stroke with a cross-tick), not the J-shaped I of ll.12 and 17, whose bar lies at the top. The rest is g, two minims, i, e, two tall ll loops, i, n, e with drawn-out tongue. Concordance: Agnielline x5 elsewhere."
+    },
+    {
+      "n": 21,
+      "old": "Oro filato a di spesa a gienova insino charicho in nave s 20 i(n) s 25 g(?) la",
+      "new": "Oro filato a di spesa a gienova insino charicho in nave s 20 i(n) s 25 g(ienovin)i la",
+      "conf": 0.85,
+      "why": "The sign after s 25 is a low sigma-shaped g with a short oblique tick raised to its right. The identical sign follows the identical amount on leaf 039 (039:12, 039:17, 039:43 'ff di s 25 g(ienovin)i'), where it is settled as g(ienovin)i; compare also g(ienov)a with raised a at 039:9 and throughout 055. It is not g° (grossi), whose raised mark is a closed ring (sign-g-o exemplars). Sense: the Genoa charge is in soldi of genovini, set against 'di barzalonesi la chassa' for the Barcelona charge in ll.22-23."
+    },
+    {
+      "n": 22,
+      "old": "chassa e in barzalona tra nolo gienerale e p(er) navaggio(?) s 16 1/2 in tutto fl uno e",
+      "new": "chassa e in barzalona tra nolo gienerale e p(er) navaggio(?) s 16 1/2 in tutto ff uno e",
+      "conf": 0.85,
+      "why": "Florin sign: two descending shafts on one shared bar, the first with a looped head, the second with a smaller head at the bar and a long swash. This is the ff of HAND §4.5 (exemplars sign-ff_033_20_ff, sign-ff_010_12_ff), printed ff 387 times in the book; fl survived only on this leaf after the same correction on 018. Initial ff of ffarlo (l.24) is the same pair of shafts without the looped head. navaggio(?) kept, see checked."
+    },
+    {
+      "n": 26,
+      "old": "E p(er) via di maiolicha insino in chasa da s 62 i(n) 63 p(er) fl c(ent)o di gienova",
+      "new": "E p(er) via di maiolicha insino in chasa da s 62 i(n) 63 p(er) ff c(ent)o di gienova",
+      "conf": 0.85,
+      "why": "Same florin sign as in l.22: crossed first shaft with looped head and a second looped shaft on the same bar, running into c(ent)o (HAND §4.5, sign-ff_033_20_ff). The rate now checks: at s 25 g(ienovin)i to the florin (039:12, 17, 43) s 62 i(n) 63 per ff 100 is 2 1/2 per cent, a plausible charge for the Majorca route and an answer to the translator's doubt."
+    },
+    {
+      "n": 29,
+      "old": "e l duchato vale 12 charlini e un o(n)cia fl cinque",
+      "new": "e l duchato vale 12 charlini e un o(n)cia ff cinque",
+      "conf": 0.82,
+      "why": "Same sign as in ll.22 and 26, here partly blotted: looped head on the first shaft, shared bar, second smaller looped shaft descending (HAND §4.5 ff). The arithmetic (30 tari x 2 charlini / 12 = 5) is unaffected."
+    },
+    {
+      "n": 30,
+      "old": "La chan(n)a di palermo e chan(n)e 1 1/3 di barzalona e l padno di barzalona de tirare(?) ca[...]",
+      "new": "La chan(n)a di palermo e chan(n)e 1 1/3 di barzalona e l padno di barzalona de tirare ca[...]",
+      "conf": 0.85,
+      "why": "Between the crossed t and the bowl of a there are three strokes: one plain minim (i) and the two-stroke r (v-stroke + hook, HAND §2.4); trarre/trare would leave only the r. Then a, a second two-stroke r and e with a long tongue. The same word is settled at 029:62 (da tirare balestro). Sense: the Barcelona cloth must stretch to (measure) ca[...] 12. ca[...] stays: the blot after ca hides the rest."
+    },
+    {
+      "n": 32,
+      "old": "Il quintari a palerm\\o\\ [del: [...]] e r° 100 e quintari 1 3/5 e a barzalona una",
+      "new": "Il q(u)intari a palerm\\o\\ [del: [...]] e r° 100 e q(u)intari 1 3/5 e a barzalona una",
+      "conf": 0.93,
+      "why": "Notation slip in the merged text: both words have the crossed q followed by only three minims (i, n) before t, with no u written, exactly as q(u)intare in ll.12 and 17 (HAND §2.12). The arbiter's own note on this line says they are to be printed q(u)intari; the text had been left as quintari."
+    }
+  ],
+  "checked": [
+    "L1-2. Folio sign c 6 and the heading + Gienova chon barzalona: as read.",
+    "L3. ciento = c + five strokes before t (HAND §2.7). 153 and 155: sigma 5s, the first figure ends in the 3 with second bend and tail, the second in a sigma 5. Not emended to the 150 that 135 x 10/9 would give.",
+    "L4-6. palmi 10 and palmi 9; channe (full, no bar) against chan(n)e/chan(n)a with bar; 135 with tailed 3; 1 7/20 with 7 over 20. 135 per 100 = 1 7/20 holds.",
+    "L7-8. r° 3 //; oncie 15 1/3 i(n) 1/2: the first denominator is the stepped 3, the second fraction is the half sign. Check: 100 Genoese lb = 78 lb of Barcelona, so one Barcelona lb = 15.38 Genoese oncie, between 15 1/3 and 15 1/2.",
+    "L9. dell oro, d oro, onc(ie) 54 (sigma 5 + barred 4): as read.",
+    "L10-11. marchio twice (concordance outlier against marcho): the i is written both times, with its dot in l.10; p(er) marcho at the end of l.11 has no i. jª, 10 2/3, onc(ie) 9 followed by the slash (no half sign, unlike l.15), d 2. 8 x 12 / 10 2/3 = 9 holds.",
+    "L12. q(u)intare (crossed q + three minims), 1 1/8 with retraced 8, q 56 (sigma 5, 6). ruo(?) kept with its mark: the letters are r (same hooked form as in richo, l.14) + two minims + o, and with togli of l.13 it reads ruo|togli = ruotogli (rotoli) due, as the translator suggests; the cancelled group before it has a small raised ring above the blot, which would suit a cancelled r° rewritten as a word. But ruotogli is not attested elsewhere in the book (ruotoli x5, ruotolo x6), so the mark stays. The deletion itself is unreadable.",
+    "L13. togli (t, o, bowl-g + tall l + descending i, the gl ligature of vuogli l.11; concordance outlier, genuine). tornano = bowl + three strokes + o. q 63 r° 3 lb 20: 63 with tailed 3, r° 3, lb retraced/blotted on the b, 20 with flat 2. tra: t + short hooked r + a, the same outline as tra nolo in l.22; kept against the expected 'a di spesa'. Arithmetic still does not close: 56 chantara and 2 rotoli x 1 1/8 = 63 quintals and about 2 lb, not 63 r° 3 lb 20 (= 56.84 chantara); the entry may record an actual weighing ('che' = for), since 63.94 / 56.02 = 1.14.",
+    "L14. richo, in nave, p(er) barzalona, p(er) c(ent)o (c + raised ring), chon provigioni written in full with the low looped g.",
+    "L15. O oncie 9 1/2: the initial is the O with inner stroke of l.21 (Oro) and HAND §2.14, followed by oncie in full; it can be the conjunction o ('or', as o vuogli in l.11), so nothing is repeated. The half sign after 9 is clear; kept beside the bare 9 of l.11.",
+    "L16-17. I|l q(u)intare; de fare with the tongue of e into f; q j° di lb 150 (1, sigma 5, 0; lb retraced); netta di tara.",
+    "L18-19. Seta with barred S; chol nolo e provigioni (pro written out); vendute with final e; 6 1/2 p(er) c(ent)o.",
+    "L20. an(n)o with bar; 10 p(er) c(ent)o in Arabic figures.",
+    "L21. s 20 i(n) s 25: soldi sign twice, barred i between, flat 2s, sigma 5.",
+    "L22-23. navaggio(?) kept. The letters are tironian e, p(er) (stroke looping through the descender), n, a, tall v/b (looped ascender + bowl), a, two g loops below the line, i, o: no long s (so not passaggio) and no d (so not pedaggio). nabaggio is graphically the same; the word is unidentified. s 16 1/2 (6 with curled head, half sign); uno e | mezzo di barzalonesi. s 16 1/2 at 11 s = ff 1 1/2 holds.",
+    "L24-25. A ffarlo venire (concordance outlier venire: low v, e, n, i, r, e: genuine); p(er) da monpolieri o da nizza; 6 1/2 in 2/3 (in written with the J-shaped I, not the barred i; 2 over stepped 3).",
+    "L26. s 62 i(n) 63: flat-footed 2, tailed 3.",
+    "L27-29. cicilia; tari 30 (tailed 3), 2 charlini, charlino (final o: genuine singular, concordance outlier), 10 grani, 12 charlini, un o(n)cia with bar, cinque written with its u.",
+    "L30. 1 1/3 with stepped 3 (Palermo canna 2.06 m / Barcelona cana 1.555 m = 1.33). padno: p, a, round d with the ascender bent back over the bowl, n, o; written so, sense panno, not emended.",
+    "L31. conf 0.8 line read again: underlined 12, ch a di tara usata (low initial u, long s, a, t, a; concordance outlier against vista: genuine), r° j° p(er) pezza. No change.",
+    "L32-33. palerm with raised o over the blot; the deleted group is unreadable; r° 100; 1 3/5 (3 over sigma 5); una | charicha di r° 12 di barzalona. Palermo cantaro 79.3 kg x 1 3/5 = 127 kg against a carica of 12 rove = 312 lb = 125 kg.",
+    "L34. van(n)o kept: the long stroke over it runs into the J-shaped I of in and may be only that letter's entry stroke (vano); pan(n)i has its own wavy bar.",
+    "L36-38. fargli twice (two-stroke r, no e); misurare (concordance outlier, genuine); gra(ni) 4 (loop + bar), gra(ni) 3, grani 10, gra(ni) 5, grani 5 balla; senseria.",
+    "L39-40. di doghana 3 p(er) c(ent)o; no(n) v e; / e chatalani fra|nchi di tutti e diritti (chatalani and the fragment nchi are concordance outliers only because of the line break and the rare word)."
+  ],
+  "note": "Eleven lines changed. Six are doubts removed on the evidence of the hand atlas and of other leaves (chanovacci, honcie, chantare, roman x, Agnielline, tirare); one resolves an unread sign (l.21 g(ienovin)i, the same sign after the same 's 25' as on leaf 039); three bring the florin sign into line with HAND §4.5 and the rest of the book (fl -> ff, ll.22, 26, 29: notation, not a different coin); one restores q(u)intari in l.32, which the arbiter's note prescribed but the text lacked. All numerals were read again and none changed. Still open: ruo(?) and the cancelled group in l.12 with the arithmetic of ll.12-13, tra in l.13, navaggio(?) in l.22, ca[...] at the end of l.30, van(n)o/vano in l.34. All crops were cut from work/full/013.jpg into /tmp/r013."
+}

@@ -1,0 +1,718 @@
+{
+ "page": "060",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 25,
+  "mean_agreement": 0.983,
+  "lines_identical": 11,
+  "n_diffs": 24
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "Anchora che lordine che bieta(?) no(n) potersi fare sichureta [del: [...]] a forestieri no(n)",
+    "fable": "Anchora che l'ordine che dicta no(n) potersi fare sichurta [del: [...]] a forestieri no(n)"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "The first letter of bieta has two loops, as in the medial b of grabato. The short cancellation before a is opaque. Marginal 13 is in box 2.",
+    "fable": "'dicta' could be 'detta'; a short word (one or two letters) is blotted out before 'a forestieri'. Words are run together in the original ('chelordine', 'nopotersi')."
+   },
+   "htr": "Anchora chelordint cheuuiota nõpotoisi fare sichurta ce coforestion nõ",
+   "agreement": 0.967,
+   "diffs": [
+    {
+     "astra": "bieta(?)",
+     "fable": "dicta"
+    },
+    {
+     "astra": "sichureta",
+     "fable": "sichurta"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L01_d1.jpg",
+     "astra": "bieta(?)",
+     "fable": "dicta"
+    },
+    {
+     "file": "work/disputes/060/L01_d2.jpg",
+     "astra": "sichureta",
+     "fable": "sichurta"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "13",
+    "fable": "13"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Marginal number for box 1. The box catches the end of the number, with the 1 visible to its left in the crop.",
+    "fable": "marginal item number; the box covers mainly the '3' (old z-shaped 3)"
+   },
+   "htr": "2",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "abbia luogho p(er) quella merchatantia che ssi chonducessino(?) o traessonsi(?) da pisa",
+    "fable": "abbia luogho p(er) quella marchatantia che ssi chonducessino o traessonsi di pisa"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The letters between d and ss are faint. The final i of traessonsi appears as a tick.",
+    "fable": "'chessichonducessino' written as one word with double long s"
+   },
+   "htr": "cibbia luogho ꝑ quella mouchoitauntia Sessichondunessino otrciessonst apist",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "merchatantia",
+     "fable": "marchatantia"
+    },
+    {
+     "astra": "da",
+     "fable": "di"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L03_d1.jpg",
+     "astra": "merchatantia",
+     "fable": "marchatantia"
+    },
+    {
+     "file": "work/disputes/060/L03_d2.jpg",
+     "astra": "da",
+     "fable": "di"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "14",
+    "fable": "14"
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Marginal number for box 5.",
+    "fable": "marginal item number"
+   },
+   "htr": "14",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Anchora che qualunque forestiero verra di nuobo da quin(?) in nanzi ad a",
+    "fable": "Anchora che qualunque forestiero venira(?) di nuovo da quinci innanzi ad a"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The q of quin is crossed. The last a begins abitare, continued in box 6.",
+    "fable": "'venira': v + about three minims + e/r + a, could be 'verra'/'vinera'; 'quinci' has a horizontal stroke through the q descender; 'innanzi' or 'inanzi'; the line ends 'ad a' and the word continues 'bitare' in the next line"
+   },
+   "htr": "Enchoua chequalunque fouestieuo uouuor anuooo daqunn In nanꝑi ador",
+   "agreement": 0.942,
+   "diffs": [
+    {
+     "astra": "verra",
+     "fable": "venira(?)"
+    },
+    {
+     "astra": "nuobo",
+     "fable": "nuovo"
+    },
+    {
+     "astra": "quin(?) in nanzi",
+     "fable": "quinci innanzi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L05_d1.jpg",
+     "astra": "verra",
+     "fable": "venira(?)"
+    },
+    {
+     "file": "work/disputes/060/L05_d2.jpg",
+     "astra": "nuobo",
+     "fable": "nuovo"
+    },
+    {
+     "file": "work/disputes/060/L05_d3.jpg",
+     "astra": "quin(?) in nanzi",
+     "fable": "quinci innanzi"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "bitare in pisa sia essente dogni gravezza p(er) tempo dan(n)i venti che nchomi(?)",
+    "fable": "bitare in pisa sia essente d'o(n)gni gravezza p(er) tempo d'an(n)i venti che chomi"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues the a in box 5. There is a stroke over the g group in dogni. The last word continues at the start of box 7.",
+    "fable": "continues 'a|bitare'; tilde over 'ogni' and arc over 'ani'; final word breaks 'chomi|nci' (could be 'chomin|ci')"
+   },
+   "htr": "bitoie inpisa sia essante. logni granera ꝑ toupo dani uont hechomi",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "dogni",
+     "fable": "d'o(n)gni"
+    },
+    {
+     "astra": "nchomi(?)",
+     "fable": "chomi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L06_d1.jpg",
+     "astra": "dogni",
+     "fable": "d'o(n)gni"
+    },
+    {
+     "file": "work/disputes/060/L06_d2.jpg",
+     "astra": "nchomi(?)",
+     "fable": "chomi"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "nci(?) il di che berra e p(er) questa chagione non possi essere grabato ne",
+    "fable": "nci il di che verra e p(er) questa chagione non possi essere gravato ne"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The opening group is compressed and ticked. Read with the end of box 6 as nchominci, possibly nchomini.",
+    "fable": "starts with the end of 'chominci'; 'il di' written 'Jld' with a stroke"
+   },
+   "htr": "mi Idi heueria e ꝑquesta chagione nonpossi essore grabats ne",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "berra",
+     "fable": "verra"
+    },
+    {
+     "astra": "grabato",
+     "fable": "gravato"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L07_d1.jpg",
+     "astra": "berra",
+     "fable": "verra"
+    },
+    {
+     "file": "work/disputes/060/L07_d2.jpg",
+     "astra": "grabato",
+     "fable": "gravato"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "in persona ne in beni ne egli ne sua famiglia sotto pena di lire .",
+    "fable": "in persona ne in beni ne egli ne sua famiglia sotto pena di lire"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The second of two separated points after lire is in box 9. No amount is legible between them.",
+    "fable": "'famiglia' written with gl+i fused (looks like 'famigha'); the amount after 'lire' is left blank"
+   },
+   "htr": "In persona na Iiibeni ne egli nesua famailia soto pona qlire.",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": ".",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L08_d1.jpg",
+     "astra": ".",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": ".",
+    "fable": "."
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "Second point at the end of the line in box 8.",
+    "fable": "fragment: only a dot in the blank left for the amount of the penalty (a second dot stands just before it); no number written"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Questo non sintenda p(er) passaggi ghabelle ordinarie",
+    "fable": "Questo non s'intenda p(er) passaggi ghabelle ordinarie"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "large initial Q; 'nonsintenda' written as one word"
+   },
+   "htr": "Questo nonsintanda ꝑ passoigqi chabelle ordinauia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "15",
+    "fable": "15"
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Marginal number for box 12.",
+    "fable": "marginal item number"
+   },
+   "htr": "15",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Anchora oltre a questo e sichuro p(er) tempo dan(n)i venti predetti da ogni",
+    "fable": "Anchora oltre a questo e sichuro p(er) tempo d'an(n)i venti p(re)detti da ogni"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.87
+   },
+   "notes": {
+    "astra": "The e and sichuro run together.",
+    "fable": "'p(re)detti': p with looped stroke through the descender, same sign as in line 17"
+   },
+   "htr": "Anchoua, oltie aquesto esichiio ꝓtonpo dañi uanti pedetti doiogni",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "debito oblighazione(?) o chontratto fatto in qualunque tempo innanzi",
+    "fable": "debito obrighagione o chontratto fatto in qualunque tempo innanzi"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "The small strokes after ob are close together. The final zi has a long descending flourish.",
+    "fable": "'obrighagione' (possibly 'obrigagione'); 'innanzi' or 'inanzi'"
+   },
+   "htr": "debito obrighasione occhonticitto faitto dn qualinique toupo In nongi",
+   "agreement": 0.968,
+   "diffs": [
+    {
+     "astra": "oblighazione(?)",
+     "fable": "obrighagione"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L13_d1.jpg",
+     "astra": "oblighazione(?)",
+     "fable": "obrighagione"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "a di xxj di dicenbre(?) dellan(n)o mille q(u)atrocento diciannobe(?) no[...] a[...]º p[...]º",
+    "fable": "adj xxj di dicenbre dell'an(n)o mille quatrocento dicenove cioe(?) a[...]° p(re)d[...]°"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Two looped x forms followed by a descending j. The month may read dicembre. The last three groups after the year are obscure, with small raised circles over the final two.",
+    "fable": "date checked twice: xxj, dicenbre, mille quatrocento dicenove. The last three words are hard: first is 'cioe' or 'noe'/'non'; second is 'a' + a tailed letter (h, or a hasty 'dj') + four minims with superscript o and a dash ('achum°', 'adj iiij°'?); third is p with abbreviation stroke + 8-shaped d + three minims and long j with superscript o ('p(re)d...mj°', perhaps 'p(re)d(etto) m°' or 'p(ro)ximo')"
+   },
+   "htr": "ois ꝑꝑi adcienbie. dellano mille qatrorianto dicitinoee noc Marcit puomiͦ",
+   "agreement": 0.866,
+   "diffs": [
+    {
+     "astra": "a di",
+     "fable": "adj"
+    },
+    {
+     "astra": "diciannobe(?) no[...] a[...]º p[...]º",
+     "fable": "dicenove cioe(?) a[...]° p(re)d[...]°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L14_d1.jpg",
+     "astra": "a di",
+     "fable": "adj"
+    },
+    {
+     "file": "work/disputes/060/L14_d2.jpg",
+     "astra": "diciannobe(?) no[...] a[...]º p[...]º",
+     "fable": "dicenove cioe(?) a[...]° p(re)d[...]°"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "E in qualunq(u)e luogho p(er) qualunque chagione chon scrittura o sanza publica",
+    "fable": "E in qualunq(u)e luogho p(er) qualunque chagione chon scrittura o sanza publicha"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "The q in the first qualunque is crossed. Marginal 16 is in box 16.",
+    "fable": "line opens with the E-shaped paragraph sign; first 'qualunque' has a stroke through the second q"
+   },
+   "htr": "Eonqualunge luogho ꝓqualunque choigione hon scutturor oscrara publicha",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "publica",
+     "fable": "publicha"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L15_d1.jpg",
+     "astra": "publica",
+     "fable": "publicha"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "16",
+    "fable": "16"
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Marginal number for box 15.",
+    "fable": "marginal item number"
+   },
+   "htr": "16",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "o pribata e p(er) questa chagione non puo essere molestato sotto pena preditta(?)",
+    "fable": "o privata e p(er) questa chagione non puo(?) essere molestato sotto pena p(re)detta"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The vowel after d in the last word is narrow, possibly predetta.",
+    "fable": "'nonpuo': p + two minim-like strokes + o, alternatives 'potro'/'pero'; a dot stands between 'o' and 'privata'"
+   },
+   "htr": "oprboiter eꝑquesta chasiene nonpuo essore molostato  doto pena ꝑ eatta",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "pribata",
+     "fable": "privata"
+    },
+    {
+     "astra": "preditta(?)",
+     "fable": "p(re)detta"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L17_d1.jpg",
+     "astra": "pribata",
+     "fable": "privata"
+    },
+    {
+     "file": "work/disputes/060/L17_d2.jpg",
+     "astra": "preditta(?)",
+     "fable": "p(re)detta"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "ne in persona ne in beni",
+    "fable": "ne in persona ne in beni"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.92
+   },
+   "notes": {},
+   "htr": "ne In psona ne Iboni",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "17",
+    "fable": "17"
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Marginal number for box 20.",
+    "fable": "marginal item number"
+   },
+   "htr": "17",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "E questo non sintenda p(er) quello si debesse(?) [del: [...]] ad alchuno fiorentino o sotto",
+    "fable": "E questo non s'intenda p(er) quello si dovesse [del: [...]] ad alchuno fiorentino o sotto"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "Possibly debbesse with two b forms. A small inked-out letter follows. Sotto continues with posto in box 21.",
+    "fable": "E-shaped paragraph sign; one blotted letter before 'ad alchuno'; 'sotto' continues 'posto' in the next line"
+   },
+   "htr": "E quosto nonsintanda ꝑquello silouesse. Dadalchuno fiorentino osott o",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "debesse(?)",
+     "fable": "dovesse"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L20_d1.jpg",
+     "astra": "debesse(?)",
+     "fable": "dovesse"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "posto del chomune di firenze",
+    "fable": "posto del chomune di firenze"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.93
+   },
+   "notes": {
+    "astra": "Completes sotto posto from box 20.",
+    "fable": "continues 'sotto|posto'"
+   },
+   "htr": "posto del comune d̾ ficanie",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "E tutte le predette chose si debbano intendere e hosserbare(?) a buona fede",
+    "fable": "E tutte le predette chose si debbano intendere e hosservare a buona fede"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "A loop with a long tail appears between e and osserbare. Marginal 18 is in box 23.",
+    "fable": "written 'ehosservare': the first letter could be c ('chosservare'); 'predette' written out in full"
+   },
+   "htr": "E tutte le predotte Iose fidebbono intandore. chosserbare abuona fele",
+   "agreement": 0.985,
+   "diffs": [
+    {
+     "astra": "hosserbare(?)",
+     "fable": "hosservare"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L22_d1.jpg",
+     "astra": "hosserbare(?)",
+     "fable": "hosservare"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "18",
+    "fable": "18"
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Marginal number for box 22.",
+    "fable": "marginal item number"
+   },
+   "htr": "18",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Sappiendo che tutto [del: e fa[...]] e fatto solenne mente p(er) gli opportuni chonsigli(?)",
+    "fable": "Sappiendo che tutto [del: eff[..]] e fatto solennemente p(er) li opportuni chonsigli"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The cancellation seems to start like the following e fatto. The last group could also read chonsoli.",
+    "fable": "large initial read as S (B-like shape with a bar), word 'Sappiendo' (alternative 'Rappurando'); struck word looks like 'effe'/'esse'; 'solenne mente' written as two parts with a dash between"
+   },
+   "htr": "Boppiando chetutto estr ofatto solonne mante ꝑoli opportuni chonfich",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "e fa[...]]",
+     "fable": "eff[..]]"
+    },
+    {
+     "astra": "solenne mente",
+     "fable": "solennemente"
+    },
+    {
+     "astra": "gli",
+     "fable": "li"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L24_d1.jpg",
+     "astra": "e fa[...]]",
+     "fable": "eff[..]]"
+    },
+    {
+     "file": "work/disputes/060/L24_d2.jpg",
+     "astra": "solenne mente",
+     "fable": "solennemente"
+    },
+    {
+     "file": "work/disputes/060/L24_d3.jpg",
+     "astra": "gli",
+     "fable": "li"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "del popolo e chomune di firenze",
+    "fable": "del popolo e chomune di firenze /"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.92
+   },
+   "notes": {
+    "fable": "closing slash after 'firenze'; rest of the page blank (bleed-through only)"
+   },
+   "htr": "delpopolo Ehomune ꝯ ꝯfuruy",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "/"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/060/L25_d1.jpg",
+     "astra": "",
+     "fable": "/"
+    }
+   ]
+  }
+ ]
+}

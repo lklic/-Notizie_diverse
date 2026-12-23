@@ -1,0 +1,35 @@
+{
+  "page": "055",
+  "reviewer": "fable-5.2",
+  "changes": [
+    {
+      "n": 17,
+      "old": "Da g(ienov)a a roma(?) di x vista e ssi p(er) averso",
+      "new": "Da g(ienov)a a [del: [...]] \\r\\oma di x vista e ssi p(er) averso",
+      "conf": 0.82,
+      "why": "Letterform and position. In roma on L10, 48, 55 and 75 the majuscule-form r stands on the line: its stem starts at ascender height and its foot drops about 15 px below the baseline. Here the whole letter (hooked stem and 2-shaped shoulder) stands above the x-height zone, its top about 77 px above the baseline against about 43 px in the other four, and both strokes end in a solid bar of ink about 60 px wide and one x-height tall that fills the baseline between a and oma. That bar is the same dense cancellation as on L15. So one or two letters were struck out on the line and r was added above; nothing under the bar can be read. The word is roma without doubt (-oma clear, r clear), so the (?) goes. This is the notation the merged note already calls the strict one."
+    },
+    {
+      "n": 38,
+      "old": "Da firenze a londra tre fatti(?) alla fatta e ssi p(er) averso",
+      "new": "Da firenze a londra tre fatti alla fatta e ssi p(er) averso",
+      "conf": 0.86,
+      "why": "Letterform. The word is crossed f, a with closed bowl, two uprights under one bar, then a single stroke that drops below the line and hooks, the final i after t of HAND 2.3. There is no bowl, so it is not the a of the following fatta, and there are too few strokes for mesi or for filati (the concordance neighbour). The ink is not in doubt; the doubt is about sense only (slip for tre mesi, cf. L39, 62, 74), which the note already records."
+    }
+  ],
+  "checked": [
+    "L2, L4 heading: scriveremo has one r (v-stroke plus forked hook) between the two e, not two; tenpi has two minims between e and the descending p, against three in -emo; lettere del chanbio has bowl plus three strokes before b. Left as is.",
+    "L12 ghaesta(?) (concordance candidate, translator doubt): after gh come a bowl, two minims, then an arch into a long shaft below the line, a short second stroke and a, the same st + a as vista directly below on L14. ghaeta on L19, 63 and 65 has a c-shaped e and a single crossed t. The st is in the ink; the minim before it could be e or i, so the (?) stays.",
+    "L15 [del: [...]]: solid bar after g(ienov)a under the flourish of the raised a; no letter can be made out at 6x. Left as is.",
+    "L24 ffirenze(?) (translator doubt): the head of the f is a blot; below it there is one narrow looped descender like the single f of L70. The blot is wide enough to hide a second head, so ff or f cannot be settled. The word itself is certain (irenze clear). Left as is.",
+    "L70 fatta (conf 0.78, translator doubt): the loop at the upper left closes onto the bar of the f and has no stem of its own, unlike the a of alla fatta on L37. Read as the looped entry of f, not 'a fatta'. Left as is.",
+    "L21 paler (concordance candidate): the word is split paler|mo across L21 and L23, both halves clear. L29/L31 mon|polieri, L56/L57 a|lla and L59/L61 me|si likewise.",
+    "L35 di x vista (translator doubt on sense): one x with a single loop and lower return, as on L13 and L25. The short term is what the scribe wrote.",
+    "L65: no a between v(inegi)a and ghaeta; the first stroke after the raised a is the bowl of gh. The 2-shaped sign before napoli is the tironian e.",
+    "L5, 49, 52, 72, 74 e ssi di la: the 8-shaped di ligature followed by la in every case.",
+    "L11 and L46 luccha: four minims between l and h in both. L20, 25, 51, 52 bolognia and L27, 28, 30, 59, 67 vignione: three strokes after g.",
+    "All numerals. Roman: x on L10, 12, 13, 17, 19, 21, 25, 26, 27, 29, 35, 43, 48, 50, 54, 55, 63, 73; xx on L5, 23, 24, 41, 44, 46; xxx on L28, 42, 72. On L41 the pale stroke before xx is the tail of the day sign running up into the first x without a pen lift: xx, not lxx. Arabic: 3 on L6, 20, 39, 49 (second bend and tail below the line); 5 on L8, 9, 11, 15, 22, 52, 53 (open sigma head); 8 on L7, 47, 75; 15 on L51, 65; 30 on L33; 45 on L30 and L32 (barred 4, sigma 5). j° on L31. Numbers in words: uno L61; due L16, 34, 37, 56, 60, 67, 68, 69; tre L38, 62, 74.",
+    "Consistency in place of arithmetic (the leaf has no sums or conversions): London is three months in all four sections (L38, 39, 62, 74); Paris and Bruges two months after date from Florence, Venice and Pisa and on the return to Genoa (L34-36, 37, 56-57, 68-70); Rome 10 days from Genoa, Florence, Venice and Pisa and 8 from Naples; Florence-Avignon 30 out and 45 back, and Florence-Montpellier 45, agree with each other. Nothing contradicts a figure as read."
+  ],
+  "note": "All 75 boxes read against the full-resolution image; every (?) and [...], the four lines marked uncertain plus L70 (conf 0.78), the three concordance candidates (fatti, ghaesta, paler) and all eight translator doubts were checked. Two changes: the corrected initial of roma on L17 is now given as a cancellation with r added above, and the (?) on fatti in L38 is removed. No numeral changed. Three doubts remain open in the ink: ghaesta(?) on L12 (e or i before st), the unreadable cancellation on L15, and ff or f under the blot on L24."
+}

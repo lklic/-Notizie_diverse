@@ -1,0 +1,1101 @@
+{
+ "page": "062",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 33,
+  "mean_agreement": 0.951,
+  "lines_identical": 9,
+  "n_diffs": 47
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "Nota degl uficiali e altri ch an(n)o andar e q(u)el fa bisognio a ghalea",
+    "fable": "Nota degluficiali e altri chome andare · e q(ue)l(?) fa bisognio di ghalea"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The large N begins to the left of the rule. The q has a long cross stroke.",
+    "fable": "Heading. 'degluficiali' = degl'uficiali (f + i + c/t-shaped letter + i, no z-descender: 'uficiali' or 'ufitiali'). After 'e': q with crossed descender, a short i-like stroke, then l: 'q(ue)l' or 'q(u)il'. 'fa' has the f crossbar (not long s). 'bisognio' with dotted i."
+   },
+   "htr": "eta dglunfincil Railtes hond ananr lꝗilfa bisognis doscilea",
+   "agreement": 0.925,
+   "diffs": [
+    {
+     "astra": "degl uficiali",
+     "fable": "degluficiali"
+    },
+    {
+     "astra": "ch an(n)o andar",
+     "fable": "chome andare ·"
+    },
+    {
+     "astra": "a",
+     "fable": "di"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L01_d1.jpg",
+     "astra": "degl uficiali",
+     "fable": "degluficiali"
+    },
+    {
+     "file": "work/disputes/062/L01_d2.jpg",
+     "astra": "ch an(n)o andar",
+     "fable": "chome andare ·"
+    },
+    {
+     "file": "work/disputes/062/L01_d3.jpg",
+     "astra": "a",
+     "fable": "di"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "Lo scrivano p(r)inzipale(?) // e il sotto scrivano",
+    "fable": "Lo scrivano prinzipale // e il sotto scrivano"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The middle of the first title after scrivano is compressed, possibly p(r)incipale.",
+    "fable": "'il' written 'Jl' with long I. Double slash separator."
+   },
+   "htr": "Losauuano ꝑinpeli, EAlfotto scridano",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "C",
+    "fable": "C"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Initial of chomito, continued in box 4.",
+    "fable": "Fragment: detached initial C (G-like form with top stroke) of 'Chomito' in line 4."
+   },
+   "htr": "¶",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "homito · e sotto chomito",
+    "fable": "homito · e sotto chomito"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.93
+   },
+   "notes": {
+    "astra": "The C is in box 3.",
+    "fable": "Continues the initial C of box 3: 'Chomito'."
+   },
+   "htr": "homito. E fotto ghomito",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Luomo d(i) chonsiglio · e atto si al chonsiglio si l(?) chomito manchasse",
+    "fable": "Luomo di chonsiglio · e atto si al chonsiglio sel chomito manchasse"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The short group before chomito may be se l.",
+    "fable": "Large L initial. 'e atto' (e with long lead-in stroke + atto); 'fatto' excluded (no long-s stem). First 'chonsiglio': g faint."
+   },
+   "htr": "Quomo achonfislio. ctatto si cilihonsiglio sals umnto oxincosse",
+   "agreement": 0.976,
+   "diffs": [
+    {
+     "astra": "si l(?)",
+     "fable": "sel"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L05_d1.jpg",
+     "astra": "si l(?)",
+     "fable": "sel"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "50 chompagnoni ch(e) chonfinito(?) di narare(?) // p(er)(?) uficiali / o / veromente p(er) dir",
+    "fable": "50(?) chonpagnioni e chonsueto di menare // p(er) uficiali /o/ veramente p(er) dire"
+   },
+   "conf": {
+    "astra": 0.6,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Closely joined letters after chompagnoni, possibly ch(e) hon finito. The sign before uficiali resembles the p at the end but could be 10.",
+    "fable": "Marginal number: first digit is the flagged, open form without a loop = 5 ('50'); alternative '40' (but the 4 in '1/4' of line 27 is the looped form). '/o/' = conjunction 'o' set between slashes (o veramente). Sentence runs on into line 7."
+   },
+   "htr": "ho chonpagnioni elihonsucto amonare , y ufinal ꝯ uaramente xxon",
+   "agreement": 0.867,
+   "diffs": [
+    {
+     "astra": "chompagnoni ch(e) chonfinito(?)",
+     "fable": "chonpagnioni e chonsueto"
+    },
+    {
+     "astra": "narare(?)",
+     "fable": "menare"
+    },
+    {
+     "astra": "/",
+     "fable": ""
+    },
+    {
+     "astra": "/ veromente",
+     "fable": "veramente"
+    },
+    {
+     "astra": "dir",
+     "fable": "dire"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L06_d1.jpg",
+     "astra": "chompagnoni ch(e) chonfinito(?)",
+     "fable": "chonpagnioni e chonsueto"
+    },
+    {
+     "file": "work/disputes/062/L06_d2.jpg",
+     "astra": "narare(?)",
+     "fable": "menare"
+    },
+    {
+     "file": "work/disputes/062/L06_d3.jpg",
+     "astra": "/",
+     "fable": ""
+    },
+    {
+     "file": "work/disputes/062/L06_d4.jpg",
+     "astra": "/ veromente",
+     "fable": "veramente"
+    },
+    {
+     "file": "work/disputes/062/L06_d5.jpg",
+     "astra": "dir",
+     "fable": "dire"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "volgharmente si chiamano chompagnoni in tutto 60 // Il numero",
+    "fable": "volgharemente · si chiamano chonpagnioni in tutto 60 // il numero"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.82
+   },
+   "notes": {
+    "fable": "'si chiamano' written tightly: long s, i, ch with sweeping tail, 'iamano'. '60' clear. 'volgharemente': g/h ligature a little uncertain (volgharmente?)."
+   },
+   "htr": "ualchoremante sich rimano houpagnioni dyentto lo  Re numero",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "volgharmente",
+     "fable": "volgharemente ·"
+    },
+    {
+     "astra": "chompagnoni",
+     "fable": "chonpagnioni"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L07_d1.jpg",
+     "astra": "volgharmente",
+     "fable": "volgharemente ·"
+    },
+    {
+     "file": "work/disputes/062/L07_d2.jpg",
+     "astra": "chompagnoni",
+     "fable": "chonpagnioni"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "degl uficiali sono 8 nochieri i quali an(n)o attendere alle vele a volonta",
+    "fable": "degluficiali sono 8 nochieri i q(u)ali an(n)o attendere alle vele · a volonta"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "'8' clear. 'an(n)o' with macron. 'alle vele' written joined."
+   },
+   "htr": "degluufinali sono s̃ nocchuri Iquah año atandore abeele auolonta",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "degl uficiali",
+     "fable": "degluficiali"
+    },
+    {
+     "astra": "",
+     "fable": "·"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L08_d1.jpg",
+     "astra": "degl uficiali",
+     "fable": "degluficiali"
+    },
+    {
+     "file": "work/disputes/062/L08_d2.jpg",
+     "astra": "",
+     "fable": "·"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "del chomito i q(u)ali chatuno an(n)o attenere(?) al maistro(?)",
+    "fable": "del chomito i q(u)ali chatuno an(n)o attenere di maestro"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The verb could be attendere, though I see no clear d here as in box 8.",
+    "fable": "'chatuno' (= ciascuno). 'attenere' (or 'a ttenere'); minims e/n ambiguous."
+   },
+   "htr": "delghomito Ierali chatimo año attamare amarstro",
+   "agreement": 0.94,
+   "diffs": [
+    {
+     "astra": "al maistro(?)",
+     "fable": "di maestro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L09_d1.jpg",
+     "astra": "al maistro(?)",
+     "fable": "di maestro"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "j° chalafato j° maistro d ascia(?) j° tronbetto j° barbiere j° remolaio(?) // sin qui",
+    "fable": "j° chalafato j° maestro dascia j° tronbetto j° barbiere · j° remolaio // sich(e)"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The first j° stands just outside the box in the left margin, unnumbered. The last trade before the double slash has a tall loop.",
+    "fable": "The first 'j°' stands in the left margin, outside the box. 'remolaio': initial letter r in an e-like form. Final 'sich(e)' with flourish (sicché), continues in line 11."
+   },
+   "htr": "chalafato  macaro dasta, sͦ tronbreo lonbiore  clemolonio / sinha",
+   "agreement": 0.925,
+   "diffs": [
+    {
+     "astra": "maistro d ascia(?)",
+     "fable": "maestro dascia"
+    },
+    {
+     "astra": "",
+     "fable": "·"
+    },
+    {
+     "astra": "sin qui",
+     "fable": "sich(e)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L10_d1.jpg",
+     "astra": "maistro d ascia(?)",
+     "fable": "maestro dascia"
+    },
+    {
+     "file": "work/disputes/062/L10_d2.jpg",
+     "astra": "",
+     "fable": "·"
+    },
+    {
+     "file": "work/disputes/062/L10_d3.jpg",
+     "astra": "sin qui",
+     "fable": "sich(e)"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "18 uficiali an(n)o a essere 60 nel numero de chompagnoni",
+    "fable": "18 uficiali an(n)o a essere lo rimanente di chonpagnioni"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The second numeral has the same open 6 as in box 7.",
+    "fable": "'18' clear. 'a essere' written 'aessere'."
+   },
+   "htr": "is ufinali ano aissere lo nrlnimaro dechonpagnnoni",
+   "agreement": 0.808,
+   "diffs": [
+    {
+     "astra": "60 nel numero de chompagnoni",
+     "fable": "lo rimanente di chonpagnioni"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L11_d1.jpg",
+     "astra": "60 nel numero de chompagnoni",
+     "fable": "lo rimanente di chonpagnioni"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "ssi avere j° sinischalcho(?) buono e p(er)fetto il q(u)ale chanovaio",
+    "fable": "ssi a dare j° sinischalcho buono e p(er)fetto il q(u)ale chanovaio"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "Upper initial in box 14. The vowels in the first title are hard to separate.",
+    "fable": "Its large initial (A?, -> 'Assi a dare') stands in the margin inside box 14. 'p(er)fetto': p with crossed descender + 'fetto' (alt. 'sp(er)to')."
+   },
+   "htr": "B aucne s siniffalcho buono Eꝑfieo Agale chomeuois",
+   "agreement": 0.958,
+   "diffs": [
+    {
+     "astra": "avere",
+     "fable": "a dare"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L12_d1.jpg",
+     "astra": "avere",
+     "fable": "a dare"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "assi avere j° chuocho",
+    "fable": "assi a dare j° chuocho"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The initial E is in the lower part of box 14.",
+    "fable": "Preceded by the large initial E of box 14: 'E assi a dare'."
+   },
+   "htr": "oissi auoir i hnocho",
+   "agreement": 0.878,
+   "diffs": [
+    {
+     "astra": "avere",
+     "fable": "a dare"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L13_d1.jpg",
+     "astra": "avere",
+     "fable": "a dare"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "A(?) E",
+    "fable": "A(?) E"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Two successive initials, the first before ssi in box 12, the second before assi in box 13. Only the E sits immediately above the rule.",
+    "fable": "Fragment box containing two stacked marginal initials: upper one (looped d-like letter with crossbar, read A?) belongs to line 12 ('Assi'); lower one (C with crossbar = E, the one the red rule marks) belongs to line 13."
+   },
+   "htr": "Q",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "iiij° bandiere q(u)adre / j° pen(n)one da bueri(?) / o veromente da battaglia · j° pen(n)on",
+    "fable": "iiij° bandiere q(u)adre / j° pen(n)one da brevi(?) / o veramente da battaglia · j° pen(n)one"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "I count four strokes including the tall final j in the first numeral. The letters after da and before the slash may read buci or bueri.",
+    "fable": "'iiij°' in margin. 'pen(n)one' with macron twice (second one smudged). Word after first pennone very uncertain: d-a-[tall b/v]-[u or r]-e-[r or v]-j: 'da brevj', 'daburej', 'dalverj' (d'alberi?) all possible."
+   },
+   "htr": "miiͦ banaire qodre/ ͦ ponone dabires /ouciramonte dorbagoslici iͦ quuont",
+   "agreement": 0.95,
+   "diffs": [
+    {
+     "astra": "bueri(?)",
+     "fable": "brevi(?)"
+    },
+    {
+     "astra": "veromente",
+     "fable": "veramente"
+    },
+    {
+     "astra": "pen(n)on",
+     "fable": "pen(n)one"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L15_d1.jpg",
+     "astra": "bueri(?)",
+     "fable": "brevi(?)"
+    },
+    {
+     "file": "work/disputes/062/L15_d2.jpg",
+     "astra": "veromente",
+     "fable": "veramente"
+    },
+    {
+     "file": "work/disputes/062/L15_d3.jpg",
+     "astra": "pen(n)on",
+     "fable": "pen(n)one"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "grande chol[...]e j° pen(n)ino(?) da ghabbia",
+    "fable": "grande cholarme · j° pen(n)ino(?) da ghabbia"
+   },
+   "conf": {
+    "astra": 0.63,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The group after grande begins chol and ends in several joined minims and a short terminal stroke, possibly cholmune. The smaller pennant may read pen(n)ino or pen(n)one.",
+    "fable": "'cholarme' = chol'arme. Third word: p-e-n + three minims + o, with macron: 'pen(n)ino' or 'pen(n)one'."
+   },
+   "htr": "qrande cholamuore  ponino doghalbia",
+   "agreement": 0.955,
+   "diffs": [
+    {
+     "astra": "chol[...]e",
+     "fable": "cholarme ·"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L16_d1.jpg",
+     "astra": "chol[...]e",
+     "fable": "cholarme ·"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Che l padrone vadi(?) bene in punto dal chapo al pie",
+    "fable": "+ El(?) padrone vadi bene in punto dal chapo al pie"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Open round initial with a small internal stroke. The verb may instead end in a.",
+    "fable": "'+' = circled marginal mark (circle enclosing a small j/1-like stroke). Opening: large capital resembling the C/G form, then small e and l: 'E el', 'El' or 'Che l' padrone."
+   },
+   "htr": "⁊helpadrone uois limi Iypunto doilifapo alpie",
+   "agreement": 0.948,
+   "diffs": [
+    {
+     "astra": "Che l",
+     "fable": "+ El(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L17_d1.jpg",
+     "astra": "Che l",
+     "fable": "+ El(?)"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "Q(u)ando si giugnie(?) in uno porto · Ordina chi abbi a scendere in terra / e",
+    "fable": "Q(u)ando si giugne in uno porto · Ordina chi abbi a scendere in terra / e"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The Q extends into box 19. The two words before porto are closely joined.",
+    "fable": "Large Q in margin, followed by 'ando'. 'giugne' (minim count favours giugne over giungne). Capital O with dot in 'Ordina'."
+   },
+   "htr": "qͥ ando signgnir mimo porto. Orana hiolbi ascandere Itorra, E⁊",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "giugnie(?)",
+     "fable": "giugne"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L18_d1.jpg",
+     "astra": "giugnie(?)",
+     "fable": "giugne"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "No separate text. Left tip of the cross stroke of the Q in box 18, as also seen at the start of box 31.",
+    "fable": "Fragment: no independent text; horizontal lead-in flourish of 'quando' (line 20) crossed by the long descender of the Q of line 18 (looks like a cross)."
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "quando fan(n)o(?) a ffornire d aqua i marinai j° p(er) bancho e chompagnoni",
+    "fable": "quando san(n)o affornire daqua i marinai j° p(er) bancho e chonpagnioni"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The barred word can also be read san(n)o. The line continues in box 22.",
+    "fable": "'san(n)o' with macron (s'anno). 'i marinai' written 'Jmarinaj' (a open, could be misread 'Jmoremaj'). Continues in line 22."
+   },
+   "htr": "quands saño afformre doqua Imoremai i ꝓuenrsy Etsonpagnin",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "fan(n)o(?) a ffornire d aqua",
+     "fable": "san(n)o affornire daqua"
+    },
+    {
+     "astra": "chompagnoni",
+     "fable": "chonpagnioni"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L20_d1.jpg",
+     "astra": "fan(n)o(?) a ffornire d aqua",
+     "fable": "san(n)o affornire daqua"
+    },
+    {
+     "file": "work/disputes/062/L20_d2.jpg",
+     "astra": "chompagnoni",
+     "fable": "chonpagnioni"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "I",
+    "fable": "J"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Top of the large I that begins box 23. Its lower loop extends into box 24.",
+    "fable": "Fragment: large marginal initial J/I belonging to line 23."
+   },
+   "htr": "C",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "uno q(u)artiere",
+    "fable": "Uno q(u)artiere"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continues box 20.",
+    "fable": "Short line, continuation of line 20. q with flourish under it."
+   },
+   "htr": "u̾no ꝯortiere",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "nanzi si parta vuolsi hordinare ch(e) n ordino(?) e chapitani de quartieri",
+    "fable": "navigl(?) di porta vuolsi hordinare ghuardiano(?) e chapitani di quartieri"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Initial I in box 21. The cluster between hordinare and e chapitani is unclear, possibly chi ordino.",
+    "fable": "Preceded by the large J of box 21 ('J navig...' = I navigli? In navig(are)?). First word: n-a-u-i + g with figure-8 loop + rising l-like stroke; ending unclear. 'ghuardiano' could be 'ghuardino' (minims)."
+   },
+   "htr": "nanqi di parta uuelsi hordinare chucirdno Erhipitani doignartierri",
+   "agreement": 0.844,
+   "diffs": [
+    {
+     "astra": "nanzi si parta",
+     "fable": "navigl(?) di porta"
+    },
+    {
+     "astra": "ch(e) n ordino(?)",
+     "fable": "ghuardiano(?)"
+    },
+    {
+     "astra": "de",
+     "fable": "di"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L23_d1.jpg",
+     "astra": "nanzi si parta",
+     "fable": "navigl(?) di porta"
+    },
+    {
+     "file": "work/disputes/062/L23_d2.jpg",
+     "astra": "ch(e) n ordino(?)",
+     "fable": "ghuardiano(?)"
+    },
+    {
+     "file": "work/disputes/062/L23_d3.jpg",
+     "astra": "de",
+     "fable": "di"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "p(er) modo che in ogni nazione(?) abbi la sua p(ro) rata(?)",
+    "fable": "p(er) modo che in ogni nazione abbi la sua e morta(?)"
+   },
+   "conf": {
+    "astra": 0.75,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The loop at left belongs to the I in box 21. Possible ragione for nazione. The last group looks like a short descending curve followed by rata.",
+    "fable": "'nazione' with looped z. 'abbi' (or 'alli'). 'la sua' with C-like looped l (same l as 'la pena' line 32). Last: 7-shaped Tironian 'e' (identical to the one in 'e none', line 27) + m/ni/in-o-r-t-a: 'e morta', 'e inorta', 'e mosta'? sense unclear."
+   },
+   "htr": "ꝑ modo che Inogui nopona alli lasna ꝯmroita",
+   "agreement": 0.905,
+   "diffs": [
+    {
+     "astra": "p(ro) rata(?)",
+     "fable": "e morta(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L24_d1.jpg",
+     "astra": "p(ro) rata(?)",
+     "fable": "e morta(?)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "E hordinare a ciaschuno chapitano chi sono quegli(?) ch abian(o)(?) a essere alla",
+    "fable": "E hordinare di ciaschuno chapitano chi ssono quegli chegli an(n)o a essere alla"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "A nasal stroke over the ending of the word following quegli. The opening could also be Chordinare.",
+    "fable": "Large E initial. 'di ciaschuno': minims between d and a ambiguous (dinaschuno?). 'chegli an(n)o' with macron, cramped. 'a essere' could be read 'avessere'."
+   },
+   "htr": "⁊ hordinonre Anaschuno horpitono chifsono qeoli hecliomõ aussara alla",
+   "agreement": 0.931,
+   "diffs": [
+    {
+     "astra": "a",
+     "fable": "di"
+    },
+    {
+     "astra": "ch abian(o)(?)",
+     "fable": "chegli an(n)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L25_d1.jpg",
+     "astra": "a",
+     "fable": "di"
+    },
+    {
+     "file": "work/disputes/062/L25_d2.jpg",
+     "astra": "ch abian(o)(?)",
+     "fable": "chegli an(n)o"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "ghuarda(?) insieme cho llui p(er) modo che ciaschuno chapitano dee avere",
+    "fable": "ghuardia insieme chollui p(er) modo ch(e) ciaschuno · chapitano die avere"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "First word possibly ghuardia. The descender reaches the opening of box 27.",
+    "fable": "'ch(e) ciaschuno' written joined, minims ambiguous. 'die avere' (deve avere)."
+   },
+   "htr": "ghucnda drsieme spllmi ymodo chemnoshurro chapitemo diue auoir",
+   "agreement": 0.977,
+   "diffs": [
+    {
+     "astra": "ghuarda(?)",
+     "fable": "ghuardia"
+    },
+    {
+     "astra": "cho llui",
+     "fable": "chollui"
+    },
+    {
+     "astra": "",
+     "fable": "·"
+    },
+    {
+     "astra": "dee",
+     "fable": "die"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L26_d1.jpg",
+     "astra": "ghuarda(?)",
+     "fable": "ghuardia"
+    },
+    {
+     "file": "work/disputes/062/L26_d2.jpg",
+     "astra": "cho llui",
+     "fable": "chollui"
+    },
+    {
+     "file": "work/disputes/062/L26_d3.jpg",
+     "astra": "",
+     "fable": "·"
+    },
+    {
+     "file": "work/disputes/062/L26_d4.jpg",
+     "astra": "dee",
+     "fable": "die"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "il 1/4 de chompagnoni solamente ch(e) ssi chiama chompagnoni none(?) · uficiali",
+    "fable": "il · 1/4 di chonpagnioni solamente che ssi chiama chonpagnioni e none · uficiali"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Stacked 1 over 4. The short word before the point has a long entry stroke and may read p[...]e.",
+    "fable": "Fraction 1/4 with looped medieval 4. 'chessi' = che ssi. 'e' before 'none' is the 7-shaped Tironian sign."
+   },
+   "htr": "E t dorsenpoignions selamanter chisli hiama lonpognieni mnone Ufinali",
+   "agreement": 0.931,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "·"
+    },
+    {
+     "astra": "de chompagnoni",
+     "fable": "di chonpagnioni"
+    },
+    {
+     "astra": "chompagnoni",
+     "fable": "chonpagnioni e"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L27_d1.jpg",
+     "astra": "",
+     "fable": "·"
+    },
+    {
+     "file": "work/disputes/062/L27_d2.jpg",
+     "astra": "de chompagnoni",
+     "fable": "di chonpagnioni"
+    },
+    {
+     "file": "work/disputes/062/L27_d3.jpg",
+     "astra": "chompagnoni",
+     "fable": "chonpagnioni e"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "ssi a ffare j° aghuzzino chome a dire il chavaliere il quale alle notti",
+    "fable": "ssi a ffare j° dochuzzino(?) chome a dire il chavaliere il quale alla notte"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The initial A is in box 29. Two low loops in aghuzzino.",
+    "fable": "Preceded by the initial A of box 29 ('Assi a ffare'). Word after j°: d/al-o-ch-u-zz-ino, i.e. aguzzino ('dochuzzino', 'alchuzzino'?). 'chavaliere' with tall b-like v (could be misread 'chalabrese')."
+   },
+   "htr": "ssi affourͦ dehuinno homa adi Ilhabaliore lquolle allemoet",
+   "agreement": 0.932,
+   "diffs": [
+    {
+     "astra": "aghuzzino",
+     "fable": "dochuzzino(?)"
+    },
+    {
+     "astra": "alle notti",
+     "fable": "alla notte"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L28_d1.jpg",
+     "astra": "aghuzzino",
+     "fable": "dochuzzino(?)"
+    },
+    {
+     "file": "work/disputes/062/L28_d2.jpg",
+     "astra": "alle notti",
+     "fable": "alla notte"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "A",
+    "fable": "A"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Large initial of Assi in box 28.",
+    "fable": "Fragment: large marginal initial A (X-like form with lower loop) of line 28."
+   },
+   "htr": "C",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "a vedere chi ffa il debito suo",
+    "fable": "a vedere chi ffa il debito suo"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "Continuation of line 28. 'a vedere' written joined ('avedere'; alt. 'andare'). 'ffa' with f crossbars."
+   },
+   "htr": "aurdoir ẜiffar Ilde bito suo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Q(u)ando sara fatto vela fare mettere bando Niuno possi giuchare(?)",
+    "fable": "Q(u)ando sara fatto vela e fare mettere bando Niuno possi giuchare"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The last word may have an o instead of u. The Q has a long crossed descender.",
+    "fable": "Large Q in margin + 'ando'. Last word: G-like capital + iu + ch + are = 'giuchare' (giocare)."
+   },
+   "htr": "q ando saia fatto uela cfan muttare bands llibno possi sinchare",
+   "agreement": 0.983,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "e"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L31_d1.jpg",
+     "astra": "",
+     "fable": "e"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "ne biastamare(?) sotto la pena del padrone",
+    "fable": "ne bistemiare sotto la pena del padrone"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The letters between b and st are compressed, possibly bestamare.",
+    "fable": "'bistemiare' (bestemmiare): small mark above the long s; minims of -emia- ambiguous (bistemmare?). 'la pena' with C-like looped l (alt. 'chapana' rejected)."
+   },
+   "htr": "urbrs tiamait sotto loiꝓana, de lyadone",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "biastamare(?)",
+     "fable": "bistemiare"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L32_d1.jpg",
+     "astra": "biastamare(?)",
+     "fable": "bistemiare"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "E avere buo(n)(?) p(ro)vedimento c(he) l uficiali sieno ubidienti",
+    "fable": "E a dare buo(no) p(r)ovedimento gluficiali sieno ubidienti"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "Short barred form after avere. The mark before l uficiali resembles the initial C in box 3.",
+    "fable": "Large E initial. 'buo' with macron. 'p(r)ovedimento': p with looped descender + o. 'gluficiali' begins with round G-like g (no 'che' written)."
+   },
+   "htr": "E auon buõ ꝑontamanto Glurfinali simo ubiaint",
+   "agreement": 0.891,
+   "diffs": [
+    {
+     "astra": "avere buo(n)(?)",
+     "fable": "a dare buo(no)"
+    },
+    {
+     "astra": "c(he) l uficiali",
+     "fable": "gluficiali"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/062/L33_d1.jpg",
+     "astra": "avere buo(n)(?)",
+     "fable": "a dare buo(no)"
+    },
+    {
+     "file": "work/disputes/062/L33_d2.jpg",
+     "astra": "c(he) l uficiali",
+     "fable": "gluficiali"
+    }
+   ]
+  }
+ ]
+}
