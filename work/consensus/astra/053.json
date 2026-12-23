@@ -1,0 +1,600 @@
+{
+  "page": "053",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "26",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Folio number at upper right within an open curved stroke."
+    },
+    {
+      "n": 2,
+      "text": "+ Ghostantinopoli",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both read Ch-. The initial has the lower bowl and high sweep of G. Compare the oval C with an inner tick in Chuoia on L8 and the small gh on L3."
+    },
+    {
+      "n": 3,
+      "text": "In ghostantinopoli a due pesi cioe cientinaio grosso e cientinaio sottile",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "centinaro",
+            "cantinaro"
+          ],
+          "chosen": "cientinaio",
+          "why": "The opening pair matches ci in cioe immediately to the left. An open e and two legs of n precede t. After the a stem there is one i before o, as in the month on L20."
+        },
+        {
+          "options": [
+            "centinaro",
+            "cantinaro"
+          ],
+          "chosen": "cientinaio",
+          "why": "The second ci is joined to the preceding e by its head. The next arch is open below. The ending is again a single hump into o, without the fork of r in charo."
+        }
+      ],
+      "flag": "Both readers give ch- in the place name. A closed oval leads into h, as in ghalee on L25. The two weights recur separately on L5–6."
+    },
+    {
+      "n": 4,
+      "text": "Il cientinaio grosso e libr(e) 140 sottili",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "centinaro",
+            "cantinaro"
+          ],
+          "chosen": "cientinaio",
+          "why": "After the tall l the ci pair is followed by the same en as in vende. Three strokes follow the crossed t, then a, one short stroke and o. The 140 recurs on L9."
+        }
+      ],
+      "flag": "A detached dash follows libr. Compare the attached final e on L7."
+    },
+    {
+      "n": 5,
+      "text": "A cientinaio grosso si vende ciera",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "centinaro",
+            "cantinaro"
+          ],
+          "chosen": "cientinaio",
+          "why": "The long return from A ends in ci, then the open e and n as on L3. The last bowl is preceded by a single i after a."
+        }
+      ],
+      "flag": "Both read cera. The two strokes before the curled e match ci in cioe and in the same commodity on L13."
+    },
+    {
+      "n": 6,
+      "text": "A cientinaio sottile si vende mastice",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "centinaro",
+            "cantinaro"
+          ],
+          "chosen": "cientinaio",
+          "why": "The ci is especially distinct before the break into en. No a bowl or h ascender precedes t. The last two vowels match L4–5."
+        },
+        {
+          "options": [
+            "mastice",
+            "mastica(?)"
+          ],
+          "chosen": "mastice",
+          "why": "The final loop has a high horizontal tongue and an open lower turn, like chantare on L8. The a of ciera just above exits low."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Seta si vende a libre sottili",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "The comparison suppresses a difference of expansion. After b there is a further hooked stroke with an attached tongue beyond r. I read libre in full here."
+    },
+    {
+      "n": 8,
+      "text": "Chuoia di bue si vendono a chantare di gienova",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Chuoio(?)",
+            "Chuoia"
+          ],
+          "chosen": "Chuoia",
+          "why": "The last bowl has a right stroke sweeping down and out, unlike the plain o of vendono. The plural agrees with the verb."
+        },
+        {
+          "options": [
+            "chantare",
+            "chantara"
+          ],
+          "chosen": "chantare",
+          "why": "An independent a leads into a short c and looped h. After the fork of r the tongue leaves the final loop high, as in mastice."
+        }
+      ],
+      "flag": "Both give genova. A short hump intervenes between the low g and the e of en, repeated on L9 and L20. The descending i of sottili above crosses the a of chantare."
+    },
+    {
+      "n": 9,
+      "text": "Detto c° grosso e lb 140 sottile torna in gienova lb 160",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c(entinar)o(?)",
+            "c(antinar)o"
+          ],
+          "chosen": "c°",
+          "why": "A low corner with a long flat head carries a raised ring. The reference is to the cientinaio grosso of L4, again 140. Only the sign is written."
+        }
+      ],
+      "flag": "The same gi and en as on L8. The final weight has a tall 6 with a low bowl. The singular-looking sottile has a distinct e stroke."
+    },
+    {
+      "n": 10,
+      "text": "E torna in firenze lb 145",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 11,
+      "text": "+ Regnio di granata",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Regno",
+            "Regnio(?)"
+          ],
+          "chosen": "Regnio",
+          "why": "Three low strokes follow the descending loop of g before o. Compare both instances of giugnio on L33."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Di granata si trae chordovani tinti rossi / [del: s(?)] zuccheri / polvere assai /",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[del: s(?)]",
+            "s(?) /"
+          ],
+          "chosen": "[del: s(?)]",
+          "why": "A tall looped shaft has been heavily retraced on a slant. Only the slash to its left is distinct. The underlying letter could be long s."
+        },
+        {
+          "options": [
+            "zuccheri(?)",
+            "zenzeri(?)"
+          ],
+          "chosen": "zuccheri",
+          "why": "After z come four low strokes for u and cc, then a loop rising above the line with a long return below, the h of ch. A second z would have a low head."
+        },
+        {
+          "options": [
+            "polume(?)",
+            "polvere"
+          ],
+          "chosen": "polvere",
+          "why": "After pol the two low strokes of v lead into a small e and a pointed r before the terminal e. The sequence also fits the adjacent zuccheri."
+        }
+      ],
+      "flag": "The three split comparisons are aligned here to the cancellation and the next two goods. The list continues on L13."
+    },
+    {
+      "n": 13,
+      "text": "ciera pocha e bella / sete / mandorle / zibibbo / e fichi assai",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both give cera. The initial ci matches L5. In mandorle the three-lobed do is followed by a low fork before the single tall l."
+    },
+    {
+      "n": 14,
+      "text": "Mettevisi spezierie dogni ragione / pan(n)i di firenze da ff 45 i(n) 50 il",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Mettenvisi(?)",
+            "Mettevisi"
+          ],
+          "chosen": "Mettevisi",
+          "why": "Beyond the e after the two crossed uprights are just three short strokes for vi before long s. The same ending follows d in Spendevisi on L18."
+        },
+        {
+          "options": [
+            "f",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "Two shafts descend below one crossbar, the second thinner and slanting. The looped first head and small second head match the double florin sign in HAND §4.5."
+        }
+      ],
+      "flag": "Both readers count one f. The high curl over a single minim between 45 and 50 is the range sign of L18. The final il belongs with pan(n)o on L15."
+    },
+    {
+      "n": 15,
+      "text": "pan(n)o / pan(n)i di grana / fustani / e charte grosse",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both give charta grossa. Both small triangular finals send a line straight out at the top, like the e of settenbre on L29. Compare the low exit of grana earlier in this line."
+    },
+    {
+      "n": 16,
+      "text": "+ La leccia(?)",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Lalema(?)",
+            "Valenza"
+          ],
+          "chosen": "La leccia(?)",
+          "why": "A large looped L with a level foot, then a, l and an open e. The four short strokes before a lack the descending z of valenza on L35. I tentatively take the restarted group as cci, with a hooked onset."
+        }
+      ],
+      "flag": "The four strokes could also divide as mi or nci. The doubled article below and sciami suggest La Leccia, mentioned with cotton in LEXICON §3.3 and with diremi in §3.6 (Pegolotti, p. 91). The precise spelling remains open."
+    },
+    {
+      "n": 17,
+      "text": "A lla leccia(?) si chava chotoni sciami e di la gli levano i viniziani(?)",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "llalema(?)",
+            "Valenza"
+          ],
+          "chosen": "lla leccia(?)",
+          "why": "Two separate tall loops follow A. Another l follows a. The low run after e is identical to L16, with no z loop. I divide lla as the doubled article."
+        },
+        {
+          "options": [
+            "sianni(?)",
+            "sciami(?)"
+          ],
+          "chosen": "sciami",
+          "why": "After long s there are two short strokes before the a bowl. Its stem is followed by three m strokes and a falling i. Compare Sciame among the cotton sorts in LEXICON §3.3."
+        },
+        {
+          "options": [
+            "di la",
+            "lla"
+          ],
+          "chosen": "di la",
+          "why": "The first loop starts with a low bowl on the left and turns back over it, just as in di la on L24. The next ascender is a plain l."
+        },
+        {
+          "options": [
+            "viniziani(?)",
+            "Vineziani(?)"
+          ],
+          "chosen": "viniziani(?)",
+          "why": "Four even short strokes intervene between low curled v and the crossed z. The last lacks the projecting e tongue seen in vinegia on L22, though a reduced e remains possible."
+        }
+      ],
+      "flag": "The first a of chava is followed by two low strokes and another a. The hanging bowl of gli matches L32. The looped l and curled v of levano recur in levare there."
+    },
+    {
+      "n": 18,
+      "text": "Spendevisi daremi(?) che n(n)e va da 18 i(n) 24 p(er) ducato j° sechondo la charestia(?) delloro",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Spendonsi doremi(?) ch(e) ne(?) va",
+            "Spendevisi danari di Genova"
+          ],
+          "chosen": "Spendevisi daremi(?) che n(n)e va",
+          "why": "The open e and three strokes after d match L14. I take the first stroke after the small bowl in da as its stem, then short r and clear emi. Doremi is possible. The long returning ch leads to e, barred n and e before tall v and a."
+        },
+        {
+          "options": [
+            "jº",
+            "j°"
+          ],
+          "chosen": "j°",
+          "why": "A single long unit with a left foot and a small detached high ring. Both readers identify the same sign."
+        },
+        {
+          "options": [
+            "charistia",
+            "charestia"
+          ],
+          "chosen": "charestia(?)",
+          "why": "The last low arch before st ends with a raised short stroke like the e in Regnio. Its tongue is compressed enough to admit i."
+        }
+      ],
+      "flag": "The coin word lacks the second a bowl and forked ri of danari on L20. Compare diremi in LEXICON §3.6, without assuming the same first vowel. Stacked loops give 8 and the final digit of 24 has a right bar."
+    },
+    {
+      "n": 19,
+      "text": "+ Fiere di paesi",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 20,
+      "text": "A gienova e charo di danari al settenbre / al giennaio / e allap(r)ile p(er) spaccia",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both omit the short hump after low g in gienova and giennaio. The latter ends in the same aio as L3–6. Both give settembre, but the group before b matches en in vende and menti. The looped p in aprile leaves just i before l. Four strokes after the a bowl in spaccia match L30. The word continues on L21."
+    },
+    {
+      "n": 21,
+      "text": "menti di loro navi",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes spaccia on L20. The final i of menti is thickened and falls below the line."
+    },
+    {
+      "n": 22,
+      "text": "A vinegia e charo di luglio e dura fino allo settenbre p(er) termini assai di",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both give settembre. After tt the open e with its shoulder and two further legs before b match en on L20–21. A small hooked e joins dura."
+    },
+    {
+      "n": 23,
+      "text": "roba che vendono a q(u)elli termini p(er) poterli navichare in sulle ghalee",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "A distinct open e stands between the crossed q and the two tall loops of ll. In poterli the fork of r is followed by one tall l and a falling i. The tall v in navichare precedes i and the short approach to h."
+    },
+    {
+      "n": 24,
+      "text": "che ssi partono di la p(er) romania / soria / e alessandria",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "The returning h runs into a small loop with a tongue before the double long s. I count the e as written, as on L23."
+    },
+    {
+      "n": 25,
+      "text": "E anchora e charo a vinegia dap(r)ile p(er) le ghalee di fiandra ma picchola chosa",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "As on L20 and L32, the return of p supplies r in aprile. The i after p in picchola is followed by two ticks before h."
+    },
+    {
+      "n": 26,
+      "text": "A roma o dove sta il papa e charo di danari spesso e rado sechondo",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e",
+            "di(?)"
+          ],
+          "chosen": "e",
+          "why": "The long level cross stroke runs through a looped e into the large initial r. The approach loops back on the left. Compare e charo earlier on this line and di before danari."
+        }
+      ],
+      "flag": "Continues on L27."
+    },
+    {
+      "n": 27,
+      "text": "vachano i benifici",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "benifizi(?)",
+            "benifici"
+          ],
+          "chosen": "benifici",
+          "why": "Three short strokes follow crossed f, the last trailing down as final i. There is no separate crossed descender for z, as in firenze on L14."
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "text": "Donde il papa si parte gitta charo similmente dovegli giugnie",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dovunghi(?) e vegnie(?)",
+            "dov'egli(?) giugne"
+          ],
+          "chosen": "dovegli giugnie",
+          "why": "The do ligature is followed by low v, e and the hanging g before li as in gli on L32. The next word begins with a separate low looped g. Its second g has three strokes before final e, like gni in Regnio and giugnio."
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "text": "A napoli e ghaeta e charo da chalendi aghosto fine a 1/2 settenbre p(er) la",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "e"
+          ],
+          "chosen": "e",
+          "why": "A complete open e precedes the short c tick and looped h, exactly as in e charo on L33."
+        },
+        {
+          "options": [
+            "fine",
+            "fino"
+          ],
+          "chosen": "fine",
+          "why": "An open final curve carries a short high tongue. The o of fino on L22 and L33 closes without that stroke."
+        }
+      ],
+      "flag": "Two short vertical marks separated by a bar give 1/2. I read the same en before b as on L20 and L22 in place of the shared settembre. The final la leads into fiera."
+    },
+    {
+      "n": 30,
+      "text": "fiera di sa(n) michele e simile p(er) li navili si spacciano la cho(n) frutte p(er) levante",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "cho(n) frutte",
+            "che finita(?)"
+          ],
+          "chosen": "cho(n) frutte",
+          "why": "A short bar covers the round vowel after ch. The crossed f is followed by the same low run and paired t strokes as in frutta on L32, here with a high e exit."
+        }
+      ],
+      "flag": "Four short strokes after the first a bowl of spacciano include the ticked i, as in spaccia on L20."
+    },
+    {
+      "n": 31,
+      "text": "A napoli e ghaeta venghono di novenbre p(er) le chaparre degli ogli e al marzo",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "le chaparre",
+            "la chaparra"
+          ],
+          "chosen": "le chaparre",
+          "why": "After l is an open hook. Two forked r strokes precede the final open curve with a high tongue. Compare the low tail of la on L30."
+        },
+        {
+          "options": [
+            "oli",
+            "ogli"
+          ],
+          "chosen": "ogli",
+          "why": "After the o comes a second low hanging bowl immediately before l, repeating the gl of degli. The same two groups recur on L32."
+        }
+      ],
+      "flag": "The closed bowl before h and two legs between the final rounded vowels support venghono here. Both readers give novembre. I see the same en before b as on L29. The entry continues on L32."
+    },
+    {
+      "n": 32,
+      "text": "e allap(r)ile p(er) levare gli ogli e lla frutta",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "oli e lla frutta",
+            "ogli alla fiera"
+          ],
+          "chosen": "ogli e lla frutta",
+          "why": "The low bowl before the second tall l confirms ogli as on L31. An open e precedes twin ascenders. The last word has the same f, low ru and paired t as on L30, then a with a low exit."
+        }
+      ],
+      "flag": "The p of aprile has the same long return as on L20. The curl between le and are is v."
+    },
+    {
+      "n": 33,
+      "text": "A barzalona e charo il giugnio e dura fino allaghosto di giugnio p(er) le lani",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "il giugnio",
+            "di giugno"
+          ],
+          "chosen": "il giugnio",
+          "why": "A hooked short stroke rises into a tall l, unlike the round di later on this line. Three short strokes between the second g and o give nio."
+        },
+        {
+          "options": [
+            "giugnio",
+            "giugno"
+          ],
+          "chosen": "giugnio",
+          "why": "The second g again has three distinct downstrokes after the return of its loop, the last running into o. Compare Regnio on L11."
+        }
+      ],
+      "flag": "The long last stroke of lani descends into the right margin. Compare L35."
+    },
+    {
+      "n": 34,
+      "text": "e di luglio p(er) le grane // anchora v e charo(?) dottobre pe zafferani",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "v e charo(?)",
+            "venghono(?)"
+          ],
+          "chosen": "v e charo(?)",
+          "why": "A curled v is set apart. The following open e and c tick before h match e charo on L33. There is no hanging g bowl as on L31. The short r after a is less distinct than on L33."
+        },
+        {
+          "options": [
+            "pe",
+            "p(er) e(?)"
+          ],
+          "chosen": "pe",
+          "why": "A narrow loop closes on the p stem with no extended cross stroke as in p(er) le at left. A separate open e follows before z."
+        }
+      ],
+      "flag": "The two comparisons are aligned to the phrase after anchora and to the preposition after dottobre. The paired slashes close the preceding entry."
+    },
+    {
+      "n": 35,
+      "text": "A valenza e charo luglio e aghosto p(er) le lani grane e risi",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "grane",
+            "grana"
+          ],
+          "chosen": "grane",
+          "why": "The terminal tongue projects from near the top of the loop, matching grane just above. The a of grana on L15 has a distinct descending right stroke."
+        }
+      ],
+      "flag": "The first letter of risi has the looped foot and crossbar of initial r as in ragione on L14. The last i is ticked. The initial v and descending z in valenza are both distinct."
+    }
+  ],
+  "hand_notes": "The initial gh in Ghostantinopoli has a low closed bowl before h (L2–3), unlike the tick of chosa (L25). In cientinaio the ci pair also opens cioe and ciera. The a stem and single i leading into o match giennaio. Three short strokes between g and the vowel mark gni in Regnio, giugnie and twice in giugnio. A low hanging oval before tall l recurs twice in gli ogli (L32). In final e the tongue can leave the very top of a closed loop (L15, L29, L35). Final a runs out lower. A long i falls from lani on L33 and L35. The open e with a shoulder and two following strokes makes en in vende, menti and settenbre.",
+  "page_note": "Folio 26. Crosses introduce four sections on L2, L11, L16 and L19. L20–21 split spacciamenti. I keep raised rings as c° and j°, the crossed weight sign as lb and the two-shaft florin sign as ff. Written libre on L7 differs from suspended libr(e) on L4. I use di for the ligature and e for the conjunction signs. Parentheses mark supplied letters in p(er), ap(r)ile, q(u)elli, i(n) and other nasal abbreviations. I keep joined elisions without apostrophes, lowercase names within lines, + for heading crosses, / and // for separators, and 1/2 for the stacked half. Each decision lists R1 then R2. The 37 decisions follow the crop order. I regrouped misaligned comparisons on L12 and L34 by word and included the whole phrase on L17 for di la. Flags cover other differences and shared readings."
+}

@@ -1,0 +1,133 @@
+{
+  "page": "008",
+  "reviewer": "gpt-6.3-astra",
+  "changes": [
+    {
+      "n": 2,
+      "old": "Visado(?) r° 800 buone r° d(i) teres(?) . prima va a tteruono(?) e ppoi a valenza a d(i) porto",
+      "new": "Visado(?) r° 800 buone r° d(i) teres(?) . p(r)ima va a tteruono(?) e ppoi a valenza a d(i) porto",
+      "conf": 0.92,
+      "why": "The leftward stroke from p and the four short strokes of ima match ap(r)esso at 016:4 and p(r)ima at 026:1. The i is ticked and there is no separate forked r."
+    },
+    {
+      "n": 4,
+      "old": "Chamante(?) r° 400 / argiento r° 300 / volare(?) doregiento(?) r° 250 / parali(?) r° 600 / pe",
+      "new": "Chamante(?) r° 400 / argiento r° 300 / volare dargiento(?) r° 250 / parali(?) r° 600 / pe",
+      "conf": 0.82,
+      "why": "Aligning the two names at g shows the same sequence in both. The bowl after d has a short downstroke at its right, then the pointed r and its hook, as in argiento earlier on this line and barazzi on 13. Counting the hook as an e would add a letter. The join is tight enough to retain (?). In volare a separate closed o follows the wavy v, then l and the same ar as in vilara on 10, with a final e carrying a high tongue."
+    },
+    {
+      "n": 6,
+      "old": "prima va a teruolo e ppoi va a valenza e a d(i) porto e d(i) spesa s 3 r°",
+      "new": "p(r)ima va a teruolo e poi va a valenza e a d(i) porto e d(i) spesa s 3 r°",
+      "conf": 0.97,
+      "why": "The loop from p below the line leads into just ima, as at 026:1. After teruolo the 7-shaped conjunction runs up to a single looped p. Compare the same e before ffan(n)o on 26 and the two distinct p shafts in ppoi on 2."
+    },
+    {
+      "n": 10,
+      "old": "Zelfa(?) r° 400 / vilara(?) e lomo(n)do(?) r° 400 / santa vilaria(?) r° 300 / tora lacharchora(?)",
+      "new": "Zelfa r° 400 / vilara e lomo(n)do(?) r° 400 / santa vilaria(?) r° 300 / tora lacharchora(?)",
+      "conf": 0.93,
+      "why": "The detached initial with a top curl, crossing and looped foot matches Zolfo at 026:39. A tongued e, tall l, crossed f and tailed a follow. The first vilara repeats on 33 with one l loop, a bowl and stem, the short hooked r and final a. The extra stroke of vilaria later on 10 is absent in both."
+    },
+    {
+      "n": 11,
+      "old": "r° 350 / villafrancha r° 350 / buongiora(?) r° 100 / chomunali lane ed evi(?) il 1/5",
+      "new": "r° 350 / villafrancha r° 350 / buongiora(?) r° 100 / chomunali lane ed evi il 1/5",
+      "conf": 0.95,
+      "why": "The exact sequence ed evi il recurs at 040:17. Both have a small hook off the d, a low v and a falling i before the large looped il. Here il 1/5 runs into nera on 12."
+    },
+    {
+      "n": 13,
+      "old": "Lana della serra delbarazzi sono tutte buone migliori che q(ue)lle della termina(?)",
+      "new": "Lana della serra delbarazzi sono tutte buone migliori che q(ue)lle della termina",
+      "conf": 0.93,
+      "why": "The same minim run as in termino on 12 ends here in a bowl with a distinct right leg and an exit on the baseline, like the a of della immediately before it. Compare the plain o on 12 and the high tongue of termine on 23."
+    },
+    {
+      "n": 14,
+      "old": "e d(i) teruolo ed e la rova maggiore once 9 p(er) r° ma(?) an(n)o d 6 p(er) r° piu d(i) spesa",
+      "new": "e d(i) teruolo ed e la rova maggiore once 9 p(er) r° m(a)(?) an(n)o d 6 p(er) r° piu d(i) spesa",
+      "conf": 0.81,
+      "why": "The compact m with its last limb descending matches the m of ma at 012:11. There the a is separate. Here only one a follows that limb, already the first letter of an(n)o under the nasal bar. I supply the elided vowel tentatively."
+    },
+    {
+      "n": 15,
+      "old": "Ciera(?) / vatteta(?) / e d(i) tutto loro termini si chonpera posta a oginegio(?) e chonperasi",
+      "new": "Ciera / vatteta(?) / e d(i) tutto loro termini si chonpera posta a oginegio(?) e chonperasi",
+      "conf": 0.96,
+      "why": "The oval initial with an inner tick and the separate low i before e match Ciera at 035:131, down to the hooked r and final a. The written form is clear independently of the place meant."
+    },
+    {
+      "n": 18,
+      "old": "d(i) venderle giudei(?) chattivi spezialmente don massa(?) dellorto(?)",
+      "new": "d(i) venderle giudei chattivi spezialmente don massa(?) dellorto(?)",
+      "conf": 0.93,
+      "why": "The looped g and three minims before d match the beginning of giudetti at 022:33. After d there is only an open e and a long ticked i. No crossed tt intervenes. The adjacent chattivi also ends with a marked i."
+    },
+    {
+      "n": 22,
+      "old": "e lla rova e lb 38 1/2 ma chonperasi poste in valenza e(?) quel peso",
+      "new": "e lla rova e lb 38 1/2 ma chonperasi poste in valenza e quel peso",
+      "conf": 0.91,
+      "why": "The small open curve with a tongue running into q is the e of ed on 11 and 19. The a of a quella on 20 has a closed bowl and a separate stem. I keep the visible e despite the parallel construction."
+    },
+    {
+      "n": 25,
+      "old": "Nel termine di teruolo in tutto si pagha d(i) pedaggio p(er) quint(ale)(?) s 2",
+      "new": "Nel termine di teruolo in tutto si pagha d(i) pedaggio p(er) q(u)int(ale)(?) s 2",
+      "conf": 0.93,
+      "why": "The return stroke loops through q and just three minims (in) precede the crossed t, as at 005:21 and 017:17. The u is supplied. The terminal hook occurs with both -al- and -ar- expansions, so the ending stays doubtful."
+    },
+    {
+      "n": 26,
+      "old": "Nella serra delbarazzino d(i) saccha(?) 50 / 1° cioe 2 p(er) c(ent)o e ffan(n)o grazia",
+      "new": "Nella serra delbarazzino d(i) saccha 50 / 1° cioe 2 p(er) c(ent)o e ffan(n)o grazia",
+      "conf": 0.97,
+      "why": "After long s the a bowl has its stem and two c ticks before the looped h. The last bowl has a right leg, as in saccha at 036:12. The proportion of one sack in 50 gives the written 2 per cento."
+    },
+    {
+      "n": 28,
+      "old": "Nel Rio d(i) tortosa si pagha delda(?) d(i) mingheranza(?) e daschona d 16 p(er) saccho(?)",
+      "new": "Nel Rio d(i) tortosa si pagha delda d(i) mingheranza(?) e daschona d 16 p(er) saccho",
+      "conf": 0.94,
+      "why": "The initial de matches della on 13. After one tall l a second d shows both eyes before the tailed a. The lexicon's lelda explains the toll but would require a plain initial l. At the end saccho has the two c ticks before h seen at 006:14 and 019:15, followed by a plain o against the a on 26."
+    },
+    {
+      "n": 33,
+      "old": "Vise(?) / moinale(?) / moraba(?) / ettoi(?) / [del: que(?)] plenas / merchadella(?) / el vilara(?) de [del: ...] nabaros /",
+      "new": "Vise(?) / moinale(?) / moraba(?) / ettoi(?) / [del: que(?)] plenas / merchadella(?) / el vilara de [del: ...] nabaros /",
+      "conf": 0.9,
+      "why": "The lower initial form after el is followed by one i stroke and one tall l. The sequence ara, including the two-part r and baseline tail, matches vilara on 10. Villafrancha on 11 shows what a second l would look like."
+    },
+    {
+      "n": 34,
+      "old": "ferare(?) / alguiglo(?) / sono tutte nella montagna del chanpo di rocha / e sono tutte",
+      "new": "fferare(?) / alguiglo(?) / sono tutte nella montagna del chanpo di rocha / e sono tutte",
+      "conf": 0.9,
+      "why": "Two parallel shafts joined below the baseline share a projecting crossbar. This is the opening ff of ffererola on 36, ffrancha at 006:22 and fferretto at 031:21. Compare the single shaft of fermanza on 17. The faded middle of the name remains doubtful."
+    },
+    {
+      "n": 37,
+      "old": "mainara(?) / sono del chanpo di rocha lane buone e vantaggiose(?)",
+      "new": "mainara(?) / sono del chanpo di rocha lane buone e vantaggiose",
+      "conf": 0.94,
+      "why": "The two pale g loops after vanta match vantaggiate at 009:22. They are followed here by a short marked i, a closed o, an uncrossed long s and a tongued e. The endings of lane buone agree."
+    }
+  ],
+  "checked": [
+    "1–3. The crossed initial and paired tall loops support Ascherico(?) and alchastellanio(?) with the crowded letters still open. Visado(?) differs from the opening name at 009:3. The last tall shaft before the point in teres(?) precludes a simple substitution of terre. In tteruono(?) there is no l ascender like that in teruolo on 6. The amounts are 300 and 800 r°, with s 2 and s 2 1/2 respectively.",
+    "4–6. Argiento has a looped g. The minim groups in Chamante(?) and parali(?) and the join pe | chalischos(?) remain uncertain. The quantities 400 + 300 + 250 + 600 + 250 + 200 give 2,000 r°. The 3 in s 3 has a second bend and low tail. Lani has a falling i.",
+    "7–9. I rio has no further l. Only two tall l loops follow de in dellafabra(?), with a reduced vowel before f. Both p shafts in ppiene are visible. Chabo(?) is separated from ditto, whose two crossed t strokes follow one minim. The entries give 1,500 r° at s 2 1/2 and 250 r° at s 2.",
+    "10–12. A bar precedes the final do ligature in lomo(n)do(?). The extra minim of vilaria(?) lacks a clear i mark. Tora has one r. The linked ch groups of lacharchora(?) and the middle of buongiora(?) remain difficult. The first 350 on 11 belongs to the last place on 10. The six figures 400 + 400 + 300 + 350 + 350 + 100 total 1,900 r°. The open hooked 5 in 1/5 matches 350, giving 380 r° if applied to this group. The rate is s 2 1/2.",
+    "13–16. Delbarazzi ends at the dotted i. Both occurrences of delbarazzino on 16 have -no, the first naming the weight and the second the comparison. The unbarred closed head with descending tail on 14 gives once 9. The swash belongs to d and the next figure is 6. These are separate increments per r°.",
+    "15–18. Vatteta(?) has a wavy opening and crowded crossed strokes. Posta ends as on 20. The continuous oginegio(?) has too few clear minims for ogi magio. The return after dana does not separate r and i securely. Araona on 17 and araona on 27 share the tall R. The blot in chostuma leaves its st and ending legible. The run before ss in massa(?) and the ink at de in dellorto(?) still warrant caution.",
+    "19–23. Cholorite and chiare end in tongued e. Moia lacks the tall l of Molina. The crossed lb signs precede 35 2/3 and 38 1/2 respectively. The stepped lower 3 differs from the short tick of the half. Posta on 20 contrasts with poste on 22. Il on 23 matches the looped I of In on 27. Choraggio(?) has two low g loops like pedaggio on 25, with no pair of tall l strokes.",
+    "24–28. Pedaggio has a distinct d between pe and the following a. The toll is s 2. On 26 the raised ring and low c agree with 1/50 = 2/100. The barred 4 in d 14 on 27 differs from the tall curling 6 in d 16 on 28. Ghanochesi(?) has more strokes than giachesi. The minims in mingheranza(?) remain cramped. Daschona shows long s and ch.",
+    "29–32. Chastello ends in a closed o against the tailed a of chastella on 31. The second vowel group in novecha(?) is ambiguous. Lustani(?) starts with an uncrossed loop. The joins in pinchera(?) and the ticked minim in tadido(?) were checked. Chor runs into a cancellation with no secure restoration. Termi continues as ne on 31.",
+    "33–35. The V of Vise(?) resembles that on 2. The minims after mo in moinale(?) permit in or iu. Moraba(?), ettoi(?) and merchadella(?) retain their doubts. Plenas has a tall l and round final s. Neither cancellation allows a firmer reading. Alguiglo(?) has two low g loops. Migliore has a final e with a high tongue. The short stroke before s in delloschis(?) and the two strokes after ch in chuos(?) are compatible with the settled readings.",
+    "36–37. Ffererola(?) retains an ambiguous run after ff. Valbent(?) has two tall loops after va. The ink between ch and the heavy shafts in lonch[...]ffrona(?) does not resolve into a reliable letter. The stem after the bowl in lansala(?), the looped p in chorpeglio(?) and the tick in mainara(?) support keeping these readings. Both words in lane buone end in e.",
+    "38–39. Moreal and moreale have no n before r. The short stroke after gg could be i in choriggio(?) or r in ogniosneggro(?), as in negre at 009:25. The latter has no divider after the long s. Ghalochat(?) ends in a crossed t. The long falling i of lani matches 5 and 19."
+  ],
+  "note": "Reviewed all 39 lines, including 30 concordance rows and 22 translator doubts. Confidence refers to the proposed edits. Resolved spellings do not establish modern place identifications. The two list totals are checks computed here. The leaf supplies no written total for either group and no conversion between the different local rove. No figures changed."
+}

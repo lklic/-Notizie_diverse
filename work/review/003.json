@@ -1,0 +1,33 @@
+{
+ "page": "003",
+ "reviewer": "fable-5.2",
+ "changes": [
+  {
+   "n": 1,
+   "old": "N(umer)o(?) xxij .",
+   "new": "N(umer)o xxij .",
+   "conf": 0.95,
+   "why": "Whole-book evidence settles the expansion: the later cover title, 001:2, reads 'Libro N: 22. Spogliato' (checked on work/packets/001/L02.jpg: 'N:' and arabic 22 are clear), i.e. this book carried the number 22, the same number as the heading here. The alternative A(nn)o xxij (a short year [14]22) is therefore dropped. Letterform agrees: two uprights of equal height, each with its own wedge, joined by a crossbar at mid-height, the right one running below the line into a left-curving tail, with a detached raised o above = the H-like capital N (the N type HAND.md 2.14 records for the main hand as well) + o. Numeral rechecked: x, x, one short minim, long j joined to it by the head stroke; no b-shaped v and only one minim before the j, so xxij and not xxvj / xxiij. The round point after the numeral stands at mid-height and is kept."
+  },
+  {
+   "n": 2,
+   "old": "q(uest)o(?) . libro . e . di . stoldo . di lionardo . frescob(aldi)(?)",
+   "new": "Qu(est)o . libro . e . di . stoldo . di lionardo . frescob(aldi)",
+   "conf": 0.93,
+   "why": "(a) First word: the text field had not been brought into line with the arbiter's own note and page note (translator's reading_doubt). In the ink there are three signs: an enlarged Q (9-shaped body inside a large returning loop that passes over the top), a full-size v-form u on the baseline (thick left stroke with pointed foot, closed bowl to the right) and a detached raised o. So Qu + raised o = Qu(est)o; the letters are clear and the expansion is fixed by the formula 'questo libro è di', so no (?). (b) Surname: the (?) only concerned the identity of the blotted raised letter. Enlarged, it has a closed ascender loop on the left and a closed bowl at the right of its foot, both with white counters showing through the blot: that is b. It is not d(i): every d of this line (di, stoldo, lionardo) has its bowl to the left of the stem. b is also the letter that follows fresco- in the name, and the later title on 025:54 suspends the name at the same place, Frescob(aldi). The arch with a small hook that rises from the o is the link stroke to the raised letter, and the long wavy line after it is the suspension flourish; neither is a letter."
+  }
+ ],
+ "checked": [
+  "Line 1, specks: one low to the left of the tail of the N (descender level) and one higher up further left, above the tops of the letters; neither stands at mid-height like the point after xxij, so no point is added before N(umer)o.",
+  "Line 1, numeral: the only numeral on the leaf; no arithmetic to check. Shape checked against the roman-numeral rules of HAND.md (last unit a long j with left-curving tail; a v would need a bowl).",
+  "Line 2, libro: l, i, b with plain hooked ascender, low c-like r joined to the b, o. Left as is.",
+  "Line 2, e: a-like bowl with a long oblique upstroke, standing alone between two points = the stroked e (è). Left as is.",
+  "Line 2, stoldo: sigma-like round s, t, o, l, d, o, all clear. Left as is.",
+  "Line 2, di lionardo: d, i, looped l written without lifting the pen, then a minim i before the blotted o, n, a, c-like r, d, o. lionardo, not leonardo; no point between di and lionardo. Left as is.",
+  "Line 2, fresco-: f, c-like r, blotted e, sigma-like s, c, o. Astra's 'possibly fersco-' is not supported: the c-like stroke directly after f is the r, as in libro and lionardo.",
+  "Line 2, points: present after Qu(est)o, libro, e, di, stoldo (short dash) and lionardo (short dash); none supplied elsewhere. Left as is.",
+  "Concordance: no word of this leaf is in the candidate-misreadings table. Among the frequent forms, questo, numero, Libro/libro, Stoldo/stoldo and Frescobaldi/Frescob(aldi) are all consistent with the readings here.",
+  "Translator's reading_doubts: all three answered (N(umer)o settled by 001:2; Qu(est)o text field corrected; raised letter of the surname read as b)."
+ ],
+ "note": "Title leaf with two lines only, in a formal upright mercantesca; HAND.md states that its letter rules and exemplars do not apply to this leaf, so the review rests on the ink of the leaf itself and on the parallels 001:2 and 025:54. Both lines change, each only by removing a (?); line 2 also gets the Qu(est)o that the arbiter's note already described. The agreement between this heading and the cover's 'Libro N: 22' suggests that the heading is the book's number in a family or archival series; whether it was written by the owner or added with a later numbering cannot be decided from the ink (the wedged uprights of the N look like the same pen as line 2, but the sample is two signs). Translation 003 will need 'No. 22.' and 'This book is Stoldo di Lionardo Frescob(aldi)'s.' without the (?), and its interpretive note can drop the [14]22 alternative."
+}

@@ -1,0 +1,2514 @@
+{
+ "page": "007",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 45,
+  "mean_agreement": 0.865,
+  "lines_identical": 0,
+  "n_diffs": 173
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "3(?)",
+    "fable": "c 3(?)"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Numero di carta con ampio tratto avvolgente; possibile lettura 2.",
+    "fable": "Fragment box at top right: looped bracket-like 'c' and a '3' (folio/carta mark); not running text."
+   },
+   "htr": "2",
+   "agreement": 0.5,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "c"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L01_d1.jpg",
+     "astra": "",
+     "fable": "c"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "Chastiglione / buonona(?) / villa rreale / niebola(?) / rrem(?) / almenara / Balladiguarda(?) /",
+    "fable": "Chastiglione / buoriana(?) / villa reale / nubole(?) / xicxi(?) / almenara(?) / bellaghuarda(?) /"
+   },
+   "conf": {
+    "astra": 0.57,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Serie di toponimi; iniziale C separata dal resto di Chastiglione.",
+    "fable": "List of places separated by slashes. 2nd looks 'buonona/buoriana'; 4th could be 'nuvole/nicbole'; 5th 'xicxi/ricri/ricnj'; 6th 'almenara/almenora'; 7th 'bella-/billaghuarda'."
+   },
+   "htr": "Chastiglione, buonona, uilla eeala/ nieuole / ceni/ alme noua/ ullaghuarda/",
+   "agreement": 0.824,
+   "diffs": [
+    {
+     "astra": "buonona(?)",
+     "fable": "buoriana(?)"
+    },
+    {
+     "astra": "niebola(?)",
+     "fable": "nubole(?)"
+    },
+    {
+     "astra": "rrem(?)",
+     "fable": "xicxi(?)"
+    },
+    {
+     "astra": "Balladiguarda(?)",
+     "fable": "bellaghuarda(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L02_d1.jpg",
+     "astra": "buonona(?)",
+     "fable": "buoriana(?)"
+    },
+    {
+     "file": "work/disputes/007/L02_d2.jpg",
+     "astra": "niebola(?)",
+     "fable": "nubole(?)"
+    },
+    {
+     "file": "work/disputes/007/L02_d3.jpg",
+     "astra": "rrem(?)",
+     "fable": "xicxi(?)"
+    },
+    {
+     "file": "work/disputes/007/L02_d4.jpg",
+     "astra": "Balladiguarda(?)",
+     "fable": "bellaghuarda(?)"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "morvedre / la valle di uio(?) / artana(?) / sono chattive lane e grosse e terrose / ten",
+    "fable": "morvedro / la valle duxo / artana / sono chattive lane e grosse e timose(?) / ton"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Ultima parola divisa tra questo riquadro e il successivo.",
+    "fable": "'timose' = ti + 3 minims + ose (could be 'tinnose'; cf. 'tinghose' L25). Last word 'ton' is split and continues on L4."
+   },
+   "htr": "mor uedic laualle dino, artana, dono chatiue lane egrossie ⁊ tanose, ton",
+   "agreement": 0.912,
+   "diffs": [
+    {
+     "astra": "morvedre",
+     "fable": "morvedro"
+    },
+    {
+     "astra": "di uio(?)",
+     "fable": "duxo"
+    },
+    {
+     "astra": "terrose",
+     "fable": "timose(?)"
+    },
+    {
+     "astra": "ten",
+     "fable": "ton"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L03_d1.jpg",
+     "astra": "morvedre",
+     "fable": "morvedro"
+    },
+    {
+     "file": "work/disputes/007/L03_d2.jpg",
+     "astra": "di uio(?)",
+     "fable": "duxo"
+    },
+    {
+     "file": "work/disputes/007/L03_d3.jpg",
+     "astra": "terrose",
+     "fable": "timose(?)"
+    },
+    {
+     "file": "work/disputes/007/L03_d4.jpg",
+     "astra": "ten",
+     "fable": "ton"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "delle(?) ad 9(?) doppie(?) an(n)o(?) di porto poste a mare s 12 sanza(?) [...] gra(n)de(?) [...] nella tina",
+    "fable": "delle a s 5 dozzile(?) an(n)o di porto poste a mare d 12 sacho(?) sinon(n)e(?) gra(n)de richiesta nella tona(?)"
+   },
+   "conf": {
+    "astra": 0.36,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Inizio collegato alla fine di L03; difficili la misura iniziale e le parole dopo 12.",
+    "fable": "Continues 'ton|delle' from L3. 'dozzile' very doubtful; 'sacho' could be 'sancho/sanza'; 'sinon(n)e' (= se non n'e?) doubtful; last word 'tona/toma/tana'."
+   },
+   "htr": "colle ac ĩ doꝑile ão diporto poste amane da ir sonho senonẽ graĩde uichiesta nollatona",
+   "agreement": 0.79,
+   "diffs": [
+    {
+     "astra": "ad 9(?) doppie(?)",
+     "fable": "a s 5 dozzile(?)"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "sanza(?) [...]",
+     "fable": "sacho(?) sinon(n)e(?)"
+    },
+    {
+     "astra": "[...]",
+     "fable": "richiesta"
+    },
+    {
+     "astra": "tina",
+     "fable": "tona(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L04_d1.jpg",
+     "astra": "ad 9(?) doppie(?)",
+     "fable": "a s 5 dozzile(?)"
+    },
+    {
+     "file": "work/disputes/007/L04_d2.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L04_d3.jpg",
+     "astra": "sanza(?) [...]",
+     "fable": "sacho(?) sinon(n)e(?)"
+    },
+    {
+     "file": "work/disputes/007/L04_d4.jpg",
+     "astra": "[...]",
+     "fable": "richiesta"
+    },
+    {
+     "file": "work/disputes/007/L04_d5.jpg",
+     "astra": "tina",
+     "fable": "tona(?)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Orriola(?) / chonfontaina(?) / chartogena(?) / mola(?) / murza / e tutte quelle verghu(spo)ngha(?)",
+    "fable": "Orivola / lachantaria(?) / chartagenia(?) / nola / murxa / e tutta quella circhusta(n)za(?)"
+   },
+   "conf": {
+    "astra": 0.48,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Ultima parola abbreviata di lettura molto incerta.",
+    "fable": "Large initial O. 'lachantaria' and 'chartagenia' uncertain in the middle letters."
+   },
+   "htr": "Ouuola, lachantara, hautogiema, nola, muria, e tutte quolla archustaye",
+   "agreement": 0.75,
+   "diffs": [
+    {
+     "astra": "Orriola(?)",
+     "fable": "Orivola"
+    },
+    {
+     "astra": "chonfontaina(?)",
+     "fable": "lachantaria(?)"
+    },
+    {
+     "astra": "chartogena(?)",
+     "fable": "chartagenia(?)"
+    },
+    {
+     "astra": "mola(?)",
+     "fable": "nola"
+    },
+    {
+     "astra": "murza",
+     "fable": "murxa"
+    },
+    {
+     "astra": "tutte quelle verghu(spo)ngha(?)",
+     "fable": "tutta quella circhusta(n)za(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L05_d1.jpg",
+     "astra": "Orriola(?)",
+     "fable": "Orivola"
+    },
+    {
+     "file": "work/disputes/007/L05_d2.jpg",
+     "astra": "chonfontaina(?)",
+     "fable": "lachantaria(?)"
+    },
+    {
+     "file": "work/disputes/007/L05_d3.jpg",
+     "astra": "chartogena(?)",
+     "fable": "chartagenia(?)"
+    },
+    {
+     "file": "work/disputes/007/L05_d4.jpg",
+     "astra": "mola(?)",
+     "fable": "nola"
+    },
+    {
+     "file": "work/disputes/007/L05_d5.jpg",
+     "astra": "murza",
+     "fable": "murxa"
+    },
+    {
+     "file": "work/disputes/007/L05_d6.jpg",
+     "astra": "tutte quelle verghu(spo)ngha(?)",
+     "fable": "tutta quella circhusta(n)za(?)"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "sono assai buone lane di pelo ma forte(?) abianchassina(?) e no(n) richompera(?)",
+    "fable": "sono assai buona lani di pelo ma chorte e bianchastrina(?) e ch(e) si chonpera"
+   },
+   "conf": {
+    "astra": 0.57,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Difficile la sequenza centrale dopo pelo e il verbo finale.",
+    "fable": "'bianchastrina' uncertain ending."
+   },
+   "htr": "dono affai buone lani dipelo machorte ebianchascune etch ichonyara",
+   "agreement": 0.835,
+   "diffs": [
+    {
+     "astra": "buone lane",
+     "fable": "buona lani"
+    },
+    {
+     "astra": "forte(?) abianchassina(?)",
+     "fable": "chorte"
+    },
+    {
+     "astra": "no(n) richompera(?)",
+     "fable": "bianchastrina(?) e ch(e) si chonpera"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L06_d1.jpg",
+     "astra": "buone lane",
+     "fable": "buona lani"
+    },
+    {
+     "file": "work/disputes/007/L06_d2.jpg",
+     "astra": "forte(?) abianchassina(?)",
+     "fable": "chorte"
+    },
+    {
+     "file": "work/disputes/007/L06_d3.jpg",
+     "astra": "no(n) richompera(?)",
+     "fable": "bianchastrina(?) e ch(e) si chonpera"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "si vuole torre(?) [...] di valenza e franche(?) di passaggi e posta in charetta(?)",
+    "fable": "si vuole torre a rrova(?) di valenza e francho di passaggi e poste a charta"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Parola tra torre e di valenza non risolta.",
+    "fable": "'si vuole' written with looped b-like v. 'charta' is split: continues 'genia' on L8."
+   },
+   "htr": "libuole touie aroe aualania e franche apassage Eposte achoricta",
+   "agreement": 0.884,
+   "diffs": [
+    {
+     "astra": "[...]",
+     "fable": "a rrova(?)"
+    },
+    {
+     "astra": "franche(?)",
+     "fable": "francho"
+    },
+    {
+     "astra": "posta in charetta(?)",
+     "fable": "poste a charta"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L07_d1.jpg",
+     "astra": "[...]",
+     "fable": "a rrova(?)"
+    },
+    {
+     "file": "work/disputes/007/L07_d2.jpg",
+     "astra": "franche(?)",
+     "fable": "francho"
+    },
+    {
+     "file": "work/disputes/007/L07_d3.jpg",
+     "astra": "posta in charetta(?)",
+     "fable": "poste a charta"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "gierra(?) / quella di berangnio(?) di murza quella di uella(?) non pagha diritto di",
+    "fable": "genia / quella del rengnio(?) di murxa q(ue)lla duella(?) non pagha dritto d(i)"
+   },
+   "conf": {
+    "astra": 0.57,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Inizio e nomi di luogo incerti; periodo prosegue a L09.",
+    "fable": "'del rengnio' very cramped; 'duella' could be 'dvilla/di villa'."
+   },
+   "htr": "gienia, quoba abungnio dimiuiia ꝙela douella nonpogho de Ritto d",
+   "agreement": 0.877,
+   "diffs": [
+    {
+     "astra": "gierra(?)",
+     "fable": "genia"
+    },
+    {
+     "astra": "",
+     "fable": "del rengnio(?)"
+    },
+    {
+     "astra": "berangnio(?) di murza",
+     "fable": "murxa"
+    },
+    {
+     "astra": "di uella(?)",
+     "fable": "duella(?)"
+    },
+    {
+     "astra": "diritto",
+     "fable": "dritto"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L08_d1.jpg",
+     "astra": "gierra(?)",
+     "fable": "genia"
+    },
+    {
+     "file": "work/disputes/007/L08_d2.jpg",
+     "astra": "",
+     "fable": "del rengnio(?)"
+    },
+    {
+     "file": "work/disputes/007/L08_d3.jpg",
+     "astra": "berangnio(?) di murza",
+     "fable": "murxa"
+    },
+    {
+     "file": "work/disputes/007/L08_d4.jpg",
+     "astra": "di uella(?)",
+     "fable": "duella(?)"
+    },
+    {
+     "file": "work/disputes/007/L08_d5.jpg",
+     "astra": "diritto",
+     "fable": "dritto"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "chastella ch’abian(o)(?) an(n)ali(?) poi a valenza p(er) nave co(n) ogni(?) di spesa lb(?) 4 p(er) roba(?)",
+    "fable": "chastella ma van(n)o anch(e)(?) poi a valenza p(er) mare an(n)o di spesa s 4 p(er) rrova(?)"
+   },
+   "conf": {
+    "astra": 0.43,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Difficili le parole tra chastella e poi, la sigla monetaria e la parola finale.",
+    "fable": "'anch(e)' doubtful (looks 'amoh/a moli'); 'ma vanno' written 'mabanno'."
+   },
+   "htr": "choistella myabans anoli poi orualania ꝑinciue eõo asesa ẜd ꝑ xoua",
+   "agreement": 0.792,
+   "diffs": [
+    {
+     "astra": "ch’abian(o)(?) an(n)ali(?)",
+     "fable": "ma van(n)o anch(e)(?)"
+    },
+    {
+     "astra": "nave co(n) ogni(?)",
+     "fable": "mare an(n)o"
+    },
+    {
+     "astra": "lb(?)",
+     "fable": "s"
+    },
+    {
+     "astra": "roba(?)",
+     "fable": "rrova(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L09_d1.jpg",
+     "astra": "ch’abian(o)(?) an(n)ali(?)",
+     "fable": "ma van(n)o anch(e)(?)"
+    },
+    {
+     "file": "work/disputes/007/L09_d2.jpg",
+     "astra": "nave co(n) ogni(?)",
+     "fable": "mare an(n)o"
+    },
+    {
+     "file": "work/disputes/007/L09_d3.jpg",
+     "astra": "lb(?)",
+     "fable": "s"
+    },
+    {
+     "file": "work/disputes/007/L09_d4.jpg",
+     "astra": "roba(?)",
+     "fable": "rrova(?)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "+ termini di tiruolo(?) e n°(?) di termini",
+    "fable": "+ termini d(i) tieruolo(?) e r° d(i) termini"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Titolo centrato; sigla con o soprascritto non sciolta.",
+    "fable": "Heading line, centred, with a cross/paragraph mark. 'r°' = 2-shaped r with superscript o (rova, cf. 'rova' written out in L42)."
+   },
+   "htr": "⁊ termini di euouolo ꝯ bͦ di teumini",
+   "agreement": 0.959,
+   "diffs": [
+    {
+     "astra": "tiruolo(?)",
+     "fable": "tieruolo(?)"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L10_d1.jpg",
+     "astra": "tiruolo(?)",
+     "fable": "tieruolo(?)"
+    },
+    {
+     "file": "work/disputes/007/L10_d2.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Lavintosa(?) n°(?) 300 buone mattengheno(?) e uppola(?) ad porto fino a valenza",
+    "fable": "Laventosa(?) r° 300 buona ma tenghono lappole a di porto fino a valenza"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Nomi iniziali incerti; voce prosegue a L12.",
+    "fable": "Large looped initial L. Continues on L12."
+   },
+   "htr": "La uantosa te poo buona mattonghono lrippole ad porto fino a uoltinya",
+   "agreement": 0.862,
+   "diffs": [
+    {
+     "astra": "Lavintosa(?) n°(?)",
+     "fable": "Laventosa(?) r°"
+    },
+    {
+     "astra": "buone mattengheno(?) e uppola(?) ad",
+     "fable": "buona ma tenghono lappole a di"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L11_d1.jpg",
+     "astra": "Lavintosa(?) n°(?)",
+     "fable": "Laventosa(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L11_d2.jpg",
+     "astra": "buone mattengheno(?) e uppola(?) ad",
+     "fable": "buona ma tenghono lappole a di"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "s 14 sanza(?) e r°(?) di teruolo",
+    "fable": "d 14 sacho(?) e r° di teruolo"
+   },
+   "conf": {
+    "astra": 0.67,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Continuazione di L11; sigla prima di di teruolo conservata senza scioglimento.",
+    "fable": "Continuation of L11, indented. 'e' could be 'a'; a small 'o' after a bracket stroke at line end."
+   },
+   "htr": "de ict souccho e le dtemielio",
+   "agreement": 0.846,
+   "diffs": [
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "sanza(?)",
+     "fable": "sacho(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L12_d1.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L12_d2.jpg",
+     "astra": "sanza(?)",
+     "fable": "sacho(?)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "Monto rogosino(?) n°(?) 200 buone ad porto a valenza s 14 [del: sanza(?)] n°(?)",
+    "fable": "Santo aghostino r° 200 buona a di porto a valenza d 14 [del: sacho] r°"
+   },
+   "conf": {
+    "astra": 0.62,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Toponimo iniziale e parola cancellata incerti.",
+    "fable": "Right-hand part of the line sits lower. 'sacho' struck through and replaced by 'r°'."
+   },
+   "htr": "Sainto aghosano ee ioo buone ad ronto aualtinia dol iꝗ doncher. Lͦ",
+   "agreement": 0.806,
+   "diffs": [
+    {
+     "astra": "Monto rogosino(?) n°(?)",
+     "fable": "Santo aghostino r°"
+    },
+    {
+     "astra": "buone ad",
+     "fable": "buona a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "sanza(?)] n°(?)",
+     "fable": "sacho] r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L13_d1.jpg",
+     "astra": "Monto rogosino(?) n°(?)",
+     "fable": "Santo aghostino r°"
+    },
+    {
+     "file": "work/disputes/007/L13_d2.jpg",
+     "astra": "buone ad",
+     "fable": "buona a di"
+    },
+    {
+     "file": "work/disputes/007/L13_d3.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L13_d4.jpg",
+     "astra": "sanza(?)] n°(?)",
+     "fable": "sacho] r°"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "El toro n°(?) 200 buone di r°(?) di tiruolo ad porto a valenza s 14 sanza(?) n°(?)",
+    "fable": "Eltoro r° 200 buona d(i) r° d(i) tieruolo a di porto a valenza d 14 [del: sacho] r°"
+   },
+   "conf": {
+    "astra": 0.71,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Sigle con o soprascritto conservate dubitativamente.",
+    "fable": "X-like initial read as E. 'sacho' struck through, replaced by 'r°'."
+   },
+   "htr": "x ltouo cͦ roo buona ar̃ aticiuiolo adiporto a ualania ꝑiq sande rͦ",
+   "agreement": 0.847,
+   "diffs": [
+    {
+     "astra": "El toro n°(?)",
+     "fable": "Eltoro r°"
+    },
+    {
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "astra": "tiruolo ad",
+     "fable": "tieruolo a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "sanza(?) n°(?)",
+     "fable": "[del: sacho] r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L14_d1.jpg",
+     "astra": "El toro n°(?)",
+     "fable": "Eltoro r°"
+    },
+    {
+     "file": "work/disputes/007/L14_d2.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "file": "work/disputes/007/L14_d3.jpg",
+     "astra": "tiruolo ad",
+     "fable": "tieruolo a di"
+    },
+    {
+     "file": "work/disputes/007/L14_d4.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L14_d5.jpg",
+     "astra": "sanza(?) n°(?)",
+     "fable": "[del: sacho] r°"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "Mazzanera(?) n°(?) 600 buone e diritti ad porto a valenza s 14 n°(?)",
+    "fable": "Manzanera r° 1000 buona e d(i) r° t(e)r(uol)o(?) a di porto a valenza d 14 r°"
+   },
+   "conf": {
+    "astra": 0.71,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "La quantità appare 600; primo nome letto con riserva.",
+    "fable": "Abbreviation after 'buona' cramped: 'e d(i) r° t(e)r(uol)o' is my expansion, uncertain."
+   },
+   "htr": "Maronneia eͦ ioco buone eduitt adeporto aualunio d̾iꝗ xͦ",
+   "agreement": 0.803,
+   "diffs": [
+    {
+     "astra": "Mazzanera(?) n°(?) 600 buone",
+     "fable": "Manzanera r° 1000 buona"
+    },
+    {
+     "astra": "diritti ad",
+     "fable": "d(i) r° t(e)r(uol)o(?) a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L15_d1.jpg",
+     "astra": "Mazzanera(?) n°(?) 600 buone",
+     "fable": "Manzanera r° 1000 buona"
+    },
+    {
+     "file": "work/disputes/007/L15_d2.jpg",
+     "astra": "diritti ad",
+     "fable": "d(i) r° t(e)r(uol)o(?) a di"
+    },
+    {
+     "file": "work/disputes/007/L15_d3.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L15_d4.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "Terces(?) n°(?) 150 chomune r°(?) d(ett)o ad porto a valenza s 16 n°(?)",
+    "fable": "Archos r° 150 chomune r° d(i) t(e)r(uol)o a di porto a valenza d 14 r°"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Toponimo e sigla davanti a detto incerti."
+   },
+   "htr": "ceches eͦ iho chomuine e dtiꝭ adiporto a ualinia ddis ⁊",
+   "agreement": 0.8,
+   "diffs": [
+    {
+     "astra": "Terces(?) n°(?)",
+     "fable": "Archos r°"
+    },
+    {
+     "astra": "d(ett)o ad",
+     "fable": "d(i) t(e)r(uol)o a di"
+    },
+    {
+     "astra": "s 16 n°(?)",
+     "fable": "d 14 r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L16_d1.jpg",
+     "astra": "Terces(?) n°(?)",
+     "fable": "Archos r°"
+    },
+    {
+     "file": "work/disputes/007/L16_d2.jpg",
+     "astra": "d(ett)o ad",
+     "fable": "d(i) t(e)r(uol)o a di"
+    },
+    {
+     "file": "work/disputes/007/L16_d3.jpg",
+     "astra": "s 16 n°(?)",
+     "fable": "d 14 r°"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Longares(?) n°(?) 150 chomune r°(?) d(ett)o ad porto a valenza s 16 n°(?)",
+    "fable": "Torigias(?) r° 150 chomune r° d(i) t(e)r(uol)o a di porto a valenza d 16 r°"
+   },
+   "conf": {
+    "astra": 0.7,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Iniziale L alta e cruciforme.",
+    "fable": "Place name uncertain in the middle (Torigias/Torrigas)."
+   },
+   "htr": "Longions e ho chomune ee diteꝭ adporto arbalcna do o Is",
+   "agreement": 0.806,
+   "diffs": [
+    {
+     "astra": "Longares(?) n°(?)",
+     "fable": "Torigias(?) r°"
+    },
+    {
+     "astra": "d(ett)o ad",
+     "fable": "d(i) t(e)r(uol)o a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L17_d1.jpg",
+     "astra": "Longares(?) n°(?)",
+     "fable": "Torigias(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L17_d2.jpg",
+     "astra": "d(ett)o ad",
+     "fable": "d(i) t(e)r(uol)o a di"
+    },
+    {
+     "file": "work/disputes/007/L17_d3.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L17_d4.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "Chamarona(?) n°(?) 300 buone r°(?) d(ett)o ad p(orto) a v(alenza) s 18 n°(?) / chastielfabbro(?) n°(?) 250 chattive ad p(orto) a v(alenza) s 18 n°(?)",
+    "fable": "Chamarena r° 300 buone(?) r° d(i) t(e)r(uol)o a d(i) p(ort)o a v(alenz)a d 18 r° // chastielfabbro(?) r° 250 chattive a d(i) p(ort)o a v(alenz)a d 18 r°"
+   },
+   "conf": {
+    "astra": 0.64,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Due località nella stessa riga; abbreviazioni di porto e valenza.",
+    "fable": "Two entries on one line, separated by a double slash. 'a d(i) p(ort)o a v(alenz)a' heavily abbreviated."
+   },
+   "htr": "Chcimonona iͦ Ioo buona ẽ atrꝭ̃ aapͦ aru d is i / choisulftbbio eͦ iso cheitiue adpͦ auͣ x is cͦ",
+   "agreement": 0.889,
+   "diffs": [
+    {
+     "astra": "Chamarona(?) n°(?)",
+     "fable": "Chamarena r°"
+    },
+    {
+     "astra": "d(ett)o ad",
+     "fable": "d(i) t(e)r(uol)o a d(i)"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "ad",
+     "fable": "a d(i)"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L18_d1.jpg",
+     "astra": "Chamarona(?) n°(?)",
+     "fable": "Chamarena r°"
+    },
+    {
+     "file": "work/disputes/007/L18_d2.jpg",
+     "astra": "d(ett)o ad",
+     "fable": "d(i) t(e)r(uol)o a d(i)"
+    },
+    {
+     "file": "work/disputes/007/L18_d3.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L18_d4.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L18_d5.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L18_d6.jpg",
+     "astra": "ad",
+     "fable": "a d(i)"
+    },
+    {
+     "file": "work/disputes/007/L18_d7.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L18_d8.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Badone(?) n°(?) 600 chomunale ad p(orto) a v(alenza) s 14 n°(?) / la polla(?) de valdera(?) 800 n°(?) buone",
+    "fable": "Sabone(?) r° 1000 chomunali a d(i) p(ort)o a v(alenz)a d 14 r° // Lapobla(?) d(i) valvera(?) 800 r° buona"
+   },
+   "conf": {
+    "astra": 0.62,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Tre nomi di luogo di lettura incerta; quantità 600 e 800.",
+    "fable": "Two entries on one line. 'Sabone' could be 'Salvone/Saldone'; 'Lapobla' could be 'Lapolla'; 'valvera' doubtful. Second entry continues on L20."
+   },
+   "htr": "S adoone eͦ iooo chomimale aapͦ auͣ shit eͦ/ Lapolla dioaldora doo kͦ buone",
+   "agreement": 0.84,
+   "diffs": [
+    {
+     "astra": "Badone(?) n°(?) 600 chomunale ad",
+     "fable": "Sabone(?) r° 1000 chomunali a d(i)"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "la polla(?) de valdera(?)",
+     "fable": "Lapobla(?) d(i) valvera(?)"
+    },
+    {
+     "astra": "n°(?) buone",
+     "fable": "r° buona"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L19_d1.jpg",
+     "astra": "Badone(?) n°(?) 600 chomunale ad",
+     "fable": "Sabone(?) r° 1000 chomunali a d(i)"
+    },
+    {
+     "file": "work/disputes/007/L19_d2.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L19_d3.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L19_d4.jpg",
+     "astra": "la polla(?) de valdera(?)",
+     "fable": "Lapobla(?) d(i) valvera(?)"
+    },
+    {
+     "file": "work/disputes/007/L19_d5.jpg",
+     "astra": "n°(?) buone",
+     "fable": "r° buona"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "Xeranditora(?) chattivo ad porto a valenza s 15 n°(?)",
+    "fable": "Il(?) venditore m(?) chattivo(?) a di porto a valenza d 15 r°"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Toponimo iniziale incerto.",
+    "fable": "Indented continuation of the second entry of L19. First glyph 'Il/Jh' unclear; 'venditore' written 'vendtore' with di-ligature; three minims before 'chattivo' unresolved."
+   },
+   "htr": "Iluandtore cichatiuo adigoito abalima doyes xͦ",
+   "agreement": 0.825,
+   "diffs": [
+    {
+     "astra": "Xeranditora(?)",
+     "fable": "Il(?) venditore m(?)"
+    },
+    {
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L20_d1.jpg",
+     "astra": "Xeranditora(?)",
+     "fable": "Il(?) venditore m(?)"
+    },
+    {
+     "file": "work/disputes/007/L20_d2.jpg",
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "file": "work/disputes/007/L20_d3.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L20_d4.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "La formighe(?) di sotto | n°(?) 400 buone lane e chattivo venditore ad spesa di",
+    "fable": "Leformiche di ghiusano | r° 400 buone lane e chattivo venditore a di spesa d(i)"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Colonna breve dei nomi separata da un tratto verticale; testo collegato a L22.",
+    "fable": "'Le' looks like 'Lo'. A vertical brace joins L21 and L22 (two places, one entry); the text after the brace continues in L22's right half."
+   },
+   "htr": "Co foumighy chusomo, e qoo buone lane echata uo uenaitorca adsesa d",
+   "agreement": 0.883,
+   "diffs": [
+    {
+     "astra": "La formighe(?)",
+     "fable": "Leformiche"
+    },
+    {
+     "astra": "sotto",
+     "fable": "ghiusano"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "ad",
+     "fable": "a di"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L21_d1.jpg",
+     "astra": "La formighe(?)",
+     "fable": "Leformiche"
+    },
+    {
+     "file": "work/disputes/007/L21_d2.jpg",
+     "astra": "sotto",
+     "fable": "ghiusano"
+    },
+    {
+     "file": "work/disputes/007/L21_d3.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L21_d4.jpg",
+     "astra": "ad",
+     "fable": "a di"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "La formighe(?) di sopra | porto a valenza s 15 n°(?) chomprando dalli(n)(?) senbuona(?) pena(?)",
+    "fable": "Leformiche di sopra | porto a valenza d 15 r° chonperando dallui(?) chon buona pena(?)"
+   },
+   "conf": {
+    "astra": 0.51,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "La parte finale dopo la tariffa resta di lettura incerta.",
+    "fable": "Left of the brace: second place name; right: continuation of L21. 'dallui' and 'pena' uncertain."
+   },
+   "htr": "Cofoumnghy asopror porto aualania dulis e souperando dallii choubuonar ycina",
+   "agreement": 0.872,
+   "diffs": [
+    {
+     "astra": "La formighe(?)",
+     "fable": "Leformiche"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?) chomprando dalli(n)(?) senbuona(?)",
+     "fable": "r° chonperando dallui(?) chon buona"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L22_d1.jpg",
+     "astra": "La formighe(?)",
+     "fable": "Leformiche"
+    },
+    {
+     "file": "work/disputes/007/L22_d2.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L22_d3.jpg",
+     "astra": "n°(?) chomprando dalli(n)(?) senbuona(?)",
+     "fable": "r° chonperando dallui(?) chon buona"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Rubielos(?) n°(?) 1500 no(n) molta buona lana",
+    "fable": "Rubielos(?) r° 1500 no(n) molta buona lana"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Numero 1500 controllato sul ritaglio ingrandito.",
+    "fable": "Place name slightly uncertain."
+   },
+   "htr": "l ubiles tͦ ihoo no molta buonã lana",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L23_d1.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Mora a chattive lane r°(?) di teruelo ad porto a valenza s 14 n°(?)",
+    "fable": "Mora a chattive lane r° di teruolo a di porto a valenza d 14 r°"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Sigla davanti a di teruelo non sciolta."
+   },
+   "htr": "morci achoittiue lane e defiuolo adiporto a ualania di ⁊ xe",
+   "agreement": 0.934,
+   "diffs": [
+    {
+     "astra": "teruelo ad",
+     "fable": "teruolo a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L24_d1.jpg",
+     "astra": "teruelo ad",
+     "fable": "teruolo a di"
+    },
+    {
+     "file": "work/disputes/007/L24_d2.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L24_d3.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Linas(?) n°(?) 500 chattive grosse e fungose(?) ad porto a panischola lb 2 n°(?) con chastiglione s 18 n°(?)",
+    "fable": "Linars(?) r° 500 chattive grosse e tinghose(?) a di porto a panischola s 2 r° e a chastiglione d 18 r°"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Toponimo iniziale e aggettivo fungose dubbi.",
+    "fable": "'tinghose' could be 'tignose'."
+   },
+   "htr": "inas i ͦ soo chatiue gresse ⁊ funghose aagonto apanisigla ẜr iͦ eorsaistigliona Sis e",
+   "agreement": 0.863,
+   "diffs": [
+    {
+     "astra": "Linas(?) n°(?)",
+     "fable": "Linars(?) r°"
+    },
+    {
+     "astra": "fungose(?) ad",
+     "fable": "tinghose(?) a di"
+    },
+    {
+     "astra": "lb",
+     "fable": "s"
+    },
+    {
+     "astra": "n°(?) con",
+     "fable": "r° e a"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L25_d1.jpg",
+     "astra": "Linas(?) n°(?)",
+     "fable": "Linars(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L25_d2.jpg",
+     "astra": "fungose(?) ad",
+     "fable": "tinghose(?) a di"
+    },
+    {
+     "file": "work/disputes/007/L25_d3.jpg",
+     "astra": "lb",
+     "fable": "s"
+    },
+    {
+     "file": "work/disputes/007/L25_d4.jpg",
+     "astra": "n°(?) con",
+     "fable": "r° e a"
+    },
+    {
+     "file": "work/disputes/007/L25_d5.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L25_d6.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "Porto di mo(n)talbona(?) n°(?) 400 chattivissime a r°(?) e r°(?) di valenza ad porto a chastiglione s 15 n°(?)",
+    "fable": "Porto d(i) mo(n)chalbona(?) r° 400 chattivissime a r° e r° d(i) valenza a di porto a chastiglione d 15 r°"
+   },
+   "conf": {
+    "astra": 0.64,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Toponimo e sigle centrali difficili.",
+    "fable": "Place name doubtful; 'a r° e r°' transcribed as seen."
+   },
+   "htr": "Pouto amõchalbona bͦ ioo chaituissine ae eiẽ Aualinre ciaponto ardistiglione d es eᵈ",
+   "agreement": 0.94,
+   "diffs": [
+    {
+     "astra": "mo(n)talbona(?) n°(?)",
+     "fable": "mo(n)chalbona(?) r°"
+    },
+    {
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L26_d1.jpg",
+     "astra": "mo(n)talbona(?) n°(?)",
+     "fable": "mo(n)chalbona(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L26_d2.jpg",
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "file": "work/disputes/007/L26_d3.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L26_d4.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "Moschuerola(?) n°(?) 200 talbuone(?) e terse(?) r°(?) d(ett)o di porto a panischola s 20 n°(?)",
+    "fable": "Moschueruola r° 200 tra buone e triste r° d(i) t(e)r(uol)o di porto a panischola d 20 r°"
+   },
+   "conf": {
+    "astra": 0.63,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Toponimo e qualificazioni prima di detto incerti."
+   },
+   "htr": "enoschure uole i ͦ ieo trabuone taste e dtrꝭ degorto apanischola p ⁊o i",
+   "agreement": 0.863,
+   "diffs": [
+    {
+     "astra": "Moschuerola(?) n°(?)",
+     "fable": "Moschueruola r°"
+    },
+    {
+     "astra": "talbuone(?)",
+     "fable": "tra buone"
+    },
+    {
+     "astra": "terse(?)",
+     "fable": "triste"
+    },
+    {
+     "astra": "d(ett)o",
+     "fable": "d(i) t(e)r(uol)o"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L27_d1.jpg",
+     "astra": "Moschuerola(?) n°(?)",
+     "fable": "Moschueruola r°"
+    },
+    {
+     "file": "work/disputes/007/L27_d2.jpg",
+     "astra": "talbuone(?)",
+     "fable": "tra buone"
+    },
+    {
+     "file": "work/disputes/007/L27_d3.jpg",
+     "astra": "terse(?)",
+     "fable": "triste"
+    },
+    {
+     "file": "work/disputes/007/L27_d4.jpg",
+     "astra": "d(ett)o",
+     "fable": "d(i) t(e)r(uol)o"
+    },
+    {
+     "file": "work/disputes/007/L27_d5.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L27_d6.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Chatalavha(?) n°(?) 500 chattive r°(?) di valenza ad porto poste a mare s 18 in(?) 20 n°(?)",
+    "fable": "Chatalanolia(?) r° 500 chattive r° di valenza a di porto poste a mare d 18 in 20 r°"
+   },
+   "conf": {
+    "astra": 0.71,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Segno tra 18 e 20 simile a i con tratto soprascritto.",
+    "fable": "Place name very doubtful (Chatalanolia/Chatalanohia/hatalonolia)."
+   },
+   "htr": "Choiteilocslia u soo chatiue eͦ d ualania adponto poste cumana aca i ro xͦ",
+   "agreement": 0.908,
+   "diffs": [
+    {
+     "astra": "Chatalavha(?) n°(?)",
+     "fable": "Chatalanolia(?) r°"
+    },
+    {
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L28_d1.jpg",
+     "astra": "Chatalavha(?) n°(?)",
+     "fable": "Chatalanolia(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L28_d2.jpg",
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "file": "work/disputes/007/L28_d3.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L28_d4.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "Mirabello a poche lane e chattive r°(?) di valenza ad porto a mare s",
+    "fable": "Mirabello a poche lane e chattive r° di valenza a di porto a mare d"
+   },
+   "conf": {
+    "astra": 0.71,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Nessuna cifra visibile dopo la sigla finale s.",
+    "fable": "No amount written after the final 'd'."
+   },
+   "htr": "m ircibello aipoche lone rhatire no didoalanio aaporto amaner d",
+   "agreement": 0.969,
+   "diffs": [
+    {
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L29_d1.jpg",
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "file": "work/disputes/007/L29_d2.jpg",
+     "astra": "s",
+     "fable": "d"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "Puertomeri(?) n°(?) 1200 assai chomune lane r°(?) di valenza ad porto a panischola s 20 in(?) 22 n°(?)",
+    "fable": "Furtaneri(?) r° 1200 assai chomune lani r° di valenza a di porto a panischola d 20 in 22 r°"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Primo nome incerto; intervallo numerico 20–22.",
+    "fable": "Place name doubtful (Furtaneri/Furtamari/Fuentamari)."
+   },
+   "htr": "f iutcimon aeͦ roo assoi homune lani e abalang abiponto apcunfisola dio : u re",
+   "agreement": 0.899,
+   "diffs": [
+    {
+     "astra": "Puertomeri(?) n°(?)",
+     "fable": "Furtaneri(?) r°"
+    },
+    {
+     "astra": "lane",
+     "fable": "lani"
+    },
+    {
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L30_d1.jpg",
+     "astra": "Puertomeri(?) n°(?)",
+     "fable": "Furtaneri(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L30_d2.jpg",
+     "astra": "lane",
+     "fable": "lani"
+    },
+    {
+     "file": "work/disputes/007/L30_d3.jpg",
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "file": "work/disputes/007/L30_d4.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L30_d5.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Tennona(?) / beudina(?) / villaleuissa(?) n°(?) 600 di più persone chattivissime lane e r°(?)",
+    "fable": "Tronnona(?) / Bordona(?) / villaluengha(?) r° 1000 di piu p(er)sone chattivissime lane e r°"
+   },
+   "conf": {
+    "astra": 0.64,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Tre toponimi; voce continua nella riga seguente.",
+    "fable": "Three places in one entry. Continues on L32."
+   },
+   "htr": "t nonnona, boudona, uillalorcha i iooo apin ꝑ lone hati uissumo laine e l",
+   "agreement": 0.855,
+   "diffs": [
+    {
+     "astra": "Tennona(?)",
+     "fable": "Tronnona(?)"
+    },
+    {
+     "astra": "beudina(?)",
+     "fable": "Bordona(?)"
+    },
+    {
+     "astra": "villaleuissa(?) n°(?) 600",
+     "fable": "villaluengha(?) r° 1000"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L31_d1.jpg",
+     "astra": "Tennona(?)",
+     "fable": "Tronnona(?)"
+    },
+    {
+     "file": "work/disputes/007/L31_d2.jpg",
+     "astra": "beudina(?)",
+     "fable": "Bordona(?)"
+    },
+    {
+     "file": "work/disputes/007/L31_d3.jpg",
+     "astra": "villaleuissa(?) n°(?) 600",
+     "fable": "villaluengha(?) r° 1000"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "di valenza ad porto fino a panischola s 18 n°(?)",
+    "fable": "di valenza a di porto fino a panischola d 18 r°"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continuazione di L31.",
+    "fable": "Continuation of L31."
+   },
+   "htr": "Roalania adegonto fino apanischola do es uo",
+   "agreement": 0.935,
+   "diffs": [
+    {
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L32_d1.jpg",
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "file": "work/disputes/007/L32_d2.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L32_d3.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Xalvas(?) n°(?) 500 buone r°(?) di valenza ad porto a panischola s 18 n°(?)",
+    "fable": "Edalbiars(?) r° 500 buone r° di valenza a di porto a panischola d 18 r°"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Toponimo iniziale incerto.",
+    "fable": "X-like initial (same as L14, read E) + 'dalbiars/dalinars/dalnars'; name very doubtful."
+   },
+   "htr": "daliacꝭ e soo buone tͦ ldoalanta cudpioeto apanischola doꝵ Is eꝰ",
+   "agreement": 0.884,
+   "diffs": [
+    {
+     "astra": "Xalvas(?) n°(?)",
+     "fable": "Edalbiars(?) r°"
+    },
+    {
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L33_d1.jpg",
+     "astra": "Xalvas(?) n°(?)",
+     "fable": "Edalbiars(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L33_d2.jpg",
+     "astra": "ad",
+     "fable": "a di"
+    },
+    {
+     "file": "work/disputes/007/L33_d3.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L33_d4.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "Miravetto(?) / villaroggia(?) n°(?) 400 chattive e grume(?) di terra r°(?) di v(alenza) ad p(orto) a panischola s 18 n°(?)",
+    "fable": "Miranbetto(?) / villaroggia(?) r° 400 chattive e piene(?) d(i) terra r° d(i) v(alenz)a a d(i) p(ort)o a panischola d 18 r°"
+   },
+   "conf": {
+    "astra": 0.63,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Toponimi e parola prima di di terra non sicuri.",
+    "fable": "'Miranbetto' minims ambiguous (Miranvetto/Miramretto); 'e piene' looks 'e piume/prime' with tironian e."
+   },
+   "htr": "on icinetto / uillaroggia ẽ poo chataue igiume htonna e Qo adyͦ apanisida Sis xͦ",
+   "agreement": 0.898,
+   "diffs": [
+    {
+     "astra": "Miravetto(?)",
+     "fable": "Miranbetto(?)"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "grume(?)",
+     "fable": "piene(?)"
+    },
+    {
+     "astra": "ad",
+     "fable": "a d(i)"
+    },
+    {
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L34_d1.jpg",
+     "astra": "Miravetto(?)",
+     "fable": "Miranbetto(?)"
+    },
+    {
+     "file": "work/disputes/007/L34_d2.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L34_d3.jpg",
+     "astra": "grume(?)",
+     "fable": "piene(?)"
+    },
+    {
+     "file": "work/disputes/007/L34_d4.jpg",
+     "astra": "ad",
+     "fable": "a d(i)"
+    },
+    {
+     "file": "work/disputes/007/L34_d5.jpg",
+     "astra": "s",
+     "fable": "d"
+    },
+    {
+     "file": "work/disputes/007/L34_d6.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "Champos / formichot(?) / alvaris(?) / amischiata(?) di r°(?) 600 buone ad porto fino a panis",
+    "fable": "Chanpos / formichos(?) / asuarch(?) / amischiata(?) dov(?) r° 1000 buona a di porto fino a panis"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Ultima parola divisa con L36: panis/chola. Incerta la serie dei nomi e la sigla prima di 600.",
+    "fable": "Four places. 'formichos' could be 'formighos'; 'asuarch' could be 'asuaras/asnares'; 'amischiata/anischiata'; word before 'r°' unclear ('dov/d(i)'). Last word split: 'panis|chola' continues on L36."
+   },
+   "htr": "Chamipos / famigliot/ asauicꝰ, amuschiata doeͦ uooo buone adgrorto fino oipoines",
+   "agreement": 0.872,
+   "diffs": [
+    {
+     "astra": "Champos",
+     "fable": "Chanpos"
+    },
+    {
+     "astra": "formichot(?)",
+     "fable": "formichos(?)"
+    },
+    {
+     "astra": "alvaris(?)",
+     "fable": "asuarch(?)"
+    },
+    {
+     "astra": "",
+     "fable": "dov(?) r° 1000 buona a"
+    },
+    {
+     "astra": "r°(?) 600 buone ad",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L35_d1.jpg",
+     "astra": "Champos",
+     "fable": "Chanpos"
+    },
+    {
+     "file": "work/disputes/007/L35_d2.jpg",
+     "astra": "formichot(?)",
+     "fable": "formichos(?)"
+    },
+    {
+     "file": "work/disputes/007/L35_d3.jpg",
+     "astra": "alvaris(?)",
+     "fable": "asuarch(?)"
+    },
+    {
+     "file": "work/disputes/007/L35_d4.jpg",
+     "astra": "",
+     "fable": "dov(?) r° 1000 buona a"
+    },
+    {
+     "file": "work/disputes/007/L35_d5.jpg",
+     "astra": "r°(?) 600 buone ad",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "chola lb 2 n°(?) // e r°(?) di teruolo e tutte sono della valle di narza(?)",
+    "fable": "chola s 2 r° // e r° d(i) teruolo e tutte sono della valle d(i) suarcha(?)"
+   },
+   "conf": {
+    "astra": 0.7,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Continuazione di L35; nome finale incerto.",
+    "fable": "Continuation of L35. Last name 's + 2 minims + a + r/v + ch + a': 'suarcha/snarcha/suavarcha'."
+   },
+   "htr": "chola ẜr e/ enͦ higuiolo ⁊tutte sono dellaualle dsacircha",
+   "agreement": 0.909,
+   "diffs": [
+    {
+     "astra": "lb",
+     "fable": "s"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "narza(?)",
+     "fable": "suarcha(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L36_d1.jpg",
+     "astra": "lb",
+     "fable": "s"
+    },
+    {
+     "file": "work/disputes/007/L36_d2.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L36_d3.jpg",
+     "astra": "narza(?)",
+     "fable": "suarcha(?)"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "Chalmes(?) n°(?) 300 buone / ferors(?) n°(?) 150 buone / montaghuto n°(?) 300 buone / aquilonia(?)",
+    "fable": "Chalmues(?) r° 300 buona / sarais(?) r° 150 buona / monteaghuto r° 300 buona / aquilaria(?)"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Ultimo nome continua con la quantità a L38.",
+    "fable": "First name: C initial + hooked h/G-like letter + 'al' + 5 minims + 'es' ('Chalmues/Chalmnes/Galmnes/Chalinves'). 2nd name 'sarais/sarars/sorais' with hooked final. Last could be 'aquilar a'. Entry continues on L38."
+   },
+   "htr": "Q hal mars eͦ Ioo buone / soroch eͦ Iso buone,/ Montaghuto e zoo buona/, aquilara",
+   "agreement": 0.822,
+   "diffs": [
+    {
+     "astra": "Chalmes(?) n°(?)",
+     "fable": "Chalmues(?) r°"
+    },
+    {
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "astra": "ferors(?) n°(?)",
+     "fable": "sarais(?) r°"
+    },
+    {
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "astra": "montaghuto n°(?)",
+     "fable": "monteaghuto r°"
+    },
+    {
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "astra": "aquilonia(?)",
+     "fable": "aquilaria(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L37_d1.jpg",
+     "astra": "Chalmes(?) n°(?)",
+     "fable": "Chalmues(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L37_d2.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "file": "work/disputes/007/L37_d3.jpg",
+     "astra": "ferors(?) n°(?)",
+     "fable": "sarais(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L37_d4.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "file": "work/disputes/007/L37_d5.jpg",
+     "astra": "montaghuto n°(?)",
+     "fable": "monteaghuto r°"
+    },
+    {
+     "file": "work/disputes/007/L37_d6.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "file": "work/disputes/007/L37_d7.jpg",
+     "astra": "aquilonia(?)",
+     "fable": "aquilaria(?)"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "n°(?) 250 buone / alpobo(?) n°(?) 500 chomunal(i) / edres(?) n°(?) 400 buone / alimpoggh(i)(?) n°(?) 700 chommu",
+    "fable": "r° 250 buone / alpobo r° 500 chomunali / elnes(?) r° 400 buona / alinpozzoli(?) r° 700 chomu"
+   },
+   "conf": {
+    "astra": 0.7,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Ultima parola spezzata con L39: chommu/nali; toponimi incerti.",
+    "fable": "First numeral '250' (first digit 2-shaped, could be 1: '150'). 'elnes' could be 'ebnes/ebues'; 'alinpozzoli/alanpozzoli'. 'chomu|nali' split across L38-L39."
+   },
+   "htr": "e ⁊so buone, alpobo i ͦ soo chomunnali / donos e qoo buona , aluupo ppol eͦ ⁊oo homu",
+   "agreement": 0.861,
+   "diffs": [
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "edres(?) n°(?)",
+     "fable": "elnes(?) r°"
+    },
+    {
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "astra": "alimpoggh(i)(?) n°(?)",
+     "fable": "alinpozzoli(?) r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L38_d1.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L38_d2.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L38_d3.jpg",
+     "astra": "edres(?) n°(?)",
+     "fable": "elnes(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L38_d4.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "file": "work/disputes/007/L38_d5.jpg",
+     "astra": "alimpoggh(i)(?) n°(?)",
+     "fable": "alinpozzoli(?) r°"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "nali / fabalunio(?) n°(?) 700 bonissime / qualva(?) n°(?) 800 buone / sarola(?) n°(?) 300 buone /",
+    "fable": "nali / fabalurrio(?) r° 700 bonissime / qualva(?) r° 800 buona / sarola(?) r° 300 buona /"
+   },
+   "conf": {
+    "astra": 0.74,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Inizio completa la parola finale di L38.",
+    "fable": "'fabalurrio' very doubtful (sabalunno?); 'qualva/qualua/gualva'; 'sarola/sarole/starola'."
+   },
+   "htr": "nah/ fabaluco e ⁊oo bonissime /, qualua e soo uuone, scaiole eͦ zoo buone",
+   "agreement": 0.91,
+   "diffs": [
+    {
+     "astra": "fabalunio(?) n°(?)",
+     "fable": "fabalurrio(?) r°"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "buone",
+     "fable": "buona"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L39_d1.jpg",
+     "astra": "fabalunio(?) n°(?)",
+     "fable": "fabalurrio(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L39_d2.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L39_d3.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "file": "work/disputes/007/L39_d4.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L39_d5.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "readings": {
+    "astra": "vilalta n°(?) 200 buone / gudrra(?) n°(?) 400 chomunal(i) / valdelinares(?) n°(?) 500 chomunal(i)",
+    "fable": "vilalda(?) r° 200 buona / andrina(?) r° 400 chomunali / valdalinars(?) r° 500 chomunali"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Secondo e terzo nome incerti; cifre controllate due volte.",
+    "fable": "'vilalda' could be 'vilalba'; 'andrina/andana/sudrina'; 'valdalinars' could be 'valalinas'. First numeral 200 (first digit could be 1)."
+   },
+   "htr": "uilailda e roo buone cndara xͦ poo chomutali, ualalinos Iͦ hor hominal",
+   "agreement": 0.865,
+   "diffs": [
+    {
+     "astra": "vilalta n°(?)",
+     "fable": "vilalda(?) r°"
+    },
+    {
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "astra": "gudrra(?) n°(?)",
+     "fable": "andrina(?) r°"
+    },
+    {
+     "astra": "valdelinares(?) n°(?)",
+     "fable": "valdalinars(?) r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L40_d1.jpg",
+     "astra": "vilalta n°(?)",
+     "fable": "vilalda(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L40_d2.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "file": "work/disputes/007/L40_d3.jpg",
+     "astra": "gudrra(?) n°(?)",
+     "fable": "andrina(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L40_d4.jpg",
+     "astra": "valdelinares(?) n°(?)",
+     "fable": "valdalinars(?) r°"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "readings": {
+    "astra": "Sono tutti li sopraditti 13 luoghi del champo di monte aghuto ne la visina(?) di teruolo",
+    "fable": "Sono tutti li sopradetti 13 luoghi del chanpo d(i) monte aghuto nel termine d(i) teruolo"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "La parola dopo ne la è incerta; 13 luoghi.",
+    "fable": "Large initial S. Brown stain over 'aghuto nel termine' but legible."
+   },
+   "htr": "Dono tutt lisoprouriz c luoghi delchompo ꝯ monte ꝙhuto nelteuinine ete unclo",
+   "agreement": 0.897,
+   "diffs": [
+    {
+     "astra": "sopraditti",
+     "fable": "sopradetti"
+    },
+    {
+     "astra": "champo",
+     "fable": "chanpo"
+    },
+    {
+     "astra": "ne la visina(?)",
+     "fable": "nel termine"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L41_d1.jpg",
+     "astra": "sopraditti",
+     "fable": "sopradetti"
+    },
+    {
+     "file": "work/disputes/007/L41_d2.jpg",
+     "astra": "champo",
+     "fable": "chanpo"
+    },
+    {
+     "file": "work/disputes/007/L41_d3.jpg",
+     "astra": "ne la visina(?)",
+     "fable": "nel termine"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "readings": {
+    "astra": "e r°(?) di teruolo chosta di porto fino a peniscola lb 2 in(?) 3 n°(?) e in tutte dette",
+    "fable": "e rova d(i) teruolo chosta d(i) porto fino a panischola s 2 in 3 r° e in tutta detta"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Sigle e congiunzione fra le due cifre di costo incerte.",
+    "fable": "'rova' written out in full here. Stain over 'in 3 r°'."
+   },
+   "htr": "e touc dtouuolo chosta diporto fino apeinsola ẜ⁊ i 3 xͦ e In tutte deste",
+   "agreement": 0.896,
+   "diffs": [
+    {
+     "astra": "r°(?)",
+     "fable": "rova"
+    },
+    {
+     "astra": "peniscola lb",
+     "fable": "panischola s"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "astra": "tutte dette",
+     "fable": "tutta detta"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L42_d1.jpg",
+     "astra": "r°(?)",
+     "fable": "rova"
+    },
+    {
+     "file": "work/disputes/007/L42_d2.jpg",
+     "astra": "peniscola lb",
+     "fable": "panischola s"
+    },
+    {
+     "file": "work/disputes/007/L42_d3.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    },
+    {
+     "file": "work/disputes/007/L42_d4.jpg",
+     "astra": "tutte dette",
+     "fable": "tutta detta"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "readings": {
+    "astra": "verghustonze(?) sono buone lane e buone p(er)sone da ffare cholloro",
+    "fable": "circhustanza sono buone lane e buone p(er)sone da ffare cholloro"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Prima parola incerta; cholloro in grafia unita.",
+    "fable": "'cholloro' (= chon loro) partly under a stain; could be 'chollero'."
+   },
+   "htr": "nichustanie seno buone lane ibuone ꝑsont doffane hollono",
+   "agreement": 0.917,
+   "diffs": [
+    {
+     "astra": "verghustonze(?)",
+     "fable": "circhustanza"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L43_d1.jpg",
+     "astra": "verghustonze(?)",
+     "fable": "circhustanza"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "readings": {
+    "astra": "Cundriella(?) n°(?) 400 tiene un pocho di terra p(er) altro è buona e r°(?) di teruolo ad",
+    "fable": "Cundreolla(?) r° 400 tiene un pocho d(i) terra p(er) altro e buona e r° d(i) teruolo a d(i)"
+   },
+   "conf": {
+    "astra": 0.76,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Toponimo iniziale incerto; voce prosegue a L45.",
+    "fable": "Initial is a circled stroke (C- or T-like); name = 4 minims + large d + 'reolla' ('Cundreolla/Cindreolla/Cimbreolla'), very doubtful. Continues on L45."
+   },
+   "htr": "Ciondeella iͦ poo tiane unpocho htoria ꝑ altro ebuona erꝰ etaruolo ad",
+   "agreement": 0.961,
+   "diffs": [
+    {
+     "astra": "Cundriella(?) n°(?)",
+     "fable": "Cundreolla(?) r°"
+    },
+    {
+     "astra": "ad",
+     "fable": "a d(i)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L44_d1.jpg",
+     "astra": "Cundriella(?) n°(?)",
+     "fable": "Cundreolla(?) r°"
+    },
+    {
+     "file": "work/disputes/007/L44_d2.jpg",
+     "astra": "ad",
+     "fable": "a d(i)"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "readings": {
+    "astra": "porto fino a valenza lb 2 n°(?)",
+    "fable": "porto fino a valenza s 2 r°"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continuazione di L44.",
+    "fable": "Continuation of L44; last line of the page."
+   },
+   "htr": "porto fino aualanx ẜ ⁊ 2ͦ",
+   "agreement": 0.909,
+   "diffs": [
+    {
+     "astra": "lb",
+     "fable": "s"
+    },
+    {
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/007/L45_d1.jpg",
+     "astra": "lb",
+     "fable": "s"
+    },
+    {
+     "file": "work/disputes/007/L45_d2.jpg",
+     "astra": "n°(?)",
+     "fable": "r°"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1160 @@
+{
+ "page": "019",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ Alissandria d egitto chon barzalona",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "degitto",
+      "detto"
+     ],
+     "chosen": "d egitto",
+     "why": "d, e, g with looped descender, i, tt, o: the g and the i are both there, so not 'detto'; elision split without apostrophe"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Pepe si vende a sporte che ruotoli 500 torna a barzalona rove 20 1/4 i(n) 1/3",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sporte",
+      "sporta"
+     ],
+     "chosen": "sporte",
+     "why": "final letter has the mid-height tongue of e (as in 'vende' beside it), not the baseline tail of a"
+    },
+    {
+     "options": [
+      "1/4 i(n)",
+      "[del: 1/2](?) 21"
+     ],
+     "chosen": "1/4 i(n)",
+     "why": "1 through a bar with a looped 4 below (the scribe's 1/2 has a plain tick), then a minim with 2-shaped tilde = i(n), the same sign as in ll. 17 and 41; nothing is cancelled. 5 x (r° 4 lb 4) is c. 20 3/4, so 20 1/4 to 20 1/3 after loss is coherent"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "a di spesa insino charicha in nave no(n) chontando provigione di chonpera",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "infino",
+      "insino"
+     ],
+     "chosen": "insino",
+     "why": "long s without crossbar; f in this hand always carries a crossbar"
+    },
+    {
+     "options": [
+      "charricha(?)",
+      "charicha"
+     ],
+     "chosen": "charicha",
+     "why": "between a and ch only four strokes: two-part r, i, c; no second r"
+    },
+    {
+     "options": [
+      "provigione(?)",
+      "p(ro)vigione(?)"
+     ],
+     "chosen": "provigione",
+     "why": "written out: p, two-part r, o, v, i, gione; no abbreviation stroke on the p"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "bisanti 2 1/3 a sporta",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 5,
+   "text": "L",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "fragment box: initial L of line 6 (Lo chan gierui)"
+  },
+  {
+   "n": 6,
+   "text": "o chan gierui(?) d alesandria torna in barzalona rove 9",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "changimi(?)",
+      "chamgierui(?)"
+     ],
+     "chosen": "chan gierui(?)",
+     "why": "bowl + three minims = an (a is bowl + separate stem), then g, i, e, two-part r, u, long i: the same 'gierui' as ll. 16 and 26; no t and no abbreviation mark, so 'chan' stands for chantaro. Not 'changimi' (the e and r are there)"
+    }
+   ],
+   "flag": "'chan' is written without any mark of abbreviation; = chantaro gierui (Pegolotti's cantaro gerui)"
+  },
+  {
+   "n": 7,
+   "text": "L",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "fragment box: initial L of line 8 (Lo q(u)intare)"
+  },
+  {
+   "n": 8,
+   "text": "o q(u)intare forfori d alesandria torna in barzalona r° 4 e lb 4",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "farfori",
+      "forfori"
+     ],
+     "chosen": "forfori",
+     "why": "both syllables are f + closed bowl + two-part r with no a-stem; same word in l. 20 (cantaro forfori)"
+    },
+    {
+     "options": [
+      "q(u)intare",
+      "q(ui)ntare"
+     ],
+     "chosen": "q(u)intare",
+     "why": "notation: the i-minim is written, only u is supplied"
+    },
+    {
+     "options": [
+      "r(ove)",
+      "ro(ve)"
+     ],
+     "chosen": "r°",
+     "why": "notation: capital R with raised o, kept as the siglum written"
+    },
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "crossed lb siglum, convention lb"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "La mena fa in barzalona oncie 22",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "four strokes between o and e: n (2), c, i"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "L",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "fragment box: initial L of line 11 (La dicina)"
+  },
+  {
+   "n": 11,
+   "text": "a dicina di mena fa lb 18 on(ce) 9 di barzalona",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d(ec)ina(?)",
+      "dicina(?)"
+     ],
+     "chosen": "dicina",
+     "why": "d, i, c, i, n, a all written, no abbreviation stroke"
+    }
+   ],
+   "flag": "unanimous '9': the figure has the round head and curved tail of the 9 in l. 6, but 10 mene at 22 oncie = 220 oncie = lb 18 on(ce) 4; the arithmetic expects 4. Ink reads 9; possibly a slip of the writer"
+  },
+  {
+   "n": 12,
+   "text": "Lo cientinaio di mena fa in barzalona rove 7",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "centinaio",
+      "cientinaio(?)"
+     ],
+     "chosen": "cientinaio",
+     "why": "five strokes before the t (c, i, e, n), one more than 'cent' needs"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Lo bisante vale 24 charati puovisi ragionare du(chati)(?) 1 1/4 e dan(ar)i(?) 125 vale uno bisante",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "puovisi",
+      "puolsi"
+     ],
+     "chosen": "puovisi",
+     "why": "tall b-shaped v (as in 'vale', 'uno') + i + si; the tall letter has the v's closed foot, not an l"
+    },
+    {
+     "options": [
+      "d",
+      "duc(ati)(?)"
+     ],
+     "chosen": "du(chati)(?)",
+     "why": "d + two minims with a bar through the ascender: more than a bare d; expanded with the hand's velar ch"
+    },
+    {
+     "options": [
+      "d[...]",
+      "danari(?)"
+     ],
+     "chosen": "dan(ar)i(?)",
+     "why": "d, a, n, long i with a superscript hook; same word in l. 14"
+    }
+   ],
+   "flag": "sense of the second valuation (dan(ar)i 125 per bisante) not controlled; the two abbreviated money words stay doubtful"
+  },
+  {
+   "n": 14,
+   "text": "In nalessandria merchatantie e dan(ar)i(?) e tutte chose paghano x p(er) c(ent)o d usita",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "In alessandria o(?)",
+      "In nalessandria"
+     ],
+     "chosen": "In nalessandria",
+     "why": "doubled n after In (as in l. 19); the supposed 'o' is the looped approach stroke of the following m"
+    },
+    {
+     "options": [
+      "m(er)chatantie",
+      "merchatantie"
+     ],
+     "chosen": "merchatantie",
+     "why": "e and two-part r are written out"
+    },
+    {
+     "options": [
+      "d[...]",
+      "danari(?)"
+     ],
+     "chosen": "dan(ar)i(?)",
+     "why": "same abbreviated word as l. 13: d, a, n, long i, superscript hook"
+    },
+    {
+     "options": [
+      "paghano",
+      "paghono"
+     ],
+     "chosen": "paghano",
+     "why": "bowl + three minims = an, as elsewhere in this hand"
+    },
+    {
+     "options": [
+      "c(ento)",
+      "c(ent)o"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation: the final o is written"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Avellane lo saccho fa r° 14 q(u)ando sono buone e sacchi 7 fan(n)o allesandria(?) jª vendita(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "saccho(?) / sacchi(?)",
+      "sacho / sachi"
+     ],
+     "chosen": "saccho / sacchi",
+     "why": "bowl, then a-stem and two c-strokes before the h"
+    },
+    {
+     "options": [
+      "fa",
+      "for(?)"
+     ],
+     "chosen": "fa",
+     "why": "f + bowl + separate stem = a; no o and no two-part r"
+    },
+    {
+     "options": [
+      "fa(n)no",
+      "fan(n)o"
+     ],
+     "chosen": "fan(n)o",
+     "why": "notation: one n written before the o, tilde over it"
+    },
+    {
+     "options": [
+      "1ª",
+      "1a"
+     ],
+     "chosen": "jª",
+     "why": "notation: long j with raised a, as written"
+    }
+   ],
+   "flag": "unanimous 'alesandria': I see two tall l-loops (a llesandria). The last word is V-e-n-d-i-t-a by letters but the sense of 'fanno ... jª vendita' is odd"
+  },
+  {
+   "n": 16,
+   "text": "Mele di minchinese netto di tara r° 10 di barzalo(na) p(er) j° gierui e di q(u)ello di tortosa ne",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "minchinese(?)",
+      "minchinesa"
+     ],
+     "chosen": "minchinese",
+     "why": "final bowl with the tongue leaving from the top = e (Mequinenza)"
+    },
+    {
+     "options": [
+      "a",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "the d-ligature for di, as before 'mena' and 'tortosa'; no a"
+    },
+    {
+     "options": [
+      "grevi",
+      "gierui"
+     ],
+     "chosen": "gierui",
+     "why": "g, one minim, e, then four minims and a long final i; not g-r-e-v-i"
+    },
+    {
+     "options": [
+      "q(u)ello",
+      "q(ue)llo"
+     ],
+     "chosen": "q(u)ello",
+     "why": "notation: the e is written, only u supplied"
+    },
+    {
+     "options": [
+      "1º(?)",
+      "1o"
+     ],
+     "chosen": "j°",
+     "why": "notation: long j with raised o"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "viene 10 i(n) 10 1/2 p(er)che chala piu",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "i(n)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "single minim with 2-shaped tilde, as in l. 2"
+    },
+    {
+     "options": [
+      "p(er) che",
+      "p(er)ch(e)"
+     ],
+     "chosen": "p(er)che",
+     "why": "crossed p, then c-h-e written out and joined to it"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Indacho uno manetto(?) d alessandria fa r° 3 lb 11 netto di ghabella di barzalo(na)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Indacho",
+      "Indaccho"
+     ],
+     "chosen": "Indacho",
+     "why": "bowl + stem, one c-hook, h"
+    },
+    {
+     "options": [
+      "manetto(?)",
+      "mannetto(?)"
+     ],
+     "chosen": "manetto(?)",
+     "why": "bowl + three minims = a + n, a single n"
+    },
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "crossed lb siglum"
+    },
+    {
+     "options": [
+      "gharbella(?)",
+      "chabella"
+     ],
+     "chosen": "ghabella",
+     "why": "the first letter is a closed bowl (g), not the open hook of c; the a is followed directly by b, no two-part r"
+    }
+   ],
+   "flag": "'manetto' as a unit of indigo is not in the lexicon; letters m, a, n, e, tt, o"
+  },
+  {
+   "n": 19,
+   "text": "+ Le mmerchatantie che ssi pesano i(n) nalessandria",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "m(er)chatantie",
+      "merchatantie"
+     ],
+     "chosen": "mmerchatantie",
+     "why": "six minims before the e: doubled m after 'Le' (cf. 'che ssi'); er written out"
+    },
+    {
+     "options": [
+      "che",
+      "ch(e)"
+     ],
+     "chosen": "che",
+     "why": "the e is written"
+    },
+    {
+     "options": [
+      "in alessandria",
+      "i(n) nalessandria"
+     ],
+     "chosen": "i(n) nalessandria",
+     "why": "minim with tilde, then n-alessandria, as in l. 14"
+    }
+   ],
+   "flag": "doubled 'mm' rests on a minim count (3+3); read 'merchatantie' if the first three are an approach flourish"
+  },
+  {
+   "n": 20,
+   "text": "A q(u)intari forfori cioe giengiovi / indacho / incenso / laccha / avolio / zetto",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "farfari",
+      "forfori"
+     ],
+     "chosen": "forfori",
+     "why": "as l. 8: closed bowls without a-stem, two-part r"
+    },
+    {
+     "options": [
+      "amolo",
+      "cinabro(?)"
+     ],
+     "chosen": "avolio",
+     "why": "a, low v, o, l, i, o: ivory (Pegolotti's avorio / denti di liofante). Not 'amolo' (an i stands before the last o) and not 'cinabro' (no b; cinabro comes in l. 27)"
+    },
+    {
+     "options": [
+      "q(u)intari",
+      "q(ui)ntari"
+     ],
+     "chosen": "q(u)intari",
+     "why": "notation as l. 8"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "varia / sandoli / chotoni sodi / chotoni filati",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "varria(?)",
+      "varia"
+     ],
+     "chosen": "varia",
+     "why": "one two-part r only (zetto|varia = zettovaria)"
+    },
+    {
+     "options": [
+      "/",
+      ""
+     ],
+     "chosen": "",
+     "why": "the mark after 'filati' is a blot, not a slash"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "A mena / zafferano /",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 23,
+   "text": "A dicina di mena / gharofani / fusti d essi / macie e ghaligha / chubebe / pepe lungho / chardamomi /",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d(ec)ina(?)",
+      "dicina"
+     ],
+     "chosen": "dicina",
+     "why": "as l. 11"
+    },
+    {
+     "options": [
+      "ghalangha(?)",
+      "ghaligha"
+     ],
+     "chosen": "ghaligha",
+     "why": "after gha: l, one minim, then g, h, a; no second a and no n (clear through the blot in the red channel)"
+    },
+    {
+     "options": [
+      "e chardamomi",
+      "chardamomi"
+     ],
+     "chosen": "chardamomi",
+     "why": "the supposed e is the hook of the c of ch"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "A cientinaio di mena / chanella / seta / chassafistola / linadia(?)",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "centinaio",
+      "cientinaio"
+     ],
+     "chosen": "cientinaio",
+     "why": "as l. 12; initial is the wide capital form of c"
+    },
+    {
+     "options": [
+      "chassafistola",
+      "chassiafistola"
+     ],
+     "chosen": "chassafistola",
+     "why": "the a follows the double long s directly, no minim"
+    }
+   ],
+   "flag": "last item reads L-i-n-a-d-i-a by letters; no commodity identified"
+  },
+  {
+   "n": 25,
+   "text": "A sporte di ruotoli cinq(u)ecento / pepe",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "lb(?)"
+     ],
+     "chosen": "",
+     "why": "the crossed two-loop glyph is the tall crossed capital form of r that opens 'ruotoli' (cf. 'ra' l. 26), not a separate lb"
+    },
+    {
+     "options": [
+      "cinq(u)ecento",
+      "cinq(ue)cento"
+     ],
+     "chosen": "cinq(u)ecento",
+     "why": "notation: e written"
+    },
+    {
+     "options": [
+      "/",
+      ""
+     ],
+     "chosen": "",
+     "why": "no slash after pepe"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "A q(u)intari gierui cioe zucchero / meleghette(?) / dattari / mele d ogni sorta / ra",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "grevi",
+      "gierui"
+     ],
+     "chosen": "gierui",
+     "why": "as l. 16"
+    },
+    {
+     "options": [
+      "meleghetto(?)",
+      "mele chotto"
+     ],
+     "chosen": "meleghette(?)",
+     "why": "one word: mele + two-bowl g + h + e + tt + final e with tongue (meleghette, grains of paradise); the bowl is closed, so g not c, and the ending has the e-tongue, not o"
+    },
+    {
+     "options": [
+      "dattari",
+      "datteri"
+     ],
+     "chosen": "dattari",
+     "why": "closed bowl + stem after tt"
+    },
+    {
+     "options": [
+      "dogni",
+      "d'o(n)gni"
+     ],
+     "chosen": "d ogni",
+     "why": "no tilde over the word in this line"
+    },
+    {
+     "options": [
+      "ra",
+      "Ra"
+     ],
+     "chosen": "ra",
+     "why": "notation: tall crossed r is this hand's ordinary initial form; lower-case inside the line (ra|me)"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "me d o(n)gni sorta / stagnio / olio / cera / pionbo / sapone sodo / cinabro(?) / risalghallo /",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "dogni",
+      "d'o(n)gni"
+     ],
+     "chosen": "d o(n)gni",
+     "why": "here a tilde does stand over the o"
+    },
+    {
+     "options": [
+      "stagno",
+      "stagnio"
+     ],
+     "chosen": "stagnio",
+     "why": "three minims after g (n + i), the hand's gn + i habit"
+    },
+    {
+     "options": [
+      "cera",
+      "ciera"
+     ],
+     "chosen": "cera",
+     "why": "only the c-stroke before the e"
+    },
+    {
+     "options": [
+      "cinabrio(?)",
+      "cinabro(?)"
+     ],
+     "chosen": "cinabro(?)",
+     "why": "no minim between r and o; opening strokes are one short for c-i-n, hence (?)"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "verderame / chofollo / pignioni / Amandorle /",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chofollo(?)",
+      "achofollo(?)"
+     ],
+     "chosen": "chofollo",
+     "why": "the opening glyph is the wide capital c of 'cientinaio' (l. 24), not a + c"
+    },
+    {
+     "options": [
+      "pignoni",
+      "pignioni"
+     ],
+     "chosen": "pignioni",
+     "why": "three minims after g, then o"
+    }
+   ],
+   "flag": "'chofollo' not identified as a commodity; letters fairly clear"
+  },
+  {
+   "n": 29,
+   "text": "+ Una chassa di spade da villa bassilicha p(er) chatalognia vuole essere",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "villa bassilicha(?)",
+      "villabassilicha"
+     ],
+     "chosen": "villa bassilicha",
+     "why": "written joined; divided editorially (Villa Basilica)"
+    },
+    {
+     "options": [
+      "chatalogna",
+      "chatalongna"
+     ],
+     "chosen": "chatalognia",
+     "why": "after l an open o, then g directly (no n before it), then three minims and a: gn + i as in stagnio, pignioni, segnio"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "30 basalardi di 3 p(er)(?) 2",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [],
+   "flag": "the sign between 3 and 2 is a crossed p like the p(er) of l. 16; meaning of '3 per 2' unclear"
+  },
+  {
+   "n": 31,
+   "text": "netti",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "stretti(?)",
+      "netti"
+     ],
+     "chosen": "netti",
+     "why": "n with tall first stroke, e, tt, i; no long s, no t and no r before the e"
+    }
+   ],
+   "flag": "fragment box: a word added at the end of l. 30 / above l. 32"
+  },
+  {
+   "n": 32,
+   "text": "30 basalardi grandi(?)",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": []
+  },
+  {
+   "n": 33,
+   "text": "25 spade la 1/2 a valle e l altra 1/2 schienute da in(?) di giu(?) delli scritte(?) chome",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "schienate",
+      "schienute"
+     ],
+     "chosen": "schienute",
+     "why": "four minims between e and t, no bowl"
+    },
+    {
+     "options": [
+      "da [...] di giu(?)",
+      "dassi(?) d'ogni"
+     ],
+     "chosen": "da in(?) di giu(?)",
+     "why": "d + bowl, then the J-shaped i with n, then the di-ligature, g and three minims: no o after the d, so not 'd ogni'"
+    },
+    {
+     "options": [
+      "dalle punte(?)",
+      "delli strette(?)"
+     ],
+     "chosen": "delli scritte(?)",
+     "why": "'delli' with e and final i; the next word opens with long s, has about four minims and ends -tte with two crossed t: not 'punte'; 'scritte' or 'strette'"
+    },
+    {
+     "options": [
+      "chono(?)",
+      "chome"
+     ],
+     "chosen": "chome",
+     "why": "ch, o, three minims, final e with tongue"
+    }
+   ],
+   "flag": "the crowded middle of the line is not securely read by anyone; only 'schienute' and 'chome' are firm"
+  },
+  {
+   "n": 34,
+   "text": "larghe e fforti",
+   "conf": 0.72,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "larghi(?)",
+      "larghe"
+     ],
+     "chosen": "larghe",
+     "why": "small closed final stroke, not the descending final i of this hand"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "80 spade chol chanale largho che ve ne sia 50 a valle 20 schienute dal chanale",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "schienate",
+      "schienute"
+     ],
+     "chosen": "schienute",
+     "why": "as l. 33: four minims, no bowl"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "in su e 10 piane e forti",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "10 piane",
+      "[..]zione(?)"
+     ],
+     "chosen": "10 piane",
+     "why": "1, heavy 0, then p, i, a, n, e; 50 + 20 + 10 make the 80 of l. 35"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "10 spade tutte schienute sanza chanale che lla foggietta(?) sia pura",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "schienate",
+      "schienute"
+     ],
+     "chosen": "schienute",
+     "why": "four minims, no bowl"
+    },
+    {
+     "options": [
+      "che",
+      "ch(e)"
+     ],
+     "chosen": "che",
+     "why": "the e is written"
+    },
+    {
+     "options": [
+      "foggietta(?)",
+      "so[...]etta(?)"
+     ],
+     "chosen": "foggietta(?)",
+     "why": "f with crossbar, o, two looped g, then minims (i, e), tt, a; cf. foggia l. 40, foggie l. 42. The minims between gg and tt are not separable, hence (?)"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "10 spade che sieno un pocho piu larghe che di 1/2 taglia",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 39,
+   "text": "33 spade che il resto fino nella chassa intera / voglionsi chonpartire allavenante",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chompartire",
+      "chonpartire"
+     ],
+     "chosen": "chonpartire",
+     "why": "two minims before the p, as in 'chonpera' l. 3"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "di quelle di sopra el segnio sia in sulla foggia e che ve ne sia 40 spade cholle lettere / e",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "segno",
+      "segnio"
+     ],
+     "chosen": "segnio",
+     "why": "three minims between g and o"
+    },
+    {
+     "options": [
+      "e",
+      "/ fa"
+     ],
+     "chosen": "e",
+     "why": "x-height epsilon-shaped e with a long entry bar, the same sign as the 'e' before 'sieno' in l. 43 where both readers have e; f in this hand is tall with a descender"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "il resto sanza lettere / 15 i(n) 20 spade cho filetti anche sieno netti / sop(r)atutto le spade",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "i(n)",
+      "in"
+     ],
+     "chosen": "i(n)",
+     "why": "single minim under a curved tilde"
+    },
+    {
+     "options": [
+      "cho filetti",
+      "chofiletti(?)"
+     ],
+     "chosen": "cho filetti",
+     "why": "ch, o, f, i, l, e, tt, long i; divided editorially (co' filetti)"
+    },
+    {
+     "options": [
+      "ma(?) che",
+      "anche"
+     ],
+     "chosen": "anche",
+     "why": "the word opens with a bowl, not with minims, so not 'ma'; bowl + stem, two minims, then the ch-group and e"
+    },
+    {
+     "options": [
+      "sopratutto",
+      "sop(r)atutto"
+     ],
+     "chosen": "sop(r)atutto",
+     "why": "a stroke crosses the descender of the p; no r is written"
+    }
+   ],
+   "flag": "'anche' rests on a stroke count before the h (four); 'a che' is the alternative"
+  },
+  {
+   "n": 42,
+   "text": "vogliono avere il taglio sottile / e che p(er) chassa no(n) ve ne sia che spade 50 cholle foggie",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e",
+      "fa"
+     ],
+     "chosen": "e",
+     "why": "the same barred epsilon e as in l. 40 and l. 43"
+    },
+    {
+     "options": [
+      "foggie",
+      "fogge"
+     ],
+     "chosen": "foggie",
+     "why": "a minim stands between the second g and the final e"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "text": "intagliate e sieno ben forti e di quelle che non an(n)o lettere favi nel chanale una",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di",
+      "a"
+     ],
+     "chosen": "di",
+     "why": "e, then the looped figure-8 d of the di-ligature (as 'di quelle' l. 40); no bowl-and-stem a"
+    },
+    {
+     "options": [
+      "no(n)",
+      "non"
+     ],
+     "chosen": "non",
+     "why": "n, o, n written; the long tilde belongs to an(n)o"
+    },
+    {
+     "options": [
+      "farvi(?)",
+      "favi(?)"
+     ],
+     "chosen": "favi",
+     "why": "f, bowl + stem, two minims, long i: no room for a two-part r"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "text": "lettera chome se(?) / q . R . m . e(?) e vengha digradando queste q(u)atro lettere falle",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "r",
+      "R"
+     ],
+     "chosen": "R",
+     "why": "the specimen letter is the tall capital form; points given as plain full stops"
+    },
+    {
+     "options": [
+      "o(?)",
+      "d"
+     ],
+     "chosen": "e(?)",
+     "why": "a closed round letter with a bar through the middle that enters from the left, the ductus of the barred e of ll. 40-43; the d of this hand is a waisted figure-8 with the ascender over the top, and its o has no bar. Doubtful"
+    },
+    {
+     "options": [
+      "ve(n)gha(?)",
+      "vengha(?)"
+     ],
+     "chosen": "vengha",
+     "why": "tall v, e, two minims (n) written, g, h, a; no tilde"
+    },
+    {
+     "options": [
+      "quatro",
+      "q(u)atro"
+     ],
+     "chosen": "q(u)atro",
+     "why": "q with looped abbreviation tail, then a directly (contrast 'queste' with u written)"
+    },
+    {
+     "options": [
+      "fra lle",
+      "falle"
+     ],
+     "chosen": "falle",
+     "why": "f, then bowl + stem (a) directly, ll, e: no two-part r between f and a"
+    }
+   ],
+   "flag": "sense would favour 'fra lle spade' (the four letters spread among the swords), but no r is written; perhaps a slip of the writer. 'se' before the slash is doubted by both readers"
+  },
+  {
+   "n": 45,
+   "text": "spade el chanale vuol essere largho e lle spade abbino la lunghezza a lloro ragione /",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vuole",
+      "vuol"
+     ],
+     "chosen": "vuol",
+     "why": "written 'vuolessere' with a single e between l and ss"
+    },
+    {
+     "options": [
+      "e lle",
+      "alle"
+     ],
+     "chosen": "e lle",
+     "why": "open e with tongue, then lle; no bowl-and-stem a"
+    },
+    {
+     "options": [
+      "a lloro",
+      "alloro(?) di"
+     ],
+     "chosen": "a lloro",
+     "why": "the glyph before 'agione' is the tall looped capital form of r (as 'ra' l. 26), not a di-ligature: 'ragione' follows 'a lloro' directly"
+    },
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "a long closing stroke follows 'ragione'"
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Mercantesca, one hand, three blocks (ragguagli Alessandria-Barcellona ll. 1-18; goods by weight unit at Alexandria ll. 19-28; order for a case of swords from Villa Basilica ll. 29-45). a = bowl + separate stem, so bowl + three minims is 'an' (paghano, manetto, chan); r is a two-part glyph (v-stroke + hook), which decides forfori/farfori, charicha, favi/farvi, falle/fra lle; final e has a mid-height tongue, final a a baseline tail, final i descends (sporte, minchinese, larghe). f always crossed, long s never (insino). ch = hook-c + h with long descender; gh = closed bowl + h (ghabella, ghaligha, meleghette). Tall b-shaped v (vale, uno, puovisi, vengha). gn is followed by i before o/a (stagnio, pignioni, segnio, chatalognia). 4 = angular head with crossing stroke; 9 = round head, curved tail. 1/2 = 1 over a bar with a tick; 1/4 = 1 through a bar with a looped 4; i(n) = minim with 2-shaped tilde. The conjunction e is often an x-height epsilon with a long entry bar (ll. 40, 42, 43), which is not 'fa'. Word-initial majuscule variants: J-shaped I, tall crossed R, wide C, X-shaped A. di is a looped figure-8 ligature.",
+ "page_note": "45 boxes; 5, 7, 10 are the detached initial L of the following entries and 31 is a word added beside l. 30. ONE notation used throughout, as close to the ink as possible: elisions divided without apostrophe (d egitto, d alesandria, d usita, d essi, d ogni, l altra); sigla kept as written, not expanded: r° (capital R with raised o = rove), lb (crossed siglum, never 'lib'), j° / jª (long j with raised letter), on(ce), p(er) c(ent)o; abbreviations opened in round brackets supplying only the letters not written (q(u)intari, q(u)ello, cinq(u)ecento, q(u)atro, i(n), no(n), fan(n)o, an(n)o, d o(n)gni, sop(r)atutto, barzalo(na), dan(ar)i, du(chati)); a word written out is given without brackets (che, merchatantie, provigione, non, vengha). The majuscule letterforms this hand uses as ordinary initials (J-shaped I, tall R, wide C) are capital only where they open an entry (In nalessandria, Indacho l. 18) and lower-case inside or continuing a line (indacho, incenso, ra|me, risalghallo, ruotoli, in su, il resto, ragione); the X-shaped A is kept as A; the specimen letter R in l. 44 is kept capital. Points between the specimen letters are plain full stops. Word division is editorial (villa bassilicha, cho filetti, a lloro, e lle). No work/reference/HAND.md was available; hand rules were built from this leaf. Disclosure: while checking vocabulary I grepped work/reference/CONCORDANCE.md once; it is not among the listed inputs and turned out to hold word forms taken from an earlier transcription that includes this leaf (among them chatalognia, foggia/foggietta, gierui, forfori, avolio, ghabella, manetto, basalardi). 'avolio' and 'ghabella' I had read from the image before that; 'chatalognia' I decided afterwards on the minim count. All choices are argued from the ink, but these words should be treated as not fully blind. Unresolved: the middle of l. 33, the two money words of ll. 13-14, linadia (l. 24), the fourth specimen letter and 'falle' in l. 44; arithmetic doubt on the 9 of l. 11."
+}

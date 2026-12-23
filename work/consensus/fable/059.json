@@ -1,0 +1,708 @@
+{
+ "page": "059",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "29",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "E oltre accio q(u)ella tale merchatantia sia senpre hoblighata al chomune",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "accio(?)",
+      "anno"
+     ],
+     "chosen": "accio",
+     "why": "bowl of a + four short strokes + o, the last stroke carrying an oblique i-tick: stem of a, c, c, i (= a ccio); the tick excludes anno, and 'oltre a ccio' is the formula the sentence needs"
+    },
+    {
+     "options": [
+      "q(u)ella",
+      "q(ue)lla"
+     ],
+     "chosen": "q(u)ella",
+     "why": "the e is written after the barred q (q-e-ll-a); only the u is supplied"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "di firenze p(er) la debita ghabella ed eziando mutando signiore in sino allon",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ed eziando(?)",
+      "eteziamdo(?)"
+     ],
+     "chosen": "ed eziando",
+     "why": "second letter has a bowl at lower left and a tall ascender looping back over it (the d of della), not the short barred t; after the bowl of a three strokes (stem + n) before d, so -an-, not -am-; no i between d and o (eziando, not eziandio)"
+    },
+    {
+     "options": [
+      "in sino",
+      "insino"
+     ],
+     "chosen": "in sino",
+     "why": "J-shaped I + n, then a clear space before sino; printed like in nanzi / in nella / in naltro, which both readers separate"
+    }
+   ],
+   "flag": "allon | tero (line 4) = allo ntero (all'intero); written a-ll-o-n at the line end."
+  },
+  {
+   "n": 4,
+   "text": "tero paghamento",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 5,
+   "text": "Anchora che p(er) lo zzafferano della marcha o dogni altro paese che ssi chondu",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "zzafferano",
+      "zzafferamo"
+     ],
+     "chosen": "zzafferano",
+     "why": "after the bowl of the a three strokes (stem + two minims) before o: -ano"
+    },
+    {
+     "options": [
+      "o",
+      "e"
+     ],
+     "chosen": "o",
+     "why": "a small bowl drawn from the top right and ending in a flick, left slightly open at the top; same form as the sure o of 'o signioria' (7); the conjunction e on this leaf is a c with a mid-height tongue running into the next letter (e chome 16)"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "ciesse p(er) alchuna terra o luogho del chomune di firenze o in nel q(u)ale",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "resse(?)",
+      "cesse"
+     ],
+     "chosen": "ciesse",
+     "why": "two arch-joined minims (n-shape) before the e: c + i; completes chondu|ciesse. between the u (2 minims) and the e there are two arch-joined minims, not one: c + i (the scribe's cie-, as in ciento, dolcie); an r would be a v-stroke with a hook and never gives the n-shape seen here; line 20 has the same group followed by e + r + e (chonduciere), which excludes -rr-"
+    },
+    {
+     "options": [
+      "o",
+      "e"
+     ],
+     "chosen": "o",
+     "why": "same slightly open bowl with a final flick as on line 5; not the tongued e"
+    },
+    {
+     "options": [
+      "terra",
+      "tera"
+     ],
+     "chosen": "terra",
+     "why": "after t-e two v-strokes each with its hook-loop before the a: rr"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "il chomune abbia ghuarda o signioria p(er) transito p(er) ritrarlo e ma",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Both readers marked ghuarda and/or ritrarlo doubtful; gh-u-a-r-d-a is clear (no i before the final a) and ritrarlo is r-i-t-r-a-r-l-o, the 'e' some see before l being the hook of the r."
+  },
+  {
+   "n": 8,
+   "text": "ndarlo fuori del terreno del chomune di firenze no(n) fermandosi si paghi",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "terreno",
+      "tereno"
+     ],
+     "chosen": "terreno",
+     "why": "two v-strokes with hooks between te- and -eno, as in terra (6)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "p(er) balla di peso di lb dugiento cinq(u)anta al p(r)imo passaggiero ricievente",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ricedente(?)",
+      "ricievente(?)"
+     ],
+     "chosen": "ricievente",
+     "why": "the tall letter has its ascender on the left coming down into a bowl on the right (the scribe's tall v, as in levante 24), not the d with bowl first; before it r + three minims + e = r-i-c-i-e; 'passaggiero ricievente p(er) lo chomune' (the collector receiving for the commune) is the sense"
+    },
+    {
+     "options": [
+      "p(r)imo",
+      "primo"
+     ],
+     "chosen": "p(r)imo",
+     "why": "p with the long flourish looping back under the word, then i + m; no separate r is written (same on line 19)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "p(er) lo chomune di firenze fiorini q(u)atro doro p(er) tutto quello che paghare",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 11,
+   "text": "si debba e se ssi chonduciesse p(er) metterlo in firenze paghi oltre e q(u)atro fio",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "debbe",
+      "debba"
+     ],
+     "chosen": "debba",
+     "why": "final letter is a bowl with the tail leaving at the baseline (a); same form in si debba 21 and 34"
+    },
+    {
+     "options": [
+      "e se ssi",
+      "e sse si"
+     ],
+     "chosen": "e se ssi",
+     "why": "E, one long s, e, then the pair of long s, i"
+    },
+    {
+     "options": [
+      "chonduresse",
+      "chonducesse"
+     ],
+     "chosen": "chonduciesse",
+     "why": "between the u (2 minims) and the e there are two arch-joined minims, not one: c + i (the scribe's cie-, as in ciento, dolcie); an r would be a v-stroke with a hook and never gives the n-shape seen here; line 20 has the same group followed by e + r + e (chonduciere), which excludes -rr-"
+    }
+   ],
+   "flag": "'oltre e q(u)atro': both readers have e and the letter is the tongued e; line 13 has 'oltre a q(u)atro' in the same formula, so this is probably a slip of the scribe for a. Left as written."
+  },
+  {
+   "n": 12,
+   "text": "rini q(u)ello che ordinato p(er) la ghabella delle porti di firenze e sse si chonduciesse",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "q(u)ello",
+      "q(ue)llo"
+     ],
+     "chosen": "q(u)ello",
+     "why": "barred q followed by a written e + ll + o"
+    },
+    {
+     "options": [
+      "chonduresse",
+      "chonducesse"
+     ],
+     "chosen": "chonduciesse",
+     "why": "between the u (2 minims) and the e there are two arch-joined minims, not one: c + i (the scribe's cie-, as in ciento, dolcie); an r would be a v-stroke with a hook and never gives the n-shape seen here; line 20 has the same group followed by e + r + e (chonduciere), which excludes -rr-"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "p(er) metterlo in pisa dentro paghi oltre a q(u)atro fiorini q(u)ello che ordinato",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "q(u)ello",
+      "q(ue)llo"
+     ],
+     "chosen": "q(u)ello",
+     "why": "barred q + written e + ll + o"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "p(er) la ghabella delle porti di pisa e se ssi chonduciesse p(er) metterlo in naltro luogho",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e se si",
+      "e sse si"
+     ],
+     "chosen": "e se ssi",
+     "why": "three long s in all (so not 'e se si'), placed as on line 11: one before the second e, two after it"
+    },
+    {
+     "options": [
+      "chonduresse",
+      "chonducesse"
+     ],
+     "chosen": "chonduciesse",
+     "why": "between the u (2 minims) and the e there are two arch-joined minims, not one: c + i (the scribe's cie-, as in ciento, dolcie); an r would be a v-stroke with a hook and never gives the n-shape seen here; line 20 has the same group followed by e + r + e (chonduciere), which excludes -rr-"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "sottoposto al chomune di firenze ecetto a firenze e pisa paghisi quello",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sotto posto",
+      "sottoposto"
+     ],
+     "chosen": "sottoposto",
+     "why": "one word; the gap after sotto is no wider than the scribe's gaps inside words"
+    },
+    {
+     "options": [
+      "ecetto(?)",
+      "ecietto(?)"
+     ],
+     "chosen": "ecetto",
+     "why": "between the two e's I see one hooked minim reached by the tongue of the first e, not the two arch-joined minims of chonduciesse; ecietto cannot be wholly excluded"
+    },
+    {
+     "options": [
+      "e",
+      "a"
+     ],
+     "chosen": "a",
+     "why": "a flat closed bowl whose upper and lower strokes both run into the f, i.e. bowl + stem (a); the conjunction e before pisa in the same line is a c with one tongue; 'ecetto a firenze e pisa' is also what the clause requires"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "che disponghono gli ordini e chome in nanzi alla p(re)sente p(r)ovigione si dovea",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "glordini",
+      "gli ordini"
+     ],
+     "chosen": "gli ordini",
+     "why": "reduced g + tall l + a short i-stroke before the o"
+    },
+    {
+     "options": [
+      "p(r)ovigione",
+      "p(ro)vigione"
+     ],
+     "chosen": "p(r)ovigione",
+     "why": "looped p followed by a written o, then low v (two minims), i, g: only the r is supplied"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "e cche ogni altro passaggio o ghabella in q(u)alunque tenpo e p(er) q(u)alunque",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e che(?)",
+      "anche"
+     ],
+     "chosen": "e cche",
+     "why": "tongue-less c-shaped e, then two minims before the looped h (cch: plain che on line 13 has a single tick); not enough strokes for a-n-c-h, and no bowl of a. Doubling after e as in e sse, e llo; same group on lines 32 and 34. A dot over the first minim is not an i"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "ordinata la q(u)ale si rischotesse o p(er) lo chomune di firenze o daltri sia rivo",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 19,
+   "text": "chata via el p(r)imo passaggiero facci la bulletta del paghamento de q(u)atro",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e l",
+      "el"
+     ],
+     "chosen": "el",
+     "why": "written in one piece; elided forms are printed joined (see page_note)"
+    },
+    {
+     "options": [
+      "p(r)imo",
+      "primo"
+     ],
+     "chosen": "p(r)imo",
+     "why": "p with the flourish under it + i + m + o, as on line 9"
+    }
+   ],
+   "flag": "facci: bowl of a + three strokes + long i (a-c-c-i); both readers had (?), the count supports facci."
+  },
+  {
+   "n": 20,
+   "text": "fiorini in nella q(u)ale si chontengha dove chonduciere si vuole",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chondurre",
+      "chonducere"
+     ],
+     "chosen": "chonduciere",
+     "why": "after chondu: two arch-joined minims (c + i), a c-shaped e, an r (v-stroke + hook) and the final tongued e; chondurre leaves the middle e unexplained, chonducere is one minim short"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Anchora che p(er) lo chomune di firenze si debba chonperare tutto il sale che sara",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 22,
+   "text": "rechato p(er) saorra dalchuno navilo che rechi merchatantia che ssi chonduchi",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "savorra",
+      "saorna(?)"
+     ],
+     "chosen": "saorra",
+     "why": "long s, a, a closed o, then two v-strokes each with its hook-loop (rr, as in terra 6) and a: no v between a and o, and no plain two-minim n; saorra (ballast) is the Pisan form of savorra"
+    },
+    {
+     "options": [
+      "rechi",
+      "carchi(?)"
+     ],
+     "chosen": "rechi",
+     "why": "after che: r (two strokes), c-shaped e, one tick + looped h, i; no bowl of an a and too few strokes for c-a-r-ch; rechato precedes and rechasse follows (31)"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "in pisa il q(u)ale sale sia o dieviza o diera delle parti di p(r)ovenza o di cha",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di eviza(?)",
+      "dieviza"
+     ],
+     "chosen": "dieviza",
+     "why": "d-i-e + tall v + i + z (descending loop) + a, written in one piece = d Ieviza (Ibiza; Ieviza in Pegolotti); kept joined"
+    },
+    {
+     "options": [
+      "di era",
+      "diera"
+     ],
+     "chosen": "diera",
+     "why": "d-i-e-r-a in one piece (d Iera, Hyeres); kept joined"
+    },
+    {
+     "options": [
+      "p(r)ovenza",
+      "p(ro)venza"
+     ],
+     "chosen": "p(r)ovenza",
+     "why": "looped p followed by a written o + u + enza"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "talognia overo di levante intendendo levante q(u)anto a questo da mo",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "talogna",
+      "talognia"
+     ],
+     "chosen": "talognia",
+     "why": "three minims between the (retraced) g and the a: n + i, the scribe's -gni-"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "done in su verso loriente p(er) questo p(r)egio cioe el sale deviza o diera",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "loriente",
+      "levante"
+     ],
+     "chosen": "loriente",
+     "why": "l + closed o + r + i + e + nte; no tall b-shaped v, which the scribe uses in levante on lines 24 (twice) and 26"
+    },
+    {
+     "options": [
+      "deviza",
+      "dieviza"
+     ],
+     "chosen": "deviza",
+     "why": "here the d runs straight into the e, then low v (two minims), i, z, a: no i after d, unlike line 23 (d Eviza beside d Ieviza)"
+    },
+    {
+     "options": [
+      "di era",
+      "diera"
+     ],
+     "chosen": "diera",
+     "why": "as on line 23"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "p(er) soldi sei lo staio di peso di libre ottanta e llo staio di q(u)ello di levante di me",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "q(u)ello",
+      "q(ue)llo"
+     ],
+     "chosen": "q(u)ello",
+     "why": "barred q + written e + ll + o"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "desimo peso p(er) soldi nove posto alle spese del venditore in pisa fra due",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 28,
+   "text": "ponti chon termine dun an(n)o dal di che sara chondotto infra e detti due",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 29,
+   "text": "ponti e a questo il detto chomune oblighato essere sintenda sanzaltro",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "obblighato",
+      "oblighato"
+     ],
+     "chosen": "oblighato",
+     "why": "only two tall letters between o and the dotted i (b + l), the second blotted at the foot"
+    },
+    {
+     "options": [
+      "sanza altro",
+      "senzaltro"
+     ],
+     "chosen": "sanzaltro",
+     "why": "after the long s a closed bowl + three strokes (a + n), then z, and a single a before l: the scribe's sanza, elided and written in one piece"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "patto o chontratto chon questo",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 31,
+   "text": "Salvo chel sale rechasse in sul navilo che non avesse almeno mezzo cha",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "che l",
+      "chel"
+     ],
+     "chosen": "chel",
+     "why": "written in one piece; elided forms are printed joined"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "richo di merchatantia che ssi chonducha dentro in pisa o cche fosse mal",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "o che",
+      "o che"
+     ],
+     "chosen": "o cche",
+     "why": "unanimous reading overruled: two full minims before the looped h (cch), against the single tick of che ssi earlier in the line"
+    }
+   ],
+   "flag": "Unanimous 'o che' corrected to 'o cche': after the capital O two full minims stand before the looped h (cch), against the single tick of che elsewhere on the line; doubling after o as on leaf 058 (o ppoi, o ffatto)."
+  },
+  {
+   "n": 33,
+   "text": "netto o none idoneo il chomune none sia obrighato a chonperarlo pur(?) che ssi vogla(?)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "pur",
+      "piu"
+     ],
+     "chosen": "pur(?)",
+     "why": "p + u + r, the last stroke hooked and staying on the line; the scribe's word-final piu ends in a long descender, which is absent. The sense would also bear piu (non obrighato a chonperarlo piu che ssi vogla)"
+    },
+    {
+     "options": [
+      "voglia(?)",
+      "vogla"
+     ],
+     "chosen": "vogla(?)",
+     "why": "tall v, o, g, tall l running straight into the a: no i-stroke; the l has a shoulder that could also be read h (vogha)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "E cche inchontanente che il sale sia chondotto tra duo ponti si debba porre",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "E che",
+      "Enche(?)"
+     ],
+     "chosen": "E cche",
+     "why": "large E, then two minims and the looped h: the n of Enche is cc (cch), as on lines 17 and 32"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "a creditore el signiore di quello di quella q(u)antita la q(u)ale inchontanente",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 36,
+   "text": "finito lan(n)o sanzaltro stanziamento o diliberazione el chamarlingho della",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sanza altro",
+      "senzaltro"
+     ],
+     "chosen": "sanzaltro",
+     "why": "as on line 29: s + a + n + z + a + ltro, one a, in one piece"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "ghabella del sale di qualunq(u)e danaro sia tenuto paghare il detto credito",
+   "conf": 0.94,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "qualunq(u)e",
+      "qualunq(ue)"
+     ],
+     "chosen": "qualunq(u)e",
+     "why": "the final e with its long tongue is written after the barred q"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "e ssuo p(r)ochuratore o quello a chui avesse detto credito choncieduto(?)",
+   "conf": 0.76,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "p(r)ochuratore",
+      "p(ro)churatore"
+     ],
+     "chosen": "p(r)ochuratore",
+     "why": "looped p followed by a written o"
+    },
+    {
+     "options": [
+      "chonceduto",
+      "chonceduto"
+     ],
+     "chosen": "choncieduto(?)",
+     "why": "unanimous reading doubted: four minims (n + c + i) between o and the c-shaped e, as in chonduciesse; the cramped o makes the count uncertain"
+    }
+   ],
+   "flag": "Unanimous chonceduto doubted: between the o and the c-shaped e I count four minims (n + c + i), one more than n + c, so choncieduto like chonduciesse; the o is cramped against the h, hence (?)."
+  }
+ ],
+ "hand_notes": "c + i before e: the scribe writes -cie- where the modern form has -ce- (chonduciesse x4, chonduciere, ricievente, probably choncieduto); it shows as two arch-joined minims (n-shape) followed by the c-shaped e, and is distinct from r (v-stroke + hook), which never forms an arch. cch after e / o: e cche (17, 34), o cche (32) = two full minims before the looped h, against one tick in plain che; this is the scribe's doubling after a monosyllable (e sse, e se ssi, e llo staio, che ssi, e ssuo). o as a separate word can be left slightly open at the top and ends in a flick at the upper right (5, 6, 7); the conjunction e is a c with a mid-height tongue running into the next word, or the large C-shaped E with a bar (2, 11, 34). a before f: flat closed bowl whose strokes merge into the bar of the f (a firenze 15). Tall b-shaped v after e/a/o (levante, ricievente, avesse, dovea, navilo 22) beside low two-minim v (p(r)ovigione, p(r)ovenza, deviza 25, navilo 31). d = bowl first, ascender looping back to the left (ed eziando 3), not to be taken for t. rr = two v-strokes each with a hook-loop (terra, terreno, saorra, porre). p(r): looped p or p with a flourish under it, with the vowel written (p(r)imo, p(r)egio, p(r)ovigione, p(r)ovenza, p(r)ochuratore). Barred q always has the following e written (q(u)ello, q(u)ella, qualunq(u)e). -gni- with three minims (talognia, signiore, signioria). sanza elided before a vowel: sanzaltro (29, 36). piu / pur: no descender on the last stroke at 33, hence pur(?). Nasal bar over ano: an(n)o, lan(n)o. Spellings: eziando (no i), loriente, saorra, deviza beside dieviza, duo beside due, oblighato beside obrighato and hoblighata.",
+ "page_note": "Folio 29, continuous prose in one hand, 38 boxes (1 = folio number): end of a chapter (2-4), then the chapters on saffron in transit (5-20) and on the salt the commune must buy at Pisa (21-38) of the Florentine law begun on leaf 058. No numerals in figures: all amounts are in words. Notation settled for the leaf, keeping to what is written: (a) elided forms written in one piece stay joined (el, chel, dogni, daltri, dalchuno, dun, dieviza, deviza, diera, sanzaltro, sintenda, lan(n)o), while in sino, in nanzi, in nella, in nel, in naltro are separated after the J-shaped In, and sottoposto is one word; (b) abbreviations are expanded only for what is not written: barred q + written e = q(u)ello / q(u)ella / qualunq(u)e (never q(ue)), looped p + written vowel = p(r)imo, p(r)egio, p(r)ovigione, p(r)ovenza, p(r)ochuratore (never p(ro)), p(re)sente as both readers; lib with a bar = lb; (c) doubled initials are printed where the ink has them (e sse si 12, e se ssi 11 and 14, e cche, o cche, che ssi, e llo, e ssuo); (d) the J-shaped I and final long i are printed i, capitals only for the enlarged initials (E, Anchora, Salvo); (e) the inked points after some words are mostly the terminal blob of a final tongue and are not transcribed, as neither reader printed them. Main findings against both readers: chonduciesse / chonduciere (R1 -r-, R2 -c-), e cche / o cche, saorra, sanzaltro. This differs from leaf 058, where the same verb was printed chonduce-: the count should be rechecked there."
+}

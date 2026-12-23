@@ -1,0 +1,1048 @@
+{
+ "page": "049",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "24",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "+ parigi",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 3,
+   "text": "A parigi si fan(n)o i paghamenti a franchi e a schudo e vagliono 12 1/2 meglio che",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "schudo",
+      "schudi"
+     ],
+     "chosen": "schudo",
+     "why": "after d a plain closed o-bowl ending on the line; a final i of this hand descends below the line, and there is no descender"
+    },
+    {
+     "options": [
+      "12 1/2(?)",
+      "12 1/2"
+     ],
+     "chosen": "12 1/2",
+     "why": "stroke-bar-tick is the scribe's half sign (same at 42); line 4 gives 8 scudi = 9 franchi, i.e. 12 1/2 per cent, so the doubt can go"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "franchi / el francho vale s 16 di parigini / vagliono 8 ▽ 9 franchi p(er) tutta",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "▽",
+      "(schudi)"
+     ],
+     "chosen": "▽",
+     "why": "an outlined downward triangle is drawn, no letters: it is the scribe's scudo sign (HAND, 010:18); kept as the sign because that is what is written, meaning 8 scudi = 9 franchi"
+    },
+    {
+     "options": [
+      "di",
+      "d(i)"
+     ],
+     "chosen": "di",
+     "why": "notation, whole leaf: the 8-shaped d ends in an exit stroke that is the i of the scribe's di-ligature, so nothing is supplied; printed di on every line"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "parte vi si chanbiano franchi chontro alle monete chorrono ma p(er)o(?) pochi",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chambiano",
+      "schanbiano"
+     ],
+     "chosen": "chanbiano",
+     "why": "only one tall long s (that of si) stands before i + c-tick + h, so there is no s- on the verb (R2); between a-bowl and b there are three strokes = stem of a + n, not m (R1)"
+    },
+    {
+     "options": [
+      "alle monete chorrono ma p(er)o(?) pochi",
+      "alla moneta che chorreono in q(uest)o(?) paesi(?)"
+     ],
+     "chosen": "alle monete chorrono ma p(er)o(?) pochi",
+     "why": "both words end in the mid-height e-tongue, not the a-tail; no che is written; chorrono = v-stroke, v-stroke + hook (rr) then ono, the hook belongs to r; then three plain minims (m) + a, a p whose descender is crossed (as p(er)o in line 30) + o, and a last word ending c + looped h + dotted i exactly like franchi above"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "p(er) dire si chanbiasse",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chambiasse",
+      "schanbiasse"
+     ],
+     "chosen": "chanbiasse",
+     "why": "as line 5: one long s only (si), then c + h; a + n (three strokes) before b"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "P(er) bruggia si chanbia j° francho chontro a tanti grossi di grossi 33 il francho /",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chambia",
+      "schanbia"
+     ],
+     "chosen": "chanbia",
+     "why": "as line 5: si + chanbia, no second long s; n before b by stroke count"
+    },
+    {
+     "options": [
+      "P(er) bruggia",
+      "p(er) Bruggia"
+     ],
+     "chosen": "P(er) bruggia",
+     "why": "the p(er) sign is enlarged and set out in the margin (paragraph initial); the b of bruggia is the ordinary minuscule b"
+    },
+    {
+     "options": [
+      "grossj",
+      "grossi"
+     ],
+     "chosen": "grossi",
+     "why": "the descending final stroke is this hand's normal final i; printed i"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "che da grossi 34 i(n) 36 si chanbia il francho sechondo tenpi",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chambia",
+      "schanbia"
+     ],
+     "chosen": "chanbia",
+     "why": "as line 5"
+    },
+    {
+     "options": [
+      "tempj",
+      "tenpi"
+     ],
+     "chosen": "tenpi",
+     "why": "two minims between e and p; the third stroke is the lead-in of p, as in chonperare (line 30), which also has n before p; long final i printed i"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "A parigi tutte spezie vi si vendono a libra cioe a centinaio",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "cio e(?)",
+      "cioe"
+     ],
+     "chosen": "cioe",
+     "why": "c + o + e written without a break (looks like 'roe'); one word, no gap"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Che torna il centinaio di parigi in vinegia lb 164",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "+"
+     ],
+     "chosen": "",
+     "why": "the sign at the line start is the wide lying oval of the scribe's detached capital C (HAND 2.14) and belongs to Che; no paragraph cross"
+    },
+    {
+     "options": [
+      "vinegia",
+      "bruggia"
+     ],
+     "chosen": "vinegia",
+     "why": "tall v, i, n (two minims), e, ONE g-loop, i, a; bruggia on this leaf always has two g-loops (lines 22, 23, 34); 100 lb of Paris = c. 164 Venetian light lb is also metrologically right"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "E torna detto centinaio in gienova lb 160",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "between g and n there is one element more than e alone (minim + e); the scribe's regular gie- spelling (HAND)"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Vendensi seta a libra torna in vinegia oncie 16 3/4 // e in gienova on(ce) 16 1/4",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "Vendonsi"
+     ],
+     "chosen": "Vendensi",
+     "why": "after the 8-shaped d come an open e and minims, never the closed o-bowl that follows d in vendono (line 9); same form in 13, 15, 35, 37"
+    },
+    {
+     "options": [
+      "vinegia",
+      "bruggia"
+     ],
+     "chosen": "vinegia",
+     "why": "one g-loop, v-i-n-e-g-i-a, as in line 10"
+    },
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "as line 11"
+    }
+   ],
+   "flag": "Both readers print 'once' for the written-out word; I count o + four minims + e-with-tongue = 'oncie' (HAND: oncie = o + four minims + e), confirmed on a contrast-enhanced zoom. The tilde form later in the line stays on(ce)."
+  },
+  {
+   "n": 13,
+   "text": "Vendensi oro e ariento sodo a marcho che torna in gienova onc(ie) … d … // e",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "Vendonsi"
+     ],
+     "chosen": "Vendensi",
+     "why": "as line 12"
+    },
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "as line 11"
+    },
+    {
+     "options": [
+      "onc(e)(?) … d(?) …",
+      "once   d(enari)  "
+     ],
+     "chosen": "onc(ie) … d …",
+     "why": "onc with the descending abbreviation loop (HAND: onc(ie)), then a blank; the denari sign (d + second loop + swash) printed d, then a blank: R1 is right that these are the two units with figures never entered, R2's gap marks kept, doubts dropped"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Lavoransi a legha donc(ie) … d …",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d onc(e)(?) … d(?)",
+      "d'once   d(enari)"
+     ],
+     "chosen": "donc(ie) … d …",
+     "why": "lighter ink but the same two unit signs as line 13 with blanks for the figures (R1's structure); d joined to onc, printed joined; a second blank after the denari sign"
+    },
+    {
+     "options": [
+      "lavoransi",
+      "Lavoransi"
+     ],
+     "chosen": "Lavoransi",
+     "why": "the initial is the large C-shaped capital L of Libre (lines 36, 42)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Vendensi ogni chosa a lb e a s parigini che s 16 parigini fan(n)o j° francho",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "Vendonsi"
+     ],
+     "chosen": "Vendensi",
+     "why": "as line 12"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Oro e ariento filato vi si vende a libre di gienova",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "libre",
+      "libra"
+     ],
+     "chosen": "libre",
+     "why": "libr + mid-height e-tongue, no a-bowl; contrast a libra in lines 9 and 12"
+    },
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "as line 11"
+    }
+   ],
+   "flag": "d and the g of gienova are fused in a single 8-shaped sign here."
+  },
+  {
+   "n": 17,
+   "text": "Trasi di francia pan(n)i fini / borsella / mellina / mostivolieri / liere / lovieri /",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "liere(?)",
+      "liera"
+     ],
+     "chosen": "liere",
+     "why": "last letter is the c-shape with a mid-height tongue = e, no a-bowl or tail"
+    },
+    {
+     "options": [
+      "vervi(?)",
+      "lovieri"
+     ],
+     "chosen": "lovieri",
+     "why": "tall l + o, then three minims (vi), e, r, long i; the c-shaped e comes late in the word, not right after the tall letter as 'vervi' would need (Louviers, beside Montivilliers)"
+    }
+   ],
+   "flag": "Cloth towns: Bruxelles, Malines, Montivilliers, Lierre, Louviers. The cross-shaped initial is the capital T of Trasi, not a paragraph cross."
+  },
+  {
+   "n": 18,
+   "text": "choltrai / celoni / sargie / lavori di stagnio / e tele sottili di renzo",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "serugie(?)",
+      "sargie"
+     ],
+     "chosen": "sargie",
+     "why": "long s, closed a, r (v-stroke + hook), g, i, e; no extra minims for -eru-"
+    },
+    {
+     "options": [
+      "stagno",
+      "stagnio"
+     ],
+     "chosen": "stagnio",
+     "why": "g + three minims (ni) + o; the scribe's -gni- spelling"
+    },
+    {
+     "options": [
+      "Renzo(?)",
+      "renso"
+     ],
+     "chosen": "renzo",
+     "why": "the letter after n has an arched top and a big looped descender with no ascender = z, not long s (R2); the R is the majuscule-form r used inside the line, printed lowercase (R1)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "Mettonsi spezierie dogni ragione / verzino cholonbino mondo / belledi /",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "spezerie",
+      "spezierie"
+     ],
+     "chosen": "spezierie",
+     "why": "five strokes between z and the final e (i, e, r = two, i), here and twice in line 34"
+    },
+    {
+     "options": [
+      "d ogni",
+      "d'ogni"
+     ],
+     "chosen": "dogni",
+     "why": "written as one joined word; printed joined without space or apostrophe (the bar over it adds no letter)"
+    }
+   ],
+   "flag": "ragione has the majuscule-form R, printed lowercase. Sense: verzino cholonbino, [giengiovo] belledi, both Pegolotti grades."
+  },
+  {
+   "n": 20,
+   "text": "chanella fine va buona chondizione / Agnine nere(?) pinchole(?) / cedri in",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "[...] [...]",
+      "Agnine nere(?)"
+     ],
+     "chosen": "Agnine nere(?)",
+     "why": "A-form with tick, g, five minims, e = Agnine; next word n + two unclear letters + e, nere kept doubtful"
+    },
+    {
+     "options": [
+      "pinchole(?)",
+      "pichole"
+     ],
+     "chosen": "pinchole(?)",
+     "why": "after the bowl of p there are four minims before the looped h (i + n + c), one more than pichole or picchole would give; kept doubtful"
+    },
+    {
+     "options": [
+      "cedi(?)",
+      "cedri"
+     ],
+     "chosen": "cedri",
+     "why": "c, e, 8-shaped d, r (v + hook), long i; runs on into chons(er)va: cedri in chonserva"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "chons(er)va / oro e ariento filato / e stuoie(?) assai /",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "e stuoie(?)",
+      "esmoie(?)"
+     ],
+     "chosen": "e stuoie(?)",
+     "why": "long s with its top hook joined to a short crossed stroke = st ligature, then two minims (u), o, i, closed e with tongue; 'smoie' is the same strokes but no word; kept doubtful"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "+ Bruggia",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 23,
+   "text": "A bruggia chorrono piu monete doro / e chanbiansi p(er) ogni parte della mo",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chorrono",
+      "chorreono"
+     ],
+     "chosen": "chorrono",
+     "why": "same form as line 5: two r (v-stroke + hook) then ono; the hook is part of r, not an e"
+    },
+    {
+     "options": [
+      "d oro",
+      "d'oro"
+     ],
+     "chosen": "doro",
+     "why": "written joined; printed joined (leaf-wide notation)"
+    },
+    {
+     "options": [
+      "chambiansi",
+      "schanbiansi"
+     ],
+     "chosen": "chanbiansi",
+     "why": "e + c-tick + h, no long s before the c; a + n before b by stroke count"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "neta nuova che grossi 33 sintende francho j°",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "sintende",
+      "s'intende"
+     ],
+     "chosen": "sintende",
+     "why": "notation only: written joined, printed joined"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Nobili di fiandra a nuova moneta vagliono grossi 72 e da moneta vechia vale g° 102",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "fianda(?)",
+      "fiandra"
+     ],
+     "chosen": "fiandra",
+     "why": "after the 8-shaped d a v-stroke (r) precedes the a, as in fiandra of line 26"
+    },
+    {
+     "options": [
+      "a",
+      "da"
+     ],
+     "chosen": "da",
+     "why": "a clear 8-shaped d + a stands between e and moneta; the same 'da moneta vechia' recurs in line 28 and 'della vechia' in 27"
+    },
+    {
+     "options": [
+      "g(ross)o",
+      "g(rossi)"
+     ],
+     "chosen": "g°",
+     "why": "notation: the sigma-g with a raised ring is the grossi sign, printed g° as in HAND and on the other leaves, not expanded"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Chorona di fiandra a nuova moneta vale g° 36 2/3 e a vechia moneta g° 54",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "+"
+     ],
+     "chosen": "",
+     "why": "lying oval with inner tick = the detached capital C of Chorona, as in lines 10 and 32"
+    },
+    {
+     "options": [
+      "g(ross)o",
+      "g(rossi)"
+     ],
+     "chosen": "g°",
+     "why": "notation as line 25 (both instances)"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "Schudi overo chorone di francia a moneta nuova vale g° 40 della vechia g° 58 1/3",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "E"
+     ],
+     "chosen": "",
+     "why": "the initial is a closed loop with a bar projecting to the left: the scribe's capital S (the same sign in 'e Simile', line 29); what follows is c + h + udi, so without it there would be no s"
+    },
+    {
+     "options": [
+      "e alla",
+      "della"
+     ],
+     "chosen": "della",
+     "why": "first letter is a d (bowl + tall slanted ascender, the same d as in 'da moneta' of line 28), a small e-tick at its foot, then lla; no separate e and no a before ll"
+    },
+    {
+     "options": [
+      "g(ross)o",
+      "g(rossi)"
+     ],
+     "chosen": "g°",
+     "why": "notation as line 25 (both instances)"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Franchi di francia a nuova moneta grossi 33 1/3 da moneta vechia grossi 48 / e",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "nova",
+      "nuova"
+     ],
+     "chosen": "nuova",
+     "why": "four minims (n, u) between a and o"
+    },
+    {
+     "options": [
+      "a",
+      "da"
+     ],
+     "chosen": "da",
+     "why": "d with tall slanted ascender + a before moneta; cf. lines 25 and 27"
+    },
+    {
+     "options": [
+      "Franchi",
+      "Ffranchi"
+     ],
+     "chosen": "Franchi",
+     "why": "one large looped capital F with a cross-bar, then r; no second f"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "vero challo francho val piu e simile il nobile e lla chorona di francia chi",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "che llo",
+      "ch'allo"
+     ],
+     "chosen": "challo",
+     "why": "after ch stands a closed bowl + stem = a, quite unlike the small open e of che (lines 24, 35, 36); printed joined as written, no apostrophe"
+    },
+    {
+     "options": [
+      "e lla",
+      "alla"
+     ],
+     "chosen": "e lla",
+     "why": "first letter is the open c-shaped e with tongue, not a closed a-bowl"
+    }
+   ],
+   "flag": "The horizontal line through 'e simile' is the left-projecting bar of the capital-form S (same letter as the S of Schudi, line 27), not a deletion. 'challo' (and 'challa', line 30) are what is written although the sense is che lo / che la."
+  },
+  {
+   "n": 30,
+   "text": "volesse chonperare a moneta p(er)o challa moneta e trista e llo schudo del re",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "che lla",
+      "ch'alla"
+     ],
+     "chosen": "challa",
+     "why": "as line 29: closed a after ch"
+    },
+    {
+     "options": [
+      "e llo",
+      "allo"
+     ],
+     "chosen": "e llo",
+     "why": "open e with tongue, as 'e lla' in line 29"
+    },
+    {
+     "options": [
+      "Re",
+      "do(?)"
+     ],
+     "chosen": "re",
+     "why": "lying loop + flagged stem = the majuscule-form R of Ragione (line 19), then a round e with final dash; printed lowercase by the leaf convention; the scudo del re is the French crown set at g° 40 in line 27"
+    }
+   ],
+   "flag": "Both readers marked trista(?); t + two short strokes (r, i) + st + a fits trista and not testa/resta, so the query is dropped (conf. 0.8)."
+  },
+  {
+   "n": 31,
+   "text": "e agiustato a suo pregio a grossi 40",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "al",
+      "a"
+     ],
+     "chosen": "a",
+     "why": "a + long s + u + o: no l between a and suo"
+    }
+   ],
+   "flag": "Both readers marked agiustato(?); a + g (one loop) + three minims (iu) + st + ato reads well and matches g° 40 of line 27; query dropped."
+  },
+  {
+   "n": 32,
+   "text": "Chanbiasi p(er) londra schudi di grossi 24 luno chontro a starlini sono il piu de",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Chambiasi",
+      "+ Chanbiasi"
+     ],
+     "chosen": "Chanbiasi",
+     "why": "the lying oval with tick is the capital C itself, no paragraph cross (R2); a + n before b by stroke count (R1)"
+    },
+    {
+     "options": [
+      "starlini(?)",
+      "starlini"
+     ],
+     "chosen": "starlini",
+     "why": "st ligature, a, r, l, i, n, i all legible"
+    },
+    {
+     "options": [
+      "luno",
+      "l'uno"
+     ],
+     "chosen": "luno",
+     "why": "notation only: written joined"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "lle volte meglio que di bruggia e p(er) ogni altre parte si cha(n)bia chome fan(n)o mutazioni",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "que(?)",
+      "qui"
+     ],
+     "chosen": "que",
+     "why": "q + u (two minims) + a letter ending in the horizontal e-tongue; a final i would descend"
+    },
+    {
+     "options": [
+      "altra",
+      "altre"
+     ],
+     "chosen": "altre",
+     "why": "ends in the same e-with-tongue as parte next to it; no a-bowl"
+    },
+    {
+     "options": [
+      "cha(m)bia",
+      "scha(n)bia"
+     ],
+     "chosen": "cha(n)bia",
+     "why": "after si only i + c-tick + h: no second long s (R2); the bar is expanded (n) because the scribe writes n before b when he spells it out (R1)"
+    },
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "",
+     "why": "the long stroke at the line end is the descending final i of mutazioni, joined to the n; no separate slash"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "A bruggia si vende ogni spezierie a libra salvo alchune spezierie grosse",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "spezerie",
+      "spezierie"
+     ],
+     "chosen": "spezierie",
+     "why": "first instance: five strokes between z and final e, as in line 19"
+    },
+    {
+     "options": [
+      "spezerie",
+      "spezierie"
+     ],
+     "chosen": "spezierie",
+     "why": "second instance: same count"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Vendensi a tanti grossi la libra che grossi 33 sintende j° francho",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "vendonsi"
+     ],
+     "chosen": "Vendensi",
+     "why": "as line 12; tall initial v"
+    },
+    {
+     "options": [
+      "sintende",
+      "s'intende"
+     ],
+     "chosen": "sintende",
+     "why": "notation only: written joined"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "Libre 400 di bruggia sono charicha una che torna in firenze circha di lb 530",
+   "conf": 0.76,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "torna",
+      "torno(?)"
+     ],
+     "chosen": "torna",
+     "why": "the last letter is a bowl with a short fused stem (a), small because the next word follows closely; che torna is the formula of lines 10-13"
+    }
+   ],
+   "flag": "The middle digit of 530 is blotted at the foot but has the z-top and the tail below the line of the scribe's 3 (cf. 33 in the line above), not 2. The doubts on charicha and circha are dropped: both read letter by letter."
+  },
+  {
+   "n": 37,
+   "text": "Vendensi ghuado a un peso che lb 650 di bruggia",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "Vendonsi"
+     ],
+     "chosen": "Vendensi",
+     "why": "as line 12"
+    },
+    {
+     "options": [
+      "peso",
+      "peso(?)"
+     ],
+     "chosen": "peso",
+     "why": "looped p, e, long s, o, the same word as in line 41"
+    }
+   ],
+   "flag": "Entry left unfinished: no equivalent follows 'lb 650 di bruggia'."
+  },
+  {
+   "n": 38,
+   "text": "Vino / oglio / mele vi si vende a tonello",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "oglio",
+      "olio"
+     ],
+     "chosen": "oglio",
+     "why": "between o and the tall l stands a g (bowl with closed lower loop)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Aringhe vi si vendono al las(t)o che ogni las(t)o debbono ess(er) aringhe",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "al",
+      "alla"
+     ],
+     "chosen": "al",
+     "why": "a, l, l, a, long s, raised o: only one a after the two l, so al + las(t)o, not alla + las(t)o"
+    },
+    {
+     "options": [
+      "lasto",
+      "las(t)o"
+     ],
+     "chosen": "las(t)o",
+     "why": "both times written las + raised o with no t; the supplied t goes in brackets"
+    },
+    {
+     "options": [
+      "che ogni",
+      "ch'ogni"
+     ],
+     "chosen": "che ogni",
+     "why": "after the h comes the small open e of che (as in line 24) before ogni: the e is written"
+    },
+    {
+     "options": [
+      "ess(er)",
+      "ess(ere)"
+     ],
+     "chosen": "ess(er)",
+     "why": "ess with the looped flourish; shortest expansion kept"
+    },
+    {
+     "options": [
+      "vendono(?)",
+      "vendono"
+     ],
+     "chosen": "vendono",
+     "why": "d + closed o + n + o, as in line 9"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "xj m e mettessene(?) aringhe 1100 p(er) balla",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "xj(?) m(?)",
+      "xj m°"
+     ],
+     "chosen": "xj m",
+     "why": "small marginal group: xj under a bar with the scribe's looped m above it = xj thousand, the end of the sentence of line 39 (10 balle of 1100 = 11000), as R1 saw; I see only the m (whose first stroke is always an o-like loop in this hand), no separate raised o"
+    },
+    {
+     "options": [
+      "a mattassine(?)",
+      "chontassene"
+     ],
+     "chosen": "mettessene(?)",
+     "why": "the word begins with this hand's initial m (o-loop + long descending curl, exactly as in mele 38 and moneta 26), not ch (no looped ascender) and not a; then a small open vowel, tt with a common bar, a second small open vowel, double long s, e, n, e: mettessene = 'se ne mette' (1100 herrings are put to the bale). Neither vowel has the closed bowl of a; kept doubtful"
+    }
+   ],
+   "flag": "The marginal 'xj m' belongs syntactically to line 39 (… debbono esser aringhe xj m)."
+  },
+  {
+   "n": 41,
+   "text": "Lana vi si vende a uno peso che libre 180 di bruggia",
+   "conf": 0.74,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Cera(?)",
+      "+ Lana"
+     ],
+     "chosen": "Lana",
+     "why": "the initial has a thick upright stem with a foot running right along the baseline and a decorative loop at the left: a capital L, unlike the stemless lying oval of C (lines 26, 32); four strokes (a, n) precede the final a, one more than 'era' gives; the weigh of 180 lb is the Flemish wool weigh (half a sack of 360 lb)"
+    },
+    {
+     "options": [
+      "",
+      "+"
+     ],
+     "chosen": "",
+     "why": "the loop at the left is part of the capital, not a paragraph cross"
+    },
+    {
+     "options": [
+      "uno",
+      "uno(?)"
+     ],
+     "chosen": "uno",
+     "why": "a + tall v-form u + n + o"
+    }
+   ],
+   "flag": "Entry left unfinished, like line 37."
+  },
+  {
+   "n": 42,
+   "text": "Libre cento di bruggia tornano in gienova lb 133(?) 1/2",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "as line 11"
+    },
+    {
+     "options": [
+      "133(?)",
+      "132(?)"
+     ],
+     "chosen": "133(?)",
+     "why": "a heavy blot covers the last digit; what shows is a flat z-top and a tail running right below the line, as in the 3 just before it (the scribe's 2 has no tail below the line); kept doubtful"
+    },
+    {
+     "options": [
+      "1/2(?)",
+      "1/2"
+     ],
+     "chosen": "1/2",
+     "why": "stroke-bar-tick half sign, the same as in line 3"
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Capital S (Schudi 27, 'e Simile' 29) is a closed 6-like loop with a horizontal bar projecting to the LEFT; in mid-line that bar runs through the preceding letter and looks like a deletion stroke but is not. Capital C is a wide lying oval with a small inner tick, detached before h (Che 10, Chorona 26, Chanbiasi 32): not a paragraph cross. Capital L has two forms: the C-shaped one of Libre/Lavoransi (14, 36, 42) and a stemmed one with baseline foot and left loop (Lana 41). Capital F is one looped letter with cross-bar (not ff). Paragraph-initial p(er) is enlarged and outdented (7). A second d-form, round bowl with tall slanted ascender, occurs beside the 8-shaped d (da 28, della 27). Initial m begins with an o-like loop followed by a long descending curl (mele, moneta, mutazioni, mettessene): do not read it as ch, a or o. The e of che after h is a tiny open tick; a closed bowl + stem after ch is a real a (challo 29, challa 30). Verb is always 'si chanbia': one long s (of si), then c + h; n (not m) before b and before p (chanbia, tenpi, chonperare); the bar over 'chabia' (33) therefore = (n). 'Vendensi' always with e after d (12, 13, 15, 35, 37) against 'vendono' with closed o (9, 39). gienova with gie-; vinegia has one g-loop, bruggia two. 'oncie' written out = o + four minims + e (12); onc + descending loop = onc(ie); on + tilde = on(ce). Lasto is abbreviated las + raised o. Thousands: numeral under a bar with m above (xj m, 40). Final i regularly descends as a long j (grossi, tenpi, mutazioni): printed i. Majuscule-form R inside the line (ragione 19, renzo 18, re 30) and J-shaped I (il, in) are ordinary letters. The scudo sign is an outlined downward triangle (4). Half sign = stroke, bar, tick (3, 42); the 3 is z-shaped with a tail below the line (33, 530, 133).",
+ "page_note": "Folio 24: '+ parigi' (lines 2-21: payments in franchi and scudi, exchange with Bruges, weights against Venice and Genoa, goods exported from France and imported) and '+ Bruggia' (22-42: gold coins at new and old money, exchange with London, weights, herring, woad, wool). Lines 13-14 leave blanks for figures never entered; lines 37 and 41 break off without the equivalent; the marginal 'xj m' boxed with line 40 completes line 39. ONE NOTATION was applied to the many purely notational disagreements, always the one closest to what is written: (1) 'di' for the scribe's d-ligature everywhere, never d(i); (2) elided groups printed joined as written, without space or apostrophe: doro, dogni, donc(ie), sintende, luno, challo, challa; (3) the grossi sign printed g°, not expanded; (4) the scudo triangle kept as ▽ (line 4: 8 scudi = 9 franchi); (5) the lying-oval sign at the start of 10, 26, 32 is the capital C of the word, so no '+' (the only paragraph crosses are the two headings); (6) majuscule-form R and J-shaped I inside the line printed lowercase; final long i printed i; (7) onc(ie) for the looped abbreviation, on(ce) for the tilde form, d for the denari sign, ' … ' for blanks left by the scribe, las(t)o with the unwritten t in brackets, cha(n)bia for the barred form. Readers' recurring verb forms were both half right: there is no s- (R2) and the nasal is n (R1), giving chanbia throughout. Unanimous readings I changed or query: 'once' written out in line 12 is 'oncie'; the doubts on trista (30), agiustato (31), charicha/circha/530 (36) are dropped after letter-by-letter check. Remaining doubts: p(er)o (5), nere and pinchole (20), stuoie (21), mettessene (40), last digit of 133 (42)."
+}

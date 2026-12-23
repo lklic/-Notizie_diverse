@@ -1,0 +1,237 @@
+{
+  "page": "005",
+  "arbiter": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 2,
+      "text": "Apresso sara scritto o(n)ni(?) usanza di pesi di piu terre e altre chostume che",
+      "conf": 0.77,
+      "status": "uncertain",
+      "why": "A, with doubt retained on o(n)ni: the first vowel has a closed bowl, followed by enough short strokes for n-i-u before the long s of usanza. There is a small mark above the first vowel, but its nasal value is not wholly secure; B's unusanza remains an alternative segmentation."
+    },
+    {
+      "n": 6,
+      "text": "Lo marcho e oncie 8 e loncia e 16 argienti",
+      "conf": 0.84,
+      "status": "adjudicated",
+      "why": "A: between the round o and the final e with its horizontal tongue, four short downstrokes can be distinguished, supporting n-c-i. B's once leaves the last short stroke before e unaccounted for."
+    },
+    {
+      "n": 7,
+      "text": "La rova grossa nelna(?) peso p(er) se son(n)o rove 1 1/4 di charicha fa rove una",
+      "conf": 0.73,
+      "status": "uncertain",
+      "why": "B: charicha ends with a and its exit stroke; the next ink belongs to the low entry loop and crossed stem of f in fa. There is no independent e. The shared nelna remains uncertain, with nel no(stro) an unsupported alternative because no corresponding abbreviation is visible. The looped denominator confirms 1/4."
+    },
+    {
+      "n": 10,
+      "text": "ustani bianchi di melano debb(ono) ess(ere) in barzalona longezza(?) ca(nne) 19 1/4",
+      "conf": 0.7,
+      "status": "uncertain",
+      "why": "Mixed: A's longezza is preferable to B's largizza because the vowel after l is round and the following strokes fit n better than r; the compressed vowel after g remains uncertain, so longizza is also possible. With B, the suspension after the paired b does not securely supply a separate written o, and ca is followed by an abbreviation stroke. The looped 4 below the fraction bar confirms the adjudicators' correction of the readers' 1/2."
+    },
+    {
+      "n": 11,
+      "text": "fustani neri debb(ono) tornare in ditto luogho can(n)e 18 1/2",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "why": "B: after the looped d there is a narrow descending-and-rising stroke for i before the two crossed t, without the bowl or tongue of e. The paired b and suspension repeat L10. The fraction has a simple lower tick, unlike the looped 4 in L10."
+    },
+    {
+      "n": 13,
+      "text": "pa(n)ni di lirre tornano in ditto luogho can(n)e 13 i(n) 13 1/2",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "why": "B: the short stroke between d and tt has no e bowl and repeats ditto in L11 and L16. The nasal stroke is above pa, with ni written below it. Both 3 forms and the tick-form 1/2 are visible."
+    },
+    {
+      "n": 14,
+      "text": "pa(n)ni mostivolieri truono(?) can(n)e 7 1/2",
+      "conf": 0.6,
+      "status": "uncertain",
+      "why": "B, provisionally: the low initial group is followed by rounded connected strokes and a final n-o; it does not show a convincing a in the position required by A's tirano. Truono is the closer cautious reading, but truoano and tirano cannot be excluded completely. The denominator is a plain tick, confirming 1/2."
+    },
+    {
+      "n": 16,
+      "text": "pa(n)ni fiorentini cholle perse(?) torna i(n) ditto luogho di barzalo(na) ca(nne) 17 7/8",
+      "conf": 0.77,
+      "status": "uncertain",
+      "why": "B on both contested words: cholle ends in an open, tongued e, and ditto has the same narrow i before tt as L11 and L13. Perse remains doubtful because the strokes between p and s are compressed; purse is also possible. The written fraction is retained as 7/8."
+    },
+    {
+      "n": 17,
+      "text": "passaggi di rodano prima allaio(?) alla mota e a sangilio p(er) ciaschuno chorpo",
+      "conf": 0.65,
+      "status": "uncertain",
+      "why": "B: after a are two tall adjacent loops, then a short group ending in a dotted stroke and o. A's albaro(n) would require a distinct lower b bowl, r, and a nasal suspension that are not established by this crop. Allaio remains tentative; allario is another possible resolution of the short strokes."
+    },
+    {
+      "n": 18,
+      "text": "grande o piccholo g(r)o(ssi) — d 4",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "why": "A's expansion: the low looped g and separate superscript o are clear and repeat in L19–22. In this series of monetary tolls they support g(r)o(ssi); parentheses preserve the distinction between written and expanded letters required by the reader protocol. B correctly describes the visible sign as g°. The following dash is not a numeral."
+    },
+    {
+      "n": 19,
+      "text": "+ sangilio p(er) ciaschuno chorpo di spezieria g(r)o(ssi) 2",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "why": "A: the low g with a detached o above it is the same monetary abbreviation as L18. Expand as g(r)o(ssi), retaining both visible letters; B's g° records the glyph but leaves the secure contextual abbreviation unresolved. The following numeral is 2."
+    },
+    {
+      "n": 20,
+      "text": "+ taraschona chostale di 4 q(ui)ntali dentrata e uscita g(r)o(ssi) 2 d 4",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "why": "A: d runs directly into the e-n-t of dentrata; retaining the joined form involves no added letter. The compact crossed q group supports q(ui)ntali rather than treating ui as fully written. The monetary sign has the same low g and superscript o as L18–19, expanded g(r)o(ssi). The separate looped d and final 4 remain distinct."
+    },
+    {
+      "n": 21,
+      "text": "+ belchaire p(er) charicha di 4 q(ui)ntali g(r)o(ssi) 1 d 6",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "why": "A: the low looped g and small elevated o repeat the preceding toll signs and are expanded g(r)o(ssi). The crossed q and compact following strokes repeat q(ui)ntali in L20. The amounts are a single vertical 1 followed by d and an open-topped 6."
+    },
+    {
+      "n": 22,
+      "text": "+ darli p(er) charicha di 3 q(ui)ntali g(r)o(ssi) 3",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "why": "A: the same g with superscript o supports g(r)o(ssi), and the abbreviated q group repeats L20–21. Both numerals have the double curve of 3; the short horizontal stroke after the second is a filler, not another amount."
+    },
+    {
+      "n": 23,
+      "text": "+ daghuamorta chosi di poisso(?) chosi di passo chome dentrata e uscita d 2 p(er) lb",
+      "conf": 0.74,
+      "status": "uncertain",
+      "why": "A, with doubt retained: after the round o in poisso there is a short down-and-up stroke before the paired long s, favouring an i. It may instead be a joining stroke, so B's posso remains possible. Daghuamorta and dentrata are continuously joined in the ink; B's separation changes no letters. The final signs are the looped d and crossed lb, not g with superscript o."
+    },
+    {
+      "n": 24,
+      "text": "Lane di sa matteo di buo(n) luoghi e belle lani e in chomi(n)ciaremo alle lani di",
+      "conf": 0.84,
+      "status": "adjudicated",
+      "why": "A: after sa the three short strokes belong to the initial m of matteo; neither an additional n nor the nasal mark seen in L25 is present. The verb has a longer final sequence than B's -ciamo: after cia, short r-e strokes precede m-o, supporting chomi(n)ciaremo. Both lani end with the tailed i."
+    },
+    {
+      "n": 25,
+      "text": "Clergiana(?) / Lagnana(?) e sa(n) matteo di barzalona",
+      "conf": 0.61,
+      "status": "uncertain",
+      "why": "B: in the first name the disputed consonant has a rounded lower loop, closer to g than the angular descending z of barzalona. In the second, the strokes following the looped g favour n before ana. The first name's opening and the n/u distinction remain insecure: A's Clerziana and Laguana are retained as alternatives, not silently equated with later place names."
+    },
+    {
+      "n": 26,
+      "text": "Cierviera(?) sono le migliori a da ro(ve) 400 pesa a 2 ro(ve) e da di spesa del sa",
+      "conf": 0.77,
+      "status": "uncertain",
+      "why": "Mixed: A's Cierviera is supported by a small curved stroke between the post-v minim and the final r, especially in the repetition at L34, but B's Ciervira remains possible. The r and superscript o are expanded ro(ve), as A. The sign before 2 is a visible a. With B, segment the following continuous e-d-a as e da; A's ed a is graphically possible. Sa continues as cho in L27."
+    },
+    {
+      "n": 28,
+      "text": "Challe a da ro(ve) 300 buona pesa a ro(ve) 2 a di spesa s 2 sacho di porto fino a panischola",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "why": "Mixed: B's Challe has a tongued final e after the two tall l, unlike the closed a in buona on this line. Both unit signs show r with a detached superscript o; expand ro(ve) with A, supported by rova/rove written out in L5–8 and L36. The quantity is 300 and the following weight is 2."
+    },
+    {
+      "n": 29,
+      "text": "Salsadella a da ro(ve) 700 buone pesa a ro(ve) 2 e di spesa s 2 sache di porto fino a panischola",
+      "conf": 0.87,
+      "status": "adjudicated",
+      "why": "Mixed: A's ro(ve) supplies the expansion of the two clearly written r-plus-superscript-o signs. B's sache is preferable: its final vowel is open with a lower curve and rising right stroke, contrasting with the closed o of sacho immediately above in L28. The first numeral begins with 7, not 3."
+    },
+    {
+      "n": 30,
+      "text": "Les chovins(?)",
+      "conf": 0.65,
+      "status": "uncertain",
+      "why": "B: the vowel after L is open and has an internal horizontal stroke, matching e rather than the closed a of Las. Chovins retains doubt because the minims after v could also yield chovenis. The name belongs to the upper left entry of the brace shared with L32."
+    },
+    {
+      "n": 32,
+      "text": "Laquena(?)",
+      "conf": 0.56,
+      "status": "uncertain",
+      "why": "B, provisionally: the descending bowl after the first vowel is followed by a short u-like group and an open e before na; A's -guana requires a medial a that is not clear here. The first vowel is also open enough for Lequena, and g/q is uncertain. This spelling should not be forced to match L25's Lagnana."
+    },
+    {
+      "n": 33,
+      "text": "Panischola da ro(ve) 200 tenghono un pocho di terra pesa a ro(ve) 2 e chostumolle(?)",
+      "conf": 0.69,
+      "status": "uncertain",
+      "why": "A: after cho the long s runs into a continuous sequence of short strokes before o-ll-e; there is no distinct dotted i or securely separated v to establish B's chosi mi volle. Chostumolle remains uncertain, with chosi mi volle or chosi molle as alternatives. Both r-plus-superscript-o signs are expanded ro(ve); the numerals are 200 and 2."
+    },
+    {
+      "n": 34,
+      "text": "vendere chome q(ue)lle di cierviera(?)",
+      "conf": 0.79,
+      "status": "uncertain",
+      "why": "Mixed: B's q(ue)lle ends with a clear lower curve and horizontal tongue, matching e rather than a. With A, cierviera better accounts for the small curved stroke before the last r and agrees with the fuller name in L26; the compressed group still permits B's ciervira."
+    },
+    {
+      "n": 35,
+      "text": "Benicharlot(?) da ro(ve) 150 chattivissima a di porto a panischola d 8 sacho",
+      "conf": 0.74,
+      "status": "uncertain",
+      "why": "Mixed: B's initial Be is favoured by the open first vowel, though Banicharlot remains possible. Chattivissima has a closed final bowl with an upper exit stroke, unlike the tongued e of buone in L36; therefore retain B's a. Expand the visible r and elevated o as ro(ve), with A. The amounts are 150 and d 8."
+    },
+    {
+      "n": 36,
+      "text": "Chalig(?) da ro(ve) 300 buone pesa a rova a di porto a panischola d 12 i(n) 15 sache",
+      "conf": 0.81,
+      "status": "uncertain",
+      "why": "Mixed: A's ro(ve) expands the same r-plus-o unit sign as the neighbouring entries. B's sache has a clearly open final e with a lower curve, contrasting with the closed o in L35 above and L37 below. Chalig remains doubtful at its final descending letter; an i-like ending is also possible. Retain the visible 12 i(n) 15 without alteration."
+    },
+    {
+      "n": 37,
+      "text": "Lagiana da ro(ve) 250 buone pesa a ro(ve) 2 i(n) 2 di porto a panischola s 1 1/2 i(n) s 2 sacho",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "why": "Mixed: with B, retain Lagiana as one name because a runs straight into g with no marked division; A's La giana is an editorial segmentation of the same letters. With A, expand both r-plus-superscript-o signs as ro(ve). The ink gives 2 i(n) 2, without a fraction after the second 2; the later 1/2 is explicitly written."
+    },
+    {
+      "n": 38,
+      "text": "Traghera(?) da ro(ve) 300 chattive pesa a ro(ve) di porto s 2 sacho di ro(ve) 5 1/2 sacho",
+      "conf": 0.75,
+      "status": "uncertain",
+      "why": "Mixed: B's shorter Traghera follows the visible T-r-a-gh-e-r-a more closely; neither the extra e before a nor a separate i after gh in A's Treaghiera is secure. The name remains doubtful. A's chattive has a final e with a horizontal tongue. All three unit signs are r with superscript o, expanded ro(ve); no number follows pesa a ro(ve), while 5 1/2 is explicit later."
+    },
+    {
+      "n": 39,
+      "text": "Channeto da ro(ve) 150 chomunali pesa a ro(ve) di porto s 1 1/2 i(n) s 2 sacho a panischola",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "why": "A: after Ch-a the four short strokes support nn before e-t-o, so Channeto can be retained without B's query. Both unit signs visibly consist of r and superscript o, expanded ro(ve). There is no numeral after the second unit; the later amounts are s 1 1/2 and s 2."
+    },
+    {
+      "n": 40,
+      "text": "Cierch(?) a da ro(ve) 150 chattive e grosse lani",
+      "conf": 0.77,
+      "status": "uncertain",
+      "why": "Mixed: B's Cierch is preferable because the short stroke before the final descending h lacks an independent t crossbar; A's Cierth remains possible. With A, expand r with superscript o as ro(ve). Grosse ends with the same open, tongued e as chattive, so A's correction of the readers' grossa is supported by the ink, independently of grammatical agreement."
+    },
+    {
+      "n": 41,
+      "text": "Uldchone(?) da ro(ve) 500 sono chattivissime lane vendesi al peso di balenza(?) p(er)che",
+      "conf": 0.7,
+      "status": "uncertain",
+      "why": "Neither throughout: the first name shows U-l-d followed by ch-one, without a secure separate i or an abbreviation mark licensing A's Uld(i)chone; B's Uldichone remains possible if the short entry stroke is an i. Expand the unit as A's ro(ve). B's balenza is favoured by the tall initial stem and lower b bowl, unlike the v of vendesi nearby; the medial vowel remains uncertain, with balanza or valenza alternatives. The brace associates 500 and the right-hand note with the group of names, not necessarily this name alone."
+    },
+    {
+      "n": 42,
+      "text": "Lamentaoha(?)",
+      "conf": 0.4,
+      "status": "uncertain",
+      "why": "A, cautiously: after the t-a group is a closed round loop, followed by a tall looped letter without the long descending tail normally present in this hand's ch. This favours the literal -aoha over B's -acha, but both the middle minims and the last letter group remain unresolved; Lamentacha is a real alternative. No modern place-name identification is imposed."
+    },
+    {
+      "n": 43,
+      "text": "sono in chatalognia a pinchola(?) r° e sono franche di chatalogna",
+      "conf": 0.77,
+      "status": "uncertain",
+      "why": "B: the first chatalognia has an extra short stroke with a dot before a; the second has the shorter g-n-a sequence without that i. The isolated r with superscript o is legible, but here no weight amount establishes the expansion rove, so retain r°. Pinchola remains uncertain, with panichola possible; the long s of the usual panischola is absent."
+    }
+  ]
+}

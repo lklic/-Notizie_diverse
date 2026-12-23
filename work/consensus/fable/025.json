@@ -1,0 +1,1144 @@
+{
+ "page": "025",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "12",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Folio number in a pen loop, top right."
+  },
+  {
+   "n": 2,
+   "text": "+ Robe chome si vendono a palermo e in pisa",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 3,
+   "text": "Formaggi si vendono in palermo a chantare / e simile a pisa a chantare di lb 150",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "simile",
+      "si vende"
+     ],
+     "chosen": "simile",
+     "why": "after the barred e: long s, five minims (i, m, i), tall l, e with dash; no b-shaped v and no d as in 'si vendono' earlier in the line"
+    },
+    {
+     "options": [
+      "chantare",
+      "chantara"
+     ],
+     "chosen": "chantare",
+     "why": "the last letter is the open c drawn into the long dash that runs to 'di', as in the first 'chantare' of the line; a final a has a closed bowl with the tail from the baseline (centinaia l.4)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Tonno si vende a palermo a centinaia di barili / e in pisa a barile",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Tonno",
+      "Tonina"
+     ],
+     "chosen": "Tonno",
+     "why": "cross-shaped T, o, exactly four minims (two n), then a closed o with the exit stroke from the top; counted on the pixels. 'Tonina' needs five minims and the a with baseline tail"
+    },
+    {
+     "options": [
+      "centinaio(?)",
+      "centinaia"
+     ],
+     "chosen": "centinaia",
+     "why": "after tin: bowl + stem (a), one minim (i), closed bowl with the tail from the baseline = a; the same word in l.5 ends in a tailless o. The two strokes after the first bowl are a-stem + i, not r"
+    }
+   ],
+   "flag": "Tonno: the salted fish in barrels is normally 'tonnina'; the ink has only o + four minims + o."
+  },
+  {
+   "n": 5,
+   "text": "Zuccheri dogni ragione [del: d[...]] a chantare // e in pisa a centinaio",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Zucheri(?)",
+      "Zuccheri"
+     ],
+     "chosen": "Zuccheri",
+     "why": "Z, then at least four minims before the h (u + cc), h with tail, e, r, long i: the scribe's cch"
+    },
+    {
+     "options": [
+      "[del: d[...]]",
+      "[del: do(?)]"
+     ],
+     "chosen": "[del: d[...]]",
+     "why": "a looped d struck through, running into a solid blot; the second letter cannot be seen"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Vuolsi portare in cicilia pan(n)i della sechonda ragione alla piana di firenze /",
+   "conf": 0.76,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "piana(?)",
+      "guama(?)"
+     ],
+     "chosen": "piana",
+     "why": "after 'alla' the descender loops back up without a bowl of its own: this is the ligatured p, identical to 'a pisa' in l.3, not g (which has its own closed bowl); then one minim (i), bowl + stem (a), two minims (n), a with tail"
+    },
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "a slanted stroke closes the line after firenze"
+    }
+   ],
+   "flag": "'alla piana': read letter by letter (p-i-a-n-a); a finishing term for Florentine cloth. No long s, so not 'pisana'."
+  },
+  {
+   "n": 7,
+   "text": "e soglionvi valere tari 27 i(n) 28 la chan(n)a // e sortiti la balla in questa forma /",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "uso fiandri(?)",
+      "e soglionvi"
+     ],
+     "chosen": "e soglionvi",
+     "why": "z-shaped Tironian et, long s, o, small g, tall l, i, o, n, b-shaped v and i with a tick: soglionvi; no f, no d"
+    },
+    {
+     "options": [
+      "isortiti(?)",
+      "e sortiti"
+     ],
+     "chosen": "e sortiti",
+     "why": "the first sign is the same z-shaped et that opens the line, then long s, o, r, t, i, t, long i"
+    },
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "slanted stroke after forma"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "cioe 1ª balla di pan(n)i 6 cioe 3 paghonazzi schuri / 1 verde schuro / 1° gharo",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "3",
+      "2"
+     ],
+     "chosen": "3",
+     "why": "z with the tail below the line = 3 (the 2 of this hand has no tail); 3 + 1 + 1 + 1 = the 6 cloths of the bale"
+    },
+    {
+     "options": [
+      "1º gharo",
+      "1° ghoro"
+     ],
+     "chosen": "1° gharo",
+     "why": "closed bowl + h with tail (gh), then bowl + stem (a), two-stroke r, o; same word written in full in l.20"
+    }
+   ],
+   "flag": "gharo|fanato is divided between ll.8 and 9."
+  },
+  {
+   "n": 9,
+   "text": "fanato / e 1° cilestro /",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "fonato",
+      "fanato"
+     ],
+     "chosen": "fanato",
+     "why": "f, bowl, three minims (a-stem + n), bowl + stem, crossed t, o: an o would leave only two minims; as in l.20"
+    },
+    {
+     "options": [
+      "1º celestro(?)",
+      "1° cilestro"
+     ],
+     "chosen": "1° cilestro",
+     "why": "c, a plain minim (i), tall l, e, long s, t, r, o; same spelling in ll.19 and 30"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Ragona che ogni xxx tari e un oncia che vale ff cinq(u)e / e chogni [del: xx] tari",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Ragiona",
+      "Ragona"
+     ],
+     "chosen": "Ragona",
+     "why": "majuscule R, a, g with looped descender, then directly o, n, a: no hump for an i between g and o (present in ragione l.5 and ragionare l.21); as on leaf 024"
+    },
+    {
+     "options": [
+      "cinq(u)e(?)",
+      "5 m(eno) 1/4(?)"
+     ],
+     "chosen": "cinq(u)e",
+     "why": "after ff: four minims (c, i, n), q with a bar through its descender, e with dash: the word cinque; there is no sigma-shaped 5 and no fraction. The oncia of 30 tari at five florins"
+    },
+    {
+     "options": [
+      "ch'ogni",
+      "ch(e) ogni"
+     ],
+     "chosen": "chogni",
+     "why": "notation: after the barred e only ch + ogni, no e written; the scribe's elision is left joined"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "vale grani xx // Il chantare di cicilia torna in firenze lb 229(?) i(n) 230 di s[...]",
+   "conf": 0.58,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "229",
+      "225(?)"
+     ],
+     "chosen": "229(?)",
+     "why": "third digit touched up: a clean closed bowl with descender (9), beside it a smeared stroke at the upper right where a 5 has its flag; the same digit is retouched in l.22"
+    },
+    {
+     "options": [
+      "d[...]",
+      "disid(?)"
+     ],
+     "chosen": "di s[...]",
+     "why": "paler ink at the margin: 8-shaped d (di), tall looped long s with a bowl against it, a dotted minim and a looped final letter; I cannot make a word of it"
+    }
+   ],
+   "flag": "229/225: the digit was altered in both l.11 and l.22 (225 corrected to 229 or the reverse). Last word: 'di sodo', 'di soid..', 'disid' all possible by the strokes."
+  },
+  {
+   "n": 12,
+   "text": "Vagellame vale in pisa ff 10 i(n) 11 il m° // e a palermo si vende 15 i(n) 17 il",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vasellame",
+      "Vagellame(?)"
+     ],
+     "chosen": "Vagellame",
+     "why": "after Va a letter that stays below the x-height with a closed loop under the line: g, not the tall long s of this hand (salvo l.13); vagellame is the Tuscan form of vasellame"
+    },
+    {
+     "options": [
+      "m(igliai)o(?)",
+      "cent°"
+     ],
+     "chosen": "m°",
+     "why": "m ending in a z-shaped final stroke with a raised o: the sign for migliaio, left as written like c°; the same unit follows for Palermo (il | migliaio, l.13)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "migliaio se va salvo se ne fa bene // ma e(?) vi chorre pericholo p(er)chassai se ne",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "se va",
+      "si da"
+     ],
+     "chosen": "se va",
+     "why": "long s, open e, b-shaped v, a: no d with ascender"
+    },
+    {
+     "options": [
+      "se ne",
+      "sene"
+     ],
+     "chosen": "se ne",
+     "why": "notation: two full words run together are divided"
+    },
+    {
+     "options": [
+      "//",
+      "/"
+     ],
+     "chosen": "//",
+     "why": "two slanted strokes before 'ma'"
+    },
+    {
+     "options": [
+      "vi(?)",
+      "elj(?)"
+     ],
+     "chosen": "e(?) vi",
+     "why": "majuscule M, a (bowl + stem), then one more c-shaped stroke before the b-shaped v and long i: 'ma e vi'; the extra stroke is taken as e (e' vi chorre)"
+    },
+    {
+     "options": [
+      "pericholo",
+      "p(er)icholo"
+     ],
+     "chosen": "pericholo",
+     "why": "p with looped descender followed by e, r, i in full (five strokes before the h); no bar through the descender"
+    },
+    {
+     "options": [
+      "se ne",
+      "sine"
+     ],
+     "chosen": "se ne",
+     "why": "long s + open c-shaped e, n, e with dash"
+    }
+   ],
+   "flag": "'p(er)chassai' against both readers' 'p(er)ch(e) assai': no e is written between h and a. The sentence runs on into l.14."
+  },
+  {
+   "n": 14,
+   "text": "ronpe ed e roba di grande inghonbero",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "inghonbero(?)",
+      "ingonbero"
+     ],
+     "chosen": "inghonbero",
+     "why": "J-shaped I, n, closed bowl, then the h whose tail sweeps under the word (as in gharo l.8), o, n, b, e, r, o"
+    }
+   ],
+   "flag": "Continuation of l.13 (se ne | ronpe); the R is the majuscule-shaped r, printed lower case."
+  },
+  {
+   "n": 15,
+   "text": "Ferro in ispiagguole(?) vi vale tari 24 i(n) 26 il chantare / e in pisa",
+   "conf": 0.64,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ispiaggiuole(?)",
+      "ispiaguole(?)"
+     ],
+     "chosen": "ispiagguole(?)",
+     "why": "i, long s, looped p, i, a, then two low closed bowls without descender (the g of vagliono, migliaio), two minims (u), o, l, e: gg but no i before u"
+    }
+   ],
+   "flag": "ispiagguole = spiaggiuole (iron in flat bars, cf. ferro in ispiaggia)."
+  },
+  {
+   "n": 16,
+   "text": "vale ff 15 3/4 i(n) 16 il migliaio // ferro in bomerali(?) vi vagliono tari 26",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [],
+   "flag": "bomerali (ploughshares, vomerali): the minims between o and e could also give 'bommerali'; initial b and v are the same letter in this hand."
+  },
+  {
+   "n": 17,
+   "text": "i(n) 28 [del: e in p[...]] il chantare / e in pisa ff 16 il migliaio",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "[del: e in p[...]]",
+      "[del: e in pisa(?)]"
+     ],
+     "chosen": "[del: e in p[...]]",
+     "why": "under the stroke: e, J-shaped I with its n, the looped p and one bowl; no long s, so 'pisa' was not written out (the scribe began 'e in pisa' too early)"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Vuole essere 1° ballone di pan(n)i di vervi(?) cholorati p(er) palermo di pezze xvj //",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "1º",
+      "1°"
+     ],
+     "chosen": "1°",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "verni(?)",
+      "vervi(?)"
+     ],
+     "chosen": "vervi(?)",
+     "why": "b-shaped v, hooked e, then four or five minims and long i: verni, vervi and bruni cannot be told apart by the strokes (the word has the same outline as 'bruni' in l.19); vervi (Wervicq cloth) chosen for the sense"
+    },
+    {
+     "options": [
+      "",
+      "//"
+     ],
+     "chosen": "//",
+     "why": "two slanted strokes after xvj"
+    }
+   ],
+   "flag": "The assortment in ll.19-20 adds up to the xvj pieces."
+  },
+  {
+   "n": 19,
+   "text": "cioe 7 paghonazzi schuri bene / 2 verdi bruni schuri / 2 cilestri schuri /",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "celestri",
+      "cilestri"
+     ],
+     "chosen": "cilestri",
+     "why": "c + plain minim before the l, as in l.9 and l.30"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "1° azurro schuro / 2 ferretti(?) / 1° gharofanato / 1° nero / questi cholori",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "1º",
+      "1°"
+     ],
+     "chosen": "1°",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "ferratti(?)",
+      "ferretti(?)"
+     ],
+     "chosen": "ferretti(?)",
+     "why": "between rr and tt a small loop with a tiny eye and no separate stem: the looped e rather than the scribe's a (bowl + stem); the colour name itself is not certain"
+    },
+    {
+     "options": [
+      "1º gharofonato",
+      "1° ghorofanato"
+     ],
+     "chosen": "1° gharofanato",
+     "why": "gh + bowl and stem (a), r, o; f, bowl, three minims (a-stem + n), a, t, o: the first vowel of each half is a"
+    },
+    {
+     "options": [
+      "1º",
+      "1°"
+     ],
+     "chosen": "1°",
+     "why": "notation"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "p(er) tutta cicilia puoi ragionare",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "tutto l'anno(?)",
+      "tutta cicilia"
+     ],
+     "chosen": "tutta cicilia",
+     "why": "tutta ends in the closed a; then a large C, four minims, tall l, i, a: cicilia as in ll.6, 11, 22; no double n"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "Il chantare di cicilia torna al peso di fir(en)ze lb 229(?) i(n) 230 // el formaggio che ssi vende",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "firenze",
+      "fir(en)ze"
+     ],
+     "chosen": "fir(en)ze",
+     "why": "f, three minims, z, e: the short form, without the six minims of firenze in l.6"
+    },
+    {
+     "options": [
+      "229",
+      "225(?)"
+     ],
+     "chosen": "229(?)",
+     "why": "third digit lost in a blot from which the flag of a 5 projects at the upper right and a tail hangs; same retouched number as l.11"
+    },
+    {
+     "options": [
+      "e l",
+      "el"
+     ],
+     "chosen": "el",
+     "why": "notation: written as one word, as on leaf 024"
+    },
+    {
+     "options": [
+      "che si vende",
+      "di sicilia(?)"
+     ],
+     "chosen": "che ssi vende",
+     "why": "hooked c + h with tail, e, two long s, i, b-shaped v, e, n, 8-shaped d with dash: no l and no final a; the sentence continues 'in pisa si pesa' in l.23"
+    }
+   ],
+   "flag": "'ssi' with doubled long s (che ssi vende); a single s with a double stroke cannot be excluded."
+  },
+  {
+   "n": 23,
+   "text": "in pisa si pesa lb 151 al peso fiorentino",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "The large J in the margin belongs to 'Il' of l.22."
+  },
+  {
+   "n": 24,
+   "text": "+ Valute di pan(n)i a napoli [del: e daltre] \\e di piu\\ ragione pannina",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Valute",
+      "Valuta"
+     ],
+     "chosen": "Valute",
+     "why": "after the t an open c drawn into a dash (e), not a closed bowl"
+    },
+    {
+     "options": [
+      "[del: e d'altre(?)] \\e",
+      "[del: f[...]]"
+     ],
+     "chosen": "[del: e daltre] \\e",
+     "why": "under the stroke: barred e, d, a, l, t, r, e. Above the line the first sign is the same barred e, blotted"
+    },
+    {
+     "options": [
+      "piu\\",
+      "p(r)ima(?)\\"
+     ],
+     "chosen": "piu\\",
+     "why": "8-shaped d (di), p, three minims with a tick above: piu; no m and no final a"
+    },
+    {
+     "options": [
+      "panni",
+      "pannine"
+     ],
+     "chosen": "pannina",
+     "why": "p, a, seven minims (n, n, i, n) and a closed a with the long baseline tail"
+    }
+   ],
+   "flag": "Heading of the second part, across both columns."
+  },
+  {
+   "n": 25,
+   "text": "pan(n)i di palmias(?) oncie 1 tari 25 pe(zza)",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "palmers(?)",
+      "palmas(?)"
+     ],
+     "chosen": "palmias(?)",
+     "why": "pal, a long joining stroke, four minims (m + i), a bowl with stem, and the round 6-shaped final s: Pamiers in its Occitan form; an e-r instead of the a is not excluded"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "o, n, c, i (four minims) and e with dash, as in ll.28, 30, 40"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Mischi della grassa a pezza on(ce) 3 tari 2 p(ezza)",
+   "conf": 0.82,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Last sign: the looped, barred p of l.44 (pezza), not a 4 (the 4 of this hand is a triangle with a bar, l.28)."
+  },
+  {
+   "n": 27,
+   "text": "pan(n)i mischi di chastello nuovo on(ce) 1 t(ari) 18",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di chastello",
+      "dichastello"
+     ],
+     "chosen": "di chastello",
+     "why": "notation: the 8-shaped d is printed di and the name divided from it"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Charchasiona oncie 2 tari 14",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "+"
+     ],
+     "chosen": "",
+     "why": "the round barred sign is the initial C itself: it is followed directly by h (C-h-a-r-ch-a...), as in Cilestri l.30"
+    },
+    {
+     "options": [
+      "Charchassona(?)",
+      "Charchasiona"
+     ],
+     "chosen": "Charchasiona",
+     "why": "one long s, then one minim (i), o, n, a"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "four minims between o and e"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Palmelle di monte ulivo on(ce) 2 t(ari) 10",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Palmelle di monte ulivo",
+      "p(anni) almalle(?) dimonte ulibo"
+     ],
+     "chosen": "Palmelle di monte ulivo",
+     "why": "the detached p is the initial of one word: a, l, m, open c-shaped e (not a closed a), ll, e; 8-shaped d + majuscule M; ulivo with the b-shaped v"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Cilestri della grassa oncie 2 t(ari) 12",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "+"
+     ],
+     "chosen": "",
+     "why": "the barred round sign is the initial C, followed by ilestri"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "four minims between o and e"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Tolosani on(ce) 2 t(ari) 2",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 32,
+   "text": "pan(n)i di ipri(?) sechodo sono chomunali on(ce) 4 t(ari) 10 pe(zza)",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "brui(?)",
+      "vervi(?)"
+     ],
+     "chosen": "ipri(?)",
+     "why": "after the 8-shaped d: a tall looped letter, a small bowl whose descender loops back up under the line, two or three minims and long i. Neither reading accounts for the looped descender; it is the ligatured p of this hand (a pisa l.3, alla piana l.6): I-p-r-i, cloth of Ypres. The word is not the one in l.18, which has no descender"
+    }
+   ],
+   "flag": "Cloth name unresolved: ipri / brui / vervi. 'sechodo' against both readers' 'sechondo': no n and no overline here (n written in ll.36, 38, 44, 46)."
+  },
+  {
+   "n": 33,
+   "text": "pan(n)i di monreale on(ce) 1 t(ari) 28",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di monreale",
+      "dimonreale"
+     ],
+     "chosen": "di monreale",
+     "why": "notation"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "pan(n)i inghilesi stretti a chan(n)a tari 5 gr(ani) 10 ca(nna)",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chan(n)a",
+      "chomuna(li)(?)"
+     ],
+     "chosen": "chan(n)a",
+     "why": "after ch: bowl + stem, two minims, bowl + stem under a wavy overline = a-n-a; chomuna would need seven minims"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "pan(n)i di gigniaccho(?) e sa(n) filice on(ce) 1 t(ari) 15",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "grignancho(?)",
+      "gignacho"
+     ],
+     "chosen": "gigniaccho(?)",
+     "why": "g, i, g, three minims (n + i), a, then two or three minims before the h: no r after the first g; the ending is -accho or -ancho (Gignac)"
+    },
+    {
+     "options": [
+      "uso(?) filire(?)",
+      "e sa(n) filice"
+     ],
+     "chosen": "e sa(n) filice",
+     "why": "z-shaped Tironian et, long s + a under a hooked overline, then f, i, l, i, c, e: Saint-Felix"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "pan(n)i di londra sechondo sono tari 12 i(n) 18 ca(nna)",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 37,
+   "text": "Bigi darignacho(?) on(ce) 1 t(ari) 28",
+   "conf": 0.64,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "d'aregnacho(?)",
+      "darignacho(?)"
+     ],
+     "chosen": "darignacho(?)",
+     "why": "large D, a, two-stroke r, one small stroke (i or e), g, n, a with open bowl, c closed against the h, o; no room for 'au' or for an m"
+    }
+   ],
+   "flag": "Place not identified with certainty (Arignac / Aurignac); i and e cannot be told apart here."
+  },
+  {
+   "n": 38,
+   "text": "pan(n)i di lira sechondo sono di bonta on(ce) 5 i(n) 6 pe(zza)",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lira(?)",
+      "liera(?)"
+     ],
+     "chosen": "lira",
+     "why": "tall l, three minims (i + r), a with tail; a fourth minim for an e is not there. Lier in Brabant, the dearest cloth of the list"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Verdi di monreale on(ce) 2 t(ari) 12",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Verdi",
+      "Bigi"
+     ],
+     "chosen": "Verdi",
+     "why": "large b-shaped V, looped e, r and the 8-shaped d with long i; Bigi (ll.37, 45) has a plain minim and a g with looped descender"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "pan(n)i di valenza oncie 1 tari 20 pezza",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "valenza",
+      "balenza"
+     ],
+     "chosen": "valenza",
+     "why": "notation: the tall b-shaped letter is this scribe's initial v (vale, vagliono); printed by value"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "four minims between o and e"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Mischi della borda on(ce) 1 t(ari) 24",
+   "conf": 0.8,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "b-o-r-d-a is clear in the ink (the stroke before b is the stem of the a of 'della'); the place is not identified."
+  },
+  {
+   "n": 42,
+   "text": "pan(n)i barzalona on(ce) 1 t(ari) 26 i(n) 28 pezza",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 43,
+   "text": "Mischi di monte ulivo on(ce) 1 t(ari) 24",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di monte ulivo",
+      "dimonte ulibo"
+     ],
+     "chosen": "di monte ulivo",
+     "why": "notation: di divided; b-shaped v printed by value, as in l.29"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "text": "pan(n)i di maiolicha sechondo sono on(ce) 2 1/2 i(n) 3 p(ezza)",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "maioricha(?)",
+      "maiolicha"
+     ],
+     "chosen": "maiolicha",
+     "why": "after the o a tall looped l, then i, ch, a: an r has no ascender"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "text": "pan(n)i bigi di chiaramo(n)te on(ce) 1 t(ari) 10",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di chiaramo(n)te",
+      "dichiaramo(n)te"
+     ],
+     "chosen": "di chiaramo(n)te",
+     "why": "notation"
+    }
+   ],
+   "flag": "The tens digit of 10 is a heavy vertical blot (overwritten); it is too tall and narrow for a 2."
+  },
+  {
+   "n": 46,
+   "text": "pan(n)i p(er)pignani sechondo sono",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "No price entered."
+  },
+  {
+   "n": 47,
+   "text": "pan(n)i bigi di bisers(?) on(ce) 1 t(ari) 24",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "biseri(?)",
+      "bisers(?)"
+     ],
+     "chosen": "bisers(?)",
+     "why": "b, i, long s, e, r and a closed final letter with a tail curling to the right, not the long i (which drops straight and curls left): final s (Beziers)"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "text": "pan(n)i di nfoio(?) / e della bastia on(ce) 1 t(ari) 22",
+   "conf": 0.58,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di [...]foro",
+      "danfoio(?)"
+     ],
+     "chosen": "di nfoio(?)",
+     "why": "the 8-shaped d (di) with no separate a, then two minims, f with crossbar, o, i, o: the ending is -oio, not -oro; the name seems to lack its first vowel"
+    },
+    {
+     "options": [
+      "bastra(?)",
+      "bastia(?)"
+     ],
+     "chosen": "bastia",
+     "why": "b, a, long s, t, one minim, a with tail: one stroke only between t and a, so i and not the two-stroke r"
+    }
+   ],
+   "flag": "First place name unresolved: d + n-f-o-i-o ('danfoio' if the lower lobe of the d is read as a; the f could be a long s)."
+  },
+  {
+   "n": 49,
+   "text": "Ragona chogni oncia duca(ti) 6 e tari 30 fan(n)o una oncia / chogni 20 grani fan(n)o",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Ragiona ch'ogni",
+      "Ragona ch(e) ogni"
+     ],
+     "chosen": "Ragona chogni",
+     "why": "R, a, g, o, n, a with no i-hump after the g (as l.10); ch + ogni with no e written"
+    },
+    {
+     "options": [
+      "du(cati)(?)",
+      "duc(a)ti"
+     ],
+     "chosen": "duca(ti)",
+     "why": "notation: d, u, c, a under an overline, as on leaf 023"
+    },
+    {
+     "options": [
+      "fan(n)o",
+      "sono"
+     ],
+     "chosen": "fan(n)o",
+     "why": "f with crossbar, a, n, o under a long overline; 'sono' would have a long s and no overline"
+    },
+    {
+     "options": [
+      "ch'ogni",
+      "ch(e) ogni"
+     ],
+     "chosen": "chogni",
+     "why": "notation: elision left joined"
+    },
+    {
+     "options": [
+      "fan(n)o",
+      "sono"
+     ],
+     "chosen": "fan(n)o",
+     "why": "same word and overline as before"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "text": "un tari e chogni tari vale due charlini",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ch'ogni",
+      "ch(e) ogni"
+     ],
+     "chosen": "chogni",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "du",
+      "due"
+     ],
+     "chosen": "due",
+     "why": "d, two minims, then a third c-shaped stroke drawn into the long dash: the e of this hand"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "text": "Il chantare di napoli debbe tornare in firenze lb 250",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di napoli",
+      "dinapoli"
+     ],
+     "chosen": "di napoli",
+     "why": "notation"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "text": "N 22. Spogliato",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "N"
+     ],
+     "chosen": "N",
+     "why": "a large N stands before the number, joined to it by the underline (N. 22); it lies just outside the line box"
+    }
+   ],
+   "flag": "Later hand (17th-18th c.) on the title slip, as ll.53-57."
+  },
+  {
+   "n": 53,
+   "text": "Notizie diverse raccolte da Stoldo",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 54,
+   "text": "Frescob: p(er) L'esercizio della Mercatu=",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Frescob(aldi)",
+      "Frescob:"
+     ],
+     "chosen": "Frescob:",
+     "why": "notation: the name is cut short with a colon, kept as written"
+    },
+    {
+     "options": [
+      "Mercatu",
+      "Mercatu="
+     ],
+     "chosen": "Mercatu=",
+     "why": "a double hyphen at the line end marks the division Mercatu=ra"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "text": "ra circa i generi, pesi, Misure",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 56,
+   "text": "Valore, e Ragguagli da una piazza",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 57,
+   "text": "all'Altra",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "The second a is a majuscule (as R2); followed by a closing flourish (&c)."
+  }
+ ],
+ "hand_notes": "p has two forms: bowl + straight descender (palermo, pan(n)i), and, in ligature after a vowel, a descender that loops back up with no bowl of its own (a pisa l.3, alla piana l.6, in pisa): it is easily taken for g or y. g likewise has two forms: closed bowl + looped descender (dogni, Ragona) and a low sigma-like closed bowl with little or no descender before l, i, u (migliaio, vagliono, soglionvi, ispiagguole). gh = closed bowl + h whose tail sweeps under the word (gharo, inghonbero, paghonazzi); ch = hooked c + the same h, and the c is sometimes swallowed by the h-loop (chogni l.49). a = bowl + separate stem, so 'ai' is bowl + two minims (centinaio, centinaia, migliaio) and looks like 'ar' or 'an'; final a has the tail from the baseline, final o is closed with the exit from the top (Tonno), final e is an open c drawn into a long dash (Valute, chantare, due, oncie). The hump between g and o is the only i of ragione / ragionare; Ragona (ll.10, 49) has none. v and b share the tall loop-and-bowl letter at the start of a word (vale, vagliono, valenza, vervi; barzalona, bigi, bruni), so vervi / verni / bruni are the same outline; inside a word v is a small two-stroke letter (vi) or the b-shape (soglionvi, ulivo, nuovo). Barred, round initials are letters: C (Charchasiona, Cilestri, cicilia l.21), E; cross-shaped T (Tonno, Tolosani); M with the tail curling left (Mischi, ma l.13, monte); majuscule R for initial r (Ragona, roba, ronpe). z = arch + loop (azurro, paghonazzi, barzalona); long s is always tall. The Tironian et is a z-shaped sign on the line (e soglionvi, e sortiti, e sa(n) filice, e della bastia) beside the barred e (e simile, e in pisa, e di piu). The 8-shaped d with exit stroke = di, also before a name (di monte, di chiaramo(n)te, di bisers), and at the end of sechondo it carries the o. Abbreviations: on + wavy overline = on(ce), also written out as oncie; tt-shaped sign with a long third stroke = t(ari), also tari in full; pe + overline = pe(zza), looped barred p = p(ezza), pezza in full; ca + hooked overline = ca(nna); gr + stroke = gr(ani); m with z-shaped last stroke and raised o = m° (migliaio); duca + overline = duca(ti); q with barred descender = q(u) in cinq(u)e; overline for a nasal (pan(n)i, chan(n)a, fan(n)o, sa(n), chiaramo(n)te); fir(en)ze written f-i-r-z-e without a mark (l.22). Numerals: 1 is a j-like stroke, with raised o or a for uno / una (1°, 1ª); 2 a plain z, 3 a z with tail under the line; 4 a small triangle with a bar to the right and a descender; 5 sigma-shaped with a flag to the right at the top; 9 a closed bowl with descender; 7 angular; 1/2 a barred stroke with dots, 3/4 stacked. Spellings: cicilia, cilestro / cilestri, gharofanato, paghonazzi, vagellame, inghonbero, ronpe, oncie, chogni, che ssi, Charchasiona, maiolicha, barzalona.",
+ "page_note": "Folio 12, two parts. (a) 'Robe chome si vendono a palermo e in pisa' (ll.2-23): selling units of cheese, tuna, sugar; Florentine cloth for Sicily with the assortment of a bale of six; the oncia of 30 tari at five florins and the tari of 20 grani; the cantaro of Sicily in Florentine pounds; earthenware, iron in bars and ploughshares at Palermo and Pisa; a ballone of sixteen coloured cloths for Palermo with its colours; the Pisan cheese cantaro. (b) '+ Valute di pan(n)i a napoli e di piu ragione pannina' (ll.24-48): cloth prices in once and tari per piece or per canna, in two columns (left: boxes 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 48; right: 25, 27, 30, 32, 34, 36, 38, 40, 42, 44, 46), then the Neapolitan money of account and cantaro across the page (ll.49-51). Box 1 is the folio number; ll.52-57 are the later title slip pasted beside the leaf (N 22. Spogliato / Notizie diverse ...). Run-ons: gharo|fanato (8/9), il|migliaio (12/13), se ne|ronpe (13/14), questi cholori|p(er) tutta cicilia (20/21), che ssi vende|in pisa (22/23). ONE NOTATION for everything the readers wrote differently without reading differently: (1) round brackets hold only letters that are not written: pan(n)i, chan(n)a, fan(n)o, sa(n), chiaramo(n)te, fir(en)ze, p(er), cinq(u)e, duca(ti), on(ce), t(ari), gr(ani), ca(nna), pe(zza), p(ezza), i(n) for the minim under a tilde between two numbers; where the scribe writes oncie, tari, pezza in full they are printed in full; (2) raised letters stay raised: 1°, 1ª, m° (like c° on the earlier leaves); (3) the scribe's elisions stay joined without apostrophe: dogni, daltre, chogni, darignacho, p(er)chassai; 'che' is printed only where the e is written (che ogni l.10, che ssi l.22); (4) full words run together are divided: se ne, di monte ulivo, di chastello nuovo, di napoli, e in pisa; the 8-shaped d with exit stroke is printed di; 'el' stays one word; (5) lower case inside the line, also for place names and for the majuscule-shaped R, M, C and J-shaped I; capitals only for enlarged initials that open an entry (Formaggi, Tonno, Zuccheri, Vuolsi, Ragona, Vagellame, Ferro, Il, Valute, Mischi, Charchasiona, Palmelle, Cilestri, Tolosani, Bigi, Verdi); the ordinary p of the many 'pan(n)i' entries is lower case; barred initials are printed as their letter, never as '+'; (6) v/u and v/b by value (valenza, ulivo, nuovo, vervi), long final j as i, ff for the doubled florin sign, lb for the crossed pound sign, / and // as written. The unit 'one' is a j-shaped stroke which both readers print 1; it is kept as 1, 1°, 1ª. In every decision the options are listed R1 first, R2 second. Decisions: 84 in all, 68 on readings and 16 on notation only. Readings: R1 followed 29 times, R2 30 times, a mixed reading 2 times, a reading of my own against both 7 times (di s[...] l.11, e(?) vi l.13, ispiagguole l.15, pannina l.24, palmias l.25, ipri l.32, gigniaccho l.35). Notation only: R1's form 7 times, R2's form 5 times, a form of my own 4 times (chogni x4, duca(ti)). Status: 13 agreed, 31 adjudicated, 13 uncertain. Unanimous readings changed: p(er)chassai for 'p(er)ch(e) assai' (l.13), sechodo for 'sechondo' (l.32); the readers' (?) dropped after checking on cicilia, paghonazzi, oncia, centinaio l.5, bene, puoi, si pesa, nuovo, Cilestri, borda, p(ezza) l.26, chomunali, lira, 10 l.45. Remaining doubtful words: 229(?) in ll.11 and 22 (retouched digit, 229 or 225), di s[...] l.11, e(?) l.13, ispiagguole(?) l.15, bomerali(?) l.16, vervi(?) l.18, ferretti(?) l.20, palmias(?) l.25, ipri(?) l.32, gigniaccho(?) l.35, darignacho(?) l.37, bisers(?) l.47, nfoio(?) l.48. Read without a mark but worth a second look: Tonno l.4 (tonnina expected), piana l.6, the double s of 'che ssi' l.22, m° l.12, borda l.41, the blotted 10 of l.45, sechodo l.32. No work/reference/HAND.md was present; the hand was judged from this leaf and the notes of the earlier leaves. Internal checks: 3+1+1+1 = 6 cloths (ll.8-9); 7+2+2+1+2+1+1 = xvj pieces (ll.18-20)."
+}

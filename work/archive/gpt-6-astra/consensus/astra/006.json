@@ -1,0 +1,1286 @@
+{
+  "page": "006",
+  "adjudicator": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "Castroa(?) da r° 400 chomunali comchora(?) in chatalogna i pichale(?) chome ditto e",
+      "conf": 0.58,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Castroa(?)",
+            "R2: Castra(?)"
+          ],
+          "chosen": "Castroa(?)",
+          "why": "L01_d1; Dopo il gruppo lungo s/t-r si distingue un piccolo o chiuso prima di a; la legatura centrale resta dubbia."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L01_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: comchorca(?)",
+            "R2: chonchora(?)"
+          ],
+          "chosen": "comchora(?)",
+          "why": "L01_d3; Inizio c-o seguito da minime, senza asta di h dopo c; un solo gruppo ch ansato nel mezzo. Non distinguo la seconda c di R1; lettura non sicura."
+        },
+        {
+          "options": [
+            "R1: pero vale",
+            "R2: i pichali(?)"
+          ],
+          "chosen": "i pichale(?)",
+          "why": "L01_d4; Nel contesto ingrandito si vedono un breve tratto isolato, p discendente, un gruppo stretto prima di h, poi a-l e finale aperta e. Nessuna separazione netta pero/vale; sequenza ancora dubbia."
+        },
+        {
+          "options": [
+            "R1: detto",
+            "R2: ditto"
+          ],
+          "chosen": "ditto",
+          "why": "L01_d5; Dopo la d ansata compare un tratto breve, senza occhio di e, seguito dalle due aste di tt."
+        }
+      ],
+      "flag": "Voce continuata a L2; tre gruppi restano incerti anche nel contesto ingrandito."
+    },
+    {
+      "n": 2,
+      "text": "di sopra pesano a r° a di porto a panischola [del: sono(?)] s 3 i(n) s 3 1/2 saccho di r° 5 1/2",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: di sopra",
+            "R2: disopra"
+          ],
+          "chosen": "di sopra",
+          "why": "L02_d1; La i è legata alla d e la s lunga avvia sopra; separazione lessicale, senza aggiunta di lettere."
+        },
+        {
+          "options": [
+            "R1: ro(ve) a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L02_d2; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        },
+        {
+          "options": [
+            "R1: sono(?)]",
+            "R2: fino(?)]"
+          ],
+          "chosen": "sono(?)",
+          "why": "L02_d3; Il ritaglio automatico manca la cancellatura: nel supplemento dal foglio si riconoscono s lunga iniziale e traccia rotonda successiva. Le minime attraversate rendono sono solo probabile."
+        },
+        {
+          "options": [
+            "R1: in",
+            "R2: o"
+          ],
+          "chosen": "i(n)",
+          "why": "L02_d4; Il ritaglio automatico mostra soprattutto la frazione; nel contesto completo il segno fra i due s ha asta breve e copertura, come fra 7 e 8 a L11. Non è un o chiuso."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L02_d5; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Rusello a da r° 800 buone peso a r° a di porto s 3 1/2 saccho fino a panischola",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: Rusello",
+            "R2: Tursello(?)"
+          ],
+          "chosen": "Rusello",
+          "why": "L03_d1; Iniziale con asta, spalla e piede ricurvo; seguono u, s lunga, e e due l ansate. Non vi è una sequenza iniziale Tur-."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L03_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L03_d3; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Magromiera(?)",
+      "conf": 0.53,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Magraniera(?)",
+            "R2: Magiormicria(?)"
+          ],
+          "chosen": "Magromiera(?)",
+          "why": "L04_d1; Dopo Magr il piccolo corpo appare chiuso o; seguono minime e i segnata, poi e-r-a. La divisione delle minime non consente una lettura certa; non importato alcun toponimo esterno."
+        }
+      ],
+      "flag": "Primo nome della graffa che raccoglie L4, L5, L7 e L9; descrizione comune a L6 e L8."
+    },
+    {
+      "n": 5,
+      "text": "Cappola(?)",
+      "conf": 0.73,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Lappola",
+            "R2: Carppola(?)"
+          ],
+          "chosen": "Cappola(?)",
+          "why": "L05_d1; La grande iniziale aperta e arrotondata si accosta alla C di L1 più che alla L di Lamata; dopo a si vedono due discendenti di pp, senza una r autonoma."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "da r° 600 i(n) 700 lani chomunali pesano a r° a r° [del: a dispe] a",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L06_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: lani",
+            "R2: lane"
+          ],
+          "chosen": "lani",
+          "why": "L06_d2; L’ultimo tratto scende sotto la riga come i finale di chomunali; manca l’occhio aperto di e."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L06_d3; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L06_d4; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        },
+        {
+          "options": [
+            "R1: ",
+            "R2: ad spe]"
+          ],
+          "chosen": "[del: a dispe]",
+          "why": "L06_d5; Sotto la barra si distinguono a, d ansata, breve raccordo i e s-p-e. Il testo cancellato termina prima dell’alpha finale."
+        },
+        {
+          "options": [
+            "R1: dispe] a",
+            "R2: "
+          ],
+          "chosen": "a",
+          "why": "L06_d6; La seconda disputa è uno slittamento dei confini della cancellatura: il crop isola una a ad alpha, presente in entrambi i testi completi, che continua in nno a L8."
+        }
+      ],
+      "flag": "Ripetizione a r° a r° conservata. Le due ultime dispute automatiche spezzano la stessa cancellatura; a finale continua in nno a L8."
+    },
+    {
+      "n": 7,
+      "text": "Fredesi(?)",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Fredesi(?)",
+            "R2: Fredes(?)"
+          ],
+          "chosen": "Fredesi(?)",
+          "why": "L07_d1; A destra della s lunga resta un’asta breve separata compatibile con i finale; il gruppo contratto intorno alla d conserva un margine di dubbio."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "nno di spesa fino a panischola di porto s 5 i(n) 6 saccho",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Confermata anche la riga concorde: a di L6 + nno di L8 = anno; costi s 5–6."
+    },
+    {
+      "n": 9,
+      "text": "Ilboschiara(?)",
+      "conf": 0.55,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Ilboschiara(?)",
+            "R2: Lbochicra(?)"
+          ],
+          "chosen": "Ilboschiara(?)",
+          "why": "L09_d1; Il contesto allargato conserva il grande tratto iniziale con occhiello inferiore, poi l-b-o-s lunga e ch discendente; la terminazione sembra -iara. Iniziale e vocali interne non pienamente sicure."
+        }
+      ],
+      "flag": "Il riquadro di linea taglia parte del segno iniziale: controllato anche il margine sinistro nel foglio completo."
+    },
+    {
+      "n": 10,
+      "text": "Choramiano(?) da r° 650 sono chattiva lani pesano a r° a di spesa di porto fino",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Choramiano(?)",
+            "R2: Choromono(?)"
+          ],
+          "chosen": "Choramiano(?)",
+          "why": "L10_d1; Dopo Ch-o-r si riconoscono a e un gruppo di minime con segnetto sopra i; -miano si accorda meglio del solo -mono. Divisione delle minime dubbia."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L10_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: chattiva lani",
+            "R2: chattive lane"
+          ],
+          "chosen": "chattiva lani",
+          "why": "L10_d3; Finale di chattiva con occhiello e uscita alta di a; finale di lani discendente, non e. Conservata la discordanza grammaticale scritta."
+        },
+        {
+          "options": [
+            "R1: ro(ve) a",
+            "R2: r°(?) e"
+          ],
+          "chosen": "r° a",
+          "why": "L10_d4; Dopo il segno r° il nuovo gruppo comincia con a ad occhiello, non con la e aperta/uncinata delle congiunzioni; segue di spesa nel contesto allargato."
+        }
+      ],
+      "flag": "Nome a sinistra della graffa comune con Penarogia di L11; il testo a destra continua a L11. Chattiva lani conservato senza concordanza editoriale."
+    },
+    {
+      "n": 11,
+      "text": "Penarogia a panischola s 7 i(n) 8 saccho di r° 5 1/2 saccho",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L11_d1; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        }
+      ],
+      "flag": "Nome marginale Penarogia distinto dalla continuazione della voce a destra della graffa."
+    },
+    {
+      "n": 12,
+      "text": "Morella da r° 1000 di chattive e chomunali di piu p(er)sone chattive p(er)sone no(n) ne",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L12_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: chattiva",
+            "R2: chattive"
+          ],
+          "chosen": "chattive",
+          "why": "L12_d2; La vocale finale è un piccolo occhio aperto con uscita orizzontale, come e di buone, non l’alpha chiusa di a."
+        },
+        {
+          "options": [
+            "R1: di piu(?) p(er)sone",
+            "R2: e qui(?) p(er) sone(?)"
+          ],
+          "chosen": "di piu p(er)sone",
+          "why": "L12_d3; Prima del p barrato di p(er)sone si vedono d ansata, i e p discendente con il gruppo iu; non una congiunzione e seguita da qui."
+        },
+        {
+          "options": [
+            "R1: p(er)sone",
+            "R2: p(er) sone(?)"
+          ],
+          "chosen": "p(er)sone",
+          "why": "L12_d4; P con tratto trasversale e s lunga seguita da o-n-e; sone appartiene alla medesima parola abbreviata."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "chonperare se no(n) tenorj(?) altrove a di spesa fino a panischola s 4 il saccho",
+      "conf": 0.65,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: sanza(?) tenorj(?) altrova(?) a di",
+            "R2: se no(n) terai(?) altrove ad"
+          ],
+          "chosen": "se no(n) tenorj(?) altrove a di",
+          "why": "L13_d1; Il primo gruppo presenta s-e-n-o con segno soprascritto, senza z distinta: preferibile se no(n). Seguono t barrata e minime con finale discendente: tenorj resta dubbio. Altrove termina con e aperta; la formula successiva è a di spesa."
+        }
+      ],
+      "flag": "Sequenza tenorj non risolta: la plausibilità sintattica non basta a correggere le minime."
+    },
+    {
+      "n": 14,
+      "text": "e pesano a saccho a saccho",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Confermata la ripetizione a saccho a saccho concordemente trascritta dai lettori."
+    },
+    {
+      "n": 15,
+      "text": "Forchaolio(?) da r° 200 chomunali a di porto a panischola s 5 saccho",
+      "conf": 0.62,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Forchaglio(?)",
+            "R2: Forchaschio(?)"
+          ],
+          "chosen": "Forchaolio(?)",
+          "why": "L15_d1; Dopo Forch-a si vede un piccolo corpo chiuso sulla riga, senza la discesa abituale di g; seguono l ansata, i e o. Resta possibile una g molto contratta, ma non il gruppo sch di R2."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L15_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L15_d3; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Zitora(?) a da r° 400 buone lani pesano a r° a di spesa s 5 saccho fino a panischola",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Zitora(?)",
+            "R2: Zitoria(?)"
+          ],
+          "chosen": "Zitora(?)",
+          "why": "L16_d1; Grande iniziale a incrocio, poi i-t-o-r-a; non è distinguibile un’ulteriore i dopo r. Iniziale conservata con dubbio."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L16_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: lani",
+            "R2: lane"
+          ],
+          "chosen": "lani",
+          "why": "L16_d3; Ultimo tratto ricurvo sotto la base, analogo alla i finale di L6 e L21; nessun occhio di e."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L16_d4; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Lamata a poche lani e chattive no(n) te ne inpaniare",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: Lamata",
+            "R2: La mata"
+          ],
+          "chosen": "Lamata",
+          "why": "L17_d1; La a dopo la grande L è legata senza stacco al gruppo mata: mantenuta la forma unita del nome."
+        },
+        {
+          "options": [
+            "R1: lani",
+            "R2: lane"
+          ],
+          "chosen": "lani",
+          "why": "L17_d2; La coda finale è un tratto verticale, senza corpo di e; confronto con il lani immediatamente sopra."
+        },
+        {
+          "options": [
+            "R1: te ne inpaniare",
+            "R2: tene inpacciare(?)"
+          ],
+          "chosen": "te ne inpaniare",
+          "why": "L17_d3; Dopo p-a si contano le aste di n-i e il segno sopra i; non due c aperte. Te ne è separato lessicalmente nella sequenza continua tene."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Mirabello r° 200 // tronino(?) r° 300 / chattiva lana di spesa fino a panischola",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L18_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: tronino(?) ro(ve)",
+            "R2: tronno(?) n°"
+          ],
+          "chosen": "tronino(?) r°",
+          "why": "L18_d2; Il secondo nome mostra t-r-o e un gruppo di minime compatibile con n-i-n, poi o; lettura ancora dubbia. Il segno successivo è la stessa r con o soprascritto delle altre quantità."
+        },
+        {
+          "options": [
+            "R1: chattiva lana",
+            "R2: chattive lane"
+          ],
+          "chosen": "chattiva lana",
+          "why": "L18_d3; Le due finali hanno corpo chiuso e tratto di uscita di a, diversamente dalla e aperta di chattive a L20."
+        }
+      ],
+      "flag": "Due voci separate da // e /; quantità 200 e 300 distinte, con descrizione e costo continuati a L19."
+    },
+    {
+      "n": 19,
+      "text": "di porto s 6 i(n) 7 saccho non te ne inpaniare",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: te ne inpaniare",
+            "R2: tene inpacciare(?)"
+          ],
+          "chosen": "te ne inpaniare",
+          "why": "L19_d1; Confronto diretto con L17: medesimo p-a-n-i con segnetto superiore e finale -are; non si vedono due c."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Portello r° 150 chattive pesano a r° a di porto s 6 saccho a panischola di r° 5 1/2",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L20_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: ro(ve) a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L20_d2; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L20_d3; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Chastello forte r° 300 chomunali lani pesano a r° a di porto s 6 saccho a panischola",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L21_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: lani",
+            "R2: lane"
+          ],
+          "chosen": "lani",
+          "why": "L21_d2; Il tratto terminale scende e curva a destra, come i finale di L16; manca l’ansa di e."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L21_d3; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        },
+        {
+          "options": [
+            "R1: fforte",
+            "R2: forte"
+          ],
+          "chosen": "forte",
+          "why": "Controllo aggiuntivo della linea completa: le due aste delimitano l’occhiello di una sola f con una traversa, come la f iniziale di fino; non sono due lettere f indipendenti."
+        }
+      ],
+      "flag": "Controllata anche forte/fforte, differenza presente nelle letture ma non isolata fra i token contestati."
+    },
+    {
+      "n": 22,
+      "text": "Villa francha r° 200 chomunali pesano a rove a di porto s 6 saccho a panischola",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L22_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L22_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        },
+        {
+          "options": [
+            "R1: ffrancha",
+            "R2: francha"
+          ],
+          "chosen": "francha",
+          "why": "Controllo aggiuntivo della linea completa: le due aste delimitano l’occhiello di una sola f con una traversa, come la f iniziale di fino; non sono due lettere f indipendenti."
+        }
+      ],
+      "flag": "Rove scritto per esteso: non sostituito dal segno r°. Controllata anche francha/ffrancha."
+    },
+    {
+      "n": 23,
+      "text": "Salibienso(?) da r° 500 assai buone pesano a rove a di porto fino a panischola s 4 saccho di r° 5 1/2",
+      "conf": 0.7,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Salibiemso(?)",
+            "R2: Balbianfo(?)"
+          ],
+          "chosen": "Salibienso(?)",
+          "why": "L23_d1; Iniziale a due occhielli attraversata come S di Sa(n) matteo; dopo S-a-l-i-b si vedono i-e e due minime più compatibili con n che m, poi s lunga e o. Segmentazione interna incerta."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L23_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L23_d3; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L23_d4; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        }
+      ],
+      "flag": "Rove scritto per esteso dopo pesano; il segno r° ricompare alla fine. Quantità 500 e sacco di 5 1/2 confermati."
+    },
+    {
+      "n": 24,
+      "text": "Chatinda(?) da r° 300 buone tosansi(?) a piana pesansi a r° a di porto a panischola s 3 saccho",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L24_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: tosansi",
+            "R2: tosonsi(?)"
+          ],
+          "chosen": "tosansi(?)",
+          "why": "L24_d2; Dopo t-o-s lunga il piccolo corpo si accosta alla a chiusa; seguono n, s lunga e i distinta. La connessione molto serrata lascia aperta l’alternativa o."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L24_d3; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        }
+      ],
+      "flag": "Chatinda, condiviso dai lettori, rimane dubbio; a piana invece è leggibile nel contesto completo."
+    },
+    {
+      "n": 25,
+      "text": "Ad Ares(?) da r° 300 assai buone pesano a r° a di porto fino a panischola s 5 i(n) 5 1/2 saccho",
+      "conf": 0.64,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Ad Ares(?)",
+            "R2: + Xens(?)"
+          ],
+          "chosen": "Ad Ares(?)",
+          "why": "L25_d1; Il primo segno è la A a incrocio e piede ricurvo ripetuta a L31, L32 e L41; segue d ansata e un gruppo con asta alta e s finale rotonda. La segmentazione Ad Ares resta incerta."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L25_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L25_d3; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Benizale(?) da r° 200 chattive a di porto fino a panischola s 4 saccho",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Benizale(?)",
+            "R2: Benigale(?)"
+          ],
+          "chosen": "Benizale(?)",
+          "why": "L26_d1; Nel mezzo la lettera ha discesa a doppio occhiello/incrocio, confrontabile con la Z di L16; preferibile z a g. Minime precedenti non del tutto distinte."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L26_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L26_d3; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "text": "Chaliom(?) r° 200 chattive a di porto a panischola s 4 saccho di r° 5 1/2 saccho",
+      "conf": 0.66,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Chaliai(?) ro(ve)",
+            "R2: Chalom(?) n°"
+          ],
+          "chosen": "Chaliom(?) r°",
+          "why": "L27_d1; Dopo Ch-a-l il raccordo basso suggerisce i, poi un corpo o e minime finali con coda discendente. Nessuna lettura dei due lettori risolve bene tutte le aste; misura r° come altrove."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L27_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L27_d3; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "text": "Vistabella r° 600 chomunali pesa a saccho a di porto a panischola s 5 saccho e",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L28_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L28_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "text": "chi lle volesse a or(?) pesa s 4 saccho di r° 5 1/2 saccho",
+      "conf": 0.67,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: lla",
+            "R2: lle"
+          ],
+          "chosen": "lle",
+          "why": "L29_d1; Dopo le due l ansate la vocale ha occhiello aperto e uscita bassa, uguale alla e di volesse; non la a chiusa."
+        },
+        {
+          "options": [
+            "R1: ore(?) pesa",
+            "R2: spesa"
+          ],
+          "chosen": "or(?) pesa",
+          "why": "L29_d2; Il supplemento dal foglio mostra dopo a un corpo o e un breve tratto a r prima della p discendente di pesa. Non vedo la s iniziale di spesa né una e autonoma prima di p; non corretto in rove per congettura."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L29_d3; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        }
+      ],
+      "flag": "Non emendato or(?) in rove: possibile grafia difettiva o lettura incompleta, senza segno soprascritto visibile."
+    },
+    {
+      "n": 30,
+      "text": "Bomfarchos(?) r° 150 buone pesa a r° a di porto fino a panischola s 4 1/2 saccho",
+      "conf": 0.77,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Bomfarchos(?) ro(ve)",
+            "R2: Bomfanchs(?) n°"
+          ],
+          "chosen": "Bomfarchos(?) r°",
+          "why": "L30_d1; Si distinguono B-o-m, f con traversa, a-r, ch ansato, o e s rotonda finale. Il gruppo -arch- è contratto; r° è il segno della misura, non n°."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L30_d2; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "text": "Albochaniro(?) r° 600 chomunali pesa a saccho a di porto s 3 saccho a panischola",
+      "conf": 0.71,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Albochaniro(?) ro(ve)",
+            "R2: + Lbocharino(?) n°"
+          ],
+          "chosen": "Albochaniro(?) r°",
+          "why": "L31_d1; La A iniziale continua col piede nella l e non è una croce separata; dopo ch-a le minime consentono -niro, ma non con piena sicurezza. Il segno quantitativo è r°."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L31_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "text": "A ttenoj(?) r° 200 buone lane pesa a r° a di porto s 3 saccho a panischola",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: A",
+            "R2: +"
+          ],
+          "chosen": "A",
+          "why": "L32_d1; Stessa A a incrocio e ampio piede delle righe 25, 31 e 41; la forma è alfabetica, non un semplice segno +."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L32_d2; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L32_d3; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        }
+      ],
+      "flag": "La lettura condivisa ttenoj resta dubbia per la divisione delle minime, pur essendo sicura la A iniziale."
+    },
+    {
+      "n": 33,
+      "text": "Cierto(?) r° 200 triste pesano a r° a di porto fino a panischola s 3 saccho",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Cierto ro(ve)",
+            "R2: Chuarto(?) n°"
+          ],
+          "chosen": "Cierto(?) r°",
+          "why": "L33_d1; Dopo la C compare un breve tratto di i, poi un corpo stretto e-r, t alta e o. Non vi è l’asta ansata di h richiesta da Chuarto; e/o interna resta dubbia."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L33_d2; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        }
+      ],
+      "flag": "Ripasso scuro nella formula a di porto; le aste di porto restano leggibili."
+    },
+    {
+      "n": 34,
+      "text": "Sa(n) matteo r° 200 chattive e chonsumasi nella terra",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: Sa(n) matteo ro(ve)",
+            "R2: Sanmatteo(?) n°"
+          ],
+          "chosen": "Sa(n) matteo r°",
+          "why": "L34_d1; S iniziale attraversata, a seguita direttamente da m; il tratto soprascritto segnala la nasale omessa. Conservata l’abbreviazione, con misura r°."
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "text": "A les chaves(?) r° 400 assai chattive pesa a saccho a di spesa fino a panischola s 3 saccho",
+      "conf": 0.68,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: A las chavas(?) ro(ve)",
+            "R2: + Leschanes(?) n°"
+          ],
+          "chosen": "A les chaves(?) r°",
+          "why": "L35_d1; A alfabetica seguita da l-e-s lunga; ch ansato, a, raccordo v e finale e-s rotonda. Le vocali non sostengono entrambe le a di R1; il nome resta dubbio."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L35_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "text": "Villa nuoba r° 550 buone pesa a r° a di porto s 3 saccho fino a panischola",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: nuova ro(ve)",
+            "R2: nueva n°"
+          ],
+          "chosen": "nuoba r°",
+          "why": "L36_d1; Il corpo dopo nuo ha un’asta alta con occhiello superiore e piccolo occhiello inferiore, come b, non la v angolare di chattive. Conservata la grafia nuoba senza normalizzarla; cifra successiva 550."
+        },
+        {
+          "options": [
+            "R1: ro(v)e a di",
+            "R2: r°(?) ad"
+          ],
+          "chosen": "r° a di",
+          "why": "L36_d2; Segno della misura come nelle quantità; dopo a segue d ansata col breve raccordo i prima di porto/spesa, confrontabile con le altre occorrenze. Mantenuta la formula a di, con r° non espanso."
+        }
+      ],
+      "flag": "Contestata la v comune a nueva/nuova dei lettori: il tratto alto a doppio occhiello suggerisce b; conservato nuoba. Le due cifre iniziali sono entrambe 5: 550."
+    },
+    {
+      "n": 37,
+      "text": "Barchol(?) r° 200 assai buone pesa a saccho a di porto s 3 1/2 saccho a panischola",
+      "conf": 0.81,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Barchol(?) ro(ve)",
+            "R2: Bariol(?) n°"
+          ],
+          "chosen": "Barchol(?) r°",
+          "why": "L37_d1; Dopo B-a appare il piccolo raccordo r e soprattutto il gruppo ch con ansa alta e discesa lunga; non la sola i di Bariol. Misura r°."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L37_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "text": "Chabanes r° 250 chattive a di porto fino a panischola s 3 1/2 saccho di r° 5 1/2 saccho",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: n°"
+          ],
+          "chosen": "r°",
+          "why": "L38_d1; Il segno ha asta/raccordo di r e piccolo o soprascritto, identico a quello dopo pesano e di sacco; confermato dal rove esteso a L22–23. Accolta l’identificazione della misura di R1, senza scioglierla."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L38_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        },
+        {
+          "options": [
+            "R1: ro(ve)",
+            "R2: r°(?)"
+          ],
+          "chosen": "r°",
+          "why": "L38_d3; Medesimo segno di misura, con r e o soprascritto: divergenza di espansione e grado di dubbio. Conservato r° uniformemente, senza introdurre ve non scritte."
+        }
+      ],
+      "flag": "Macchia/ripasso sopra il primo saccho; nessuna parola aggiuntiva ricostruibile. Numeri 250, 3 1/2 e 5 1/2 confermati."
+    },
+    {
+      "n": 39,
+      "text": "Villa formosa r° 250 chattive pesa a saccho a di porto s 4 saccho a panischola",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: foremosa(?) ro(ve)",
+            "R2: formosa n°"
+          ],
+          "chosen": "formosa r°",
+          "why": "L39_d1; Il raccordo dopo r passa direttamente nelle minime di m: non si distingue un’ulteriore e. Nome come R2, identificazione della misura come R1; conferma nella divisione fo/rmosa di L43–44."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L39_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "text": "A ballancho(?) turra biancho poche lane e chattive",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: A ballancho(?) terra",
+            "R2: + Ballencho(?) turra(?)"
+          ],
+          "chosen": "A ballancho(?) turra",
+          "why": "L40_d1; A iniziale come a L31; nel primo nome la vocale dopo ll è chiusa e il gruppo finale ha ch ansato. Dopo t di turra si vedono due minime senza occhio di e; combinazione dei riscontri di R1 e R2."
+        }
+      ],
+      "flag": "La sequenza ballancho turra biancho è lasciata nella sua forma scritta, senza identificazione geografica imposta."
+    },
+    {
+      "n": 41,
+      "text": "Alla poballa tornese a poche lane e chattive",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: Alla pobella tornese",
+            "R2: + La poballa(?) tornesa"
+          ],
+          "chosen": "Alla poballa tornese",
+          "why": "L41_d1; A si lega alle due l; dopo pob la vocale è chiusa a, mentre il finale dopo la s lunga di tornese è e aperta. Si combinano iniziale/finale di R1 e vocale di poballa di R2."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "text": "Ordelarj(?) r° 200 assai buone a di porto fino a panischola s 6 saccho",
+      "conf": 0.61,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: Oredalarj(?) ro(ve)",
+            "R2: Odelan(?) n°"
+          ],
+          "chosen": "Ordelarj(?) r°",
+          "why": "L42_d1; Nel contesto si distinguono O, breve r, d ansata, raccordo e, l alta, a e tratti finali r-j. Non vedo tutte le vocali di Oredalarj né una chiusura semplice -an; inchiostro pallido, lettura dubbia."
+        },
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L42_d2; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "text": "Villa donsemas(?) r° 300 chattive apomo(?) tanto qante(?) quella di villa [del: fo] fo",
+      "conf": 0.59,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: donsemas(?) ro(ve)",
+            "R2: bonfames(?) n°"
+          ],
+          "chosen": "donsemas(?) r°",
+          "why": "L43_d1; Il primo corpo ansato si confronta con d di del e non con b di buone; dopo don la lunga s non presenta traversa di f. Minime e vocale finale rendono il nome ancora incerto."
+        },
+        {
+          "options": [
+            "R1: apomo(?) tanto quanto",
+            "R2: apondtanto(?) qante(?)"
+          ],
+          "chosen": "apomo(?) tanto qante(?)",
+          "why": "L43_d2; Il gruppo prima di tanto presenta a-p con ampia discesa, o e minime; m/n e finale sono incerti. L’ansa alta sopra il confine appartiene alla f della riga superiore. Nel secondo gruppo non si distingue u e la finale è aperta: qante resta una lettura grafica dubbia."
+        }
+      ],
+      "flag": "Fo è cancellato e ripetuto a fine riga; la seconda occorrenza prosegue in rmosa a L44."
+    },
+    {
+      "n": 44,
+      "text": "rmosa a di porto s 2 1/2 saccho fino a panischola",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: a di",
+            "R2: ad"
+          ],
+          "chosen": "a di",
+          "why": "L44_d1; La d ansata termina con un breve raccordo prima della p successiva, come nelle ripetute formule a di porto/a di spesa; separazione a di senza aggiungere h al verbo."
+        }
+      ],
+      "flag": "Continuazione fo/rmosa di L43, senza ricomporre la parola attraverso il confine delle righe."
+    },
+    {
+      "n": 45,
+      "text": "Villa del chovo(?) del termine d(?) alborassi(?) che p(r)esso [del: a termischa(?) a bonissime lane] +",
+      "conf": 0.6,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "R1: erchovo(?)",
+            "R2: chavo(?)"
+          ],
+          "chosen": "chovo(?)",
+          "why": "L45_d1; Nel supplemento si riconosce del prima del gruppo con ch ansato, o, v e o. Non è sicuro un ulteriore er; la prima vocale dopo ch appare o, non a. Conservato il dubbio sul nome."
+        },
+        {
+          "options": [
+            "R1: terminischa(?) a bonissime",
+            "R2: ternicha(?) abonissime"
+          ],
+          "chosen": "termischa(?) a bonissime",
+          "why": "L45_d2; Sotto la cancellatura sono visibili t-e-r, gruppo di minime, s lunga e ch-a; non tutte le aste richieste da terminischa sono distinguibili. A seguente separata lessicalmente da bonissime; non completato il testo dalla riscrittura."
+        },
+        {
+          "options": [
+            "R1: d(?)",
+            "R2: +"
+          ],
+          "chosen": "+",
+          "why": "L45_d3; Il segno terminale è un’asta con occhiello e lunga traversa allineata alla cancellatura, isolato dal testo: interpretato come segno di richiamo/espunzione e reso +, non come d lessicale."
+        }
+      ],
+      "flag": "L’ultima clausola è cancellata e riscritta a L46. La preposizione d prima di alborassi, condivisa dai lettori, non è isolabile con certezza dalla legatura iniziale; nome lasciato dubbio. Il + finale è un segno non lessicale."
+    },
+    {
+      "n": 46,
+      "text": "a termini di chonscha a bonissime lane",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "R1: termini",
+            "R2: termine(?)"
+          ],
+          "chosen": "termini",
+          "why": "L46_d1; Dopo termi seguono minime e tratto finale discendente; manca l’occhio di e richiesto da termine."
+        },
+        {
+          "options": [
+            "R1: chonscha a bonissime",
+            "R2: penischo(?) abonissime"
+          ],
+          "chosen": "chonscha a bonissime",
+          "why": "L46_d2; Il gruppo dopo di presenta ch con ansa e discesa, o-n, s lunga e altro ch-a, confrontabili con panischola; non p iniziale. La a successiva precede il b alto di bonissime."
+        }
+      ],
+      "flag": "Riscrittura della clausola cancellata a L45; non usata per riempire automaticamente i tratti coperti della cancellatura."
+    }
+  ],
+  "hand_notes": "La A maiuscola ha incrocio simile a X e ampio piede ricurvo, che può legarsi alla l seguente (L31, L41); non va resa automaticamente +. La S di Sa(n) matteo e del nome a L23 presenta occhielli attraversati. Ch è spesso una legatura ansata con lunga discesa; s lunga presenta asta e ansa e si distingue dalla s rotonda finale. La i finale può scendere molto sotto la base (lani, chomunali, ttenoj); e finale ha un piccolo occhio aperto e uscita orizzontale, a tende a chiudersi. La f può avere due tratti paralleli dovuti all’occhiello: da soli non dimostrano ff. La b può avere due occhielli (nuoba, L36). Il segno di misura, alto oppure ridotto e simile a r angolare, porta o soprascritto; rove esteso a L22–23 ne conferma la funzione. Il segno fra limiti numerici ha breve asta e tratto superiore ed è reso i(n). P barrato in p(er)sone. Il tratto soprascritto di no(n) e Sa(n) segnala omissione di nasale.",
+  "page_note": "Esaminati tutti i 109 ritagli elencati nella scheda anonimizzata R1/R2, l’overview, tutte le 46 righe dal foglio completo e supplementi ingranditi per ritagli mal centrati o passi dubbi. Consultati READER.md e LEXICON.md; work/reference/HAND.md assente. Nessuna identificazione moderna dei luoghi è stata importata nel testo. Notazione uniforme e vicina al segno scritto: r° per tutte le forme abbreviate della misura, senza alternare n°, r°(?), ro(ve) e ro(v)e; rove rimane dove è scritto per esteso (L22–23). Nei conteggi la scelta della misura contro n° è attribuita a R1, mentre r° contro ro(ve) senza altra differenza è classificato come notazione comune. Si usa i(n) per il segno abbreviato fra due importi e e per la congiunzione; s per soldi; frazioni 1/2. Si mantiene a di porto/a di spesa con separazione lessicale uniforme. La grafia saccho è adottata per il gruppo ripetuto s-a-cc-h-o, senza propagare il dubbio sistematico sacho(?) di R2. Non uniformate lani/lane/lana o chattiva/chattive quando le finali differiscono nell’inchiostro. Graffe: L4/L5/L7/L9 condividono L6/L8; L10/L11 condividono la descrizione a destra. Conservati i confini di riga a/nno (L6/L8) e fo/rmosa (L43/L44), ripetizioni, cancellature e riscrittura L45/L46. Registrate 111 decisioni: 109 segmenti contestati (compreso lo slittamento di confine a L6) e due controlli aggiuntivi forte/francha. Attribuzioni, indipendenti dalla mera espansione grafica: R1 77, R2 6, notazione 10, autonoma 18. Autonoma include combinazioni di riscontri dei due lettori; anche una scelta attribuita a un lettore può restare dubbia e reca (?)."
+}

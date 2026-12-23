@@ -1,0 +1,834 @@
+{
+ "page": "044",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ Messina di cicilia",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "In messina a due chantari a chantare sottile si vende ogni merchatantia /",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 3,
+   "text": "salvo che grascia el detto chantare e tuttuno cholaltro di cicilia",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e l",
+      "el"
+     ],
+     "chosen": "el",
+     "why": "[R1] notation only: written joined (c-shaped e whose tongue runs from the top into the looped l); elisions are kept joined as written"
+    },
+    {
+     "options": [
+      "cho laltro",
+      "cholaltro"
+     ],
+     "chosen": "cholaltro",
+     "why": "[R1] notation only: one unbroken word in the ink; kept joined like tuttuno"
+    },
+    {
+     "options": [
+      "che",
+      "ch(e)"
+     ],
+     "chosen": "che",
+     "why": "[R2] notation only: a separate e-stroke stands between the tailed h and the g, so the e is written, not abbreviated"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Vendevisi ogni grascia a chantare grosso che maggiore che llo sottile c° 10",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendensi",
+      "E vendevisi"
+     ],
+     "chosen": "Vendevisi",
+     "why": "[neither] the initial is the scribe's capital V (long looped approach stroke ending in a bowl, identical to the atlas exemplar Vendesi 015:19), not E; it is followed directly by e-n-d-e, so there is no room for 'E v-'. After the tongue of the second e come three minims (u + i) before the long s, one more than Vendensi needs"
+    },
+    {
+     "options": [
+      "e",
+      ""
+     ],
+     "chosen": "",
+     "why": "[R1] between the h and the a-bowl of maggiore there is one hooked e-stroke (the e of che) and then three minims (m); no further letter for a separate e"
+    },
+    {
+     "options": [
+      "chello",
+      "ch(e) llo"
+     ],
+     "chosen": "che llo",
+     "why": "[R1] written as one group h-e-ll-o; divided che llo (doubled initial after che, as the atlas prints che ssi, che ffacendo); the e is written, so che not ch(e)"
+    },
+    {
+     "options": [
+      "c°",
+      "p(er) c(ent)o"
+     ],
+     "chosen": "c°",
+     "why": "[R2] the sign is a single low hooked c with a flat head and a raised ring; no stem, no descender and no cross-stroke of a p(er) before it. Kept as written"
+    }
+   ],
+   "flag": "Sense: the cantare grosso is 10 per cent larger than the sottile (110 against 100 rotoli), which fits c° 10 although no p(er) is written."
+  },
+  {
+   "n": 5,
+   "text": "Lo marcho dellariento di messina torna a barletta e p(er) tutto quel paese oncie 8 // tor",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dell ariento",
+      "dellariento"
+     ],
+     "chosen": "dellariento",
+     "why": "[R1] notation only: written joined; kept as one word like the atlas's dellorzo, llariento"
+    },
+    {
+     "options": [
+      "once",
+      "once"
+     ],
+     "chosen": "oncie",
+     "why": "[neither] unanimous reading corrected: o + four minims (n, c, i) + e with its tongue; once would have three"
+    }
+   ],
+   "flag": "Both readers have 'once'; the ink has four minims before the final e = oncie, the scribe's usual spelling. tor|na continues in line 6."
+  },
+  {
+   "n": 6,
+   "text": "na in firenze oncie 7 d 12 / torna in gienova oncie 8 d 1",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once",
+      "once"
+     ],
+     "chosen": "oncie",
+     "why": "[neither] unanimous reading corrected, twice on this line: o + four minims + e"
+    },
+    {
+     "options": [
+      "1",
+      "1(?)"
+     ],
+     "chosen": "1",
+     "why": "[R2] the closing stroke has the weight and ink of the figures, not the thin hairline of the virgules on this line, and the denari sign needs a figure after it"
+    }
+   ],
+   "flag": "Both readers have 'once' twice; the ink has oncie. The final 1 is taller than the 1 of 12 and drops below the line; a closing stroke cannot be wholly excluded."
+  },
+  {
+   "n": 7,
+   "text": "+ Cicilia",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 8,
+   "text": "Trasi di cicilia formento assai e altre biade trasene formaggi",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "formaggi: the second g is the reduced, bowl-only form before the long final i. trasene / trasine cannot be told apart (medial e and i are both minim-like)."
+  },
+  {
+   "n": 9,
+   "text": "charne insalata e tonina",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "tonina(?)",
+      "tonnina"
+     ],
+     "chosen": "tonina",
+     "why": "[R2] five minims between o and a (n + i + n) and no bar over the word; tonnina would need seven. Line 11 has the same five minims plus a bar"
+    }
+   ],
+   "flag": "charne confirmed: bowl + five strokes (stem of a, two of r, two of n) + e."
+  },
+  {
+   "n": 10,
+   "text": "Da malta si trae chotoni",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 11,
+   "text": "Da palermo si trae zucchero grano e ton(n)ina",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "zucchero(?)",
+      "zuchero"
+     ],
+     "chosen": "zucchero",
+     "why": "[R2] four strokes between z and the h: two for u and two ticks for cc"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Mettesi in tutta cicilia pan(n)i no troppo fini / fustani / acciai(?) / mercie di",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "amai(?)",
+      "armi"
+     ],
+     "chosen": "acciai(?)",
+     "why": "[neither] the strokes are bowl + stem (a), three minims, a second closed bowl + stem (a), and a long dotted final i. armi has no second a and would need more strokes before it; amai is not a word. Three minims are equally c-c-i (the atlas's -acci- = -ani- = -am-), giving acciai, steel, which suits a list of Lombard wares. The choice between m and cci rests on sense, hence (?)"
+    },
+    {
+     "options": [
+      "merce(?)",
+      "merceria(?)"
+     ],
+     "chosen": "mercie",
+     "why": "[neither] tailed M, e with a long tongue, then four strokes (r = 2, c, i) and a final e whose tongue leaves from the top of the bowl. merceria has far too many letters for the space; merce is one stroke short"
+    }
+   ],
+   "flag": "The sentence runs on into line 13: mercie di | melano. no troppo has no bar over no."
+  },
+  {
+   "n": 13,
+   "text": "melano / armadure / spezierie no(n) molte //",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "spezierie(?)",
+      "speziarie(?)"
+     ],
+     "chosen": "spezierie",
+     "why": "[R2] the vowel after zi is a bowl left open at the lower right with no stem of its own, and only three strokes (r = 2, i) follow before the final e; -aria would need four"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "+ Bolognia",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Bologna",
+      "Bolognia"
+     ],
+     "chosen": "Bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "A bolognia chorrono duchati di vinegia / ff di firenze / di melano / sanesi /",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "di bolognia e di questi si fan(n)o i paghamenti",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    },
+    {
+     "options": [
+      "fa(n)no",
+      "fan(n)o"
+     ],
+     "chosen": "fan(n)o",
+     "why": "[R1] notation only: f-a-n-o under a bar that curls back from the o; the supplied n is the second one, as in an(n)o, pan(n)i"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "P(er) melano si chanbia ff chontro a ff di s 32 inperiali luno",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia",
+      "chambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R2] after h: bowl + three strokes (stem of a + two minims of n) before b; chambia would need four"
+    },
+    {
+     "options": [
+      "p(er)",
+      "P(er)"
+     ],
+     "chosen": "P(er)",
+     "why": "[R1] notation only: the p(er) that opens each exchange entry stands out in the margin with a long looped stroke; printed with a capital like the other entry initials"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "E da melano a bolognia si chanbia il simile",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    },
+    {
+     "options": [
+      "chanbia",
+      "chambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R2] after h: bowl + three strokes (stem of a + two minims of n) before b; chambia would need four"
+    },
+    {
+     "options": [
+      "il",
+      "el"
+     ],
+     "chosen": "il",
+     "why": "[R2] a hooked minim joined to the l from its foot; the e of el in line 3 is a c whose tongue reaches the l from the top"
+    },
+    {
+     "options": [
+      "e",
+      "E"
+     ],
+     "chosen": "E",
+     "why": "[R1] notation only: a large round marginal E opening the entry"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "P(er) vignione si chanbia ff chontro a ff di chamera / e chosi da vignione a bolognia /",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vignione"
+     ],
+     "chosen": "vignione",
+     "why": "[R1] three minims between g and o (n + i)"
+    },
+    {
+     "options": [
+      "chanbia",
+      "chambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R2] after h: bowl + three strokes (stem of a + two minims of n) before b; chambia would need four"
+    },
+    {
+     "options": [
+      "vignone",
+      "vignione"
+     ],
+     "chosen": "vignione",
+     "why": "[R1] three minims between g and o again"
+    },
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    },
+    {
+     "options": [
+      "p(er)",
+      "P(er)"
+     ],
+     "chosen": "P(er)",
+     "why": "[R1] notation only: entry initial, as in line 17"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "P(er) parigi si chanbia ff chontro a franchi / e da parigi a bolognia p(er) lo simile",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia",
+      "chambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R2] after h: bowl + three strokes (stem of a + two minims of n) before b; chambia would need four"
+    },
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    },
+    {
+     "options": [
+      "p(er)",
+      "P(er)"
+     ],
+     "chosen": "P(er)",
+     "why": "[R1] notation only: entry initial, as in line 17"
+    },
+    {
+     "options": [
+      "e",
+      "E"
+     ],
+     "chosen": "e",
+     "why": "[R2] notation only: the barred epsilon-like conjunction inside the line, after the virgule; lower case inside the line, as in line 19"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "P(er)",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "p(er)",
+      "P(er)"
+     ],
+     "chosen": "P(er)",
+     "why": "[R1] notation only: entry initial, as in line 17"
+    }
+   ],
+   "flag": "Fragment: the marginal P(er) of the entry that continues in box 22 (P(er) bruggia ...)."
+  },
+  {
+   "n": 22,
+   "text": "bruggia si chanbia ff chontro a tanti grossi che vale grossi 36 i(n) 40",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia",
+      "chambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R2] after h: bowl + three strokes (stem of a + two minims of n) before b; chambia would need four"
+    },
+    {
+     "options": [
+      "a",
+      "di"
+     ],
+     "chosen": "a",
+     "why": "[R2] an open alpha: bowl with a single arm rising to the upper right, then down into the t. The di of this leaf is 8-shaped with a closed upper loop (di bolognia 16, 25-28), which is absent here"
+    },
+    {
+     "options": [
+      "",
+      "1°(?)"
+     ],
+     "chosen": "",
+     "why": "[R2] the short stroke with a wavy tongue after the tailed h is the e of che (compare che maggiore in line 4); there is no raised ring and no separate figure"
+    }
+   ],
+   "flag": "The entry opens with the P(er) of box 21. chontro is blotted at -ro. The sentence continues in line 23."
+  },
+  {
+   "n": 23,
+   "text": "e(?) uno sechondo temporali / e da bruggia a bolognia grossi chontro a ff",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "e uno",
+      "luno(?)"
+     ],
+     "chosen": "e(?) uno",
+     "why": "[R2] the first letter is round, a C-curve with an ink-filled inward tongue and a long foot: the scribe's round E (atlas exemplar 010:31), enlarged at the line head. The L of lines 5, 26, 27 has a straight tall shaft with a loop hanging to its right and an angular foot. The ink therefore favours e; the sense (36 i(n) 40 l'uno, as in lines 17 and 35) favours luno, hence (?)"
+    },
+    {
+     "options": [
+      "temporali",
+      "tenporali"
+     ],
+     "chosen": "temporali",
+     "why": "[R2] after the t: the e-stroke and then three minims (m) before the p; tenporali would have two"
+    },
+    {
+     "options": [
+      "a",
+      "di"
+     ],
+     "chosen": "a",
+     "why": "[R2] the same open alpha with a single rising arm as before tanti in line 22; no closed upper loop of the di ligature"
+    },
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    }
+   ],
+   "flag": "Continuation of line 22. If the first word is e, read perhaps 'grossi 36 in 40 è uno [fiorino]'."
+  },
+  {
+   "n": 24,
+   "text": "I(n) bolognia si vende a cientinaro",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    },
+    {
+     "options": [
+      "centinaro(?)",
+      "cientinaro(?)"
+     ],
+     "chosen": "cientinaro",
+     "why": "[R1] after the bowl of a: three strokes (stem of a, c, i) before the e with its tongue, then n, crossed t, i, n, a, r (two strokes), o. One stroke more than centinaro, the scribe's cie- spelling"
+    }
+   ],
+   "flag": "Only the J-shaped I is written, with no n and no mark: I(n) is the readers' expansion. The t of cientinaro is crossed by a descender from line 23. Ending -aro, not -aio: two strokes between a and o."
+  },
+  {
+   "n": 25,
+   "text": "Braccia 36 di bolognia tornano in vinegia bracc(ia) 35",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    },
+    {
+     "options": [
+      "brac(cia)(?)",
+      "bracc(ia)"
+     ],
+     "chosen": "bracc(ia)",
+     "why": "[R1] notation only: b-r-a + two c-ticks, closed by a looped descending stroke, the same suspension sign as on onc(ie) in line 28"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "La chorba di bolognia torna in firenze staia 3 1/2",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    }
+   ],
+   "flag": "The fraction is a short stroke above a long bar and a tick below it: the scribe's 1/2 (atlas section 3), so the readers' (?) is dropped. Pegolotti gives staia 3 for the Bologna corba."
+  },
+  {
+   "n": 27,
+   "text": "Lo marcho dellariento di bolognia torna in firenze oncie 8 d 11 // e",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dell ariento",
+      "dellariento"
+     ],
+     "chosen": "dellariento",
+     "why": "[R1] notation only: written joined"
+    },
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    },
+    {
+     "options": [
+      "once",
+      "once"
+     ],
+     "chosen": "oncie",
+     "why": "[neither] unanimous reading corrected: o + four minims + e"
+    }
+   ],
+   "flag": "Both readers have 'once'; the ink has oncie. The final e runs on into line 28 (e | detto marcho)."
+  },
+  {
+   "n": 28,
+   "text": "detto marcho di bolognia torna in vinegia onc(ie) 8 d 3",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    },
+    {
+     "options": [
+      "3",
+      "2(?)"
+     ],
+     "chosen": "3",
+     "why": "[R2] the swash of the denari sign runs on into a real figure: an arch, a second bend at mid-height and a foot that falls below the base of the 8 before running out to the right. Two bends and a tail below the line are the scribe's 3; his 2 has one bend and sits on the line"
+    },
+    {
+     "options": [
+      "once",
+      "once"
+     ],
+     "chosen": "onc(ie)",
+     "why": "[neither] unanimous reading corrected: here the word is abbreviated, o-n-c closed by a looped descending stroke"
+    }
+   ],
+   "flag": "Both readers have 'once' in full; it is the suspended form onc(ie)."
+  },
+  {
+   "n": 29,
+   "text": "+ Melano",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 30,
+   "text": "A melano sono monete di piu ragioni fatte p(er) li signiori statovi e cias",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "signori",
+      "signiori"
+     ],
+     "chosen": "signiori",
+     "why": "[R1] three minims between g and o (n + i)"
+    },
+    {
+     "options": [
+      "statovi(?)",
+      "patoni(?)"
+     ],
+     "chosen": "statovi",
+     "why": "[R2] the first sign is the st ligature (slanting shaft below the line with a short second stroke from its top), identical to staia in line 26; the p of papali, parte on this leaf has a hooked approach from the left, which is missing. Then a, crossed t, o, two low minims (medial v) and a long final i"
+    }
+   ],
+   "flag": "cias|chuna continues in line 31. statovi = (che vi sono) stati."
+  },
+  {
+   "n": 31,
+   "text": "chuna allo suo pregio e ragionasi li paghamenti di chanbi e merchatantie",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbi",
+      "chambi"
+     ],
+     "chosen": "chanbi",
+     "why": "[R2] after h: bowl + three strokes (stem of a + two minims of n) before b; chambia would need four"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "ff di s 32 inperiali",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 33,
+   "text": "Chorronvi ff di gienova di firenze di melano di bolognia di vinegia sa",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "E"
+     ],
+     "chosen": "",
+     "why": "[R2] the initial is the scribe's capital C, a wide lying oval enclosing a short stroke, set apart before the h; the atlas records this very form as misread 'e ch-'. There is no separate E"
+    },
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "[R1] after g there are three minims before the bowl+stem of a (n + i), as in every instance on this leaf and per the scribe's -gni- habit"
+    }
+   ],
+   "flag": "sa|nesi continues in line 34."
+  },
+  {
+   "n": 34,
+   "text": "nesi pisani papali vagliono da s 32 i(n) 38 dinperiali sechondo tempi",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dinperiali(?)",
+      "inperiali"
+     ],
+     "chosen": "dinperiali",
+     "why": "[R2] the word opens with a round d (bowl + looped ascender, no descender), then three minims before the p; the J-shaped I of inperiali in lines 17 and 32 drops below the line and is not this letter. Written joined, d'inperiali"
+    },
+    {
+     "options": [
+      "tenpi",
+      "tenpi"
+     ],
+     "chosen": "tempi",
+     "why": "[neither] unanimous reading corrected: after the t, the e and then three minims before the p, the same count as temporali in line 23"
+    }
+   ],
+   "flag": "Both readers have 'tenpi'; three minims stand between e and p = tempi (the atlas knows tempo beside the usual -np-). The third minim could be claimed as the approach stroke of the p."
+  },
+  {
+   "n": 35,
+   "text": "P(er) ogni parte si chanbia ff di s 32 luno chontro alla moneta si ffan(n)o li",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia",
+      "chambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R2] after h: bowl + three strokes (stem of a + two minims of n) before b; chambia would need four"
+    },
+    {
+     "options": [
+      "alla",
+      "alla(?)"
+     ],
+     "chosen": "alla",
+     "why": "[R2] the raised hook and dot between all and amoneta are the tail of the final i of dinperiali in the line above, not an abbreviation; plain alla moneta"
+    },
+    {
+     "options": [
+      "p(er)",
+      "P(er)"
+     ],
+     "chosen": "P(er)",
+     "why": "[R1] notation only: entry initial, as in line 17"
+    },
+    {
+     "options": [
+      "ffa(n)no",
+      "ffan(n)o"
+     ],
+     "chosen": "ffan(n)o",
+     "why": "[R1] notation only, as fan(n)o in line 16"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "paghamenti in ne luogho dove si chanbia",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanbia",
+      "chambia"
+     ],
+     "chosen": "chanbia",
+     "why": "[R2] after h: bowl + three strokes (stem of a + two minims of n) before b; chambia would need four"
+    }
+   ],
+   "flag": "in ne: J-shaped I + n, then n + e, all joined to luogho (inneluogho)."
+  }
+ ],
+ "hand_notes": "Leaf 044 is in the working hand of 005-035 and its habits hold. Capitals: V = long looped approach stroke ending in a bowl (Vendevisi 4, same as Vendesi 015:19); C = wide lying oval enclosing a tick, detached before h (Chorronvi 33; not 'E ch-'); round E with an inward tongue and long foot (18, probably 23); L = tall straight shaft with a loop hanging right and an angular level foot (5, 26, 27); tailed M (Mettesi, and inside the line mercie 12); J-shaped I, once without its n (24). The p(er) opening each exchange entry stands in the margin with a long looped stroke (17, 19-21, 35). The preposition a before a consonant is an open alpha with one arm rising to the upper right (a tanti 22, a bolognia 23); it is told from the di ligature by the missing closed upper loop. st ligature = slanting shaft below the line with a short second stroke from the top (staia 26, statovi 30); p has a hooked approach from the left. gn is always followed by i: bolognia (13 times), vignione, signiori. cie-: oncie (o + four minims + e, five times), cientinaro, mercie. n before b: chanbia / chanbi (bowl + three strokes + b, ten times); but m before p in temporali 23 and tempi 34 (e + three minims), beside inperiali / dinperiali. The e of che is always written, as a hooked stroke or a minim with a wavy tongue after the tailed h. Suspension by a looped descending stroke: onc(ie) 28, bracc(ia) 25. c° stands alone, without p(er), for 'per cento' (4). Numerals: 3 with two bends and a tail below the line (32, 35, 36, 38, d 3 in 28) against 2 on the line; 1/2 as stroke-bar-tick (26); i(n) between figures as a minim under a hooked tilde (22, 34). The denari sign is d + second loop + swash to the lower left; in 28 the swash runs straight into the figure.",
+ "page_note": "Four sections under crossed headings: Messina di cicilia (1-6), Cicilia (7-13), Bolognia (14-28), Melano (29-36); weights, exports and imports, coins current, exchange usages and ragguagli. One hand, no corrections. Box 21 is the detached marginal P(er) of line 22. Words split across lines: tor|na 5-6, cias|chuna 30-31, sa|nesi 33-34; sentences run on 12-13, 22-23, 27-28, 35-36. ONE NOTATION, as close to the ink as possible, applied throughout where the readers differed only in notation: (1) che is printed in full, never ch(e), because the e is written each time; (2) elisions and proclitics written joined stay joined: el, cholaltro, tuttuno, dellariento, luno, dinperiali; only the doubled initial after che is divided (che llo), as on earlier leaves; (3) signs are kept as signs and not expanded: c° (no p(er) is written), ff, s, d, 1/2; suspended words take round brackets: onc(ie), bracc(ia); (4) the nasal bar supplies the second n: pan(n)i, ton(n)ina, fan(n)o, ffan(n)o, no(n); i(n) between two figures; (5) enlarged entry initials are capitals, including the marginal P(er) of the exchange entries and the E of line 18; conjunctions inside the line are lower case; place names are lower case inside the line; (6) the 8-shaped ligature is printed di. Readings where neither reader is followed: Vendevisi (4), acciai(?) and mercie (12), and the unanimous once / tenpi, which the minim count makes oncie (5, 6, 27; onc(ie) 28) and tempi (34). Checks against Pegolotti (evidence only): Bologna corba = 3 staia of Florence there, 3 1/2 here; Messina mark = once 8 d 6 in Florence there, oncie 7 d 12 here; the figures of the notebook are kept as written."
+}

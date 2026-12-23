@@ -1,0 +1,100 @@
+{
+  "page": "020",
+  "reviewer": "gpt-6.3-astra",
+  "changes": [
+    {
+      "n": 3,
+      "old": "q(u)inttar(?) torna a barzalona di chose no(n) manchino avendo(?) 5 p(er) c(ent)o Rove 17 lb 12",
+      "new": "q(u)inttar(e) torna a barzalona di chose no(n) manchino avendo 5 p(er) c(ent)o Rove 17 lb 12",
+      "conf": 0.91,
+      "why": "The two uprights under one bar are distinct, as in q(u)intt(are) at 012:4,12. The small a and crossed descending terminal match the suspensions q(u)intar(e) at 017:10,12. In avendo the tall loop with a right bowl is the medial v of sonvi (19) and provigione (22), followed by e, two minims and do. Compare HAND §2.5."
+    },
+    {
+      "n": 7,
+      "old": "Lo c(ent)o di pesi non(n)e charati ma fassi 1/4 o 1/2 o 3/4 e cientinai di pesi j° sintende ciento dam[...]",
+      "new": "Lo c(ent)o di pesi non(n)e charati ma fassi 1/4 o 1/2 o 3/4 e cientinai di pesi j° sintende ciento dan(ar)i(?)",
+      "conf": 0.83,
+      "why": "After d the bowl and three short strokes give a + n. The raised hook on the long returning final stroke matches dan(ar)i at 039:35,40 and the two examples at 019:13–14 (HAND §6). The abbreviation is much clearer than its expansion in this weight context, hence (?)."
+    },
+    {
+      "n": 10,
+      "old": "La pezza del salmastro(?) e chan(n)e 3(?) 1/2 di barzalona",
+      "new": "La pezza del salmastro(?) e chan(n)e 3 1/2 di barzalona",
+      "conf": 0.96,
+      "why": "The long horizontal head breaks twice into a tail that drops and sweeps right, as in 30 on 24 and the 3 before p(er) on 31. The short ticks on either side of the next rule give the half. The whole figure is secure."
+    },
+    {
+      "n": 14,
+      "old": "Oro ariento pietre preziose no(n) paghano diritto niuno(?) a domascho dentrata e dusita",
+      "new": "Oro ariento pietre preziose no(n) paghano diritto niuno a domascho dentrata e dusita",
+      "conf": 0.96,
+      "why": "Three minims (ni), tall loop and right bowl (u), then n and o. The same u-no sequence follows the capital N and i of Niuno at 062:31. There is no separate left bowl for d."
+    },
+    {
+      "n": 17,
+      "old": "Paghano a domascho le robe dentrata 3 1/2 p(er) c(ent)o e p(er) sufella(?) del moro(?) e del xp(ist)iano",
+      "new": "Paghano a domascho le robe dentrata 3 1/2 p(er) c(ent)o e p(er) sufella(?) del moro e del xp(ist)iano",
+      "conf": 0.94,
+      "why": "After del there are three m strokes before the round o, a low forked r and a separate closed final o. Compare the parallel charge before xp(ist)iano on 31. The initial m rules out the concordance suggestion oro."
+    },
+    {
+      "n": 19,
+      "old": "dr 2 p(er) pan(n)o e sonvi le spese chomuni dopelche(?) a uno(?) lachomanda(?) da 8 p(er) c(ent)o",
+      "new": "dr 2 p(er) pan(n)o e sonvi le spese chomuni dopelche(?) a uno lachomanda(?) da 8 p(er) c(ent)o",
+      "conf": 0.9,
+      "why": "The small a runs into a tall loop with its own right bowl, two low strokes and a final o. The entire group recurs in a uno francho at 041:34,36 and a uno reale at 046:26. This settles the group even though the surrounding phrase remains difficult."
+    },
+    {
+      "n": 21,
+      "old": "Pan(n)o uno di chatalogna a di spesa da baruti a domascho infino venduto no(n) chon",
+      "new": "Pan(n)o uno di chatalognia a di spesa da baruti a domascho infino venduto no(n) chon",
+      "conf": 0.96,
+      "why": "Beyond the closed descending g loop there are three distinct short downstrokes before the bowl of a. They give n + i as in chatalognia at 019:29 and 023:34 (HAND §2.9)."
+    },
+    {
+      "n": 31,
+      "old": "di(?) chonpera pagha 3 p(er) [...]liaio(?) p(er) sufolle(?) di more(?) di xp(ist)iano 8 dr p(er) vettura",
+      "new": "si chonpera pagha 3 p(er) migliaio p(er) sufolle(?) di more(?) di xp(ist)iano 8 dr p(er) vettura",
+      "conf": 0.95,
+      "why": "The initial round sign has a bar projecting left across its middle and a separate i, exactly as in si at 045:14 and sichurta at 014:18. Compare the uncrossed di immediately below. After 3 p(er), the little eye and deep narrow return are the initial m of minute in the HAND crops 021:37 and 035:64. One minim then leads to the low g, tall l and -iaio of migliaio at 025:13. The brokerage reads 3 per thousand."
+    },
+    {
+      "n": 33,
+      "old": "p(er) chapo p(er) spese chomune fan(n)o gli(?) achomandatori(?) 2 1/4 p(er) c(ent)o",
+      "new": "p(er) chapo p(er) spese chomune fan(n)o gli achomandatori 2 1/4 p(er) c(ent)o",
+      "conf": 0.9,
+      "why": "A faint low oval hangs from the entry into a looped l, then comes one minim. Compare -gli- in migliaio on 31 and the same gli a- sequence at 028:91. The next bowl and stem are a, followed by one c tick and a long-tailed h. The sequence achomanda- recurs on 19, and -tori ends in a descending i."
+    },
+    {
+      "n": 34,
+      "old": "Il merchatante pagha dusita di domascho al chomune del soldo(?) dr 2 p(er) testa",
+      "new": "Il merchatante pagha dusita di domascho al chomune del soldo dr 2 p(er) testa",
+      "conf": 0.94,
+      "why": "Long s, round o and a full-height looped l precede the three-lobed do ligature of tando (22) and pondo (28–29). No t, nasal bar or further minims appear. The written form is clear even if the intended title is uncertain."
+    },
+    {
+      "n": 35,
+      "old": "Lo 1/2 nollo . che a baruti si pagha si ragiona dr 12 di barzalona . lo . dr delste(?)",
+      "new": "Lo 1/2 nollo . che a baruti si pagha si ragiona dr 12 di barzalona . lo . dr del re",
+      "conf": 0.97,
+      "why": "Compare del re at 049:30 and 046:3, also dello re at 045:19. After the l a new stroke enters from the left across a hooked upright with a small right shoulder and curved foot, the majuscule-form initial r of HAND §2.4, followed by e and its exit dash. The o and long descending first shaft of loste on 23 and 32 are absent."
+    }
+  ],
+  "checked": [
+    "L2–4. The figures are 100, 12 and 50 dr. Thus 12 × 50 = 600 and the 1/6 on 4 gives 100 pesi. The hooked dr is left unexpanded. The weight fits the pesi di diremi of LEXICON §5.3, and 052:2–3,14 names daremo/daremi in Damascus. Both sides of the exchange on 35 use the same sign.",
+    "L3–4,11–12. At 26 lb to the Barcelona rova (005:5), 17 rove 12 lb = 454 lb, or 4.54 lb per ruotolo, close to the stated 4 1/2. At 12 ounces per pound, 4 1/2 × 12 / 6 = 9 oncie as on 4. Uno has a sweeping initial ending in a bowl and only n-o after it, compare una on 6 and uno on 21.",
+    "L5–8. The open arch of staggio(?) comes down into a separate short stem, unlike the looped s in both saggi here and saggio at 041:8,11. Keep the possible st ligature despite the sense. The figures read 24 charati, 70 saggi, 100 pesi and 6 2/3 saggi per ounce of the mark. That gives 1680 / 160 = 10 1/2 ounces. L8 has joined 10 and a stepped 3 below the bar, like 2/3 on 5 and 12 and 1/3 on 30. Retain 10 1/3.",
+    "L7. The nasal bar over non(n)e, the sequence 1/4 o 1/2 o 3/4, and j° are visible. Cientinai ends in a long falling i directly before di, with no final o as in cientinaio on 4.",
+    "L9–10. Piccho has three short strokes between p and h, then only o. The length reads 2 4/5, with a barred loop above an open 5. The compressed group after salma- leaves salmastro(?) doubtful.",
+    "L11–12. After che the round bowl and four short strokes ending in a tongued e fit oncie(?) as on 5. Anne would need an extra stem. Compare che oncie at 031:23 and 041:12. Both percentages look like open-headed 5s, as on 3 and 13. The two results are 4 1/2 and 4 2/3 lb, with the latter fraction detached in 12. The different results do not settle either rate.",
+    "L13–15. The tare is 5 per hundred. Inetto(?) has a looped I, two minims, e, barred tt and o. The two minims allow ci as well as n, so Icietto(?) in the sense of an exception remains possible (compare ecietto at 059:15 and eccietto at 014:14). L15 has 1/5 with an open denominator, implying 120 Damascus ruotoli for the larger quintal.",
+    "L17–19,31. Entry reads 3 1/2 per hundred, 5 dr per bale, 3/4 dr per bale, 2 dr per cloth and 8 per hundred. Sufella(?) and sufolle(?) share long s, crossed f and twin l loops but the vowels differ. More(?) ends with an e tongue and the middle strokes are less clear than in moro. L31 has a two-loop 8 followed by dr.",
+    "L18–19,28. Mosiritto(?) has a darkened bowl and double t, musireto(?) a run of minims and single t. Keep both forms and the uncertain division de loghatore(?). The p of dopelche(?) has a stroke through the descender, possibly p(er), but the division is unclear. Lachomanda(?) shares its stem with 33. The upward terminal after a is ambiguous.",
+    "L20–25. The personal charges are 10 and 1 dr, totaling 11. Infino has a crossed f. Chon | tando has the final do ligature, compare 011:25–26. The cloth cost is 20 dr per piece. Beirut has 1 1/2 dr per cloth, 2 dr per bale, carriage 25 i(n) 30 charati with barred i, and dr j° per bale. These charges have different bases.",
+    "L23,25–27,32,34. Affan(n)o and affano both open with a and crossed ff. The nasal bar is visible on 23 alone. Both loste forms start with a tall l. Merchatante ends in t and tongued e twice. Dellusita in the heading has two full l loops.",
+    "L27–30. The raised ticks on three q(uintar)i signs differ from the ring of j°. The rates are j°, dr 1 1/2 and d 1/2 per quintal. Legham[.](?) has the gh loop and extra strokes after the a, ending in a dash with no secure final vowel. Both dan(?) forms have a baseline dash, as distinguished in HAND §6 from the hook on 7.",
+    "L28–30. The two rates per pondo are 1/2 and 1/4 dr, together 3/4. The Damascus and consular figures read 2 and 6 1/3 per hundred. The 6 has a rising arc and low bowl, the 3 two bends.",
+    "L32–35. The damaged first digit of 20 has the foot of the final 2 on 32 and no closed 4 loop. The host charge is dr 2 per chapo, with no nasal strokes before p. Common expenses read 2 1/4 per hundred, then dr 2 per testa. L35 has a tick above and below the rule for 1/2 and a plain 1 followed by 2 in dr 12."
+  ],
+  "note": "The two main recoveries are si chonpera ... 3 p(er) migliaio (31) and del re (35). No numerical value was emended. The mark-ounce discrepancy on 8 and the two identical tare rates with different yields on 11–12 remain in the text."
+}

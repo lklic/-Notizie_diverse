@@ -1,0 +1,100 @@
+{
+  "page": "001",
+  "adjudicator": "fable-5.2",
+  "lines": [
+    {
+      "n": 1,
+      "text": "1409(?) p(er) Comodo di Ritrovare questo Libro",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": ["1409(?)", "14c19(?)"],
+          "chosen": "1409(?)",
+          "why": "Ink: tall slanted '1', tall '4', then an x-height open bowl ('c' with a blob terminal) joined from its foot by a hairline to a short right-hand downstroke whose top hooks back to the left, then '9' with a tail running into the underline. The right-hand stroke is only x-height and hooked, whereas the certain '1' at the start is a tall plain stroke with no hook; and the 9's own bowl is built the same way (c-curve + right stroke). So bowl + stroke are best taken as one glyph, a wide zero left open at the top = 1409. R1's description of the strokes is accurate, but 'c1' as two characters gives a five-sign number with two differently made 1s. Kept (?) because the zero is abnormally wide (about twice the 9's bowl): '14019' remains possible, '1419' (bowl as a stray stroke) unlikely."
+        },
+        {
+          "options": ["p(er)", "p(er)(?)"],
+          "chosen": "p(er)",
+          "why": "Two slanted strokes meeting at the foot, crossed by a looped horizontal: the ordinary later-cursive per-sign (p with crossed descender). The identical sign opens line 4, and in both places the syntax requires 'per' ('per Comodo di Ritrovare', 'raccolte da ... per l'Esercizio'). A mere reference mark would leave line 4 without its preposition."
+        }
+      ],
+      "flag": "Number is underlined with a flourish that starts in a hook to its left; taken with 'per Comodo di Ritrovare questo Libro' it reads as an archive/inventory number rather than a year. Lines 1-2 are an archival note distinct from the title in lines 3-6."
+    },
+    {
+      "n": 2,
+      "text": "Libro N: 22. Spogliato",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["N(?):", "N:"],
+          "chosen": "N:",
+          "why": "Two tall slanted stems tied by a rising hairline that ends in a raised hook at top right, followed by two clear dots: cursive N with flourish and colon = N(umer)o. The stems carry no bowl or foot that would make 'H' or 'ff', and 'Libro N: 22' is the expected formula. Written as seen, unexpanded."
+        },
+        {
+          "options": ["22.", "22"],
+          "chosen": "22.",
+          "why": "A short dash-shaped point in the same dark ink sits on the baseline immediately after the foot of the second 2; it has the same shape as the two dots of the colon after N, so it is punctuation, not a speck."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Notizie diverse raccolte da Stoldo Frescobaldi",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Confirmed letter by letter. The ink has 'raccolte da Stoldo Frescobaldi / p(er) l'Esercizio', not 'raccolte nell'esercizio' as the library catalogue title gives it."
+    },
+    {
+      "n": 4,
+      "text": "p(er) l'Esercizio della Mercatura circa i generi,",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["p(er)", "p(er)(?)"],
+          "chosen": "p(er)",
+          "why": "Same looped crossed sign as in line 1, standing in the margin just left of the line box; the sentence needs the preposition here (see line 1)."
+        }
+      ],
+      "flag": "The per-sign lies outside the line box, to the left. A binding slip crosses the line between 'Mercatura' and 'circa'; no text is lost."
+    },
+    {
+      "n": 5,
+      "text": "pesi, misure, valore, e Ragguagli da(?) una Piazza",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": ["Valore", "valore"],
+          "chosen": "valore",
+          "why": "The v has an x-height body with only its right arm raised as a hairline; the true capitals on the leaf (R of Ragguagli, P of Piazza, M, E) are distinct majuscule forms. The parallel nouns pesi, misure, generi are lower-case too."
+        }
+      ],
+      "flag": "Both readers have 'da(?)' and I keep it: after the looped d a dense squarish blot of exactly x-height covers one letter, and a pale arc (wiped ink, or the loop of a deleted second d) follows before 'una'. The connecting stroke from the d runs into the blot, so a flooded 'a' is the likeliest; \"d'una\" with a cancelled letter cannot be excluded. The sense is the same."
+    },
+    {
+      "n": 6,
+      "text": "all'Altra",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": ["all'Altra", "all'altra"],
+          "chosen": "all'Altra",
+          "why": "The a after the apostrophe has the minuscule shape but is about one and a half times the height of the two other a's in the line: an enlarged a serving as capital, in a hand that capitalises freely (Comodo, Ritrovare, Piazza). Case only; the letters are not in doubt."
+        },
+        {
+          "options": ["Altra.", "altra"],
+          "chosen": "Altra",
+          "why": "The final a runs out into a long terminal dash. The dot standing some way beyond the end of that dash looks like the specks found elsewhere in the blank parchment of this leaf, so no full stop is printed."
+        }
+      ],
+      "flag": "Line ends in a long flourish dash; a dot after it may be a full stop or a speck. Rest of the leaf is blank."
+    }
+  ],
+  "hand_notes": "This leaf is NOT in Stoldo's mercantesca: it is a later archival italic hand (title and shelf note on the cover). Forms: round uncial d whose ascender loops back to the left over the preceding letters (da, di, Stoldo, della, Frescobaldi); long s inside words (questo, Esercizio, pesi, misure, Frescobaldi) and a large flourished round S initially (Spogliato, Stoldo); z with descender (Notizie, Esercizio), two different z forms in Piazza; a built from a c-curve plus a separate right stroke, and the bowls of 9 and 0 built the same way (0 may be left open at the top); 1 a tall plain slanted stroke; 2 with looped head and flat foot; 'per' as two slanted strokes meeting at the foot crossed by a looped bar; N with raised flourish + colon for numero; apostrophes and commas used in the modern way; capitals given freely to nouns and even to a verb (Ritrovare), capital A as an enlarged minuscule a; punctuation points are short dashes. None of this should be carried over to the 15th-century hand of the notebook itself.",
+  "page_note": "Front cover/first leaf: six lines in a later hand, the rest blank (stains, sewing holes, two binding slips). Lines 1-2 are an archival note ('1409(?) per Comodo di Ritrovare questo Libro / Libro N: 22. Spogliato'); lines 3-6 are the descriptive title. The catalogue dates this title to the early 16th century; apostrophes, commas and letterforms look later to me (17th-18th c.), which I cannot prove from this leaf alone. Notation settled for the leaf: the looped crossed sign is written p(er) in both places, without (?); 'N:' is left unexpanded as written; long s is rendered s; capitals follow the form and size of the letter on the page (valore lower-case, Altra capital); punctuation is given only where ink is clearly a point (the dash-point after 22, the commas), so no final stop after 'Altra'. Only one real difference of reading existed between the readers, the number in line 1. Remaining doubts: the third sign of that number (1409, less likely 14019) and the blotted letter in 'da una'."
+}

@@ -1,0 +1,1189 @@
+{
+ "page": "054",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 41,
+  "mean_agreement": 0.924,
+  "lines_identical": 16,
+  "n_diffs": 41
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Seghue(?) fiere de paesi",
+    "fable": "+ Seghue fiere di paesi"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The opening S has two loops. The group after e may also be gh followed by n.",
+    "fable": "heading; 'gh' = round bowl + h; 'paesi' with a that looks like o+minim"
+   },
+   "htr": "⁊ dechue fiere de poiesi",
+   "agreement": 0.957,
+   "diffs": [
+    {
+     "astra": "de",
+     "fable": "di"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L01_d1.jpg",
+     "astra": "de",
+     "fable": "di"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "A monpolieri(?) sono tre fiere che vi gittono grande charestia e simile avignione",
+    "fable": "A monpolieri sono tre fiere ch(e) vi gittono(?) grande charestia e simile avignione"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The final stroke of the place name runs into the double l below. Compare vi gittono at 6.",
+    "fable": "large initial A; 'gittono': two minims after g before tt (giittono/ghuittono possible); 'avignione' minim count uncertain"
+   },
+   "htr": "⁊ monpolirui sono trie fiore chȩdoiguittomo grane chorestia effimile aingniona",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "La fiera de lla pentichosta q(u)esta e lla mighore(?) e dura 8 d(i) inanzi(?) e d(i) 8 poi",
+    "fable": "La fiera della pentichosta q(u)esta ellamghore(?) e dura 8 dì inanzi e dì 8 poi"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The group after m in mighore is very close, possibly maghore. Both figures are 8.",
+    "fable": "'ellamghore' written as one group, = è lla ma(g)ghore, the a of 'ma' apparently omitted; alt 'ella maghore'"
+   },
+   "htr": "S arfiara dei llapcurtichosta ꝗesroi ellcunngliore eaira s d Ananꝵ eq s poi",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "de lla",
+     "fable": "della"
+    },
+    {
+     "astra": "e lla mighore(?)",
+     "fable": "ellamghore(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L03_d1.jpg",
+     "astra": "de lla",
+     "fable": "della"
+    },
+    {
+     "file": "work/disputes/054/L03_d2.jpg",
+     "astra": "e lla mighore(?)",
+     "fable": "ellamghore(?)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "La fiera di nostra do(n)na di settembre e dura 8 di",
+    "fable": "La fiera di nostra don(n)a di settenbre e dura 8 dì"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The initial L lies just to the left of the box and is visible in the crop.",
+    "fable": "'dona' with abbreviation stroke"
+   },
+   "htr": "afiara dinosna donã asottanbie caira s a",
+   "agreement": 0.979,
+   "diffs": [
+    {
+     "astra": "settembre",
+     "fable": "settenbre"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L04_d1.jpg",
+     "astra": "settembre",
+     "fable": "settenbre"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "La fiera dog(n)i(?) santi a d(i) p(rim)o di novembre",
+    "fable": "La fiera dongni santi a dì p(rim)o di novenbre"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "A horizontal stroke spans the middle of dogni. Looped p with raised o after the day sign.",
+    "fable": "'dongni' with stroke over (d'ongni); 'p' with superscript o = p(rim)o"
+   },
+   "htr": "Lafinra dogĩ sointi ach ye dinourambir",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "dog(n)i(?)",
+     "fable": "dongni"
+    },
+    {
+     "astra": "novembre",
+     "fable": "novenbre"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L05_d1.jpg",
+     "astra": "dog(n)i(?)",
+     "fable": "dongni"
+    },
+    {
+     "file": "work/disputes/054/L05_d2.jpg",
+     "astra": "novembre",
+     "fable": "novenbre"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "Queste fiere vi gittono grande charestia chomincia(?) la charestia 15 d(i)",
+    "fable": "Queste fiere vi gittono grande charestia chomincia(?) la charestia 15 dì"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The g of grande is heavily inked over. The number continues in sense with 7.",
+    "fable": "ink blot before 'grande'; 'chomincia' minim count unclear (looks like chomunna); sentence continues on line 7"
+   },
+   "htr": "Queste fine uigittono grande houestia chominna lachoresna s q",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "inanzi(?) e dura 8 d(i) poi",
+    "fable": "inanzi e dura 8 dì poi"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The last letters of the first word loop back under the line.",
+    "fable": "continuation of line 6"
+   },
+   "htr": "oy nangi e duua s qͥ xey",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "Gittavi larghezza p(er) parigi p(er) q(u)elli vi portano li pa(n)ni che vi voglono(?)",
+    "fable": "Gittavi larghezza p(er) parigi p(er) q(ue)lli vi portano li pan(n)i ch(e) vi voghono"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "No distinct i between l and o in the last word. The first p sign recurs before quelli.",
+    "fable": "'voghono' = vogliono; continues on line 9"
+   },
+   "htr": "sittani augheia ꝑ panigi ꝑ ꝗell uiportano liponi cha uiuocliono",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "voglono(?)",
+     "fable": "voghono"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L08_d1.jpg",
+     "astra": "voglono(?)",
+     "fable": "voghono"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "Rimettere li loro danari di pa(n)ni venduti",
+    "fable": "Rimettere li loro danari di pan(n)i venduti"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.82
+   },
+   "notes": {
+    "fable": "continuation of line 8"
+   },
+   "htr": "dunritare liloro donam depani uandirti",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "A parigi sono due fiere q(u)ella dellanditta(?) ch(e) e p(er) san giova(n)ni di giugnio(?)",
+    "fable": "A parigi sono due fiere q(ue)lla dellanditto(?) ch(e) è p(er) san giovan(n)i di giugnio"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Possibly de llanditta. The short e following ch may belong to che. The last group is compressed with a stroke above.",
+    "fable": "'dellanditto' = the Lendit fair; final letter could be -a (dellanditta)"
+   },
+   "htr": "pouugi dono due fiare ꝗalla collanaittã che ꝑsangiodam dqugnio",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "dellanditta(?)",
+     "fable": "dellanditto(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L10_d1.jpg",
+     "astra": "dellanditta(?)",
+     "fable": "dellanditto(?)"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "chomincia(?) a mezzo giugno e dura tutto il mese e gittavi charestia",
+    "fable": "chomincia(?) di mezzo giugnio e dura tutto il mese e gittavi charestia"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The last a trails into box 12.",
+    "fable": "'chomincia' minims unclear; again two minims after g in 'gittavi'; long flourish after 'charestia'; continues on line 13"
+   },
+   "htr": "hominna amago quenno adinia tutto iliese equettain choiuascia",
+   "agreement": 0.968,
+   "diffs": [
+    {
+     "astra": "a",
+     "fable": "di"
+    },
+    {
+     "astra": "giugno",
+     "fable": "giugnio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L11_d1.jpg",
+     "astra": "a",
+     "fable": "di"
+    },
+    {
+     "file": "work/disputes/054/L11_d2.jpg",
+     "astra": "giugno",
+     "fable": "giugnio"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "No separate text. This is the end of the flourish from charestia in 11.",
+    "fable": "no text: fragment box holds only the end of the flourish after 'charestia' of line 11"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "p(er) ongni parte",
+    "fable": "p(er) ongni parte"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "continuation of line 11"
+   },
+   "htr": "ꝑ ongnii parte",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "L altra fiera si chomincia(?) p(er) santo andrea ch(e) e a lusita(?) di novembre",
+    "fable": "L'altra fiera si chomincia p(er) santo andrea ch(e) è alusita di novenbre(?)"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The group after al looks like usita, possibly uscita. As in 10 the e after ch may be part of che.",
+    "fable": "'alusita' = all'uscita; 'novenbre'/'novembre' minim count unsure"
+   },
+   "htr": "altia fiara sichominna ꝑsainto andiea he alisssita dinounmbue",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "L altra",
+     "fable": "L'altra"
+    },
+    {
+     "astra": "a lusita(?)",
+     "fable": "alusita"
+    },
+    {
+     "astra": "novembre",
+     "fable": "novenbre(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L14_d1.jpg",
+     "astra": "L altra",
+     "fable": "L'altra"
+    },
+    {
+     "file": "work/disputes/054/L14_d2.jpg",
+     "astra": "a lusita(?)",
+     "fable": "alusita"
+    },
+    {
+     "file": "work/disputes/054/L14_d3.jpg",
+     "astra": "novembre",
+     "fable": "novenbre(?)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "e dura la charestia fino allo natale",
+    "fable": "e dura la charestia fino allo natale"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "e dara lachinsna fino allonatale",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "Q(u)este due fiere vi fa(n)no grande charestia",
+    "fable": "Q(ue)ste due fiere vi fan(n)o grande charestia"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "quste due fiore uifomõ grande chorucistia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Sonvi due altre fiere Non fa(n)no vareta(?) que(?) danari",
+    "fable": "Sonvi due altre fiere Non fan(n)o noveta(?) que(?) danari"
+   },
+   "conf": {
+    "astra": 0.67,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "After Non fanno the first group looks like vareta or varieta, the next like que. The final word is clearer.",
+    "fable": "hardest line: 'noveta' could be 'novita' or 'vareta/varieta'; next short word 'que', 'qua' or 'qui'"
+   },
+   "htr": "Sonui dun altee fiare Non fanõ uirtu que doinaez",
+   "agreement": 0.958,
+   "diffs": [
+    {
+     "astra": "vareta(?)",
+     "fable": "noveta(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L17_d1.jpg",
+     "astra": "vareta(?)",
+     "fable": "noveta(?)"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "A bruggia e una ffiera di marzo e gittavi grande charestia / e al giugnio(?)",
+    "fable": "A brugga è una ffiera di marzo e gittavi grande charestia / e al giugnio"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Two joined shafts at the start of ffiera. The final month has two descending g forms.",
+    "fable": "'vna'; 'marzo' with large-tailed z (not maggio); slash before 'e al giugnio'; continues on line 19"
+   },
+   "htr": "⁊biugqia E una ffiaro amcryo Ecgiattain grande ꝯouastia, ealignigno",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "bruggia",
+     "fable": "brugga"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L18_d1.jpg",
+     "astra": "bruggia",
+     "fable": "brugga"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "e al dicembre p(er) spacciamento(?) di navi(?)",
+    "fable": "e al dicenbre p(er) spacciamento(?) di natale //"
+   },
+   "conf": {
+    "astra": 0.74,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The middle of the long word is crowded. The penultimate letter of the last word has a high loop like the v in giovanni. Two closing oblique strokes.",
+    "fable": "'spacciamento' uncertain: long s + pa + three minims (last dotted) + amento; alt 'sparmiamento' or 'pagamento' (no g descender seen); closing double slash"
+   },
+   "htr": "ealdincnbre ꝑsparniamanto a nolloy /",
+   "agreement": 0.895,
+   "diffs": [
+    {
+     "astra": "dicembre",
+     "fable": "dicenbre"
+    },
+    {
+     "astra": "navi(?)",
+     "fable": "natale //"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L19_d1.jpg",
+     "astra": "dicembre",
+     "fable": "dicenbre"
+    },
+    {
+     "file": "work/disputes/054/L19_d2.jpg",
+     "astra": "navi(?)",
+     "fable": "natale //"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Three small marks in the far right margin. No clear text, possibly offset ink.",
+    "fable": "no text: fragment box at right margin holds only ink specks / offset"
+   },
+   "htr": "1",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "Prezi(?) d(i) drappi [...] d(i) firenze an(n)o 1454(?)",
+    "fable": "Pregi di drappi br[...](?) di firenze — an(n)o 1434"
+   },
+   "conf": {
+    "astra": 0.58,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The short group after drappi has a tall loop and a trailing stroke. In the date the second and fourth digits have similar loops, the third is shaped like an S, possibly 3.",
+    "fable": "heading of the table, darker ink, different hand; after 'drappi' an abbreviated word (tall b/l-like letter with cross stroke + r/v + wavy stroke) unresolved: 'br(...)', 'bro(chati)' or 'lav(orati)'; year: 2nd and 4th digits are the same looped 4; alt 1439"
+   },
+   "htr": "Iongi d drappr bire di fucinge omo lepsco",
+   "agreement": 0.877,
+   "diffs": [
+    {
+     "astra": "Prezi(?)",
+     "fable": "Pregi"
+    },
+    {
+     "astra": "[...]",
+     "fable": "br[...](?)"
+    },
+    {
+     "astra": "",
+     "fable": "—"
+    },
+    {
+     "astra": "1454(?)",
+     "fable": "1434"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L21_d1.jpg",
+     "astra": "Prezi(?)",
+     "fable": "Pregi"
+    },
+    {
+     "file": "work/disputes/054/L21_d2.jpg",
+     "astra": "[...]",
+     "fable": "br[...](?)"
+    },
+    {
+     "file": "work/disputes/054/L21_d3.jpg",
+     "astra": "",
+     "fable": "—"
+    },
+    {
+     "file": "work/disputes/054/L21_d4.jpg",
+     "astra": "1454(?)",
+     "fable": "1434"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "Zetani rasi(?) chermisi(?) lb a d(anar)i f 13 al tempo duno an(n)o f 14(?) 1/2",
+    "fable": "Zetani rasi chermisi lb a d(anar)i f 13 al tenpo d'uno an(n)o f 14 1/2"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The second price has a looped 4 with a cross stroke, possibly 9. The half sign is one short upright on either side of a horizontal bar, as in 24, 25 and 38.",
+    "fable": "cash and credit price both in this box; 1/2 written as a ÷-like sign; 4 is the looped 9-like form (alt 19 1/2 excluded by cash price 13)"
+   },
+   "htr": "qitoni Rosi chirmise libt odas si e oltempo dmo ono s iq",
+   "agreement": 0.984,
+   "diffs": [
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L22_d1.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Zetani rasi neri lb a d(anar)i f 5 al tempo",
+    "fable": "Zetani rasi neri lb a d(anar)i f 5 al tenpo"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The second price is in 24.",
+    "fable": "credit price is in box 24"
+   },
+   "htr": "i⁊ tom ctasi nori lia ade si i altauye",
+   "agreement": 0.976,
+   "diffs": [
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L23_d1.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "f 5 1/2",
+    "fable": "f 5 1/2"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "Right column of 23.",
+    "fable": "credit price of line 23; 1/2 as ÷-like sign"
+   },
+   "htr": "4",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Zetani rasi alessandrini lb a d(anar)i f 6 1/2 al tempo",
+    "fable": "Zetani rasi alesandrini lb a d(anar)i f 6 1/2 al tenpo"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The final numeral is in 26. The f before it is visible outside the numbered boxes.",
+    "fable": "1/2 as ÷-like sign; credit price 'f 7 —' at right, see box 26"
+   },
+   "htr": "Setan tosi ali fandimicla ado fi õ eͥ altempo",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L25_d1.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "7",
+    "fable": "f 7"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Right column of 25, f 7 with the f to the left of this fragment.",
+    "fable": "fragment: the rule sits at the foot of the 7 of the credit price of line 25 ('f 7' followed by a long dash); the f lies left of the box"
+   },
+   "htr": "7",
+   "agreement": 0.5,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "f"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L26_d1.jpg",
+     "astra": "",
+     "fable": "f"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "Vellutato piano cremisi(?) bra(ccia) a d(anar)i f 3 al tempo",
+    "fable": "Vellutato piano v(er)migli(?) bra a d(anar)i f 3 al tenpo"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Possibly chermisi. The second price f 3 1/3 is divided among 28–30, with f just outside those boxes.",
+    "fable": "'v(er)migli' abbreviated, ending unclear; 'bra' with stroke = br(acci)a/br(accio); digit is the zigzag form = 3 (alt 2); credit price split over boxes 29, 28, 30"
+   },
+   "htr": "ui liutcto piono cremusb̃ta epa ei ÷ altampo",
+   "agreement": 0.88,
+   "diffs": [
+    {
+     "astra": "cremisi(?) bra(ccia)",
+     "fable": "v(er)migli(?) bra"
+    },
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L27_d1.jpg",
+     "astra": "cremisi(?) bra(ccia)",
+     "fable": "v(er)migli(?) bra"
+    },
+    {
+     "file": "work/disputes/054/L27_d2.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "1",
+    "fable": "1"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Numerator in the right column of 27. The whole number is in 29 and the denominator in 30.",
+    "fable": "fragment: numerator and bar of the fraction in the credit price of line 27; whole price reads 'f 3 1/3(?)'"
+   },
+   "htr": "2",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "3",
+    "fable": "f 3"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Whole number in the right column of 27, before the fraction in 28 and 30.",
+    "fable": "fragment: main digit (zigzag 3, alt 2) of the credit price of line 27; the f lies left of the box; whole price 'f 3 1/3(?)'"
+   },
+   "htr": "n",
+   "agreement": 0.5,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "f"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L29_d1.jpg",
+     "astra": "",
+     "fable": "f"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "3",
+    "fable": "3(?)"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Denominator in the right column of 27, under the 1 in 28.",
+    "fable": "fragment: denominator of the fraction in the credit price of line 27, zigzag glyph with tail: 1/3, alt 1/2 (but this scribe writes 1/2 elsewhere as a ÷ sign)"
+   },
+   "htr": "7",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Vellutato piano alessandrino bra(ccia) a d(anar)i f 1 3/4(?) al tempo",
+    "fable": "Vellutato piano alesandrino bra a d(anar)i f 1 3/4 al tenpo"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The lower digit touches the fraction bar and resembles the 4 in 40. The second price is in 32–33.",
+    "fable": "fraction: 3 over a hooked bar over a 4-like glyph; credit price in boxes 32-33"
+   },
+   "htr": "uellutato piano ali sandemo b̃iõ ats fi I alteinio",
+   "agreement": 0.956,
+   "diffs": [
+    {
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L31_d1.jpg",
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "file": "work/disputes/054/L31_d2.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "f",
+    "fable": "f"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Florin sign in the right column of 31, followed by 33.",
+    "fable": "fragment: the f of the credit price of line 31 ('f 2 —')"
+   },
+   "htr": "h",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "2",
+    "fable": "2"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "Amount after 32 in the right column of 31. The lower 3 belongs to the next row.",
+    "fable": "fragment: the 2 (simple z form) and dash of the credit price of line 31; the rule runs on towards the fraction of the next row"
+   },
+   "htr": "2",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "Vellutato piano nero bra(ccia) a d(anar)i f 1 1/3 al tempo",
+    "fable": "Vellutato piano nero bra a d(anar)i f 1 1/3(?) al tenpo"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.58
+   },
+   "notes": {
+    "astra": "The first fraction is faint. The second price reads f 1 3/5 in the column, with only the whole number boxed at 35.",
+    "fable": "denominator is the zigzag glyph: 1/3 or 1/2; credit price see box 35"
+   },
+   "htr": "oellutato piano nero br̃ adi si ta altanro",
+   "agreement": 0.949,
+   "diffs": [
+    {
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L34_d1.jpg",
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "file": "work/disputes/054/L34_d2.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "1",
+    "fable": "f 1 3/5(?)"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Whole number in the right column of 34. The f to its left and the fraction 3/5 to its right are outside the box.",
+    "fable": "fragment: the rule sits at the 1 of the credit price of line 34; f and fraction have no box of their own; fraction = zigzag 3 over bar over a 5-shaped glyph: 3/5, alt 2/3 or 3/4"
+   },
+   "htr": "8",
+   "agreement": 0.286,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "f"
+    },
+    {
+     "astra": "",
+     "fable": "3/5(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L35_d1.jpg",
+     "astra": "",
+     "fable": "f"
+    },
+    {
+     "file": "work/disputes/054/L35_d2.jpg",
+     "astra": "",
+     "fable": "3/5(?)"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "f 2",
+    "fable": "f 2"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Right column of 37, boxed before the corresponding text.",
+    "fable": "credit price of line 37, followed by a long dash"
+   },
+   "htr": "A2",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "Zetani vellutato nero bra(ccia) a d(anar)i f 1 3/4 al tempo",
+    "fable": "Zetani vellutato nero bra a d(anar)i f 1 3/4 al tenpo"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The second price is in 36. The initial letter has a long returning tail over the next line.",
+    "fable": "credit price is in box 36 (numbered before this line)"
+   },
+   "htr": "⁊etami uellactato noro bm̃ eye si le z̃ altempr",
+   "agreement": 0.95,
+   "diffs": [
+    {
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L37_d1.jpg",
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "file": "work/disputes/054/L37_d2.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "Domaschino(?) Nero bra(ccia) a d(anar)i f 1 1/2 al tempo",
+    "fable": "Domaschino nero bra a d(anar)i f 1 1/2 al tenpo"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Initial obscured by the tail from 37. The second price reads f 1 3/4 with only the fraction boxed in 39.",
+    "fable": "1/2 as ÷-like sign; credit price see box 39"
+   },
+   "htr": "omoschino Nero b̃ta adifi ⁊ alteno",
+   "agreement": 0.945,
+   "diffs": [
+    {
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L38_d1.jpg",
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "file": "work/disputes/054/L38_d2.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "3/4",
+    "fable": "f 1 3/4"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Fraction in the right column of 38. The preceding f 1 is visible to the left outside the box.",
+    "fable": "fragment: the rule sits under the denominator of the fraction in the credit price of line 38; 'f 1' and the numerator have no box of their own; 3 over hooked bar over 4-like glyph"
+   },
+   "htr": "",
+   "agreement": 0.5,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "f 1"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L39_d1.jpg",
+     "astra": "",
+     "fable": "f 1"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "readings": {
+    "astra": "Domaschino allessandrino bra(ccia) a d(anar)i f 1 3/4 al tempo",
+    "fable": "Domaschino allesandrino bra a d(anar)i f 1 3/4 al tenpo"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The colour has two l loops here. The second price is in 41.",
+    "fable": "credit price is in box 41"
+   },
+   "htr": "domessino allisemduno b̃ro ada fe iez hltrarie",
+   "agreement": 0.952,
+   "diffs": [
+    {
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/054/L40_d1.jpg",
+     "astra": "bra(ccia)",
+     "fable": "bra"
+    },
+    {
+     "file": "work/disputes/054/L40_d2.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "readings": {
+    "astra": "f 2",
+    "fable": "f 2"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Right column of 40.",
+    "fable": "credit price of line 40, followed by a long dash"
+   },
+   "htr": "7r",
+   "agreement": 1.0,
+   "diffs": []
+  }
+ ]
+}

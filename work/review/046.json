@@ -1,0 +1,68 @@
+{
+  "page": "046",
+  "reviewer": "gpt-6.3-astra",
+  "changes": [
+    {
+      "n": 12,
+      "old": "Vendevisi a lb sottili che tuttuna(?) chon q(u)ella d(i) gienova / e a chariche che torna [del: in g(ienov)a lb 384(?)] /",
+      "new": "Vendevisi a lb sottili che tuttuna chon q(u)ella d(i) gienova / e a chariche che torna [del: in g(ienov)a lb 384(?)] /",
+      "conf": 0.86,
+      "why": "Compare tuttuno cholaltro at 044:3 and tutt'uno chon quello at 045:32. The paired t strokes under one bar run into the same low medial u and n, here ending in a with a baseline tail. The first turn is thickened, but there is no intervening vowel or separate tall initial u as in una on L13."
+    },
+    {
+      "n": 17,
+      "old": "Charti vi si vendono a chassa di 16 lisime(?)",
+      "new": "Charti vi si vendono a chassa di 16 lisime",
+      "conf": 0.95,
+      "why": "The paper entry at 045:30 has the same word and count in reverse order, lisime 16. Both show a looped l resting on the line, i, a long unbarred s descending below it, then the short strokes of im and a final e with a high exit. The ink supports initial l even though the LEXICON parallel has risima."
+    },
+    {
+      "n": 21,
+      "old": "Vendevisi pan(n)i d(i) lana / mostivalieri(?) / celoni d(i) san filice d(i) montulivo /",
+      "new": "Vendevisi pan(n)i d(i) lana / mostivilieri(?) / celoni d(i) san filice d(i) montulivo /",
+      "conf": 0.77,
+      "why": "The low wave and its upcurled end together form v, as in mostivolieri at 049:17 and veli at 032:21. At 049:17 a separate round o follows the curl. Here only one short stroke lies between the curl and the tall l, as in Mostivilieri at 032:19. There is no separate bowl and stem for a as in valvi on L31. A reduced e is still possible, hence (?)."
+    },
+    {
+      "n": 22,
+      "old": "pan(n)i di villaggio(?) e daltre ragioni a pezza",
+      "new": "pan(n)i di villaggio e daltre ragioni a pezza",
+      "conf": 0.92,
+      "why": "After v and a short i there are two full-height adjoining l loops, as in villaroggia at 007:34. The a is followed by the paired descending g loops of bruggia on L29, then i and a closed o. Viaggio at 063:14 lacks both ascenders. The spelling is clear even though the cloth's origin is open."
+    },
+    {
+      "n": 25,
+      "old": "moneta che cchorrono(?) in que luoghi",
+      "new": "moneta che chorrono in que luoghi",
+      "conf": 0.92,
+      "why": "The join matches che chorrono at 045:25 and che chiovi at 050:4 and 050:10. The return of the first h rises into the open e and its shoulder. Only one hooked minim remains before the next h. Compare the two distinct ticks after e in che cchi at 036:19. There is no extra c or independent i."
+    },
+    {
+      "n": 28,
+      "old": "p(er) Cicilia(?) si chanbia tanti s chontro 6 tari che sono ff 1°",
+      "new": "p(er) Cicilia si chanbia tanti s chontro 6 tari che sono ff 1°",
+      "conf": 0.96,
+      "why": "The four low strokes in two pairs, tall looped l, short i and final a match cicilia immediately before si chanbia at 039:20 and 042:10. The Palermo and Sicily reckoning at 013:27–29 independently gives 30 tari for five florins, exactly 6 tari for ff 1° here."
+    },
+    {
+      "n": 33,
+      "old": "A Barzalona si vende a chantara che torna in gienova lb 128 i(n) 130",
+      "new": "A Barzalona si vende a chantara che torna in gienova lb 128(?) i(n) 130",
+      "conf": 0.79,
+      "why": "The last figure retains a closed lower eye favouring 8, but the upper eye is filled in and a hook projects to the right. Compare the clear stacked loops on L13 and L35. Following HAND §3 on blotted figures, keep 128 with a query. The 384 divided by 3 on L13 is a Montpellier weight and cannot independently fix the Barcelona lower limit."
+    }
+  ],
+  "checked": [
+    "L2–3, 7–9. The line breaks give pa|rigini and pa|ghamenti, both written in full elsewhere on this leaf. In che before vagliono the tick and loop with a long left return match L11. Both s 16 readings have a high arched 6. The short tick under the bar gives 12 1/2 p(er) c°, also supported by 8 écus for 9 francs at 049:3–4. A franc of 16 s at that premium gives 18 s.",
+    "L10–11. The two shafts of ff and the crossed t groups of pitetti recur at 033:26–27. The open 5 in 15 recurs alone, followed later by barred 4. At 15 grossi per franc, 5 for 4 francs gives 12 grossi each, the florin rate at 045:26–27. This favours applying the quote to the pitetti. The ink leaves its referent open.",
+    "L12–15. Keep [del: in g(ienov)a lb 384(?)] and the separate slash. The cancellation covers the tops of the figures, leaving the foot of 3, lower loop of 8 and oblique tail of 4. The clear repeat gives 384 lb for 3 chantare, or 128 each. The 12 of the light pound has a flat 2. Silk has 15 with the open 5, followed by o ppichola chosa piu.",
+    "L17–20. Charti opens with a large C and returning h. The case count is 16. Lavoransi a oncie 11 p(er) marcho has two plain strokes. Compare Lavoransi a legha at 049:14 for a possible fineness formula. The basis of the fineness scale is unstated. The next mark reads oncie 9 d 7, with unbarred 9, looped d and angular 7. Spun gold has libre 15.",
+    "L21. The slash follows montulivo. The stretch san filice d(i) montulivo has no internal divider. The two low strokes between t and l support u. The number of places intended is unresolved.",
+    "L26–27. The crossed t and single tall l give questo tale. Uno reale is reckoned at ff 1° with a separate raised ring. In veriazione(?) the first vowel after v is open and the a before z has a closed bowl and stem. The crowded strokes between them leave some doubt about -eri-. Keep the query and both p shafts in ppichola.",
+    "L28–32. The tall 6 and raised ring in ff 1° are distinct. The two x returns and ij give xxij, exactly 2/3 of 33 grossi. The numerator has a flat foot and the denominator a second bend. The crossed t in tende completes ssin|tende. Valvi il ff matches 045:18. One x and a long j give s xj for the Aragonese florin.",
+    "L33–34. The barred minim marks i(n) before a clear 130. At the proposed endpoints, tre chantara per charicha give 384–390 Genoese lb.",
+    "L35–36. The mark is 8 oncie. Open 5 and barred 4 give 54, converting to 60 in Genoa, the reverse of 013:9. At 24 d per ounce, 7 oncie 16 d out of 8 give 184/192 = 23/24 fine, equivalent to 11 oncie 12 d on a 12-ounce scale.",
+    "L37–41. The descending 3 in 36 contrasts with the flat 2 in 26. Compare 032:1 and 005:5. The split gie|nova is regular. The half in 15 1/2 matches L3 and the separate open 5 precedes p(er) c°. The initial ch of chaltra has a loop and returning tail. Both figures in 33 are stepped. At 36 lb per wool rova, 33 rove give 1,188 Barcelona lb to one Venetian migliaio al grosso. The last stroke of torni drops below the line as at 021:46."
+  ],
+  "note": "The proposals preserve all numerical values. The vowel in mostivilieri, the spelling veriazione, the cancelled 384 and the last digit of the Barcelona lower weight remain uncertain."
+}

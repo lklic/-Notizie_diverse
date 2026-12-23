@@ -1,0 +1,1463 @@
+{
+  "page": "028",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Valuta d(i) piu merchatantie d(i)nghilterra e d(i) fiandra in pisa",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Heading spans both columns. The cross precedes the large looped V."
+    },
+    {
+      "n": 2,
+      "text": "Lane d(i) bad(i)e fini f 28 i(n) 30 il c(ent)o",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The detached horizontal between fini and the price is a leader like those in 4 and 6."
+        }
+      ],
+      "flag": "The ending of bad(i)e has a narrow exit stroke, unlike the round final a in 19–22. The i after d is implicit throughout this series."
+    },
+    {
+      "n": 3,
+      "text": "In fiandra",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Heading above the right column."
+    },
+    {
+      "n": 4,
+      "text": "Lana d(i) chodsghualdo f 20 i(n) 24",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chodsghualdo(?)",
+            "ghodisghualdo —"
+          ],
+          "chosen": "chodsghualdo",
+          "why": "The initial open shoulder and descending h match cholorati in 9. A looped d meets long s directly. Compare the crossed t in 38. The final rule leads to the price."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "pa(n)ni d(i) bruni(?) q(u)ando torna a misu",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "bruni(?) q(u)ando",
+            "Boruj(?) grandi"
+          ],
+          "chosen": "bruni(?) q(u)ando",
+          "why": "After looped b the short linked strokes end in a dotted falling i. The next letter is a crossed q as in both examples in 11, and the final loop is do. The inner minims of bruni are less clear."
+        }
+      ],
+      "flag": "misu continues as ra in 7."
+    },
+    {
+      "n": 6,
+      "text": "Lana moiana f 16 i(n) 18",
+      "conf": 0.87,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "anpiana(?)",
+            "moiana(?) —"
+          ],
+          "chosen": "moiana",
+          "why": "The last leg of initial m sweeps down and back to the o, as in the m of 13. A short i then ana fits the visible strokes and the wool grade moiana in the lexicon."
+        }
+      ],
+      "flag": "The exit from Lana is unusually open, almost Lane. A separate rule runs up to the price."
+    },
+    {
+      "n": 7,
+      "text": "ra ca(nne) 9 1/2 sta bene a pezza f 28 i(n) 29 p(ezz)a",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sta bene",
+            "stabene(?) —"
+          ],
+          "chosen": "sta bene",
+          "why": "Joined st and a precede the high loop of b and low ene. The final hairline is the exit of e."
+        },
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The two fading strokes after pezza are an extended exit and a guide to the price."
+        }
+      ],
+      "flag": "Completes misu|ra from 5. The curved falling 9 contrasts with the barred 4 in 4. A barred pa survives at the margin."
+    },
+    {
+      "n": 8,
+      "text": "E adviene d(i) queste lane sechondo il ten",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "adviene di",
+            "addiviene ch(e)(?)"
+          ],
+          "chosen": "adviene d(i)",
+          "why": "The second of the tall loops after a is the double-loop v of vale in 63. The isolated d has the same returning tail as the one before the name in 20."
+        },
+        {
+          "options": [
+            "ten",
+            "tem"
+          ],
+          "chosen": "ten",
+          "why": "After the crossed t and compressed e there are two terminal minims. The line ends at n."
+        }
+      ],
+      "flag": "Continues at 11 in the left column."
+    },
+    {
+      "n": 9,
+      "text": "pa(n)ni d(i) sa(n) marcello(?) cholorati tor",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "sa(n) marcello(?)",
+            "Sa Maruiello(?)"
+          ],
+          "chosen": "sa(n) marcello(?)",
+          "why": "A bar arches over sa, as in 13. After ma the paired turn of r and a short shoulder before the open e favour rc. The ll and final o are clear."
+        }
+      ],
+      "flag": "tor continues as nano in 10, with the price in 12. Compare the grey cloth in 13."
+    },
+    {
+      "n": 10,
+      "text": "nano can(n)e 6",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The rule begins well after the 6 and stretches towards 12."
+        }
+      ],
+      "flag": "Completes tor|nano from 9. The price is in 12."
+    },
+    {
+      "n": 11,
+      "text": "porale(?) q(u)ando piu chare(?) e q(u)ando men pegio(?)",
+      "conf": 0.71,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "po vale",
+            "porale"
+          ],
+          "chosen": "porale(?)",
+          "why": "The low turn following po resembles the r of tornano in 17. I join ten|porale across the break. The turn could also begin vale."
+        },
+        {
+          "options": [
+            "chome(?)",
+            "chare"
+          ],
+          "chosen": "chare(?)",
+          "why": "After ch the closed bowl has a right leg as in a, followed by a narrow turn and short e. The turn is cramped enough to resemble m."
+        },
+        {
+          "options": [
+            "men pegio(?)",
+            "meno(?) e p(er)o"
+          ],
+          "chosen": "men pegio(?)",
+          "why": "The minims of men run into a long-swept p. After e there is a lower g loop, one short minim and a round o. The sweep may abbreviate an r in pregio."
+        }
+      ],
+      "flag": "Continues 8. The pen runs almost to the column rule."
+    },
+    {
+      "n": 12,
+      "text": "f 12 i(n) 14",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price on the baseline of 10, for 9–10."
+    },
+    {
+      "n": 13,
+      "text": "pa(n)ni d(i) sa(n) marciello(?) bigi",
+      "conf": 0.75,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "sa(n) marciello(?)",
+            "Sa Mareuillo(?)"
+          ],
+          "chosen": "sa(n) marciello(?)",
+          "why": "The same barred sa and ma as in 9 recur. The low run after the r-like turn has an extra short stroke before the two tall l loops. The division ci/e is doubtful."
+        },
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "A gap follows the long tail of bigi before the straight guide to 15."
+        }
+      ],
+      "flag": "Price in 15."
+    },
+    {
+      "n": 14,
+      "text": "E a volere richogliere(?) buone lani e",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ischogliere(?)",
+            "discogliere(?)"
+          ],
+          "chosen": "richogliere(?)",
+          "why": "The broad foot, high stroke and second small loop resemble the R of ragioni in 48. A short minim precedes the descending ch and the gl of migliori in 16. I see no separate long s."
+        },
+        {
+          "options": [
+            "lani",
+            "lane"
+          ],
+          "chosen": "lani",
+          "why": "The last minim has a separate dot directly above it, as in luoghi below. Lane in 8 ends with an open e."
+        }
+      ],
+      "flag": "The left column continues in 16."
+    },
+    {
+      "n": 15,
+      "text": "f 8 i(n) 10",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price of 13."
+    },
+    {
+      "n": 16,
+      "text": "I migliori luoghi sono questi",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes the introduction in 14 to the wool list starting in 19."
+    },
+    {
+      "n": 17,
+      "text": "pa(n)ni dipro de grandi tornano ca(nne) 12 f 35 i(n) 40",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "de",
+            "d(i)"
+          ],
+          "chosen": "de",
+          "why": "A small open e intervenes between the d loop and the descending g. Compare de piccholi in 18 and de larghi in 42."
+        },
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The short pale stroke after 12 is centred in the space before the florin sign."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "pa(n)ni dipro de piccholi f 25 i(n) 28",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "de piccholi",
+            "dogni(?) choli(?) —"
+          ],
+          "chosen": "de piccholi",
+          "why": "The first descending loop matches the looped p in dipro just above. A run of short strokes leads to the long returning h, then oli. The paired entries grandi and piccholi have different prices."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Lana d(i) bad(i)a d(i) buo(n) luoghi",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The bar over buo supplies n. Compare the compressed d of bad(i)a in 20, 22 and 27."
+    },
+    {
+      "n": 20,
+      "text": "Lana d(i) bad(i)a d(i) Sirisestri(?)",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Sufestri(?)",
+            "Sirisestri"
+          ],
+          "chosen": "Sirisestri(?)",
+          "why": "The round capital matches S in 64. Four short strokes precede a tall uncrossed s, then e and joined stri. The same run follows a lower-case s in 29."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "pa(n)ni bigio d(i) Rintalzo(?) tornano",
+      "conf": 0.7,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Antalzo(?)",
+            "Arentalgio(?)"
+          ],
+          "chosen": "Rintalzo(?)",
+          "why": "The tall doubled head with a broad foot resembles the R of 48–49. There is only a short group before t, and after l a single low z loop as in 75. I cannot separate a g and i."
+        }
+      ],
+      "flag": "The initial could be a correction. The quantity is in 23 and the price in 26."
+    },
+    {
+      "n": 22,
+      "text": "Lana d(i) bad(i)a antonea(?)",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "The horizontal from the open penultimate letter to a favours e. The same stroke could close a c."
+    },
+    {
+      "n": 23,
+      "text": "ca(nne) 9 1/2",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Measure for 21. Boxes 24–26 are parts of this same row."
+    },
+    {
+      "n": 24,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Leader only, between 23 and 26."
+    },
+    {
+      "n": 25,
+      "text": "",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The horizontal is continuous with the empty leader in 24, with no independent sign."
+        }
+      ],
+      "flag": "Leader only, between 23 and 26."
+    },
+    {
+      "n": 26,
+      "text": "f 18 i(n) 20",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price of 21 on the baseline of 23."
+    },
+    {
+      "n": 27,
+      "text": "Lana della bad(i)a torchasberri(?)",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "torchasberri(?)",
+            "toccha(?) sberij(?)"
+          ],
+          "chosen": "torchasberri(?)",
+          "why": "After to two short strokes lead into the looped h. Long s begins after a small gap. Two successive r-like turns precede the falling final i. I take the two groups as one name."
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "text": "pa(n)ni d(i) mostivolieri(?) torna",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "me[...]olini",
+            "Mostivolieri"
+          ],
+          "chosen": "mostivolieri(?)",
+          "why": "After m and an open o there is a tall descending st group like that in queste, then a short stroke, a loop like v in 63, o, high l and a falling final i. The low strokes after l are crowded."
+        }
+      ],
+      "flag": "torna continues as no in 30."
+    },
+    {
+      "n": 29,
+      "text": "E loi(?) chogliette d(i) sirisestri(?)",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "vi(?) choghette",
+            "loi(?) chogliette"
+          ],
+          "chosen": "loi(?) chogliette",
+          "why": "A small upper loop, a closed bowl and a dotted minim favour loi. In the next word the low loop rises to l and a further minim before e, as in 31 and 34."
+        },
+        {
+          "options": [
+            "sufestri(?)",
+            "Sirisestri"
+          ],
+          "chosen": "sirisestri(?)",
+          "why": "Both tall uncrossed stems and the intervening short turns match 20, here with initial long s. The i/r division remains tentative."
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "text": "no ca(nne) 5 1/2 i(n) 6 f 20 i(n) 24",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The long line starts beyond 6 and ends just before the currency mark."
+        }
+      ],
+      "flag": "Completes torna|no from 28. The first interval is a length, the second a price."
+    },
+    {
+      "n": 31,
+      "text": "Chogliette d(i) boriforte",
+      "conf": 0.87,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Choghette",
+            "E chogliette"
+          ],
+          "chosen": "Chogliette",
+          "why": "The broad initial encloses a short upright and is followed directly by h, with no second c. The lower g loop rises into l plus a narrow i before ette, as at the end of 34."
+        },
+        {
+          "options": [
+            "bonifonte(?)",
+            "Boriforte"
+          ],
+          "chosen": "boriforte",
+          "why": "The shallow fork after bo recurs after fo, where it leads straight into crossed t and e. Compare the same forte ending in 44."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "text": "pa(n)ni di proino tornano ca(nne) 9 1/2",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di provino",
+            "diproino(?)"
+          ],
+          "chosen": "di proino",
+          "why": "The dotted i follows the o immediately. Only n and o remain, with no independent v. The preceding di is written in one movement with p."
+        }
+      ],
+      "flag": "Price in 33."
+    },
+    {
+      "n": 33,
+      "text": "f 15 i(n) 16",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price of 32."
+    },
+    {
+      "n": 34,
+      "text": "Chogliette d(i) norlecio(?) / e d(i) queste choglie",
+      "conf": 0.81,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Choghette",
+            "E chogliette"
+          ],
+          "chosen": "Chogliette",
+          "why": "The first loop after the broad capital is h, whereas ch later in this line has a separate short c before h. The low g, tall l and minim recur in both places."
+        },
+        {
+          "options": [
+            "novlemio(?)",
+            "Norlecio(?)"
+          ],
+          "chosen": "norlecio(?)",
+          "why": "After no the short fork matches r in forte above. After l an open e is followed by tight shoulders and a marked i before o. The reading of c is less secure."
+        },
+        {
+          "options": [
+            "choghe",
+            "choglie"
+          ],
+          "chosen": "choglie",
+          "why": "The loop below the line rises to a full l and there is a separate short stroke before e, just as in chogliette at the left."
+        }
+      ],
+      "flag": "The final word continues with tte in 36."
+    },
+    {
+      "n": 35,
+      "text": "pa(n)ni d(i) londra a tanche(?) / debbono",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "a tanche(?)",
+            "atanche(?)"
+          ],
+          "chosen": "a tanche(?)",
+          "why": "Though joined, a precedes a crossed t. The intervening shoulders and the descending h recur in tanchati in 90, favouring the same stem. The n could be a close pair of c strokes."
+        }
+      ],
+      "flag": "Continues in 37."
+    },
+    {
+      "n": 36,
+      "text": "tte chappare(?) la bonta [...]ate a ssue(?) stimo(?)",
+      "conf": 0.52,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[...]ate a ssue(?) stimo(?)",
+            "aquate(?) assireastino(?)"
+          ],
+          "chosen": "[...]ate a ssue(?) stimo(?)",
+          "why": "Two small low loops run out of bonta into a legible ate. Neither has the long straight stem of q in queste above. A round opening, two long s strokes, short turns and a final st group with crowded minims follow."
+        }
+      ],
+      "flag": "Completes choglie|tte from 34. Two p stems are clear in chappare. The loops before ate resemble gg in 72. Both the word division and the vowels of the closing group remain insecure."
+    },
+    {
+      "n": 37,
+      "text": "essere can(n)e 12 secho(n)do sono f 40 i(n) 45",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The curved hairline in the price gap rises towards the end of debbono above, like the separators by 30 and 47."
+        }
+      ],
+      "flag": "Continuation of 35."
+    },
+    {
+      "n": 38,
+      "text": "Pa(n)ni d(i) chotisghualdo(?) f 10 1/2 i(n) 3/4 lalna",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chotsghualdo(?)",
+            "ghotisghualdo"
+          ],
+          "chosen": "chotisghualdo(?)",
+          "why": "The first shoulder matches ch in chappare just above. After o a crossed t replaces the d of 4. A short downstroke between t and long s may be i or a join."
+        }
+      ],
+      "flag": "The second term has only a stacked 3 over 4. No second 10 is written."
+    },
+    {
+      "n": 39,
+      "text": "pa(n)ni d(i) bernai tornano ca(nne) 6 1/2 f 16 i(n) 18",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "A short detached guide follows the extended fraction bar."
+        }
+      ],
+      "flag": "In bernai the r turn precedes the two legs of n. The last long i has a slanted dot."
+    },
+    {
+      "n": 40,
+      "text": "Pa(n)ni d(i) sex(?) stretti f 10 i(n) 10 1/2 lalna",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "sire(?)",
+            "Sex"
+          ],
+          "chosen": "sex(?)",
+          "why": "The long s and small open e lead to a loop with a falling rightward tail. It resembles the final x of xx in 91. The same three shapes recur in 42."
+        }
+      ],
+      "flag": "Both 10s have the same low joined figures. A small crossed fraction follows the second 10."
+    },
+    {
+      "n": 41,
+      "text": "pa(n)ni d(i) choltrai tornano ca(nne) 9 1/2 f 25 i(n) 28",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The thin horizontal in the price gap starts beyond the crossed fraction."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "text": "Pa(n)ni d(i) sex(?) de larghi altrettanto",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "sire(?) de",
+            "Sex d(i)"
+          ],
+          "chosen": "sex(?) de",
+          "why": "The loop and tail repeat the probable x in 40. An open e between d and the tall l matches the de of de grandi in 17."
+        }
+      ],
+      "flag": "The widths stretti and larghi form a pair. Altrettanto refers back to 40."
+    },
+    {
+      "n": 43,
+      "text": "pa(n)ni d(i) minino(?) chomino ca(nne) 9 1/2 f 16",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "di minino(?)",
+            "Dimenino(?)"
+          ],
+          "chosen": "d(i) minino(?)",
+          "why": "Three low strokes lead to a marked minim. Two more narrow groups precede o. There is no clear open e at the position of the dot. Chomino has a similar marked i."
+        },
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The horizontal beyond 16 closes the row like the stroke after 4 in 59."
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "text": "Pa(n)ni bianchetti d(i) ghuilforte",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di ghuilfo(?) etc",
+            "dighuilforte"
+          ],
+          "chosen": "d(i) ghuilforte",
+          "why": "The lower g loop and sweeping h precede three small strokes and tall lf. After fo, the forked r, crossed t and open e are the same as in boriforte in 31."
+        }
+      ],
+      "flag": "Price and measure in 46."
+    },
+    {
+      "n": 45,
+      "text": "pa(n)ni d(i) liera(?) sechondo sono",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "A tall l and narrow stroke lead into a dark, cramped e/r group before a. Continues in 47."
+    },
+    {
+      "n": 46,
+      "text": "s 13 i(n) 15 a o(ro) le due alle",
+      "conf": 0.87,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ad(?) le due alle",
+            "a o(ro) la lor alla"
+          ],
+          "chosen": "a o(ro) le due alle",
+          "why": "The capped round sign after a repeats after the soldi in 60. The next tall stem has an open e, followed by a looped d like that of ditte in 49, two short turns and the two high l loops of alle."
+        }
+      ],
+      "flag": "Continuation of 44. The s sign and the recurring capped o support the lexicon's soldi a oro."
+    },
+    {
+      "n": 47,
+      "text": "fini tornano ca(nne) 9 1/2 f 35(?) i(n) 40",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The horizontal belongs to the half sign and the fine oblique just before f is a column separator."
+        }
+      ],
+      "flag": "Continues 45. The second digit of 35 is heavily retraced. Its descending hook matches 5 in 17 and lacks the clear closed lower bowl of 6 in 43."
+    },
+    {
+      "n": 48,
+      "text": "Pa(n)ni d(i) londra vi si fa d(i) piu ragioni /",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "vi si fa",
+            "visisa"
+          ],
+          "chosen": "vi si fa",
+          "why": "The second tall stem has a cross stroke from the preceding i into a, as in fare in 90. The first has the uncrossed shaft of long s."
+        }
+      ],
+      "flag": "The broad initial of ragioni repeats in ragiona in 49. Continues in 50 and 52."
+    },
+    {
+      "n": 49,
+      "text": "E tutto ragiona le ditte pannine sech(ond)o bonta",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "le ditte pannine(?)",
+            "la detta pannina"
+          ],
+          "chosen": "le ditte pannine",
+          "why": "The three endings share an open e with a horizontal exit, unlike the closed a of bonta. A narrow stroke appears between d and tt and a long run of minims follows pa."
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "text": "e son dati(?) a tanto lalna / o a pezza",
+      "conf": 0.81,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "afondati(?)",
+            "e son dati(?)"
+          ],
+          "chosen": "e son dati(?)",
+          "why": "The shallow initial loop closes against an uncrossed descending shaft. The following on ends at a distinct looped d, giving son dati. The closed join at the start can resemble af."
+        }
+      ],
+      "flag": "Continues 48 and leads into 52."
+    },
+    {
+      "n": 51,
+      "text": "Spacciasi(?) in fiandra e in ninghilterra",
+      "conf": 0.77,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Spanasi(?)",
+            "Spacciasi(?)"
+          ],
+          "chosen": "Spacciasi(?)",
+          "why": "Three short descending strokes between the a forms allow cci, followed by long s and dotted i. They are closer together than the n in lane and admit another division."
+        },
+        {
+          "options": [
+            "inghilterra",
+            "ninghilterra"
+          ],
+          "chosen": "ninghilterra",
+          "why": "The looped in is complete before the pen returns to a second run of about five small strokes with an i mark before gh. Compare the shorter onset in 76."
+        }
+      ],
+      "flag": "Continues in 53."
+    },
+    {
+      "n": 52,
+      "text": "sechondo lanimo che albitra(?)",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "Completes 48 and 50. There are two high loops in succession after che a, then a short i and a crossed t. The last turn could be read differently."
+    },
+    {
+      "n": 53,
+      "text": "vini assai e ppiu le chose d(i) Reno(?)",
+      "conf": 0.69,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "le chose di stamo(?)",
+            "lachose(?) dettamo(?)"
+          ],
+          "chosen": "le chose d(i) Reno(?)",
+          "why": "Le has the open final turn of 49 and chose ends in an extended e. After d the broad base and two unequal upper strokes match the R of ragioni in 48. A short open stroke, two minims and o follow."
+        }
+      ],
+      "flag": "Completes 51. The first vowel of the last word is cramped and the initial may be a ligature."
+    },
+    {
+      "n": 54,
+      "text": "Robbia d(i) nocchi(?)",
+      "conf": 0.75,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "nochi(?)",
+            "noviçi(?)"
+          ],
+          "chosen": "nocchi(?)",
+          "why": "The first two legs form n, followed by o. Two short downstrokes before the long loop and return of h match the group in roccha in 55. A single terminal minim follows."
+        }
+      ],
+      "flag": "The upper of two close leaders runs to 58."
+    },
+    {
+      "n": 55,
+      "text": "Alume d(i) roccha vale in pisa f 1 1/4 c(ent)o",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give rocha. I see two short c strokes between o and the high h, as in 54 and piccholi in 18."
+    },
+    {
+      "n": 56,
+      "text": "Robbia fine",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The lower leader crosses 57 to the price in 59."
+    },
+    {
+      "n": 57,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Leader only, from 56 to 59."
+    },
+    {
+      "n": 58,
+      "text": "f 4 1/2 c(ent)o",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price of 54, above the price of 56."
+    },
+    {
+      "n": 59,
+      "text": "f 4",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "A fine horizontal extends to the margin after 4 without a numerator or denominator."
+        }
+      ],
+      "flag": "Price of 56."
+    },
+    {
+      "n": 60,
+      "text": "Alume a minuto s xv i(n) xvij(?) 1/2 a o(ro)",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "a",
+            ""
+          ],
+          "chosen": "a",
+          "why": "A closed little a with its own right leg precedes the sweeping entry into the minims of minuto."
+        },
+        {
+          "options": [
+            "ad(?)",
+            "a o(ro)"
+          ],
+          "chosen": "a o(ro)",
+          "why": "The small bowl under a long curling cap recurs after the other soldi quotation in 46. Ordinary d, e.g. in vendere, has a closed upper loop."
+        }
+      ],
+      "flag": "Both readers give xvj. Following the looped v I see a short downstroke and a longer falling one, possibly ij. The first could be the lead-in to j. The half sign is separate."
+    },
+    {
+      "n": 61,
+      "text": "Robbia mezzana",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The exit of a runs into a thin extended line towards the separate price."
+        }
+      ],
+      "flag": "Price in 62."
+    },
+    {
+      "n": 62,
+      "text": "f 3 1/4",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price of 61. The denominator is a barred 4."
+    },
+    {
+      "n": 63,
+      "text": "Zolfo in pisa vale f 12 il migliaio",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 64,
+      "text": "Stagnio in lame",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The stroke after the open e extends across the gap to the price in 65."
+        }
+      ],
+      "flag": "Both readers give Stagno. Three short downstrokes intervene between the g loop and o as in 67 and 70, where the third has an i tick. Price in 65."
+    },
+    {
+      "n": 65,
+      "text": "f 7 1/4",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price of 64. Compare the 7 and denominator in the row below."
+    },
+    {
+      "n": 66,
+      "text": "biancha pisana f 3 il barile",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "biancha pisana",
+            "biaccha(?) in forma(?)"
+          ],
+          "chosen": "biancha pisana",
+          "why": "The n-like turn before ch matches bianchetti in 44. The next word begins with the same looped p, i and uncrossed long s as pisa directly above, and continues na."
+        },
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "A thinning horizontal curves up at the end of barile. It is the exit stroke of the last letter."
+        }
+      ]
+    },
+    {
+      "n": 67,
+      "text": "Stagnio in verghe",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The line after the last e is a guide to the split price in 69 and 71."
+        }
+      ],
+      "flag": "Both readers give Stagno. I count the same three strokes for ni as in 64 and 70. The high loop of v in verghe resembles v in vale in 63. Boxes 68, 69 and 71 belong to this row."
+    },
+    {
+      "n": 68,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "End of the leader from 67. No letters."
+    },
+    {
+      "n": 69,
+      "text": "f 7",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "7",
+            ""
+          ],
+          "chosen": "7",
+          "why": "The full row shows an angular 7 between the crop of f and the fraction in 71. It matches the 7 in 65. I assign it once to the currency box."
+        }
+      ],
+      "flag": "The 7 lies between the numbered boxes. Read 69 and 71 together as f 7 3/4 for 67."
+    },
+    {
+      "n": 70,
+      "text": "Stagnio lavorato",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Stagnio",
+            "Stagno"
+          ],
+          "chosen": "Stagnio",
+          "why": "After g the n has two legs, then a third short stroke with a conspicuous rising i tick before o."
+        },
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "A separate fine rule begins after lavorato and leads to 73."
+        }
+      ],
+      "flag": "Price in 73."
+    },
+    {
+      "n": 71,
+      "text": "3/4",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Stacked fraction completing the price in 69, on the row of 67."
+    },
+    {
+      "n": 72,
+      "text": "Leghaggio(?) d(i) 1a balla d(i) pa(n)ni domaghinesa(?) / o",
+      "conf": 0.77,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Leghaggio(?) di 1a",
+            "Ragionasi ch(e) j(n)a"
+          ],
+          "chosen": "Leghaggio(?) d(i) 1a",
+          "why": "The opening has the high loop and flat foot of L in Lana. It is followed by a low g, a sweeping h and two more lower loops. The separate d precedes a numeral stroke with raised a."
+        },
+        {
+          "options": [
+            "di maghinesa(?)",
+            "domaghuinesa(?)"
+          ],
+          "chosen": "domaghinesa(?)",
+          "why": "A small closed bowl is visible between the broad d and m. After the long returning gh I find only a short run of minims before e and long s. I cannot distinguish an extra u."
+        }
+      ],
+      "flag": "The right column resumes below a gap. The entry continues in 75 and lists the contents of the balla in 77, 80 and 83."
+    },
+    {
+      "n": 73,
+      "text": "f 8 1/2 i(n) 9 1/2 c(ent)o",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price of 70. Both half signs are present."
+    },
+    {
+      "n": 74,
+      "text": "Pelli d(i)nghilterra passareghe(?) f 15 i(n) 18 c(ent)o",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "passareche(?)",
+            "passareghe(?)"
+          ],
+          "chosen": "passareghe(?)",
+          "why": "After the paired high s stems and the small turns of are a closed lower loop precedes the long h. It resembles gh in inghilterra on the same row. The middle letters are very dark."
+        }
+      ],
+      "flag": "The qualifier is in heavier ink and sits slightly lower."
+    },
+    {
+      "n": 75,
+      "text": "d(i) rintalzo(?) che intenda meglio",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "di vintalzo(?)",
+            "darentalgio(?)"
+          ],
+          "chosen": "d(i) rintalzo(?)",
+          "why": "The fork after d resembles the short r in roccha in 55. The next three minims, crossed t, tall l and single low z loop agree with the group after the probable capital R in 21. Initial v remains possible."
+        },
+        {
+          "options": [
+            "sintenda meglio",
+            "a intenda(?) miglio(?)"
+          ],
+          "chosen": "intenda meglio",
+          "why": "The open e of che runs directly into the large looped in of 51 and 63, followed by tenda. No independent s or a intervenes. An open e precedes the low g and tall l of meglio."
+        }
+      ],
+      "flag": "Continues 72. Compare the grey cloth in 21 and the list beginning at 77."
+    },
+    {
+      "n": 76,
+      "text": "Pelli mezzane d(i)nghilterra f 9 i(n) 10 c(ent)o",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 77,
+      "text": "4 pa(n)ni bigi chiari / 8 pezze bigi schuri /",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The first figure has the straight cross stroke of the 4 ending box 4. The next has two closed lobes as in 80. The list continues in 80 and 83."
+    },
+    {
+      "n": 78,
+      "text": "Avortoni(?) d(i)nghilterra f 5",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Avertoni(?)",
+            "+ Vartonj(?)"
+          ],
+          "chosen": "Avortoni(?)",
+          "why": "Left of the box is the same large looped initial as before g in 79. It supplies A. The next strokes are a v, a closed round vowel, a short r turn and crossed t, then oni."
+        },
+        {
+          "options": [
+            "",
+            "—"
+          ],
+          "chosen": "",
+          "why": "The little detached stroke just before f is a shortened price leader."
+        }
+      ],
+      "flag": "The initial lies partly outside the box. The round vowel after v could also be e."
+    },
+    {
+      "n": 79,
+      "text": "Agnielline(?) d(i) fiandra ama",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Agniellini(?)",
+            "+ (a)gnelline"
+          ],
+          "chosen": "Agnielline(?)",
+          "why": "The looped A at the margin is needed again before g. Several short strokes and an isolated tick precede the paired high l loops. The last letter has the extended exit of e, as in 81."
+        },
+        {
+          "options": [
+            "/",
+            ""
+          ],
+          "chosen": "",
+          "why": "The slant after ama runs down to the left of the price in 82, in the same position as the price separators in 30 and 47."
+        }
+      ],
+      "flag": "ama continues as zzate in 81, price in 82."
+    },
+    {
+      "n": 80,
+      "text": "8 pezze bigi 1/2 cholore / 2 pezze",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continues the list in 77. The last 2 pezze take their colour from 83."
+    },
+    {
+      "n": 81,
+      "text": "zzate d(i) schozzia(?)",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "zzati",
+            "zzate"
+          ],
+          "chosen": "zzate",
+          "why": "After the two hanging z loops the t joins a low final stroke extended horizontally like the e of pezze in 80."
+        },
+        {
+          "options": [
+            "schozzia(?)",
+            "Schoz[.]a(?)"
+          ],
+          "chosen": "schozzia(?)",
+          "why": "Two descending loops touch the ll below. They match the opening zz of this very line, though the first is blotted. A short minim and a lie to their right."
+        }
+      ],
+      "flag": "Completes ama|zzate from 79. Price in 82."
+    },
+    {
+      "n": 82,
+      "text": "f 8 i(n) 10",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Price on the row of 81 for the entry in 79–81."
+    },
+    {
+      "n": 83,
+      "text": "clestrine(?) / e 2 pezze azurrini //",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "cilestrine(?)",
+            "celestrine"
+          ],
+          "chosen": "clestrine(?)",
+          "why": "The first open shoulder rises straight into the l loop. There is one short turn before joined st. I cannot isolate an additional vowel between c and l."
+        }
+      ],
+      "flag": "Completes 80. The five counts in 77, 80 and 83 are 4, 8, 8, 2 and 2, totalling 24. The 1/2 belongs to cholore."
+    },
+    {
+      "n": 84,
+      "text": "Delle(?) chastellane",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Delle(?) chastellane",
+            "Dallenchastri(?) lane —"
+          ],
+          "chosen": "Delle(?) chastellane",
+          "why": "The two-storey initial resembles the d of 78. Two l loops follow e. After chast there is another pair of high l loops, partly obscured by the z strokes of 81, followed by ane."
+        }
+      ],
+      "flag": "Leader through 85 to the opening price in 86."
+    },
+    {
+      "n": 85,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Only the guide from 84 to the price in 86."
+    },
+    {
+      "n": 86,
+      "text": "f 10 i(n) 12 Solevansi vendere a quello erono(?)",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Solevansi",
+            "Solebonsi"
+          ],
+          "chosen": "Solevansi",
+          "why": "The double loop after le resembles v in vale in 63 and adviene in 8. The next closed bowl leads into n and a long s with dotted i."
+        },
+        {
+          "options": [
+            "sono",
+            "ttorno"
+          ],
+          "chosen": "erono(?)",
+          "why": "I join the preceding hooked e to the following group. The broad double head matches the R of ragiona in 49, followed by ono. There is neither a plain long s as in sono in 37 nor an r after o. The word division is tentative."
+        }
+      ],
+      "flag": "One box crosses the gutter. Only f 10 i(n) 12 belongs to 84 at left. Solevansi begins the right-column sentence continued in 90. The last group may instead be e sono."
+    },
+    {
+      "n": 87,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Discontinuous ink traces below the left column. No legible text."
+    },
+    {
+      "n": 88,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Scattered offset or stains, no continuous strokes."
+    },
+    {
+      "n": 89,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Isolated ink spots only."
+    },
+    {
+      "n": 90,
+      "text": "tanchati(?) / puoi fare chonto i bigi in",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "Right column, continuing 86 into 91. The short group between a and h resembles that of tanche in 35. A reading tacchati remains possible."
+    },
+    {
+      "n": 91,
+      "text": "su f xx la pezza // gli(?) acholorati",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "gli(?) acholorati(?)",
+            "e loi(?) cholorati"
+          ],
+          "chosen": "gli(?) acholorati",
+          "why": "A lower loop leads into a high l and a short minim, as in gli of migliori in 16. A separate round a precedes the descending ch of cholorati in 9. There is no clear independent e sign."
+        }
+      ],
+      "flag": "Completes in|su from 90. The second price follows in 92."
+    },
+    {
+      "n": 92,
+      "text": "f xxv l(a) p(ezza)(?) e ppiu e meno secho(n)do la bonta",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "l(a) p(ezza)(?)",
+            ""
+          ],
+          "chosen": "l(a) p(ezza)(?)",
+          "why": "Immediately after the looped v a high hooked stroke arches over a short stem with a p bowl. The corresponding unit is written out as la pezza in 91."
+        },
+        {
+          "options": [
+            "",
+            "i(n)"
+          ],
+          "chosen": "",
+          "why": "The following hooked sign joins the first p and resembles the e before meno. The arch begins on the preceding abbreviation. There is no detached barred i as in 60."
+        }
+      ],
+      "flag": "Completes the price comparison begun in 91. The expansion of the barred group is tentative."
+    },
+    {
+      "n": 93,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Isolated smudges well below the right column, no text."
+    }
+  ],
+  "hand_notes": "The d used alone for di may have a long return below the line (8, 20, 21, 72). A high figure-eight can be v (vale in 63, xv in 60, xxv in 92). The broad initial with a left foot and two unequal uprights is clearest in ragioni and ragiona (48–49). I tentatively read the similar form as r in 14, 21, 53 and 86. Lower-case r often has a short fork as in tornano. The last leg of m can swing below the line (6, 13). A low g loop under a high l with a further short stroke gives gli (16, 29, 31, 34). The downward return of h can be very long. The stroke above i sometimes touches the minim (70). Crossed q with a sweeping left bar occurs in q(u)ando (5, 11). The 4 has a small closed head with an extended cross stroke, while the 9 has a curved tail. A short fraction bar crossed above and below denotes 1/2.",
+  "page_note": "The heading spans two columns. Box numbers interleave the columns and split several rows. Read continuations down their own column. Box 86 combines the last left-hand price with the opening of a sentence at right. I retain word breaks across boxes without adding hyphens. I omit price leaders, trailing rules, pen flourishes and sloping guides into the price column, leaving boxes with only such marks empty. I keep independent / and // separators and the opening +. The recurrent florin sign has one high loop and a short second stroke under the same bar. I use f throughout, s for soldi and a o(ro) for the repeated capped form after soldi. The superscript o is retained in c(ent)o. A lone looped d for di is d(i), with implicit i also shown in d(i)nghilterra and bad(i)a or bad(i)e. A distinct written i is retained in dipro and di proino. I use pa(n)ni, ca(nne), can(n)e, i(n), q(u)ando and p(ezz)a for the respective contractions, and place other supplied letters in parentheses. I use i for a long final alphabetic i and j for the final stroke of a Roman numeral. Capitals follow prominent forms in the writing. Each pair of options is in R1, R2 order. The 83 decisions follow the crop list, including 19 differences solely over a horizontal rule. Votes follow the reading irrespective of case, uncertainty marks and standardised abbreviation notation. Mixed or independent readings count separately. Suspected shared errors are identified in the line flags."
+}

@@ -1,0 +1,588 @@
+{
+ "page": "053",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "26",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "+ Chostantinopoli",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 3,
+   "text": "In chostantinopoli a due pesi cioe centinaro grosso e centinaro sottile",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "centinaro",
+      "cantinaro"
+     ],
+     "chosen": "centinaro",
+     "why": "After the r-shaped hooked c comes a small open curve with an arched return, not the large closed bowl + stem of the a in the same word's -naro; the same open e + n is in vende (ll.5-7). A bare ca- would also break the scribe's cha- spelling (chantare, l.8). Same analysis as the merged reading of 012:4."
+    },
+    {
+     "options": [
+      "centinaro",
+      "cantinaro"
+     ],
+     "chosen": "centinaro",
+     "why": "Second instance, same strokes: hooked c, open e, two minims, t, three minims (in), a, r, o."
+    }
+   ],
+   "flag": "Ending kept as -aro (both readers): bowl + stem + one stroke hooked into the top of the o, the same link as in charo (ll.20, 22, 26); gennaio (l.20) has the i tied to an open o along the baseline. The two outlines are close; -aio cannot be excluded."
+  },
+  {
+   "n": 4,
+   "text": "Il centinaro grosso e libr(e) 140 sottili",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "centinaro",
+      "cantinaro"
+     ],
+     "chosen": "centinaro",
+     "why": "As l.3. The figure is 1 + barred looped 4 + 0, repeated in l.9."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "A centinaro grosso si vende cera",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "centinaro",
+      "cantinaro"
+     ],
+     "chosen": "centinaro",
+     "why": "As l.3."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "A centinaro sottile si vende mastice",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "centinaro",
+      "cantinaro"
+     ],
+     "chosen": "centinaro",
+     "why": "As l.3."
+    },
+    {
+     "options": [
+      "mastice",
+      "mastica(?)"
+     ],
+     "chosen": "mastice",
+     "why": "m-a-long s-t-i-c + a closed body without a stem whose tongue leaves at mid-height and runs into a dash, like the e of vende beside it; the final a of cera (l.5) and seta (l.7) has a stem and a tail on the baseline."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Seta si vende a libr(e) sottili",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Notation: l-i-b-r + dash with no e body, as in l.4, so libr(e) in both lines."
+  },
+  {
+   "n": 8,
+   "text": "Chuoia di bue si vendono a chantare di genova",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Chuoio(?)",
+      "Chuoia"
+     ],
+     "chosen": "Chuoia",
+     "why": "The last letter has an exit stroke (a plain o has none): bowl with the finishing bar leaving its top, the same form as the a of 'E torna' in l.10. The plural verb vendono agrees."
+    },
+    {
+     "options": [
+      "chantare",
+      "chantara"
+     ],
+     "chosen": "chantare",
+     "why": "After t-a-r (the hook of r closes into a loop) the final letter is a closed body with the tongue at mid-height and no stem; the a of genova that follows has stem and baseline tail."
+    }
+   ],
+   "flag": "The a before chantare has an unusually tall stem; 'al chantare' is possible. The vowel after d in vendono is clear enough (o)."
+  },
+  {
+   "n": 9,
+   "text": "Detto c° grosso e lb 140 sottile torna in genova lb 160",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "c(entinar)o(?)",
+      "c(antinar)o"
+     ],
+     "chosen": "c°",
+     "why": "Notation only: a short hooked c with a long bar and a raised o. Kept as the sign, as on the other leaves (HAND 4.6); it stands for the centinaro grosso of l.4 (140 lb sottili). Not 1°: the stroke has the hooked head of c."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "E torna in firenze lb 145",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 11,
+   "text": "+ Regnio di granata",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Regno",
+      "Regnio(?)"
+     ],
+     "chosen": "Regnio",
+     "why": "Three minims between the g and the o (n + i); the scribe's regular gn + i (giugnio l.33)."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Di granata si trae chordovani tinti rossi / [del: s(?)] zuccheri / polvere assai /",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "[del: s(?)]",
+      "s(?)"
+     ],
+     "chosen": "[del: s(?)]",
+     "why": "A single tall long-s shape, retraced thick with a blotted foot, directly before zuccheri with no slash between: an abandoned letter, not a word."
+    },
+    {
+     "options": [
+      "zuccheri(?)",
+      "zenzeri(?)"
+     ],
+     "chosen": "zuccheri",
+     "why": "z, four minims (u, c, c), then the small-looped h with its tail to the lower left, as in pocha and fichi (l.13), then e-r-i. There is no second z."
+    },
+    {
+     "options": [
+      "polume(?)",
+      "polvere"
+     ],
+     "chosen": "polvere",
+     "why": "p-o-l-u-e-r-e with the dash of final e; r is the v-stroke + hook, not minims of m."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "cera pocha e bella / sete / mandorle / zibibbo / e fichi assai",
+   "conf": 0.86,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "mandorle: the two-lobed do ligature, r, tall l, e; the (?) of both readers dropped."
+  },
+  {
+   "n": 14,
+   "text": "Mettevisi spezierie dogni ragione / pan(n)i di firenze da ff 45 i(n) 50 il",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Mettenvisi(?)",
+      "Mettevisi"
+     ],
+     "chosen": "Mettevisi",
+     "why": "After tt a small e and then three to four minims before long s: e-v-i, the same group as Spendevisi in l.18. A fifth minim for -nv- is not secure."
+    },
+    {
+     "options": [
+      "f",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "Notation: two shafts on one bar, the second with a looped head, the florin sign of HAND 4.5; printed as written."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "pan(n)o / pan(n)i di grana / fustani / e charte(?) grosse(?)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [],
+   "flag": "Both readers have charta grossa (R1 noting charte grosse as possible). Both final letters are closed bodies with a long dash at mid-height and no stem; the a of grana on this line has stem and baseline tail, the o of pan(n)o no exit. Read as e by form; -a not excluded."
+  },
+  {
+   "n": 16,
+   "text": "+ Laleccia(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Lalema(?)",
+      "Valenza"
+     ],
+     "chosen": "Laleccia(?)",
+     "why": "Initial is a tall looped l (two of them in l.17), not the V of valenza in l.35, and there is no z descender: l-a-l-e, four minims with an i-dot over the end, a. cci is a run of minims in this hand. Sense decides the minims: cotton of Sciame loaded by the Venetians and dirhams at 18-24 to the ducat (ll.17-18) point to a Syrian port, la Leccia (Latakia). One minim more than c-c-i needs; letter-for-letter the run also reads lalemia."
+    }
+   ],
+   "flag": "Place name read by sense over an ambiguous minim run; check against other leaves."
+  },
+  {
+   "n": 17,
+   "text": "A llaleccia(?) si chava chotoni siami(?) e lla gli levano(?) i viniziani(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "llalema(?)",
+      "Valenza"
+     ],
+     "chosen": "llaleccia(?)",
+     "why": "As l.16; here the doubled initial ll after A is plain."
+    },
+    {
+     "options": [
+      "sianni(?)",
+      "sciami(?)"
+     ],
+     "chosen": "siami(?)",
+     "why": "Long s, one hooked minim, a (bowl + stem), three minims, long final i: s-i-a-m-i. sianni would need one minim more, sciami one more before the a. = sciami, of Sciame (Damascus)."
+    },
+    {
+     "options": [
+      "e di la",
+      "e lla"
+     ],
+     "chosen": "e lla",
+     "why": "Only e + two tall l + a are written; no di."
+    },
+    {
+     "options": [
+      "viniziani(?)",
+      "Vineziani(?)"
+     ],
+     "chosen": "viniziani(?)",
+     "why": "Between n and z stands a plain minim, no bowl, so -niz-. The first vowel is unclear (the bowl after the low v may be part of the v): viniziani or veniziani."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Spendevisi doremi(?) ch(e) ne va da 18 i(n) 24 p(er) ducato j° sechondo la charistia delloro",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Spendonsi",
+      "Spendevisi"
+     ],
+     "chosen": "Spendevisi",
+     "why": "After d there is no bowl of o: a small e and three minims (v, i) before long s, as in Mettevisi l.14."
+    },
+    {
+     "options": [
+      "doremi(?) ch(e) ne(?) va",
+      "danari di Genova"
+     ],
+     "chosen": "doremi(?) ch(e) ne va",
+     "why": "d-o, r, open e, three minims, long i: no second bowl for dana-. Then the ch of che (ll.23-24: tick + looped h with tail) under a bar, n-e, tall v, a; genova in ll.8-9 begins with the bowl of g. Sense: dirhams, of which 18 to 24 go to the ducat."
+    },
+    {
+     "options": [
+      "charistia",
+      "charestia"
+     ],
+     "chosen": "charistia",
+     "why": "Between r and long s a plain minim, not the open e of this hand."
+    }
+   ],
+   "flag": "doremi = diremi (dirhams); the vowel after d is a bowl, so o as written."
+  },
+  {
+   "n": 19,
+   "text": "+ Fiere di paesi",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 20,
+   "text": "A genova e charo di danari al settembre / al gennaio / e allap(r)ile p(er) spaccia",
+   "conf": 0.86,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "spaccia is the first half of spaccia|menti (l.21): a + four strokes (stem, c, c, i) + a. aprile is written with the looped p and no r: p(r), here and in ll.25, 32."
+  },
+  {
+   "n": 21,
+   "text": "menti di loro navi",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 22,
+   "text": "A vinegia e charo di luglio e dura fino allo settembre p(er) termini assai di",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 23,
+   "text": "roba che vendono a q(u)elli termini p(er) poterli navichare in sulle ghalee",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 24,
+   "text": "che ssi partono di la p(er) romania / soria / e alessandria",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 25,
+   "text": "E anchora e charo a vinegia dap(r)ile p(er) le ghalee di fiandra ma picchola chosa",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 26,
+   "text": "A roma o dove sta il papa e charo di danari spesso di rado sechondo",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e",
+      "di(?)"
+     ],
+     "chosen": "di",
+     "why": "The sign is the 8-shaped di ligature (bowl, loop, exit), identical to the one before danari in this line; the conjunction e before charo is the barred epsilon. The bar running on to rado is the crossbar of the majuscule-form r. 'spesso, di rado' = often or seldom."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "vachano i benifici",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "benifizi(?)",
+      "benifici"
+     ],
+     "chosen": "benifici",
+     "why": "After f: i, a hooked minim (c) and the long final i; no z, which would show its looped descender before the i."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Donde il papa si parte gitta charo similmente dovegli(?) giugnie(?)",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "dovunghi(?) e vegnie(?)",
+      "dov'egli(?) giugne"
+     ],
+     "chosen": "dovegli(?) giugnie(?)",
+     "why": "First word ends in the hanging oval + tall loop + dropping i of the gl ligature, exactly as in ogli (ll.31-32); before it do + about four minims (v, e), too few for -vun-. Second word: 6-shaped g sitting on the line, two minims, g, three minims (n, i), e with dash; there is no vowel bowl for ve-. The scribe's gn + i, so giugnie."
+    }
+   ],
+   "flag": "giugnie shows only two minims between the initial and the second g (giugnio in l.33 has three)."
+  },
+  {
+   "n": 29,
+   "text": "A napoli e ghaeta e charo da chalendi aghosto fine a 1/2 settembre p(er) la",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "charo",
+      "e charo"
+     ],
+     "chosen": "e charo",
+     "why": "A small e with tongue stands before the tick of ch, as in 'e charo' of l.26."
+    },
+    {
+     "options": [
+      "fine",
+      "fino"
+     ],
+     "chosen": "fine",
+     "why": "The last letter runs into a long dash at mid-height; fino in ll.22 and 33 ends in a plain o with no exit."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "fiera di sa(n) michele e simile p(er) li navili si spacciano la cho(n)(?) frutte p(er) levante",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cho(n) frutte",
+      "che finita(?)"
+     ],
+     "chosen": "cho(n)(?) frutte",
+     "why": "f + r + u (four minims) + two uprights under one bar (tt) + e: frutte, cf. frutta in l.32. Before it ch + a small closed vowel under a stroke; the stroke may be the bar of the f projecting left, hence (?) on the nasal."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "A napoli e ghaeta venghono(?) di novembre p(er) le chaparre degli ogli e al marzo",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "le chaparre",
+      "la chaparra"
+     ],
+     "chosen": "le chaparre",
+     "why": "One stroke only between the vowel and the h (the tick of c), so e, not a with its stem; the noun ends in the small e with a long dash."
+    },
+    {
+     "options": [
+      "oli",
+      "ogli"
+     ],
+     "chosen": "ogli",
+     "why": "o, then hanging oval + tall loop + dropping i: the gl ligature, the same sign as in degli just before."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "e allap(r)ile p(er) levare gli ogli e lla frutta",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "oli",
+      "ogli"
+     ],
+     "chosen": "ogli",
+     "why": "As l.31: gl ligature twice (gli ogli)."
+    },
+    {
+     "options": [
+      "e lla frutta",
+      "alla fiera"
+     ],
+     "chosen": "e lla frutta",
+     "why": "Small e, two tall l, a; then f-r-u-tt-a with the baseline tail of a. No bowl of a at the start, and tt is two uprights under one bar."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "A barzalona e charo il giugnio e dura fino allaghosto di giugnio p(er) le lani",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "il giugnio",
+      "di giugno"
+     ],
+     "chosen": "il giugnio",
+     "why": "Hooked minim + tall l (il); the second giugnio in the line has the 8-shaped di, which is a different sign. Three minims after the second g: gnio."
+    },
+    {
+     "options": [
+      "giugnio",
+      "giugno"
+     ],
+     "chosen": "giugnio",
+     "why": "Three minims between g and o."
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "e di luglio p(er) le grane // anchora venghono(?) dottobre pe zafferani",
+   "conf": 0.76,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "v e charo(?) dottobre",
+      "venghono(?) d'ottobre"
+     ],
+     "chosen": "venghono(?) dottobre",
+     "why": "Low v, e, n, the closed bowl + h of gh, then o-n-o: the same word as in l.31. charo would end a-r-o and has the tick of ch, not a bowl."
+    },
+    {
+     "options": [
+      "pe",
+      "p(er) e(?)"
+     ],
+     "chosen": "pe",
+     "why": "Plain p with a narrow looped descender (no stroke returning through it as in p(er) of this line) + e."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "A valenza e charo luglio e aghosto p(er) le lani grana e risi",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "grane",
+      "grana"
+     ],
+     "chosen": "grana",
+     "why": "Final letter has bowl + stem with the tail on the baseline; grane in l.34 ends in the small e with a mid-height dash."
+    }
+   ]
+  }
+ ],
+ "hand_notes": "e inside a word is a small open curve with an arched return (centinaro, vende), often reduced to a minim; a is a closed bowl + stem. Final e: body without stem, tongue at mid-height running into a dash; final a: stem with baseline tail, or a bowl with the bar leaving its top (torna l.10, Chuoia l.8). -aro ties the last stroke into the top of the o (charo); -aio ties the i to an open o along the baseline (gennaio). ch on this leaf has a low small-looped h with the tail to the lower left; gh is a closed bowl + the same h; gl(i) is a hanging oval + tall loop + dropping i (gli, degli, ogli, dovegli). di is an 8-shaped ligature, il a hooked minim + tall l. aprile is written with the looped p and no r. Reduced g on the line before i/u (giugnio, giugnie). c is a hooked minim: cci = three minims (spaccia, spacciano). Florin sign ff; i(n) with tilde between figures; 4 is the barred loop.",
+ "page_note": "Folio 26. Four short sections under + headings: Constantinople (weights), kingdom of Granada (exports and imports), a Syrian cotton port read as Laleccia(?) (not Valenza), and 'Fiere di paesi' (seasons when money is dear at Genoa, Venice, Rome, Naples and Gaeta, Barcelona, Valencia). Lines 13, 15, 21, 23-24, 27, 30 and 32 continue the line above. Notation settled for this leaf: place names lower-case inside the line; elisions joined without apostrophe (dogni, delloro, dottobre, allaghosto, dovegli); libr(e) for libr + dash and lb for the crossed sign; c° for the unit sign in l.9; ff for the florin sign; j° for uno; p(r) where the looped p stands without r (allap(r)ile, dap(r)ile); q(u)elli; ch(e) only where no e is written (l.18)."
+}

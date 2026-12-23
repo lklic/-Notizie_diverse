@@ -1,43 +1,253 @@
 [
  {
+  "a": "Barcelona",
+  "b": "Genoa",
+  "count": 20,
+  "examples": [
+   {
+    "page": "013",
+    "from": "Genoa",
+    "to": "Barcelona",
+    "what": "100 canne of canvas(?) (10-palm canna) in Barcelona canne",
+    "value": "153 i(n) 155"
+   },
+   {
+    "page": "013",
+    "from": "Genoa",
+    "to": "Barcelona",
+    "what": "100 canne in Barcelona canne",
+    "value": "135"
+   },
+   {
+    "page": "013",
+    "from": "Genoa",
+    "to": "Barcelona",
+    "what": "1 canna in Barcelona canne",
+    "value": "1 7/20"
+   },
+   {
+    "page": "013",
+    "from": "Genoa",
+    "to": "Barcelona",
+    "what": "100 pounds in rove",
+    "value": "r° 3"
+   },
+   {
+    "page": "013",
+    "from": "Genoa",
+    "to": "Barcelona",
+    "what": "Genoese ounces to one Barcelona pound",
+    "value": "oncie 15 1/3 i(n) 1/2"
+   }
+  ]
+ },
+ {
   "a": "Florence",
   "b": "Genoa",
-  "count": 10,
+  "count": 15,
   "examples": [
    {
     "page": "023",
-    "from": "Genova",
-    "to": "Firenze",
-    "what": "weight: 150 lb garbo (cantaro, 6 rubbi x 25 lb)",
+    "from": "Genoa",
+    "to": "Florence",
+    "what": "cantar of Genoa",
     "value": "lb 138"
    },
    {
     "page": "023",
-    "from": "Genova",
-    "to": "Firenze",
-    "what": "weight: argenuga, lb 40 Genoa",
-    "value": "lb ~130"
+    "from": "Florence",
+    "to": "Genoa",
+    "what": "9 staia of grain",
+    "value": "mine due"
    },
    {
     "page": "024",
-    "from": "Genova",
-    "to": "Fiorenza",
-    "what": "botte capacity (lb 1650 Genova = lb 1500 ours)",
-    "value": "1650 -> 1500"
+    "from": "Genoa",
+    "to": "Florence",
+    "what": "botte of ship's burden (1650 Genoese lb)",
+    "value": "lb 1500 // o pocha chosa piu"
+   },
+   {
+    "page": "036",
+    "from": "Genoa",
+    "to": "Florence",
+    "what": "Genoese grosso against the Florentine (silver)",
+    "value": "d 21 // sbattine d 2 ... resta d 19"
    },
    {
     "page": "037",
-    "from": "Genova",
-    "to": "Fiorenza",
-    "what": "weight (lb 100 -> lb 92)",
-    "value": "92"
+    "from": "Genoa",
+    "to": "Florence",
+    "what": "length: 10 palms (Genoese canna) in Florentine canna",
+    "value": "palmi x sono chan(n)a jª di firenze meno 1/16"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Valencia",
+  "count": 12,
+  "examples": [
+   {
+    "page": "013",
+    "from": "Valencia",
+    "to": "Genoa",
+    "what": "mark in Genoese ounces",
+    "value": "onc(ie) 9"
    },
    {
     "page": "037",
-    "from": "Fiorenza",
-    "to": "Genova",
-    "what": "oil measure (ogno = staia 24)",
-    "value": "staia 24"
+    "from": "Genoa",
+    "to": "Valencia",
+    "what": "100 lb",
+    "value": "lb 106"
+   },
+   {
+    "page": "047",
+    "from": "Valencia",
+    "to": "Genoa",
+    "what": "quintal of 120 lb",
+    "value": "libre 133"
+   },
+   {
+    "page": "047",
+    "from": "Valencia",
+    "to": "Genoa",
+    "what": "pound of the quintal",
+    "value": "oncie 15"
+   },
+   {
+    "page": "047",
+    "from": "Valencia",
+    "to": "Genoa",
+    "what": "Barbary quintal of lb 144",
+    "value": "lb 162 i(n) 164"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Montpellier",
+  "count": 10,
+  "examples": [
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Montpellier",
+    "what": "100 lb",
+    "value": "lb 80"
+   },
+   {
+    "page": "040",
+    "from": "Genoa",
+    "to": "Montpellier",
+    "what": "florins against florins of France",
+    "value": "100 ff doro = ff 125"
+   },
+   {
+    "page": "046",
+    "from": "Montpellier",
+    "to": "Genoa",
+    "what": "light pound",
+    "value": "tuttuna chon q(u)ella d(i) gienova"
+   },
+   {
+    "page": "046",
+    "from": "Montpellier",
+    "to": "Genoa",
+    "what": "load (3 cantars)",
+    "value": "lb 384"
+   },
+   {
+    "page": "046",
+    "from": "Montpellier",
+    "to": "Genoa",
+    "what": "light pound of 12 ounces for spices",
+    "value": "tanto torna in gienova"
+   }
+  ]
+ },
+ {
+  "a": "Alexandria",
+  "b": "Genoa",
+  "count": 10,
+  "examples": [
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Alexandria",
+    "what": "pound of silver in pesi of miglioresi",
+    "value": "pesi 103 1/3 di miglioresi"
+   },
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Alexandria",
+    "what": "pound at the bezant weight",
+    "value": "peso di bisanti 6[...] a(?) 3/4"
+   },
+   {
+    "page": "039",
+    "from": "Genoa",
+    "to": "Alexandria",
+    "what": "Genoese lira against carats of the bezant (24 carats = 1 bezant)",
+    "value": "vale la lira da charati 13 i(n) 18"
+   },
+   {
+    "page": "039",
+    "from": "Alexandria",
+    "to": "Genoa",
+    "what": "bezant against Genoese soldi",
+    "value": "uno bisante chontro a tanti s di gienova"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Genoa",
+    "what": "sporta of pepper, garbled",
+    "value": "lb 666 2/3"
+   }
+  ]
+ },
+ {
+  "a": "Damascus",
+  "b": "Venice",
+  "count": 10,
+  "examples": [
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Damascus",
+    "what": "gross thousandweight",
+    "value": "canta(ra)(?) due e mezzo"
+   },
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Damascus",
+    "what": "one ounce",
+    "value": "saggi 7"
+   },
+   {
+    "page": "052",
+    "from": "Damascus",
+    "to": "Venice",
+    "what": "cantar",
+    "value": "lb 582"
+   },
+   {
+    "page": "052",
+    "from": "Damascus",
+    "to": "Venice",
+    "what": "rotl",
+    "value": "lb 5 oncie 10 1/4"
+   },
+   {
+    "page": "052",
+    "from": "Damascus",
+    "to": "Venice",
+    "what": "hundred of picchi (weight) for fine goods",
+    "value": "oncie 8 d 20"
    }
   ]
  },
@@ -50,330 +260,750 @@
     "page": "005",
     "from": "Florence",
     "to": "Barcelona",
-    "what": "price of Florentine cloth 'della pesa', in rotoli",
-    "value": "ro 17⅞"
+    "what": "Florentine cloth with allowances",
+    "value": "ca(nne) 17 7/8"
    },
    {
     "page": "012",
     "from": "Florence",
     "to": "Barcelona",
-    "what": "length (canna -> palms)",
-    "value": "1 = 3 palmi"
+    "what": "braccio di lavoro",
+    "value": "palmi tre"
    },
    {
     "page": "012",
     "from": "Florence",
     "to": "Barcelona",
-    "what": "weight (libbra)",
-    "value": "1⅕ lb fir = 1 lb Barcelona"
+    "what": "pound",
+    "value": "libre 1 1/5 = lb una"
    },
    {
     "page": "012",
-    "from": "Florence",
-    "to": "Barcelona",
-    "what": "weight of wool quintale",
-    "value": "lb 140 / 142 netta"
+    "from": "Barcelona",
+    "to": "Florence",
+    "what": "quintal of wool",
+    "value": "lb 140 i(n) 142 netta"
    },
    {
     "page": "018",
-    "from": "Florence",
-    "to": "Barcelona",
-    "what": "measure conversion",
-    "value": "2¼"
-   }
-  ]
- },
- {
-  "a": "Avignon",
-  "b": "Barcelona",
-  "count": 9,
-  "examples": [
-   {
-    "page": "011",
-    "from": "Avignone",
-    "to": "Barzalona",
-    "what": "weight (98 lb Avignon = 1 quintale Barcelona)",
-    "value": "lib 98 = quintale 1"
-   },
-   {
-    "page": "011",
-    "from": "Avignone",
-    "to": "Barzalona",
-    "what": "weight (arroba -> rove)",
-    "value": "arboma 1 = romo 1 ¼"
-   },
-   {
-    "page": "011",
-    "from": "Avignone",
-    "to": "Barzalona",
-    "what": "weight (marco -> oncia)",
-    "value": "marcho 1 = onçe 1"
-   },
-   {
-    "page": "011",
-    "from": "Avignone",
-    "to": "Barzalona",
-    "what": "length/measure of coarse cloth",
-    "value": "6 ¾ Avignon = romo 8 Barcelona (+~3 grossi)"
-   },
-   {
-    "page": "011",
-    "from": "Avignone",
-    "to": "Barzalona",
-    "what": "price of cloth sold at Barcelona",
-    "value": "~9 grosse"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Pisa",
-  "count": 8,
-  "examples": [
-   {
-    "page": "012",
-    "from": "Pisa",
+    "from": "Barcelona",
     "to": "Florence",
-    "what": "weight of wool quintale",
-    "value": "lb 140 / 142 netta"
-   },
-   {
-    "page": "024",
-    "from": "Pisa",
-    "to": "Fiorenza",
-    "what": "freight per moggio",
-    "value": "d. 11"
-   },
-   {
-    "page": "025",
-    "from": "Pisa",
-    "to": "Fiorenza",
-    "what": "silver/gold per migliaro (florins)",
-    "value": "fl 15-19¾"
-   },
-   {
-    "page": "036",
-    "from": "Firenze",
-    "to": "Pisa",
-    "what": "cloth width measure",
-    "value": "palmi 9 ⅖[?]"
-   },
-   {
-    "page": "039",
-    "from": "Firenze",
-    "to": "Pisa",
-    "what": "money/cambio",
-    "value": "25 d. (in oro?)"
+    "what": "exchange: s 30 barcelonesi vs florins",
+    "value": "s xxx barzalo(nesi) ... picchola chosa meno d(i) fl due"
    }
   ]
  },
  {
   "a": "Florence",
   "b": "Valencia",
-  "count": 8,
+  "count": 9,
   "examples": [
+   {
+    "page": "012",
+    "from": "Valencia",
+    "to": "Florence",
+    "what": "100 pounds (of silk)",
+    "value": "lb 105 1/2 nette"
+   },
    {
     "page": "018",
-    "from": "Valenza",
+    "from": "Valencia",
     "to": "Florence",
-    "what": "measure (carisso)",
-    "value": "otto (8)"
+    "what": "grain: 1 cafisso in staia",
+    "value": "staia otto"
+   },
+   {
+    "page": "023",
+    "from": "Valencia",
+    "to": "Florence",
+    "what": "cafisso of grain",
+    "value": "staia otto e mezzo"
    },
    {
     "page": "024",
-    "from": "Valenza",
-    "to": "Fiorenza",
-    "what": "weight of wool (lb 120 -> lb 125 in verga)",
-    "value": "120 -> 125"
+    "from": "Valencia",
+    "to": "Florence",
+    "what": "cantar of 4 rove (120 lb)",
+    "value": "lb 120 torneran(n)o in Firenze lb 125 in circha"
    },
    {
     "page": "024",
-    "from": "Valenza",
-    "to": "Fiorenza",
-    "what": "weight of wool (lb 150 -> lb 157 in verga)",
-    "value": "150 -> 157"
-   },
-   {
-    "page": "024",
-    "from": "Valenza",
-    "to": "Fiorenza",
-    "what": "net weight wool+bales",
-    "value": "190-192"
-   },
-   {
-    "page": "024",
-    "from": "Valenza",
-    "to": "Fiorenza",
-    "what": "grain measure (8 avtiare = 1 maggio)",
-    "value": "8 -> 1"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Granada",
-  "count": 7,
-  "examples": [
-   {
-    "page": "013",
-    "from": "Granata",
-    "to": "Barcelona",
-    "what": "length (100 cane carradori -> cane)",
-    "value": "157 ⁊ 155"
-   },
-   {
-    "page": "013",
-    "from": "Granata",
-    "to": "Barcelona",
-    "what": "length (cana -> palmi)",
-    "value": "9 palmi"
-   },
-   {
-    "page": "013",
-    "from": "Granata",
-    "to": "Barcelona",
-    "what": "length (100 donne -> donne; cana)",
-    "value": "175 donne; cana 1 7/20"
-   },
-   {
-    "page": "013",
-    "from": "Granata",
-    "to": "Barcelona",
-    "what": "weight (100 libbre -> )",
-    "value": "z 3 ⁊ 11 ... 19 ½ ⁊ ½"
-   },
-   {
-    "page": "013",
-    "from": "Granata",
-    "to": "Barcelona",
-    "what": "weight (archassa oro filato 60 -> once)",
-    "value": "54 once"
+    "from": "Valencia",
+    "to": "Florence",
+    "what": "wool cantar (4 rove of 36 lb + 1 1/2 lb each = 150 lb)",
+    "value": "lb 150 ... torneran(n)o in firenze lb 157 i(n) circha"
    }
   ]
  },
  {
   "a": "Alexandria",
   "b": "Barcelona",
-  "count": 7,
+  "count": 9,
   "examples": [
    {
     "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "weight/price of pepper (900 rotoli)",
-    "value": "7 ⅛ rati"
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "pepper, sporta of 500 ruotoli",
+    "value": "rove 20 1/4 i(n) 1/3"
    },
    {
     "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "price of a commodity",
-    "value": "9"
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "cantar gerui",
+    "value": "rove 9"
    },
    {
     "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "weight of a commodity",
-    "value": "4 r° e 4 lib"
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "cantar farfari",
+    "value": "ro(ve) 4 e lb 4"
    },
    {
     "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "weight (amena)",
-    "value": "22 onze"
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "mena (mann)",
+    "value": "oncie 22"
    },
    {
     "page": "019",
-    "from": "Alessandria",
-    "to": "Barzalona",
-    "what": "weight (adina amena)",
-    "value": "lib 18 on 9"
+    "from": "Alexandria",
+    "to": "Barcelona",
+    "what": "dicina (ten) of mene",
+    "value": "lb 18 on(ce) 9"
+   }
+  ]
+ },
+ {
+  "a": "Avignon",
+  "b": "Barcelona",
+  "count": 8,
+  "examples": [
+   {
+    "page": "011",
+    "from": "Avignon",
+    "to": "Barcelona",
+    "what": "pounds to the quintal",
+    "value": "lb 98 … q(u)intare uno"
+   },
+   {
+    "page": "011",
+    "from": "Avignon",
+    "to": "Barcelona",
+    "what": "canna",
+    "value": "can(n)a 1 1/4"
+   },
+   {
+    "page": "011",
+    "from": "Avignon",
+    "to": "Barcelona",
+    "what": "court mark",
+    "value": "m(arch)o(?) 1"
+   },
+   {
+    "page": "011",
+    "from": "Avignon",
+    "to": "Barcelona",
+    "what": "corda of linen",
+    "value": "can(n)e 8 (by measurement about 3 per cent more)"
+   },
+   {
+    "page": "011",
+    "from": "Avignon",
+    "to": "Barcelona",
+    "what": "costs on linen until sold",
+    "value": "circha di(?) 5 p(er) c(ent)o"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Venice",
+  "count": 8,
+  "examples": [
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "light pounds per quintal",
+    "value": "Libre 140 sottili o circha = j° q(u)intare"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "ounces per pound",
+    "value": "oncie 16 o pocho piu = libre una"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "weight for silver and jewels, Venice heavier",
+    "value": "maggiore 12 1/2 p(er) c(ent)o"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "light hundredweight of spices",
+    "value": "il c(ent)o lb 74"
+   },
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Barcelona",
+    "what": "100 light pounds",
+    "value": "lb 73"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Damascus",
+  "count": 8,
+  "examples": [
+   {
+    "page": "020",
+    "from": "Damascus",
+    "to": "Barcelona",
+    "what": "quintal (goods that do not lose weight, 5 per cent tare)",
+    "value": "rove 17 lb 12"
+   },
+   {
+    "page": "020",
+    "from": "Damascus",
+    "to": "Barcelona",
+    "what": "hundred of pesi (1/6 rotl)",
+    "value": "oncie 9 di q(u)intare"
+   },
+   {
+    "page": "020",
+    "from": "Damascus",
+    "to": "Barcelona",
+    "what": "saggi to one ounce of the mark",
+    "value": "saggi 6 2/3 = oncia 1"
+   },
+   {
+    "page": "020",
+    "from": "Barcelona",
+    "to": "Damascus",
+    "what": "ounces of the mark to a hundred of pesi",
+    "value": "Oncie 10 1/3"
+   },
+   {
+    "page": "020",
+    "from": "Damascus",
+    "to": "Barcelona",
+    "what": "picco (cloth length)",
+    "value": "palmi 2 4/5"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Milan",
+  "count": 8,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Milan(?)",
+    "to": "Genoa",
+    "what": "quintal of Milan(?)",
+    "value": "x rubbi"
+   },
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Milan",
+    "what": "100 lb",
+    "value": "lb 94"
+   },
+   {
+    "page": "039",
+    "from": "Genoa",
+    "to": "Milan",
+    "what": "florin against Milanese florin of 32 soldi",
+    "value": "ff chontro ff d(i) m(elan)o di s 32"
+   },
+   {
+    "page": "039",
+    "from": "Milan",
+    "to": "Genoa",
+    "what": "premium of Milanese money over Genoese",
+    "value": "di j° i(n) 30(?) p(er) c°"
+   },
+   {
+    "page": "039",
+    "from": "Milan",
+    "to": "Genoa",
+    "what": "florin of s 32 imperiali against Genoese florin",
+    "value": "ff di s 32 inp(er)iali chontro a ff di gienova"
+   }
+  ]
+ },
+ {
+  "a": "Avignon",
+  "b": "Florence",
+  "count": 8,
+  "examples": [
+   {
+    "page": "034",
+    "from": "Avignon",
+    "to": "Florence",
+    "what": "weight: ounces of the court (papal) mark in one Florentine pound",
+    "value": "on(ce) 12 d 4(?) fan(n)o 1 lb d(i) firenze"
+   },
+   {
+    "page": "036",
+    "from": "Avignon",
+    "to": "Florence",
+    "what": "Avignon palms to the Florentine canna",
+    "value": "Palmi 9 2/5 di vignione fan(n)o in firenze una chan(n)a"
+   },
+   {
+    "page": "036",
+    "from": "Florence",
+    "to": "Avignon",
+    "what": "Florentine canna to Avignon palms",
+    "value": "palmi 9 2/5"
+   },
+   {
+    "page": "042",
+    "from": "Florence",
+    "to": "Avignon",
+    "what": "exchange of florins",
+    "value": "ff chontro a ff di chamera"
+   },
+   {
+    "page": "042",
+    "from": "Florence",
+    "to": "Avignon",
+    "what": "pound weight (silver)",
+    "value": "on(cie) 11 d 6"
    }
   ]
  },
  {
   "a": "Avignon",
   "b": "Genoa",
-  "count": 7,
+  "count": 8,
   "examples": [
    {
     "page": "037",
-    "from": "Genova",
-    "to": "Avignona",
-    "what": "weight (lb 100 -> lb 80)",
-    "value": "80"
+    "from": "Genoa",
+    "to": "Avignon",
+    "what": "100 lb",
+    "value": "lb 80"
    },
    {
     "page": "039",
-    "from": "Avignona",
-    "to": "Genova",
-    "what": "money (camera)",
-    "value": "5 d. (in oro?)"
-   },
-   {
-    "page": "040",
-    "from": "Genova",
+    "from": "Genoa",
     "to": "Avignon",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "75"
+    "what": "florin against florin di camera",
+    "value": "ff chontro a ff di chamera"
+   },
+   {
+    "page": "039",
+    "from": "Avignon",
+    "to": "Genoa",
+    "what": "florin di camera against florin of 25 soldi genovini",
+    "value": "ff di chamera chontro a ff di s 25 g(ienovin)i"
    },
    {
     "page": "045",
-    "from": "Avignone",
-    "to": "Genova",
-    "what": "libbra weight conversion",
-    "value": "o(n)c(e) 16 ½"
+    "from": "Avignon",
+    "to": "Genoa",
+    "what": "load of 3 quintals",
+    "value": "lb 384"
    },
    {
     "page": "045",
-    "from": "Avignone",
-    "to": "Genova",
-    "what": "weight (uuga/dyntare)",
-    "value": "lib(re) 7 s. 84"
+    "from": "Avignon",
+    "to": "Genoa",
+    "what": "corda of linens",
+    "value": "can(n)e 5 1/8"
    }
   ]
  },
  {
   "a": "Barcelona",
-  "b": "Genoa",
-  "count": 6,
+  "b": "Valencia",
+  "count": 7,
   "examples": [
    {
-    "page": "013",
-    "from": "Genova",
+    "page": "018",
+    "from": "Valencia",
     "to": "Barcelona",
-    "what": "weight (1 ½ barre, 56 + 1 tocco -> lb)",
-    "value": "63 lb"
+    "what": "charicha of Valencia larger than Barcelona's",
+    "value": "lb x in circha d(i) valenza"
+   },
+   {
+    "page": "018",
+    "from": "Valencia",
+    "to": "Barcelona",
+    "what": "silver mark of Valencia larger",
+    "value": "2 p(er) c(ent)o"
+   },
+   {
+    "page": "018",
+    "from": "Valencia",
+    "to": "Barcelona",
+    "what": "grain: 1 cafisso in quartini",
+    "value": "q(u)artini 2 1/2"
+   },
+   {
+    "page": "023",
+    "from": "Valencia",
+    "to": "Barcelona",
+    "what": "cafisso of grain",
+    "value": "quartini due e mezzo"
+   },
+   {
+    "page": "024",
+    "from": "Barcelona",
+    "to": "Valencia",
+    "what": "weight for wool",
+    "value": "meno ... 1 1/2 p(er) c° i(n) 2"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Naples",
+  "count": 7,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Naples",
+    "to": "Genoa",
+    "what": "quintal of Naples",
+    "value": "xj rubbi = lb 275"
    },
    {
     "page": "037",
-    "from": "Genova",
-    "to": "Barzalona",
-    "what": "weight (lb 100 -> lb 78)",
-    "value": "78"
+    "from": "Naples",
+    "to": "Genoa",
+    "what": "oil: barrels to the Neapolitan butt",
+    "value": "barili 7 1/2 fanno una botte napoletana"
    },
    {
     "page": "037",
-    "from": "Genova",
-    "to": "Barzalona",
-    "what": "cloth (benda di palmi -> gomma 1 5/9?)",
-    "value": "1 5/9?"
+    "from": "Naples",
+    "to": "Genoa",
+    "what": "wine: mezzaruole to the Neapolitan butt",
+    "value": "mezzeruole 5 sono botte una napoletana"
+   },
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Naples",
+    "what": "100 lb",
+    "value": "lb 94"
+   },
+   {
+    "page": "039",
+    "from": "Naples",
+    "to": "Genoa",
+    "what": "value of the oncia in Genoese lire",
+    "value": "vale loncia lb 7 i(n) 8 1/2"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Naples",
+  "count": 7,
+  "examples": [
+   {
+    "page": "025",
+    "from": "Naples",
+    "to": "Florence",
+    "what": "cantar of Naples",
+    "value": "lb 250"
+   },
+   {
+    "page": "042",
+    "from": "Florence",
+    "to": "Naples",
+    "what": "pound weight (silver)",
+    "value": "onc(ie) 11 d 18"
+   },
+   {
+    "page": "043",
+    "from": "Naples",
+    "to": "Florence",
+    "what": "gigliati to the florin",
+    "value": "li x sintendono ff j°"
+   },
+   {
+    "page": "043",
+    "from": "Naples",
+    "to": "Florence",
+    "what": "tarì to the oncia, and the oncia in florins",
+    "value": "30 tari sono un o(n)cia di ff 6"
+   },
+   {
+    "page": "043",
+    "from": "Naples",
+    "to": "Florence",
+    "what": "7 horned barrels of wine in Florentine barrels",
+    "value": "barili x 1/2 fiorentini"
+   }
+  ]
+ },
+ {
+  "a": "Bologna",
+  "b": "Venice",
+  "count": 7,
+  "examples": [
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Bologna",
+    "what": "100 light pounds",
+    "value": "lb 84(?)"
    },
    {
     "page": "040",
-    "from": "Genova",
-    "to": "Barcelona",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "73"
+    "from": "Venice",
+    "to": "Bologna",
+    "what": "mark of silver and gold",
+    "value": "oncie 7 d 21"
    },
    {
-    "page": "047",
+    "page": "041",
+    "from": "Venice",
+    "to": "Bologna",
+    "what": "ducat against florins",
+    "value": "duchato chontro a ff"
+   },
+   {
+    "page": "044",
+    "from": "Bologna",
+    "to": "Venice",
+    "what": "braccia (cloth length)",
+    "value": "Braccia 36 ... bracc(ia) 35"
+   },
+   {
+    "page": "044",
+    "from": "Bologna",
+    "to": "Venice",
+    "what": "silver mark",
+    "value": "onc(ie) 8 d 3"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Venice",
+  "count": 7,
+  "examples": [
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Florence",
+    "what": "100 light pounds",
+    "value": "lb 88"
+   },
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Florence",
+    "what": "mark of silver and gold",
+    "value": "oncie 8 d 11 i(n) 12"
+   },
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "Florence",
+    "what": "cloth measure: braccia of Venice in Florentine canne",
+    "value": "braccia sette sono chan(n)e due in firenze"
+   },
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "Florence",
+    "what": "mark for pearls, gold and silver",
+    "value": "oncie 8 d 12"
+   },
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "Florence",
+    "what": "lira di grossi against florins",
+    "value": "lb 15 i(n) 15 1/2 di s 29 il ff"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Bruges",
+  "count": 6,
+  "examples": [
+   {
+    "page": "015",
+    "from": "Bruges",
+    "to": "Barcelona",
+    "what": "exchange: scudo reckoned in grossi (exchange rate)",
+    "value": "grossi 22"
+   },
+   {
+    "page": "015",
+    "from": "Bruges",
+    "to": "Barcelona",
+    "what": "scudo at the merchandise rate",
+    "value": "grossi 24"
+   },
+   {
+    "page": "015",
+    "from": "Bruges",
+    "to": "Barcelona",
+    "what": "franc at the merchandise rate",
+    "value": "d 36"
+   },
+   {
+    "page": "015",
+    "from": "Bruges",
+    "to": "Barcelona",
+    "what": "pounds of Bruges to one Barcelona quintal",
+    "value": "lb 95 ... q(u)intare uno"
+   },
+   {
+    "page": "046",
     "from": "Barcelona",
+    "to": "Bruges",
+    "what": "exchange: écu of 22 grossi = 2/3 of a franc of 33 grossi",
+    "value": "grossi xxij ... 2/3 di francho di grossi 33"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Majorca",
+  "count": 6,
+  "examples": [
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "100 lb of Majorca",
+    "value": "q(u)intar j° lb j°"
+   },
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "100 canne (cloth length)",
+    "value": "can(n)e 102"
+   },
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "silver mark",
+    "value": "chome q(ue)llo di barzalona / o jª pichola chosa piu"
+   },
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "wax by weight",
+    "value": "q(uintar)i 15 lb 83 = q(uintar)i 16 lb 5"
+   },
+   {
+    "page": "017",
+    "from": "Majorca",
+    "to": "Barcelona",
+    "what": "quartera of grain (identical)",
+    "value": "e una chon quella di barzalona"
+   }
+  ]
+ },
+ {
+  "a": "Alexandria",
+  "b": "Venice",
+  "count": 6,
+  "examples": [
+   {
+    "page": "019",
+    "from": "Alexandria",
+    "to": "Venice",
+    "what": "bisante in ducats",
+    "value": "du(chati)(?) 1 1/4"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Venice",
+    "what": "sporta of pepper, garbled",
+    "value": "lb 670"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Venice",
+    "what": "cantar forfori",
+    "value": "lb 140"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Venice",
+    "what": "100 mene",
+    "value": "lb 264"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Venice",
+    "what": "cantar gerui",
+    "value": "lb 318"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Seville",
+  "count": 6,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Seville",
     "to": "Genoa",
-    "what": "weight of oro filato (libbra)",
-    "value": "1 lb spent = Genoa lb returned; Genoa lb = 9 once at Barcelona"
+    "what": "cafissi of grain",
+    "value": "mine 4 3/4"
+   },
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Seville",
+    "what": "100 lb",
+    "value": "lb 83"
+   },
+   {
+    "page": "037",
+    "from": "Seville",
+    "to": "Genoa",
+    "what": "grain: cafisso",
+    "value": "mine 5 3/4"
+   },
+   {
+    "page": "048",
+    "from": "Seville",
+    "to": "Genoa",
+    "what": "cahíz of grain",
+    "value": "mine 5 3/4"
+   },
+   {
+    "page": "055",
+    "from": "Genoa",
+    "to": "Seville",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di xx vista"
    }
   ]
  },
@@ -385,163 +1015,205 @@
    {
     "page": "023",
     "from": "Bologna",
-    "to": "Firenze",
-    "what": "hides (cuoiame), use of Bologna",
-    "value": "lb 104"
-   },
-   {
-    "page": "033",
-    "from": "Bologna",
-    "to": "Firenze",
-    "what": "price of oro filato (per cassa)",
-    "value": "lb 14 l'achassa"
+    "to": "Florence",
+    "what": "pounds",
+    "value": "lb 100 = lb 104"
    },
    {
     "page": "042",
-    "from": "Firenze",
+    "from": "Florence",
     "to": "Bologna",
-    "what": "weight (1 libbra di Firenze)",
-    "value": "on 11 d. 1/2"
+    "what": "pound weight (silver)",
+    "value": "on(cie) 11 d 3"
    },
    {
     "page": "044",
     "from": "Bologna",
-    "to": "Firenze",
-    "what": "largoeba(?) / staio",
-    "value": "d. 3 ½"
+    "to": "Florence",
+    "what": "corba of grain in staia",
+    "value": "staia 3 1/2"
    },
    {
     "page": "044",
     "from": "Bologna",
-    "to": "Firenze",
-    "what": "silver marco weight",
-    "value": "onçe 8 d. 11"
+    "to": "Florence",
+    "what": "silver mark",
+    "value": "oncie 8 d 11"
+   },
+   {
+    "page": "055",
+    "from": "Florence",
+    "to": "Bologna",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 3 vista e ssi p(er) averso"
    }
   ]
  },
  {
-  "a": "Alexandria",
-  "b": "Genoa",
+  "a": "Genoa",
+  "b": "Venice",
   "count": 6,
   "examples": [
    {
-    "page": "037",
-    "from": "Genova",
-    "to": "Alessandria",
-    "what": "silver (1 lb -> pesi/once 1/2, dirhem)",
-    "value": "onçe 1/2"
-   },
-   {
-    "page": "037",
-    "from": "Genova",
-    "to": "Alessandria",
-    "what": "weight (1 lb -> dirhem 6, lba 7/4?)",
-    "value": "dirhem 6"
+    "page": "039",
+    "from": "Genoa",
+    "to": "Venice",
+    "what": "florin against ducat or lire di grossi",
+    "value": "ff chontro a duchato / o a lire di grossi"
    },
    {
     "page": "039",
-    "from": "Genova",
-    "to": "Alessandria",
-    "what": "money/weight (bisante, carati)",
-    "value": "24 carati = 1 bisante; argento 13-18 d."
+    "from": "Venice",
+    "to": "Genoa",
+    "what": "ducats against lire",
+    "value": "duchati chontro a lire"
    },
    {
-    "page": "039",
-    "from": "Alessandria",
-    "to": "Genova",
-    "what": "money (bisante)",
-    "value": "argento 13-18"
+    "page": "040",
+    "from": "Venice",
+    "to": "Genoa",
+    "what": "100 light pounds",
+    "value": "lb 95"
    },
    {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Genova",
-    "what": "weight: lesser spice",
-    "value": "150 lb"
+    "page": "040",
+    "from": "Venice",
+    "to": "Genoa",
+    "what": "mark of silver and gold",
+    "value": "oncie 9 d 2"
+   },
+   {
+    "page": "055",
+    "from": "Genoa",
+    "to": "Venice",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
    }
   ]
  },
  {
-  "a": "Catalonia",
-  "b": "Genoa",
+  "a": "Avignon",
+  "b": "Venice",
   "count": 6,
   "examples": [
    {
-    "page": "047",
-    "from": "Catalonia",
-    "to": "Genoa",
-    "what": "weight (l'orto cintore standard)",
-    "value": "120 lb Catalonia = 137 lb Genoa"
+    "page": "040",
+    "from": "Venice",
+    "to": "Avignon",
+    "what": "100 light pounds",
+    "value": "lb 75"
    },
    {
-    "page": "047",
-    "from": "Catalonia",
-    "to": "Genoa",
-    "what": "weight (other l'orto cintore)",
-    "value": "returns 15 once"
+    "page": "041",
+    "from": "Venice",
+    "to": "Avignon",
+    "what": "ducats against florins of the Camera",
+    "value": "ff di chamera"
    },
    {
-    "page": "047",
-    "from": "Catalonia",
-    "to": "Genoa",
-    "what": "Barbary silver argentini",
-    "value": "144 = lb 162-164"
+    "page": "045",
+    "from": "Avignon",
+    "to": "Venice",
+    "what": "pound of the quintal weight",
+    "value": "oncie 16 1/4"
    },
    {
-    "page": "047",
-    "from": "Catalonia",
-    "to": "Genoa",
-    "what": "weight (l'orto cintore grossa)",
-    "value": "1 grossa = lb 400"
+    "page": "045",
+    "from": "Avignon",
+    "to": "Venice",
+    "what": "great hundred of the quintal weight",
+    "value": "lb 137"
    },
    {
-    "page": "047",
-    "from": "Catalonia",
-    "to": "Genoa",
-    "what": "weight of gold spun (libbra/oncia)",
-    "value": "8 Genoa = 10 Catalonia once"
+    "page": "055",
+    "from": "Venice",
+    "to": "Avignon",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "mesi due fatta e ssi p(er) averso"
    }
   ]
  },
  {
-  "a": "Barcelona",
-  "b": "Bologna",
+  "a": "Valencia",
+  "b": "Venice",
   "count": 5,
   "examples": [
    {
-    "page": "011",
-    "from": "Bologna",
-    "to": "Barzalona",
-    "what": "weight (libbra -> oncia)",
-    "value": "libra 1 = onçe 10 ¼"
+    "page": "014",
+    "from": "Valencia",
+    "to": "Venice",
+    "what": "wool: rove per net migliaio",
+    "value": "rove 36 (35 1/4 i(n) 35 1/2)"
    },
    {
-    "page": "011",
-    "from": "Bologna",
-    "to": "Barzalona",
-    "what": "length (rove -> palmi)",
-    "value": "romo 1 = palmi 2 ¾ ; 6 ¾ ; palmi 5 ⅙"
+    "page": "014",
+    "from": "Valencia",
+    "to": "Venice",
+    "what": "wool: charges per 4 rove",
+    "value": "duchati 1 1/2"
    },
    {
-    "page": "011",
-    "from": "Bologna",
-    "to": "Barzalona",
-    "what": "length of affitta/taffeta",
-    "value": "romo 6 ¾ ; palmi 5 ⅙"
+    "page": "014",
+    "from": "Venice",
+    "to": "Valencia",
+    "what": "copper: migliaio grosso in quintals of 120 lb",
+    "value": "q(u)int(ar)i(?) 11 di lb 120"
    },
    {
-    "page": "046",
-    "from": "Barzalona",
-    "to": "Bologna",
-    "what": "money (scudo d'oro / grossi)",
-    "value": "¾ di Firenze; grossi 33"
+    "page": "014",
+    "from": "Venice",
+    "to": "Valencia",
+    "what": "copper: cost, sale price, profit",
+    "value": "duc(ati) 62 → s 105; pro x p(er) c(ent)o"
+   },
+   {
+    "page": "031",
+    "from": "Valencia",
+    "to": "Venice",
+    "what": "load of Valencia in Venetian light pounds",
+    "value": "lb 425 sottili"
+   }
+  ]
+ },
+ {
+  "a": "Bruges",
+  "b": "Paris",
+  "count": 5,
+  "examples": [
+   {
+    "page": "015",
+    "from": "Bruges",
+    "to": "Paris",
+    "what": "franc at the exchange rate, reckoned for Paris",
+    "value": "grossi 33"
+   },
+   {
+    "page": "049",
+    "from": "Paris",
+    "to": "Bruges",
+    "what": "exchange of the franc in groats",
+    "value": "grossi 33 il francho"
+   },
+   {
+    "page": "049",
+    "from": "Paris",
+    "to": "Bruges",
+    "what": "range of the franc in groats",
+    "value": "da grossi 34 i(n) 36"
    },
    {
     "page": "056",
-    "from": "Bologna",
-    "to": "Barzalona",
-    "what": "usance",
-    "value": "mesi due alla fatta"
+    "from": "Paris",
+    "to": "Bruges",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista"
+   },
+   {
+    "page": "056",
+    "from": "Bruges",
+    "to": "Paris",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "mese j° alla fatta"
    }
   ]
  },
@@ -552,353 +1224,857 @@
   "examples": [
    {
     "page": "018",
-    "from": "Sibilia",
-    "to": "Florence",
-    "what": "measure",
-    "value": "torna ventidue (22)"
-   },
-   {
-    "page": "023",
-    "from": "Sibilia",
-    "to": "Firenze",
-    "what": "grain: 23 harfissi",
-    "value": "staio 25 (Alfonsine); 4 3/4"
-   },
-   {
-    "page": "023",
-    "from": "Sibilia",
-    "to": "Firenze",
-    "what": "hides (cuoiame), use of Seville",
-    "value": "lb 190"
-   },
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Seville",
-    "what": "exchange usance",
-    "value": "g xpc̄ vista"
-   },
-   {
-    "page": "055",
     "from": "Seville",
-    "to": "Firenze",
-    "what": "exchange usance",
-    "value": "g xpp̄ vista"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Valencia",
-  "count": 5,
-  "examples": [
-   {
-    "page": "018",
-    "from": "Valenza",
-    "to": "Barcelona",
-    "what": "capacity measure (robe / arroba)",
-    "value": "12 robe ch(e) 30; larger by 12"
+    "to": "Florence",
+    "what": "grain: 1 cafisso in staia",
+    "value": "staia ventidue"
    },
    {
-    "page": "018",
-    "from": "Valenza",
-    "to": "Barcelona",
-    "what": "large measure",
-    "value": "ch(e) 36 allardo"
+    "page": "023",
+    "from": "Seville",
+    "to": "Florence",
+    "what": "pounds",
+    "value": "lb 100 = lb 150"
    },
    {
-    "page": "018",
-    "from": "Valenza",
-    "to": "Barcelona",
-    "what": "measure (carisso) to convert",
-    "value": "quartetti 2½"
+    "page": "023",
+    "from": "Seville",
+    "to": "Florence",
+    "what": "silver mark (8 ounces)",
+    "value": "circha(?) once 7 1/2"
    },
    {
-    "page": "018",
-    "from": "Valenza",
-    "to": "Barcelona",
-    "what": "freight/charge on goods up to delivery",
-    "value": null
+    "page": "048",
+    "from": "Seville",
+    "to": "Florence",
+    "what": "quintal",
+    "value": "lb 126"
    },
    {
-    "page": "031",
-    "from": "balanza",
-    "to": "Barzalona",
-    "what": "weight",
-    "value": "lb 300"
-   }
-  ]
- },
- {
-  "a": "Avignon",
-  "b": "Florence",
-  "count": 5,
-  "examples": [
-   {
-    "page": "025",
-    "from": "Avignona",
-    "to": "Fiorenza",
-    "what": "argento doppio (silver) value",
-    "value": "lb [...] 2 ⅌"
-   },
-   {
-    "page": "042",
-    "from": "Firenze",
-    "to": "Avignone",
-    "what": "exchange per conto di Camera",
-    "value": null
-   },
-   {
-    "page": "042",
-    "from": "Firenze",
-    "to": "Avignone",
-    "what": "weight (1 libbra di Firenze)",
-    "value": "on 11 d. 6"
-   },
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Avignon",
-    "what": "exchange usance",
-    "value": "g xc̄ / xp̄ fatta"
-   },
-   {
-    "page": "055",
-    "from": "Avignon",
-    "to": "Firenze",
-    "what": "exchange usance",
-    "value": "g 5 fatta"
-   }
-  ]
- },
- {
-  "a": "Bologna",
-  "b": "Genoa",
-  "count": 5,
-  "examples": [
-   {
-    "page": "037",
-    "from": "Genova",
-    "to": "Bologna",
-    "what": "weight (lb 100 -> lb 88)",
-    "value": "88"
-   },
-   {
-    "page": "039",
-    "from": "Genova",
-    "to": "Bologna",
-    "what": "money/cambio",
-    "value": null
-   },
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Bologna",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "89"
-   },
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Bologna",
-    "what": "silver/gold mark assay (oncia/denari)",
-    "value": "oz 7 d. 21"
-   },
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Bologna",
-    "what": "exchange usance",
-    "value": "g 15 fatta, a dbolectina"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Milan",
-  "count": 5,
-  "examples": [
-   {
-    "page": "037",
-    "from": "Genova",
-    "to": "Melano",
-    "what": "weight (lb 100 -> lb 94)",
-    "value": "94"
-   },
-   {
-    "page": "039",
-    "from": "Genova",
-    "to": "Milano",
-    "what": "money (fiorini imperiali)",
-    "value": "fl. 32(?); 1-30 per cent(?)"
-   },
-   {
-    "page": "039",
-    "from": "Milano",
-    "to": "Genova",
-    "what": "money (fiorini imperiali)",
-    "value": "fl. 32"
-   },
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Milano",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "90"
-   },
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Milan",
-    "what": "exchange usance",
-    "value": "g xc̄ vista, s'à pancese"
+    "page": "048",
+    "from": "Seville",
+    "to": "Florence",
+    "what": "silver mark",
+    "value": "oncie 8 d 2"
    }
   ]
  },
  {
   "a": "Florence",
-  "b": "Paris",
+  "b": "Milan",
   "count": 5,
   "examples": [
    {
+    "page": "023",
+    "from": "Milan(?)",
+    "to": "Florence",
+    "what": "quintal of Milan(?)",
+    "value": "lb 220 i(n) 225"
+   },
+   {
     "page": "042",
-    "from": "Firenze",
-    "to": "Paris",
-    "what": "exchange per conto (franchi?)",
-    "value": null
+    "from": "Florence",
+    "to": "Milan",
+    "what": "exchange of florins for Milanese money",
+    "value": "ff chontro lb(?) di s 32 dinperiali luno"
    },
    {
-    "page": "049",
-    "from": "Parigi",
-    "to": "Fiorenza",
-    "what": "cantaro/rotolo weight",
-    "value": "lb 169"
-   },
-   {
-    "page": "049",
-    "from": "Parigi",
-    "to": "Fiorenza",
-    "what": "cantaro weight",
-    "value": "lb 160"
-   },
-   {
-    "page": "049",
-    "from": "Parigi",
-    "to": "Fiorenza",
-    "what": "silk per pound (once)",
-    "value": "16¾ once"
+    "page": "045",
+    "from": "Milan",
+    "to": "Florence",
+    "what": "100 pounds weight",
+    "value": "Le libre 100 di melano tornano in firenze lb 98"
    },
    {
     "page": "055",
-    "from": "Firenze",
-    "to": "Paris",
-    "what": "exchange usance",
-    "value": "g xc̄ vista"
+    "from": "Florence",
+    "to": "Milan",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Milan",
+    "to": "Florence",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
    }
   ]
  },
  {
-  "a": "Barcelona",
-  "b": "Majorca",
-  "count": 4,
+  "a": "Florence",
+  "b": "Rome",
+  "count": 5,
   "examples": [
    {
-    "page": "015",
-    "from": "Maiolicha",
-    "to": "Barzalona",
-    "what": "weight (quintar of 100 lb = 117 at Barcelona)",
-    "value": "lb 100 = 117"
+    "page": "023",
+    "from": "Rome",
+    "to": "Florence",
+    "what": "rubbio(?) of grain",
+    "value": "staia 8 1/2 i(n) 9, reckoned 8 3/4"
    },
    {
-    "page": "015",
-    "from": "Maiolicha",
-    "to": "Barzalona",
-    "what": "price of wax (cera): p 15 lb 82 at Majorca = p 16 lb 5 at Barcelona",
-    "value": "p 15 lb 82 -> p 16 lb 5"
+    "page": "023",
+    "from": "Rome",
+    "to": "Florence",
+    "what": "pounds",
+    "value": "same weight"
    },
    {
-    "page": "015",
-    "from": "Maiolicha",
-    "to": "Barzalona",
-    "what": "count of goods (100 of Majorca = 102 at Barcelona)",
-    "value": "100 = 102"
+    "page": "042",
+    "from": "Florence",
+    "to": "Rome",
+    "what": "exchange of florins",
+    "value": "ff chontro a ff di chamera"
    },
    {
-    "page": "017",
-    "from": "Maiolica",
-    "to": "Barzalona",
-    "what": "weight reckoning",
-    "value": null
+    "page": "055",
+    "from": "Florence",
+    "to": "Rome",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Rome",
+    "to": "Florence",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
    }
   ]
  },
  {
-  "a": "Genoa",
+  "a": "Florence",
   "b": "Pisa",
-  "count": 4,
+  "count": 5,
   "examples": [
    {
-    "page": "037",
-    "from": "Genova",
-    "to": "Pisa",
-    "what": "weight (lb 100 -> lb 96)",
-    "value": "96"
+    "page": "023",
+    "from": "Pisa",
+    "to": "Florence",
+    "what": "salt moggio bought by the commune",
+    "value": "staia 50 × lb 80 = lb 4000"
    },
    {
-    "page": "039",
-    "from": "Genova",
+    "page": "025",
+    "from": "Pisa",
+    "to": "Florence",
+    "what": "cheese sold in Pisa (by cantara of 150 lb, l. 3)",
+    "value": "lb 151 al peso fiorentino"
+   },
+   {
+    "page": "042",
+    "from": "Florence",
     "to": "Pisa",
-    "what": "money/cambio",
-    "value": null
+    "what": "exchange of florins",
+    "value": "ff chontro ff"
    },
    {
     "page": "055",
-    "from": "Genova",
+    "from": "Florence",
     "to": "Pisa",
-    "what": "exchange usance",
-    "value": "g xpc̄ fatta, s'à padovese"
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 3 vista e ssi p(er) averso"
    },
    {
-    "page": "058",
+    "page": "055",
     "from": "Pisa",
-    "to": "Genova",
-    "what": "re-export route by sea, gabella exemption",
-    "value": null
+    "to": "Florence",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 3 vista e ssi p(er) averso"
    }
   ]
  },
  {
   "a": "Bruges",
   "b": "Florence",
-  "count": 4,
+  "count": 5,
   "examples": [
    {
+    "page": "023",
+    "from": "Bruges(?)",
+    "to": "Florence",
+    "what": "carica of 400 lb",
+    "value": "lb cinq(u)eciento trenta (530)"
+   },
+   {
+    "page": "024",
+    "from": "Bruges",
+    "to": "Florence",
+    "what": "tun",
+    "value": "lb 2250 in circha"
+   },
+   {
     "page": "042",
-    "from": "Firenze",
+    "from": "Florence",
     "to": "Bruges",
-    "what": "exchange per conto in grossi",
-    "value": null
+    "what": "exchange of florins for groats",
+    "value": "ff chontro a tanti grossi"
    },
    {
     "page": "049",
-    "from": "Bruggia",
-    "to": "Fiorenza",
-    "what": "weight: 100 lb Bruges",
-    "value": "137¼ lb"
+    "from": "Bruges",
+    "to": "Florence",
+    "what": "carica of 400 lb",
+    "value": "circha di lb 530(?)"
    },
    {
-    "page": "049",
-    "from": "Fiorenza",
-    "to": "Bruggia",
-    "what": "franchi di Fiorenza in muda money",
-    "value": "23½ grossi"
+    "page": "050",
+    "from": "Bruges",
+    "to": "Florence",
+    "what": "Flemish ell (alla)",
+    "value": "bracc(ia) 1 1/6"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Pisa",
+  "count": 5,
+  "examples": [
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Pisa",
+    "what": "100 lb",
+    "value": "lb 96"
+   },
+   {
+    "page": "037",
+    "from": "Pisa",
+    "to": "Genoa",
+    "what": "grain: 100 staia",
+    "value": "mine 62 i(n) 63"
+   },
+   {
+    "page": "039",
+    "from": "Genoa",
+    "to": "Pisa",
+    "what": "florin against florin",
+    "value": "ff chontra ff"
    },
    {
     "page": "055",
-    "from": "Firenze",
-    "to": "Bruges",
-    "what": "exchange usance",
-    "value": "g xc̄ vista"
+    "from": "Genoa",
+    "to": "Pisa",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 5 vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Pisa",
+    "to": "Genoa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 5 vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Damascus",
+  "b": "Genoa",
+  "count": 5,
+  "examples": [
+   {
+    "page": "039",
+    "from": "Genoa",
+    "to": "Damascus",
+    "what": "florin against dirhams",
+    "value": "da dairemi 18 i(n) 24 il ff"
+   },
+   {
+    "page": "039",
+    "from": "Damascus",
+    "to": "Genoa",
+    "what": "dirhams against Genoese lira",
+    "value": "tanti dairemi chontro lb una di gienova"
+   },
+   {
+    "page": "052",
+    "from": "Damascus",
+    "to": "Genoa",
+    "what": "cantar of spices",
+    "value": "lb 550"
+   },
+   {
+    "page": "052",
+    "from": "Damascus",
+    "to": "Genoa",
+    "what": "hundred of picchi (miglioresi?) for fine goods",
+    "value": "onc(ie) 8 d 8"
+   },
+   {
+    "page": "052",
+    "from": "Damascus",
+    "to": "Genoa",
+    "what": "7 saggi",
+    "value": "d 22 1/2"
+   }
+  ]
+ },
+ {
+  "a": "Paris",
+  "b": "Venice",
+  "count": 5,
+  "examples": [
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Paris",
+    "what": "100 light pounds",
+    "value": "lb 58"
+   },
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "Paris",
+    "what": "grossi of Venice against one franc",
+    "value": "tanti grossi di vinegia chontro a uno francho"
+   },
+   {
+    "page": "041",
+    "from": "Paris",
+    "to": "Venice",
+    "what": "francs against ducats",
+    "value": "100 franchi chontro a tanti duca(ti)"
+   },
+   {
+    "page": "049",
+    "from": "Paris",
+    "to": "Venice",
+    "what": "hundredweight",
+    "value": "lb 164"
+   },
+   {
+    "page": "049",
+    "from": "Paris",
+    "to": "Venice",
+    "what": "pound of silk",
+    "value": "oncie 16 3/4"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Perpignan",
+  "count": 4,
+  "examples": [
+   {
+    "page": "010",
+    "from": "Perpignan",
+    "to": "Barcelona",
+    "what": "quintal (Perpignan's lighter)",
+    "value": "e meno … lb 1 1/2"
+   },
+   {
+    "page": "010",
+    "from": "Perpignan",
+    "to": "Barcelona",
+    "what": "tagged florin price of cadis cloths",
+    "value": "ogni ff . ff 3 1/3"
+   },
+   {
+    "page": "010",
+    "from": "Perpignan",
+    "to": "Barcelona",
+    "what": "cloth costing ff 18 tagged in florins and in lire",
+    "value": "ff 18 … ff 60 che sono lb 33"
+   },
+   {
+    "page": "010",
+    "from": "Perpignan",
+    "to": "Barcelona",
+    "what": "alternative reckoning: cost + ff 4, florin at s 30",
+    "value": "ff 22 a s 30 luno sono lb 33"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Montpellier",
+  "count": 4,
+  "examples": [
+   {
+    "page": "010",
+    "from": "Montpellier",
+    "to": "Barcelona",
+    "what": "heavy pound",
+    "value": "lb 100 grosse fanno lb 100 in barzalona"
+   },
+   {
+    "page": "010",
+    "from": "Montpellier",
+    "to": "Barcelona",
+    "what": "quintal",
+    "value": "q(uintale)(?) … fanno lb 100"
+   },
+   {
+    "page": "011",
+    "from": "Montpellier",
+    "to": "Barcelona",
+    "what": "costs on Rouen cloths until sold",
+    "value": "da 8 p(er) c(ent)o"
+   },
+   {
+    "page": "056",
+    "from": "Montpellier",
+    "to": "Barcelona",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di xij vista"
+   }
+  ]
+ },
+ {
+  "a": "Montpellier",
+  "b": "Paris",
+  "count": 4,
+  "examples": [
+   {
+    "page": "011",
+    "from": "Paris",
+    "to": "Montpellier",
+    "what": "costs on Rouen cloths with commission",
+    "value": "da 9 p(er) c(ent)o"
+   },
+   {
+    "page": "046",
+    "from": "Montpellier",
+    "to": "Paris",
+    "what": "franc money of account in sous parisis",
+    "value": "francho ... s 16 di parigini"
+   },
+   {
+    "page": "046",
+    "from": "Montpellier",
+    "to": "Paris",
+    "what": "exchange",
+    "value": "francho chontro a francho"
+   },
+   {
+    "page": "056",
+    "from": "Montpellier",
+    "to": "Paris",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "mese uno fatta"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Bologna",
+  "count": 4,
+  "examples": [
+   {
+    "page": "011",
+    "from": "Bologna",
+    "to": "Barcelona",
+    "what": "pound in ounces",
+    "value": "oncie 10 1/2 i(n) 2/3 i(n) 4/5"
+   },
+   {
+    "page": "011",
+    "from": "Bologna",
+    "to": "Barcelona",
+    "what": "braccio in palms",
+    "value": "palmi 2 3/4"
+   },
+   {
+    "page": "011",
+    "from": "Bologna",
+    "to": "Barcelona",
+    "what": "taffeta piece: length and width",
+    "value": "can(n)e 6 3/4 larghi palmi 5 1/2"
+   },
+   {
+    "page": "056",
+    "from": "Bologna",
+    "to": "Barcelona",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "mesi due alla fatta"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Savona",
+  "count": 4,
+  "examples": [
+   {
+    "page": "012",
+    "from": "Savona",
+    "to": "Barcelona",
+    "what": "canvas length (100 canne)",
+    "value": "canne 100 = can(n)e 190 grosse"
+   },
+   {
+    "page": "012",
+    "from": "Savona",
+    "to": "Barcelona",
+    "what": "10 rubbi",
+    "value": "r° 7 1/2"
+   },
+   {
+    "page": "012",
+    "from": "Savona",
+    "to": "Barcelona",
+    "what": "canna",
+    "value": "chan(n)e 3 1/5 in circha"
+   },
+   {
+    "page": "037",
+    "from": "Savona",
+    "to": "Barcelona",
+    "what": "length: canna of 12 palms",
+    "value": "chan(n)e 1 9/10"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Majorca",
+  "count": 4,
+  "examples": [
+   {
+    "page": "012",
+    "from": "Majorca",
+    "to": "Florence",
+    "what": "100 pounds (of kermes)",
+    "value": "lb 125"
+   },
+   {
+    "page": "024",
+    "from": "Majorca",
+    "to": "Florence",
+    "what": "8 quarteras of grain",
+    "value": "uno moggio del nostro"
+   },
+   {
+    "page": "046",
+    "from": "Majorca",
+    "to": "Florence",
+    "what": "real of Majorca in florins",
+    "value": "ff 1° di firenze"
+   },
+   {
+    "page": "048",
+    "from": "Majorca",
+    "to": "Florence",
+    "what": "cantar barberesco",
+    "value": "lb 140"
+   }
+  ]
+ },
+ {
+  "a": "Majorca",
+  "b": "Venice",
+  "count": 4,
+  "examples": [
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Majorca",
+    "what": "silver mark (8 oz), Venice heavier",
+    "value": "maggiore 2 p(er) c(ent)o"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Majorca",
+    "what": "stamped silver: cost and sale per mark, profit",
+    "value": "duca(ti) 5 3/4 → reali 6 3/4; pro 12 p(er) c(ent)o"
+   },
+   {
+    "page": "014",
+    "from": "Venice",
+    "to": "Majorca",
+    "what": "rates of the ducat and the real",
+    "value": "duchato s 15; reale s 14 d 7"
+   },
+   {
+    "page": "015",
+    "from": "Majorca",
+    "to": "Venice",
+    "what": "100 lb of Majorca",
+    "value": "lb 140"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Sicily",
+  "count": 4,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Sicily",
+    "to": "Florence",
+    "what": "salma of grain",
+    "value": "staia xj 1/4"
+   },
+   {
+    "page": "025",
+    "from": "Sicily",
+    "to": "Florence",
+    "what": "Sicilian oncia in florins",
+    "value": "un oncia che vale ff cinq(u)e"
+   },
+   {
+    "page": "025",
+    "from": "Sicily",
+    "to": "Florence",
+    "what": "cantar of Sicily",
+    "value": "lb 225(?) i(n) 230 d(i) sodo(?)"
+   },
+   {
+    "page": "025",
+    "from": "Sicily",
+    "to": "Florence",
+    "what": "cantar of Sicily at the Florentine weight",
+    "value": "lb 225(?) i(n) 230"
+   }
+  ]
+ },
+ {
+  "a": "England",
+  "b": "Pisa",
+  "count": 4,
+  "examples": [
+   {
+    "page": "029",
+    "from": "England",
+    "to": "Pisa",
+    "what": "florins realised at Pisa per pound (sterling?) of cloth cost",
+    "value": "f 10 i(n) 10 1/4 la lira(?)"
+   },
+   {
+    "page": "029",
+    "from": "England",
+    "to": "Pisa",
+    "what": "price of a Cotswold dozen: 25 s (sterling) in England reckoned at Pisa",
+    "value": "s 25 dozzina i(n) ingh(ilterr)a(?) ... la dozzina in su ff 12 1/2"
+   },
+   {
+    "page": "029",
+    "from": "England",
+    "to": "Pisa",
+    "what": "florins at Pisa per pound (sterling) for Cotswold cloth",
+    "value": "la lb da ff 10 1/2 i(n) 10 3/4"
+   },
+   {
+    "page": "029",
+    "from": "England",
+    "to": "Pisa",
+    "what": "length of a piece of Ludlow(?) cloth in canne",
+    "value": "la pezza ca(nne) 9 1/2"
+   }
+  ]
+ },
+ {
+  "a": "Bologna",
+  "b": "Genoa",
+  "count": 4,
+  "examples": [
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Bologna",
+    "what": "100 lb",
+    "value": "lb 88"
+   },
+   {
+    "page": "039",
+    "from": "Genoa",
+    "to": "Bologna",
+    "what": "florin against florin",
+    "value": "ff chontro a ff"
+   },
+   {
+    "page": "055",
+    "from": "Genoa",
+    "to": "Bologna",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Bologna",
+    "to": "Genoa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Paris",
+  "count": 4,
+  "examples": [
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Paris",
+    "what": "100 lb",
+    "value": "lb 63"
+   },
+   {
+    "page": "049",
+    "from": "Paris",
+    "to": "Genoa",
+    "what": "hundredweight",
+    "value": "lb 160"
+   },
+   {
+    "page": "049",
+    "from": "Paris",
+    "to": "Genoa",
+    "what": "pound of silk",
+    "value": "on(ce) 16 1/4"
+   },
+   {
+    "page": "049",
+    "from": "Paris",
+    "to": "Genoa",
+    "what": "mark of gold and silver",
+    "value": "onc(ie) … d … (blank)"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Rome",
+  "count": 4,
+  "examples": [
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Rome",
+    "what": "100 lb",
+    "value": "lb 90"
+   },
+   {
+    "page": "037",
+    "from": "Rome",
+    "to": "Genoa",
+    "what": "grain: rubbio",
+    "value": "mine 1 7/8"
+   },
+   {
+    "page": "055",
+    "from": "Genoa",
+    "to": "Rome",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Rome",
+    "to": "Genoa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Rome",
+  "b": "Venice",
+  "count": 4,
+  "examples": [
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Rome",
+    "what": "100 light pounds",
+    "value": "lb 86"
+   },
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "Rome",
+    "what": "ducats against florins of the Camera",
+    "value": "ff di chamera; ducat always better"
+   },
+   {
+    "page": "055",
+    "from": "Venice",
+    "to": "Rome",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Rome",
+    "to": "Venice",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Milan",
+  "b": "Venice",
+  "count": 4,
+  "examples": [
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Milan",
+    "what": "100 light pounds",
+    "value": "lb 90"
+   },
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "Milan",
+    "what": "ducats against bo(?) of 32 soldi imperiali",
+    "value": "bo(?) dinperiali di s 32 luno"
+   },
+   {
+    "page": "055",
+    "from": "Venice",
+    "to": "Milan",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Milan",
+    "to": "Venice",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Montpellier",
+  "b": "Venice",
+  "count": 4,
+  "examples": [
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Montpellier",
+    "what": "100 light pounds",
+    "value": "lb 75"
+   },
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "Montpellier",
+    "what": "ducat against florins or francs",
+    "value": "ff / o franchi"
+   },
+   {
+    "page": "055",
+    "from": "Venice",
+    "to": "Montpellier",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "mesi due fatta e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Montpellier",
+    "to": "Venice",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "mesi due fatta e ssi p(er) averso"
    }
   ]
  },
@@ -909,500 +2085,647 @@
   "examples": [
    {
     "page": "050",
-    "from": "Alessandria",
-    "to": "Costantinopoli",
-    "what": "weight: cantaro grossa",
-    "value": "82 lb grosse; 196 lb sottili"
+    "from": "Alexandria",
+    "to": "Constantinople",
+    "what": "cantar forfori",
+    "value": "lb 82 grosse"
    },
    {
     "page": "050",
-    "from": "Alessandria",
-    "to": "Costantinopoli",
-    "what": "weight: lesser spice",
-    "value": "195-196 lb"
+    "from": "Alexandria",
+    "to": "Constantinople",
+    "what": "100 mene",
+    "value": "lb 155 i(n) 156"
    },
    {
     "page": "050",
-    "from": "Alessandria",
-    "to": "Costantinopoli",
-    "what": "weight: cantaro querni",
-    "value": "190 lb grosse"
+    "from": "Alexandria",
+    "to": "Constantinople",
+    "what": "cantar gerui",
+    "value": "lb 190 grosse"
    },
    {
     "page": "050",
-    "from": "Alessandria",
-    "to": "Costantinopoli",
-    "what": "weight: cantaro of wool at peso grosso",
-    "value": "120 lb"
+    "from": "Alexandria",
+    "to": "Constantinople",
+    "what": "cantar leuedi",
+    "value": "lb 120 (peso grosso)"
+   }
+  ]
+ },
+ {
+  "a": "Alexandria",
+  "b": "Naples",
+  "count": 4,
+  "examples": [
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Naples",
+    "what": "cantar forfori",
+    "value": "r° 40 = lb 101(?)"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Naples",
+    "what": "cantar gerui",
+    "value": "r° 112 = lb 281"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Naples",
+    "what": "cantar leuedi",
+    "value": "lb 165 i(n) 170"
+   },
+   {
+    "page": "051",
+    "from": "Alexandria",
+    "to": "Naples",
+    "what": "cantari gerui to Neapolitan cantaro of fruit",
+    "value": "Chantari 10 1/2 gieruii sono cant(ar)i j°"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Paris",
+  "count": 3,
+  "examples": [
+   {
+    "page": "011",
+    "from": "Paris",
+    "to": "Barcelona",
+    "what": "pounds to the quintal",
+    "value": "lb 84 … q(u)intari uno"
+   },
+   {
+    "page": "011",
+    "from": "Paris",
+    "to": "Barcelona",
+    "what": "total costs on Rouen cloths",
+    "value": "da 17 p(er) c(ent)o"
+   },
+   {
+    "page": "056",
+    "from": "Barcelona",
+    "to": "Paris",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di xxx vista"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Pisa",
+  "count": 3,
+  "examples": [
+   {
+    "page": "012",
+    "from": "Barcelona",
+    "to": "Pisa",
+    "what": "quintal of wool (at Florentine weight)",
+    "value": "lb 140 i(n) 142 netta"
+   },
+   {
+    "page": "055",
+    "from": "Pisa",
+    "to": "Barcelona",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di xxx vista e ssi di la"
+   },
+   {
+    "page": "055",
+    "from": "Barcelona",
+    "to": "Pisa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di xxx vista e ssi di la"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Naples",
+  "count": 3,
+  "examples": [
+   {
+    "page": "014",
+    "from": "Naples",
+    "to": "Barcelona",
+    "what": "gigliati per mark of silver and its value",
+    "value": "Gigliati 59; circha s 96 barzalonesi"
+   },
+   {
+    "page": "014",
+    "from": "Naples",
+    "to": "Barcelona",
+    "what": "quintal (cantaro)",
+    "value": "q(u)intari due(?)"
+   },
+   {
+    "page": "014",
+    "from": "Barcelona",
+    "to": "Naples",
+    "what": "length of a piece of cloth",
+    "value": "can(n)e 5 1/2 = ca(nne) 11 1/2 i(n) 12"
+   }
+  ]
+ },
+ {
+  "a": "Arles",
+  "b": "Florence",
+  "count": 3,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Arles",
+    "to": "Florence",
+    "what": "ten setiers of grain",
+    "value": "staia xxiij 3/4"
+   },
+   {
+    "page": "026",
+    "from": "Arles",
+    "to": "Florence",
+    "what": "ten sestieri (setiers) of grain",
+    "value": "staia 23 3/4"
+   },
+   {
+    "page": "026",
+    "from": "Arles",
+    "to": "Florence",
+    "what": "one sestiere (setier) of grain",
+    "value": "staia 2 3/8"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Sicily",
+  "count": 3,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Sicily",
+    "to": "Genoa",
+    "what": "salma of grain",
+    "value": "mine 2 1/2"
+   },
+   {
+    "page": "037",
+    "from": "Sicily",
+    "to": "Genoa",
+    "what": "grain: general salma",
+    "value": "mine 2 1/2"
+   },
+   {
+    "page": "037",
+    "from": "Sicily",
+    "to": "Genoa",
+    "what": "grain: large salma",
+    "value": "mine tre"
+   }
+  ]
+ },
+ {
+  "a": "London",
+  "b": "Pisa",
+  "count": 3,
+  "examples": [
+   {
+    "page": "028",
+    "from": "London",
+    "to": "Pisa",
+    "what": "length of a tagged London cloth",
+    "value": "can(n)e 12"
+   },
+   {
+    "page": "055",
+    "from": "Pisa",
+    "to": "London",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "mesi tre alla fatta e ssi di la"
+   },
+   {
+    "page": "055",
+    "from": "London",
+    "to": "Pisa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "mesi tre alla fatta e ssi di la"
+   }
+  ]
+ },
+ {
+  "a": "Avignon",
+  "b": "Paris",
+  "count": 3,
+  "examples": [
+   {
+    "page": "034",
+    "from": "Paris",
+    "to": "Avignon",
+    "what": "weight: the mark of Troyes of Paris against the mark of the court of Avignon",
+    "value": "e piu ... x p(er) c(ent)o"
+   },
+   {
+    "page": "045",
+    "from": "Avignon",
+    "to": "Paris",
+    "what": "exchange",
+    "value": "francho chontro a francho"
+   },
+   {
+    "page": "056",
+    "from": "Avignon",
+    "to": "Paris",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "mese uno alla fatta"
+   }
+  ]
+ },
+ {
+  "a": "Bruges",
+  "b": "Genoa",
+  "count": 3,
+  "examples": [
+   {
+    "page": "037",
+    "from": "Genoa",
+    "to": "Bruges",
+    "what": "100 lb",
+    "value": "lb 72"
+   },
+   {
+    "page": "049",
+    "from": "Bruges",
+    "to": "Genoa",
+    "what": "100 pounds",
+    "value": "lb 133(?) 1/2"
+   },
+   {
+    "page": "050",
+    "from": "Bruges",
+    "to": "Genoa",
+    "what": "wool sack of 60 cloves",
+    "value": "lb (figure left blank)"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Lucca",
+  "count": 3,
+  "examples": [
+   {
+    "page": "039",
+    "from": "Genoa",
+    "to": "Lucca",
+    "what": "florin against florin",
+    "value": "ff chontra ff"
+   },
+   {
+    "page": "055",
+    "from": "Genoa",
+    "to": "Lucca",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 5 vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Lucca",
+    "to": "Genoa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 5 vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "London",
+  "count": 3,
+  "examples": [
+   {
+    "page": "040",
+    "from": "London",
+    "to": "Genoa",
+    "what": "sterlings per florin",
+    "value": "sterlini 32 i(n) 36 il ff"
+   },
+   {
+    "page": "055",
+    "from": "Genoa",
+    "to": "London",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "3 mesi fatta e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "London",
+    "to": "Genoa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "3 mesi fatta e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Bruges",
+  "b": "Venice",
+  "count": 3,
+  "examples": [
+   {
+    "page": "040",
+    "from": "Venice",
+    "to": "Bruges",
+    "what": "100 light pounds",
+    "value": "lb 67"
+   },
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "Bruges",
+    "what": "Venetian grossi against the franc of Bruges",
+    "value": "francho di bruggia di grossi 33"
+   },
+   {
+    "page": "041",
+    "from": "Bruges",
+    "to": "Venice",
+    "what": "Flemish groats against one ducat",
+    "value": "grossi 34 i(n) 38"
+   }
+  ]
+ },
+ {
+  "a": "London",
+  "b": "Venice",
+  "count": 3,
+  "examples": [
+   {
+    "page": "041",
+    "from": "Venice",
+    "to": "London",
+    "what": "sterlings to the ducat",
+    "value": "starlini 36 i(n) 40"
+   },
+   {
+    "page": "055",
+    "from": "Venice",
+    "to": "London",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "mesi tre fatta e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "London",
+    "to": "Venice",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "mesi tre fatta e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Montpellier",
+  "count": 3,
+  "examples": [
+   {
+    "page": "042",
+    "from": "Florence",
+    "to": "Montpellier",
+    "what": "exchange of florins for francs",
+    "value": "ff chontro a franchi"
+   },
+   {
+    "page": "055",
+    "from": "Florence",
+    "to": "Montpellier",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 45 fatta e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Montpellier",
+    "to": "Florence",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 45 fatta e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "London",
+  "count": 3,
+  "examples": [
+   {
+    "page": "042",
+    "from": "Florence",
+    "to": "London",
+    "what": "exchange of one florin for sterlings",
+    "value": "ff j° ... da starlini 36 i(n) 40"
+   },
+   {
+    "page": "055",
+    "from": "Florence",
+    "to": "London",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "tre fatti(?) alla fatta e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "London",
+    "to": "Florence",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "tre fatti(?) alla fatta e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Naples",
+  "b": "Rome",
+  "count": 3,
+  "examples": [
+   {
+    "page": "043",
+    "from": "Rome",
+    "to": "Naples",
+    "what": "exchange: one florin of the Camera against carlini",
+    "value": "ff j° di chamera chontro a tanti charlini"
+   },
+   {
+    "page": "055",
+    "from": "Naples",
+    "to": "Rome",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 8 vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Rome",
+    "to": "Naples",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 8 vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Milan",
+  "b": "Rome",
+  "count": 3,
+  "examples": [
+   {
+    "page": "043",
+    "from": "Rome",
+    "to": "Milan",
+    "what": "exchange: one florin of the Camera against Milanese florins of account",
+    "value": "ff j° di chamera chontra ff di s 32 dinperiali luno"
+   },
+   {
+    "page": "043",
+    "from": "Milan",
+    "to": "Rome",
+    "what": "exchange in the reverse direction, same usage",
+    "value": "p(er) lo simile"
+   },
+   {
+    "page": "056",
+    "from": "Milan",
+    "to": "Rome",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di x vista"
+   }
+  ]
+ },
+ {
+  "a": "Alexandria",
+  "b": "Messina",
+  "count": 3,
+  "examples": [
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Messina",
+    "what": "cantar forfori",
+    "value": "r° 53 (peso sottile)"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Messina",
+    "what": "cantar gerui",
+    "value": "cant(ar)i(?) 1 r° 15"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Messina",
+    "what": "cantar leuedi",
+    "value": "r° 74 1/2 (sottile)"
    }
   ]
  },
  {
   "a": "Barcelona",
   "b": "Milan",
-  "count": 3,
+  "count": 2,
   "examples": [
    {
     "page": "005",
     "from": "Milan",
     "to": "Barcelona",
-    "what": "price of Milanese yarn (usani/cremgi), in rotoli",
-    "value": "ro 19½"
+    "what": "piece of white fustian",
+    "value": "ca(nne) 19 1/4"
    },
    {
     "page": "005",
-    "from": "Milan",
+    "from": "Milan(?)",
     "to": "Barcelona",
-    "what": "price of new usani yarn, in rotoli",
-    "value": "ro(b)mi 18½"
-   },
-   {
-    "page": "005",
-    "from": "Milan",
-    "to": "Barcelona",
-    "what": "price of Milanese cloth, in rotoli",
-    "value": "ro(b)mi 15"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Perpignan",
-  "count": 3,
-  "examples": [
-   {
-    "page": "010",
-    "from": "Perpignano",
-    "to": "Barcelona",
-    "what": "weight (quintale to lb)",
-    "value": "lb 1 ¼"
-   },
-   {
-    "page": "010",
-    "from": "Perpignano",
-    "to": "Barcelona",
-    "what": "weight (100 lb grosse to lb)",
-    "value": "129"
-   },
-   {
-    "page": "010",
-    "from": "Perpignano",
-    "to": "Barcelona",
-    "what": "export duty on cloth",
-    "value": "¼ p(er)c(ento)"
+    "what": "piece of black fustian",
+    "value": "can(n)e 18 1/2"
    }
   ]
  },
  {
   "a": "Barcelona",
   "b": "France",
-  "count": 3,
-  "examples": [
-   {
-    "page": "010",
-    "from": "Barcelona",
-    "to": "France",
-    "what": "charge per cloth sold",
-    "value": "fp 2 ⅛ – 2 ¼"
-   },
-   {
-    "page": "010",
-    "from": "France",
-    "to": "Barcelona",
-    "what": "coin (signori) value",
-    "value": "76 of 100"
-   },
-   {
-    "page": "010",
-    "from": "France",
-    "to": "Barcelona",
-    "what": "coin (114 signori)",
-    "value": "80"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Savona",
-  "count": 3,
-  "examples": [
-   {
-    "page": "012",
-    "from": "Savona",
-    "to": "Barcelona",
-    "what": "weight (100 -> 190 rotoli grossi)",
-    "value": "100 = 190 rotoli grossi"
-   },
-   {
-    "page": "012",
-    "from": "Savona",
-    "to": "Barcelona",
-    "what": "length (canna -> canne di verga)",
-    "value": "1 canna = ⅔ ⅕ canne"
-   },
-   {
-    "page": "012",
-    "from": "Savona",
-    "to": "Barcelona",
-    "what": "weight (chondom -> rotoli)",
-    "value": "1 = ⅔ ⅞ rotoli[?]"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Venice",
-  "count": 3,
-  "examples": [
-   {
-    "page": "014",
-    "from": "Vinegra",
-    "to": "Barzalona",
-    "what": "weight (libra 140 sottil = 1 quintale)",
-    "value": "140 lb = 1 quintale"
-   },
-   {
-    "page": "014",
-    "from": "Vinegra",
-    "to": "Barzalona",
-    "what": "weight (16 once = 1 libbra)",
-    "value": "16 once = 1 lb"
-   },
-   {
-    "page": "014",
-    "from": "Vinegra",
-    "to": "Barzalona",
-    "what": "weight (peso greater by 12½%)",
-    "value": "+12½%"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Bruges",
-  "count": 3,
-  "examples": [
-   {
-    "page": "015",
-    "from": "Bruggia",
-    "to": "Barzalona",
-    "what": "weight (lb 95 of Bruges = 1 quintar of Barcelona)",
-    "value": "lb 95 = 1 quintaro"
-   },
-   {
-    "page": "015",
-    "from": "Bruggia",
-    "to": "Barzalona",
-    "what": "charge by land per pond",
-    "value": "ß 65"
-   },
-   {
-    "page": "015",
-    "from": "Bruggia",
-    "to": "Barzalona",
-    "what": "charge by sea per pound",
-    "value": "ß 41"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Montpellier",
-  "count": 3,
-  "examples": [
-   {
-    "page": "037",
-    "from": "Genova",
-    "to": "Monpolieri",
-    "what": "weight (lb 100 -> lb 80)",
-    "value": "80"
-   },
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Montpellier",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "75"
-   },
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Montpellier",
-    "what": "exchange usance",
-    "value": "mesi due fatta, s'à padovese"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Seville",
-  "count": 3,
-  "examples": [
-   {
-    "page": "037",
-    "from": "Genova",
-    "to": "Sibilia",
-    "what": "weight (lb 100 -> lb 83)",
-    "value": "83"
-   },
-   {
-    "page": "037",
-    "from": "Sibilia",
-    "to": "Genova",
-    "what": "measure (hariso -> ony g 5/4)",
-    "value": "g 5/4"
-   },
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Seville",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "87"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Norway",
-  "count": 3,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Florence",
-    "what": "grain staio weight",
-    "value": "lb 133 grosse = lb 109 sottili[?]"
-   },
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Florence",
-    "what": "pearl/caratto weight equivalent",
-    "value": "onne 8 d(en) 12"
-   },
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Florence",
-    "what": "money (lira di grossi)",
-    "value": "15 in 15¼"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Milan",
-  "count": 3,
-  "examples": [
-   {
-    "page": "042",
-    "from": "Firenze",
-    "to": "Milano",
-    "what": "exchange per conto (32 imperiali)",
-    "value": "32 imperiali"
-   },
-   {
-    "page": "045",
-    "from": "Milano",
-    "to": "Firenze",
-    "what": "weight (100 lb Milan)",
-    "value": "lib(re) 98"
-   },
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Milan",
-    "what": "exchange usance",
-    "value": "g 5 / xc̄ vista"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Messina",
-  "count": 3,
-  "examples": [
-   {
-    "page": "044",
-    "from": "Messina",
-    "to": "Firenze",
-    "what": "silver marco weight",
-    "value": "onçe 7 d. 12"
-   },
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Messina",
-    "what": "exchange usance",
-    "value": "g 5 vista, a dapnagia"
-   },
-   {
-    "page": "055",
-    "from": "Messina",
-    "to": "Firenze",
-    "what": "exchange usance",
-    "value": "g xp̄ fatta"
-   }
-  ]
- },
- {
-  "a": "Bologna",
-  "b": "Milan",
-  "count": 3,
-  "examples": [
-   {
-    "page": "044",
-    "from": "Melano",
-    "to": "Bologna",
-    "what": "money (cambio at cassa)",
-    "value": "d. 32 imperiali per lira"
-   },
-   {
-    "page": "044",
-    "from": "Bologna",
-    "to": "Melano",
-    "what": "money (cambio)",
-    "value": "simile"
-   },
-   {
-    "page": "056",
-    "from": "Milano",
-    "to": "Bologna",
-    "what": "usance",
-    "value": "dì x vista"
-   }
-  ]
- },
- {
-  "a": "Bruges",
-  "b": "Paris",
-  "count": 3,
-  "examples": [
-   {
-    "page": "049",
-    "from": "Bruggia",
-    "to": "Parigi",
-    "what": "noble in carlini",
-    "value": "n° 202"
-   },
-   {
-    "page": "056",
-    "from": "Parigi",
-    "to": "Bruggia",
-    "what": "usance",
-    "value": "dì x vista"
-   },
-   {
-    "page": "056",
-    "from": "Bruggia",
-    "to": "Parigi",
-    "what": "usance (return)",
-    "value": "mesi j alla fatta"
-   }
-  ]
- },
- {
-  "a": "Bruges",
-  "b": "London",
-  "count": 3,
-  "examples": [
-   {
-    "page": "049",
-    "from": "Bruggia",
-    "to": "Londra",
-    "what": "corona in moneta",
-    "value": "n° 54"
-   },
-   {
-    "page": "049",
-    "from": "Bruggia",
-    "to": "Londra",
-    "what": "scudo/gigli d'oro",
-    "value": "58½ s."
-   },
-   {
-    "page": "049",
-    "from": "Bruggia",
-    "to": "Londra",
-    "what": "franco exchanged at London in grossi",
-    "value": "24 grossi"
-   }
-  ]
- },
- {
-  "a": "Alexandria",
-  "b": "Romania (Byzantine Levant)",
-  "count": 3,
-  "examples": [
-   {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Romania",
-    "what": "weight: sporta sgudellata",
-    "value": "666⅔ lb"
-   },
-   {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Romania",
-    "what": "weight: cantaro of coarse spice",
-    "value": "133½ lb / 196 lb"
-   },
-   {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Romania",
-    "what": "weight: cantaro querni",
-    "value": "218 lb"
-   }
-  ]
- },
- {
-  "a": "Alexandria",
-  "b": "Messina",
-  "count": 3,
-  "examples": [
-   {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Messina",
-    "what": "weight: cantaro at peso sottile",
-    "value": "53 lb"
-   },
-   {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Messina",
-    "what": "weight: cantaro querni (n° 15)",
-    "value": "1 / n° 15"
-   },
-   {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Messina",
-    "what": "weight: cantaro of wool (schatch)",
-    "value": "n° 79⅓"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Montpellier",
   "count": 2,
   "examples": [
    {
     "page": "010",
-    "from": "Montpellier",
+    "from": "France",
     "to": "Barcelona",
-    "what": "cloth fair charges / advantage",
-    "value": "6 p(er)c(ento)"
+    "what": "grain: setiers to quarteras",
+    "value": "100 sestieri = quartini 75(?) i(n) 78; ragionagli(?) 76"
    },
    {
-    "page": "056",
-    "from": "Monpolieri",
-    "to": "Barzalona",
-    "what": "usance",
-    "value": "dì xx vista"
+    "page": "010",
+    "from": "France",
+    "to": "Barcelona",
+    "what": "grain: setiers to quarteras",
+    "value": "114 sestieri = 80 q(u)artini"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Lucca",
+  "count": 2,
+  "examples": [
+   {
+    "page": "011",
+    "from": "Lucca",
+    "to": "Barcelona",
+    "what": "braccio for silks",
+    "value": "palmi tre scharsetti"
+   },
+   {
+    "page": "011",
+    "from": "Lucca",
+    "to": "Barcelona",
+    "what": "pound",
+    "value": "libra 1 1/5 = lb una"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Savona",
+  "count": 2,
+  "examples": [
+   {
+    "page": "012",
+    "from": "Savona",
+    "to": "Genoa",
+    "what": "centinaro of 10 rubbi",
+    "value": "q(u)intt(are) 1 2/3"
+   },
+   {
+    "page": "012",
+    "from": "Savona",
+    "to": "Genoa",
+    "what": "the other centinaro(?)",
+    "value": "almost the same, about 3 1/2 p(er) c° difference"
+   }
+  ]
+ },
+ {
+  "a": "Pisa",
+  "b": "Valencia",
+  "count": 2,
+  "examples": [
+   {
+    "page": "012",
+    "from": "Valencia",
+    "to": "Pisa",
+    "what": "carica (load) of rice",
+    "value": "lb 375"
+   },
+   {
+    "page": "024",
+    "from": "Valencia",
+    "to": "Pisa",
+    "what": "4 rove of wool, net at sale",
+    "value": "lb 140 i(n) 142"
    }
   ]
  },
@@ -1415,78 +2738,57 @@
     "page": "013",
     "from": "Palermo",
     "to": "Barcelona",
-    "what": "weight (cantaro -> cantara)",
-    "value": "1 ½"
+    "what": "canna in Barcelona canne",
+    "value": "chan(n)e 1 1/3"
    },
    {
     "page": "013",
     "from": "Palermo",
     "to": "Barcelona",
-    "what": "weight (quintale 100 lb; 1 ⅗ -> coverga 12 lb)",
-    "value": "1 ⅗ = coverga 12 lb"
+    "what": "quintals to one carica of 12 rove",
+    "value": "q(u)intari 1 3/5"
    }
   ]
  },
  {
-  "a": "Valencia",
-  "b": "Venice",
-  "count": 2,
-  "examples": [
-   {
-    "page": "014",
-    "from": "Valenza",
-    "to": "Vinegra",
-    "what": "weight (36 of Valencia per migliaio)",
-    "value": "36"
-   },
-   {
-    "page": "031",
-    "from": "balanza",
-    "to": "Vinegia",
-    "what": "weight",
-    "value": "lb 4[2]5"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Ibiza",
+  "a": "Barcelona",
+  "b": "Seville",
   "count": 2,
   "examples": [
    {
     "page": "018",
-    "from": "Iviza",
-    "to": "Florence",
-    "what": "salt measure via Pisa",
-    "value": "90 e 92 di sale (80)"
+    "from": "Seville",
+    "to": "Barcelona",
+    "what": "rove making one charicha",
+    "value": "Rove x"
    },
    {
     "page": "018",
-    "from": "Iviza",
-    "to": "Florence",
-    "what": "freight/price of salt (nolo)",
-    "value": "due di firenze"
+    "from": "Seville",
+    "to": "Barcelona",
+    "what": "grain: 1 cafisso in quartini",
+    "value": "quartini sette"
    }
   ]
  },
  {
-  "a": "Florence",
-  "b": "Lucca",
+  "a": "Constantinople",
+  "b": "Florence",
   "count": 2,
   "examples": [
    {
-    "page": "023",
-    "from": "Lucca",
-    "to": "Firenze",
-    "what": "weight: 102 lb Lucca",
-    "value": "lb 100"
+    "page": "021",
+    "from": "Constantinople (Romania)",
+    "to": "Florence / Pisa",
+    "what": "the cantar (chintare) of Romania, net of all wastage",
+    "value": "lb 140"
    },
    {
-    "page": "042",
-    "from": "Firenze",
-    "to": "Lucca",
-    "what": "exchange (cambio per conto)",
-    "value": null
+    "page": "053",
+    "from": "Constantinople",
+    "to": "Florence",
+    "what": "great hundredweight",
+    "value": "lb 145"
    }
   ]
  },
@@ -1497,164 +2799,185 @@
   "examples": [
    {
     "page": "024",
-    "from": "Inghilterra",
-    "to": "Fiorenza",
-    "what": "weight/price of English wool, net in verga",
-    "value": "480"
+    "from": "England",
+    "to": "Florence",
+    "what": "sack of wool (60 cloves), net at sale",
+    "value": "lb 480 i(n) circha netta"
    },
    {
-    "page": "030",
-    "from": "Inghilterra",
-    "to": "Firenze",
-    "what": "price of white English woolen cloth",
-    "value": "ff. 91⅛–93 panno"
+    "page": "029",
+    "from": "England",
+    "to": "Florence",
+    "what": "length of an English 'dozen' cloth in braccia",
+    "value": "la dozzina brach(ia) xx i(n) xxj"
    }
   ]
  },
  {
-  "a": "Florence",
-  "b": "Germany",
+  "a": "Pisa",
+  "b": "Provence",
   "count": 2,
   "examples": [
    {
     "page": "024",
-    "from": "Alemagna",
-    "to": "Fiorenza",
-    "what": "weight (pound standard)",
-    "value": "1 lb -> 95¼"
+    "from": "Provence",
+    "to": "Pisa",
+    "what": "corda of linen",
+    "value": "chan(n)e 5 1/4 netta"
    },
    {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Germany",
-    "what": "exchange usance",
-    "value": "g xc̄ vista, s'à pancese"
+    "page": "026",
+    "from": "Provence",
+    "to": "Pisa",
+    "what": "cantar, net weight",
+    "value": "lb 118 i(n) 120"
    }
   ]
  },
  {
-  "a": "England",
-  "b": "France",
-  "count": 2,
-  "examples": [
-   {
-    "page": "028",
-    "from": "Inghilterra",
-    "to": "Francia",
-    "what": "comparative price-list of wools and cloths (English vs French)",
-    "value": null
-   },
-   {
-    "page": "028",
-    "from": "Francia",
-    "to": "Inghilterra",
-    "what": "cloths (pomasl di Francia e d'Inghilterra)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Palermo",
-  "count": 2,
-  "examples": [
-   {
-    "page": "037",
-    "from": "Genova",
-    "to": "Palermo",
-    "what": "weight (lb 100 -> lb 106)",
-    "value": "106"
-   },
-   {
-    "page": "039",
-    "from": "Genova",
-    "to": "Palermo",
-    "what": "money/cambio (bisanti)",
-    "value": "1 : 12(?)"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Paris",
-  "count": 2,
-  "examples": [
-   {
-    "page": "037",
-    "from": "Genova",
-    "to": "Parigi",
-    "what": "weight (lb 100 -> lb 6?)",
-    "value": "6?"
-   },
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Paris",
-    "what": "exchange usance",
-    "value": "mesi ... alla fatta"
-   }
-  ]
- },
- {
-  "a": "Genoa",
+  "a": "Seville",
   "b": "Venice",
   "count": 2,
   "examples": [
    {
-    "page": "037",
-    "from": "Genova",
-    "to": "Vinegia",
-    "what": "weight (lb 100 -> lb 72)",
-    "value": "72"
+    "page": "040",
+    "from": "Venice",
+    "to": "Seville",
+    "what": "100 light pounds",
+    "value": "lb 87"
    },
    {
-    "page": "039",
-    "from": "Vinegia",
-    "to": "Genova",
-    "what": "money (grossi)",
-    "value": null
+    "page": "048",
+    "from": "Seville",
+    "to": "Venice",
+    "what": "quintal",
+    "value": "lb 146"
    }
   ]
  },
  {
-  "a": "Constantinople",
-  "b": "Genoa",
+  "a": "Barletta",
+  "b": "Venice",
   "count": 2,
   "examples": [
    {
-    "page": "039",
-    "from": "Genova",
-    "to": "Costantinopoli",
-    "what": "money (aspri)",
-    "value": null
+    "page": "040",
+    "from": "Barletta",
+    "to": "Venice",
+    "what": "100 pounds of saffron",
+    "value": "lb 106"
    },
    {
-    "page": "053",
-    "from": "Costantinopoli",
-    "to": "Genova",
-    "what": "weight (cantaro grosso 140 lb sottile = 160 lb)",
-    "value": "140 lb sottile = lib. 160"
+    "page": "043",
+    "from": "Barletta",
+    "to": "Venice",
+    "what": "weight of saffron (100 lb)",
+    "value": "lb 106"
+   }
+  ]
+ },
+ {
+  "a": "Apulia",
+  "b": "Majorca",
+  "count": 2,
+  "examples": [
+   {
+    "page": "043",
+    "from": "Apulia",
+    "to": "Majorca",
+    "what": "grain measure: salma in quarteres",
+    "value": "q(u)art(ier)e(?) 3 3/4"
+   },
+   {
+    "page": "048",
+    "from": "Apulia",
+    "to": "Majorca",
+    "what": "salma of grain",
+    "value": "q(u)artini 3 3/4"
+   }
+  ]
+ },
+ {
+  "a": "Avignon",
+  "b": "Montpellier",
+  "count": 2,
+  "examples": [
+   {
+    "page": "045",
+    "from": "Avignon",
+    "to": "Montpellier",
+    "what": "exchange",
+    "value": "francho chontro a francho"
+   },
+   {
+    "page": "056",
+    "from": "Avignon",
+    "to": "Montpellier",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di 2 vista"
    }
   ]
  },
  {
   "a": "Bruges",
-  "b": "Genoa",
+  "b": "Montpellier",
   "count": 2,
   "examples": [
    {
-    "page": "040",
-    "from": "Genova",
+    "page": "046",
+    "from": "Montpellier",
     "to": "Bruges",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "67"
+    "what": "exchange",
+    "value": "francho chontro grossi"
    },
    {
-    "page": "055",
-    "from": "Genova",
+    "page": "056",
+    "from": "Montpellier",
     "to": "Bruges",
-    "what": "exchange usance",
-    "value": "mesi ... alla fatta"
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di 40 fatta"
+   }
+  ]
+ },
+ {
+  "a": "Bruges",
+  "b": "London",
+  "count": 2,
+  "examples": [
+   {
+    "page": "049",
+    "from": "Bruges",
+    "to": "London",
+    "what": "exchange in scudi of 24 groats against sterlings",
+    "value": "schudi di grossi 24"
+   },
+   {
+    "page": "050",
+    "from": "London",
+    "to": "Bruges",
+    "what": "sterling money vs. groats of Bruges",
+    "value": "quasi chome i grossi; Bruges d. somewhat better"
+   }
+  ]
+ },
+ {
+  "a": "Alexandria",
+  "b": "Provence",
+  "count": 2,
+  "examples": [
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Provence",
+    "what": "cantar gerui",
+    "value": "chariche(?) jª = q(u)intali 3"
+   },
+   {
+    "page": "050",
+    "from": "Alexandria",
+    "to": "Provence",
+    "what": "cantar leuedi",
+    "value": "q(u)int(al)i j° r° 47 i(n) 48"
    }
   ]
  },
@@ -1664,284 +2987,291 @@
   "count": 2,
   "examples": [
    {
-    "page": "042",
-    "from": "Firenze",
+    "page": "055",
+    "from": "Florence",
     "to": "Perugia",
-    "what": "exchange (cambio per conto)",
-    "value": null
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 5 vista e ssi p(er) averso"
    },
    {
     "page": "055",
-    "from": "Firenze",
-    "to": "Perugia",
-    "what": "exchange usance",
-    "value": "g 5 vista, s'à padovese"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Palermo",
-  "count": 2,
-  "examples": [
-   {
-    "page": "042",
-    "from": "Firenze",
-    "to": "Palermo",
-    "what": "exchange (cambio per conto)",
-    "value": null
-   },
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Palermo",
-    "what": "exchange usance",
-    "value": "g xc̄ vista"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Montpellier",
-  "count": 2,
-  "examples": [
-   {
-    "page": "042",
-    "from": "Firenze",
-    "to": "Montpellier",
-    "what": "exchange per conto (franchi?)",
-    "value": null
-   },
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Montpellier",
-    "what": "exchange usance",
-    "value": "g xc̄ vista / g 5 fatta"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "London",
-  "count": 2,
-  "examples": [
-   {
-    "page": "042",
-    "from": "Firenze",
-    "to": "London",
-    "what": "exchange per conto in sterlings",
-    "value": "36-40 sterlini"
-   },
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "London",
-    "what": "exchange usance",
-    "value": "3 mesi fatta / tre fatta"
-   }
-  ]
- },
- {
-  "a": "Bologna",
-  "b": "Paris",
-  "count": 2,
-  "examples": [
-   {
-    "page": "044",
-    "from": "Parigi",
-    "to": "Bologna",
-    "what": "money (cambio at cassa)",
-    "value": "in franchi"
-   },
-   {
-    "page": "056",
-    "from": "Bologna",
-    "to": "Parigi/Bruggia",
-    "what": "usance",
-    "value": "mesi due alla fatta"
-   }
-  ]
- },
- {
-  "a": "Avignon",
-  "b": "Venice",
-  "count": 2,
-  "examples": [
-   {
-    "page": "045",
-    "from": "Avignone",
-    "to": "Vinegia",
-    "what": "gross weight conversion",
-    "value": "lib(re) 137"
-   },
-   {
-    "page": "045",
-    "from": "Avignone",
-    "to": "Vinegia",
-    "what": "weight (barensa, ter gentory)",
-    "value": "lib(re) 7 s. 755 e 760"
+    "from": "Perugia",
+    "to": "Florence",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 5 vista e ssi p(er) averso"
    }
   ]
  },
  {
   "a": "Genoa",
-  "b": "Lisbon",
+  "b": "Palermo",
   "count": 2,
   "examples": [
    {
-    "page": "045",
-    "from": "Lisbona",
-    "to": "Genova",
-    "what": "gross dyntare weight",
-    "value": "lib(re) 7 s. 37"
+    "page": "055",
+    "from": "Genoa",
+    "to": "Palermo",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista"
    },
    {
-    "page": "045",
-    "from": "Lisbona",
-    "to": "Genova",
-    "what": "ortunto amaverzo weight",
-    "value": "o(n)c(e) 8 d(enari) 13"
+    "page": "055",
+    "from": "Palermo",
+    "to": "Genoa",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di xx vista"
    }
   ]
  },
  {
-  "a": "Montpellier",
-  "b": "Paris",
+  "a": "Pisa",
+  "b": "Venice",
   "count": 2,
   "examples": [
    {
-    "page": "046",
-    "from": "Monpolieri",
-    "to": "Parigi",
-    "what": "money (florin vs French money)",
-    "value": "fiorino conteo a franco"
+    "page": "055",
+    "from": "Venice",
+    "to": "Pisa",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di xx fatta e ssi p(er) averso"
    },
    {
-    "page": "056",
-    "from": "Monpolieri",
-    "to": "Parigi",
-    "what": "usance",
-    "value": "mese uno fatta"
+    "page": "055",
+    "from": "Pisa",
+    "to": "Venice",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di xx fatta e ssi p(er) averso"
    }
   ]
  },
  {
-  "a": "Alexandria",
-  "b": "Flanders",
+  "a": "Lucca",
+  "b": "Venice",
   "count": 2,
   "examples": [
    {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Fiandra",
-    "what": "weight: sporta = 670 lb",
-    "value": "670 lb"
+    "page": "055",
+    "from": "Venice",
+    "to": "Lucca",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di xx fatta e ssi p(er) averso"
    },
    {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Fiandra",
-    "what": "weight: lesser spice",
-    "value": "264 lb"
+    "page": "055",
+    "from": "Lucca",
+    "to": "Venice",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di xx fatta e ssi p(er) averso"
    }
   ]
  },
  {
-  "a": "Bruges",
-  "b": "Flanders",
-  "count": 2,
-  "examples": [
-   {
-    "page": "050",
-    "from": "Bruggia",
-    "to": "Fiandra",
-    "what": "wool load reckoning of 60",
-    "value": "lb (illegible)"
-   },
-   {
-    "page": "050",
-    "from": "Bruggia",
-    "to": "Fiandra",
-    "what": "length: alla (ell) to braccio",
-    "value": "braccia 1⅙"
-   }
-  ]
- },
- {
-  "a": "Levant",
+  "a": "Perugia",
   "b": "Pisa",
   "count": 2,
   "examples": [
    {
-    "page": "058",
-    "from": "Levante (Roma)",
-    "to": "Pisa",
-    "what": "import route, gabella exemption",
-    "value": null
+    "page": "055",
+    "from": "Pisa",
+    "to": "Perugia",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 8 vista e ssi p(er) averso"
    },
    {
-    "page": "059",
-    "from": "Levante",
+    "page": "055",
+    "from": "Perugia",
     "to": "Pisa",
-    "what": "price of Levant salt per staio (same weight)",
-    "value": "9"
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 8 vista e ssi p(er) averso"
    }
   ]
  },
  {
-  "a": "Barcelona",
-  "b": "Como",
-  "count": 1,
+  "a": "Pisa",
+  "b": "Siena",
+  "count": 2,
   "examples": [
    {
-    "page": "005",
-    "from": "Como",
-    "to": "Barcelona",
-    "what": "price of Como muslin(?), in rotoli",
-    "value": "ro(b)mi 7½"
+    "page": "055",
+    "from": "Pisa",
+    "to": "Siena",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 3 vista e ssi di la"
+   },
+   {
+    "page": "055",
+    "from": "Siena",
+    "to": "Pisa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 3 vista e ssi di la"
    }
   ]
  },
  {
-  "a": "Barcelona",
-  "b": "Brescia",
-  "count": 1,
+  "a": "Perugia",
+  "b": "Venice",
+  "count": 2,
   "examples": [
    {
-    "page": "005",
-    "from": "Brescia",
-    "to": "Barcelona",
-    "what": "price of Brescia(?) goods, in rotoli",
-    "value": "ro 15 / ro 20"
-   }
-  ]
- },
- {
-  "a": "Teruel",
-  "b": "Valencia",
-  "count": 1,
-  "examples": [
+    "page": "055",
+    "from": "Venice",
+    "to": "Perugia",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
    {
-    "page": "008",
-    "from": "Teruel",
-    "to": "Valencia",
-    "what": "freight/charge of wool",
-    "value": "f 2"
+    "page": "055",
+    "from": "Perugia",
+    "to": "Venice",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
    }
   ]
  },
  {
   "a": "Bologna",
-  "b": "France",
+  "b": "Pisa",
+  "count": 2,
+  "examples": [
+   {
+    "page": "055",
+    "from": "Pisa",
+    "to": "Bologna",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 5 vista e ssi di la"
+   },
+   {
+    "page": "055",
+    "from": "Bologna",
+    "to": "Pisa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 5 vista e ssi di la"
+   }
+  ]
+ },
+ {
+  "a": "Milan",
+  "b": "Pisa",
+  "count": 2,
+  "examples": [
+   {
+    "page": "055",
+    "from": "Pisa",
+    "to": "Milan",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Milan",
+    "to": "Pisa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Pisa",
+  "b": "Rome",
+  "count": 2,
+  "examples": [
+   {
+    "page": "055",
+    "from": "Pisa",
+    "to": "Rome",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Rome",
+    "to": "Pisa",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Gaeta",
+  "b": "Venice",
+  "count": 2,
+  "examples": [
+   {
+    "page": "055",
+    "from": "Venice",
+    "to": "Gaeta and Naples",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di 15 vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Gaeta and Naples",
+    "to": "Venice",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di 15 vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Naples",
+  "b": "Palermo",
+  "count": 2,
+  "examples": [
+   {
+    "page": "055",
+    "from": "Naples",
+    "to": "Palermo",
+    "what": "usance (term of payment) of a bill of exchange",
+    "value": "di x vista e ssi p(er) averso"
+   },
+   {
+    "page": "055",
+    "from": "Palermo",
+    "to": "Naples",
+    "what": "usance of a bill of exchange (reciprocal: 'e ssi p(er) averso' / 'e ssi di la')",
+    "value": "di x vista e ssi p(er) averso"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Montivilliers",
+  "count": 1,
+  "examples": [
+   {
+    "page": "005",
+    "from": "Montivilliers / Rouen",
+    "to": "Barcelona",
+    "what": "cloth",
+    "value": "can(n)e 7 1/2"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Brussels",
+  "count": 1,
+  "examples": [
+   {
+    "page": "005",
+    "from": "Brussels",
+    "to": "Barcelona",
+    "what": "cloth (smaller / large)",
+    "value": "can(n)e 15; ca(nne) 20"
+   }
+  ]
+ },
+ {
+  "a": "France",
+  "b": "Valencia",
   "count": 1,
   "examples": [
    {
     "page": "010",
     "from": "France",
-    "to": "Bologna",
-    "what": "coin (114 signori)",
-    "value": "31"
+    "to": "Valencia",
+    "what": "grain: setiers to cafís",
+    "value": "114 sestieri = 31 chafisso"
    }
   ]
  },
@@ -1954,22 +3284,36 @@
     "page": "010",
     "from": "Palermo",
     "to": "Montpellier",
-    "what": "coin/weight (oro)",
-    "value": "1 ⅗"
+    "what": "sugar: Palermo measure to case",
+    "value": "1 3/5 di palermo … chassa jª"
    }
   ]
  },
  {
-  "a": "Montpellier",
-  "b": "Venice",
+  "a": "Barcelona",
+  "b": "Siena",
   "count": 1,
   "examples": [
    {
-    "page": "014",
-    "from": "Vinegra",
-    "to": "Monpolieri",
-    "what": "weight (marscio greater by 2%)",
-    "value": "+2%"
+    "page": "011",
+    "from": "Barcelona",
+    "to": "Siena",
+    "what": "quintal of wool, net",
+    "value": "lb 150"
+   }
+  ]
+ },
+ {
+  "a": "Barbary",
+  "b": "Majorca",
+  "count": 1,
+  "examples": [
+   {
+    "page": "017",
+    "from": "Barbary",
+    "to": "Majorca",
+    "what": "Barbary quintal in Majorcan pounds",
+    "value": "q(u)intare barberescho che lb 117 di Maiolicha"
    }
   ]
  },
@@ -1981,9 +3325,9 @@
    {
     "page": "017",
     "from": "Tortosa",
-    "to": "Maiolica",
-    "what": "weight (cantar)",
-    "value": "7 1/4"
+    "to": "Majorca",
+    "what": "cafís of grain",
+    "value": "q(u)artini(?) 7 1/2"
    }
   ]
  },
@@ -1994,10 +3338,52 @@
   "examples": [
    {
     "page": "017",
-    "from": "Marsilia",
-    "to": "Maiolica",
-    "what": "weight (cantar)",
-    "value": "7 1/4"
+    "from": "Marseille",
+    "to": "Majorca",
+    "what": "five setiers (of grain)",
+    "value": "q(u)artini(?) 7 1/2"
+   }
+  ]
+ },
+ {
+  "a": "Majorca",
+  "b": "Sicily",
+  "count": 1,
+  "examples": [
+   {
+    "page": "017",
+    "from": "Sicily",
+    "to": "Majorca",
+    "what": "general salma of 16 tomoli",
+    "value": "q(u)artini 3 3/4"
+   }
+  ]
+ },
+ {
+  "a": "Ibiza",
+  "b": "Majorca",
+  "count": 1,
+  "examples": [
+   {
+    "page": "017",
+    "from": "Ibiza",
+    "to": "Majorca",
+    "what": "modí of salt",
+    "value": "q(u)artini(?) 10 1/2; weighs q(u)intari 33 i(n) 34"
+   }
+  ]
+ },
+ {
+  "a": "Majorca",
+  "b": "Minorca",
+  "count": 1,
+  "examples": [
+   {
+    "page": "017",
+    "from": "Minorca",
+    "to": "Majorca",
+    "what": "wool quintal of 4 rove",
+    "value": "lb 104 di Maiolicha"
    }
   ]
  },
@@ -2009,9 +3395,9 @@
    {
     "page": "017",
     "from": "Minorca",
-    "to": "Fiorenza",
-    "what": "weight (quintale -> libbre)",
-    "value": "lib. 100 netto"
+    "to": "Florence",
+    "what": "quintal of Minorcan wool, net",
+    "value": "lb cento venti netto"
    }
   ]
  },
@@ -2022,38 +3408,136 @@
   "examples": [
    {
     "page": "018",
-    "from": "Iviza",
+    "from": "Ibiza",
     "to": "Barcelona",
-    "what": "salt measure (modno)",
-    "value": "quaretmi 12"
+    "what": "salt: 1 modino in quartini",
+    "value": "quartini 12 d(i) barzalona"
    }
   ]
  },
  {
-  "a": "Barcelona",
-  "b": "Seville",
+  "a": "Genoa",
+  "b": "Ibiza",
   "count": 1,
   "examples": [
    {
     "page": "018",
-    "from": "Sibilia",
-    "to": "Barcelona",
-    "what": "dry measure (fanega/selemini)",
-    "value": "12 fanega; 1 fanega = 12 selemini"
+    "from": "Ibiza",
+    "to": "Genoa",
+    "what": "salt: 1 modino in Genoese mine",
+    "value": "mine 10 1/2 i(n) 11"
    }
   ]
  },
  {
-  "a": "Constantinople",
-  "b": "Romania (Byzantine Levant)",
+  "a": "Gaeta",
+  "b": "Genoa",
   "count": 1,
   "examples": [
    {
-    "page": "021",
-    "from": "Romania",
-    "to": "Costantinopoli",
-    "what": "goods that sell well",
-    "value": null
+    "page": "018",
+    "from": "Genoa",
+    "to": "Gaeta",
+    "what": "100 Genoese mine (sense doubtful)",
+    "value": "una vendita"
+   }
+  ]
+ },
+ {
+  "a": "Ibiza",
+  "b": "Pisa",
+  "count": 1,
+  "examples": [
+   {
+    "page": "018",
+    "from": "Ibiza",
+    "to": "Pisa",
+    "what": "salt: 1 modino in Florentine staia of 80 lb",
+    "value": "staia 50 i(n) 52"
+   }
+  ]
+ },
+ {
+  "a": "Alexandria",
+  "b": "Tortosa",
+  "count": 1,
+  "examples": [
+   {
+    "page": "019",
+    "from": "Tortosa",
+    "to": "Alexandria",
+    "what": "Tortosa honey per cantar gerui",
+    "value": "10 i(n) 10 1/2"
+   }
+  ]
+ },
+ {
+  "a": "Beirut",
+  "b": "Damascus",
+  "count": 1,
+  "examples": [
+   {
+    "page": "020",
+    "from": "Beirut",
+    "to": "Damascus",
+    "what": "quintal of Beirut against that of Damascus",
+    "value": "maggiore 1/5"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Tunis",
+  "count": 1,
+  "examples": [
+   {
+    "page": "022",
+    "from": "Florence",
+    "to": "Tunis",
+    "what": "gold florin in giudetti(?)",
+    "value": "el fiorino doro vale giudetti(?) 26 1/2"
+   }
+  ]
+ },
+ {
+  "a": "Genoa",
+  "b": "Sardinia",
+  "count": 1,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Sardinia",
+    "to": "Genoa",
+    "what": "Sardinian quintal",
+    "value": "8 rubbi = lb 200"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Sardinia",
+  "count": 1,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Sardinia",
+    "to": "Florence",
+    "what": "Sardinian quintal",
+    "value": "lb 180 i(n) 184"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Lucca",
+  "count": 1,
+  "examples": [
+   {
+    "page": "023",
+    "from": "Lucca",
+    "to": "Florence",
+    "what": "pounds",
+    "value": "lb 103 = lb 100"
    }
   ]
  },
@@ -2065,37 +3549,51 @@
    {
     "page": "023",
     "from": "Barletta",
-    "to": "Firenze",
-    "what": "grain: 7 1/2 salme",
-    "value": "moggia 3"
+    "to": "Florence(?)",
+    "what": "carro of grain in moggia",
+    "value": "moggia tre"
    }
   ]
  },
  {
-  "a": "Cagliari",
-  "b": "Florence",
+  "a": "Aigues-Mortes",
+  "b": "Arles",
   "count": 1,
   "examples": [
    {
     "page": "023",
-    "from": "Cagliari",
-    "to": "Firenze",
-    "what": "grain: rasiere = mina garbo",
-    "value": "sona 3 1/8"
+    "from": "Arles",
+    "to": "Aigues-Mortes",
+    "what": "setier of grain",
+    "value": "1/5 greater: 100 sestieri = 120 sestieri"
    }
   ]
  },
  {
-  "a": "Ancona",
-  "b": "Florence",
+  "a": "Florence",
+  "b": "Siena",
   "count": 1,
   "examples": [
    {
     "page": "023",
-    "from": "Ancona",
-    "to": "Firenze",
-    "what": "hides (cuoiame), use of Florence at Ancona/Perugia/Siena/Gubbio",
-    "value": "lb 102-104"
+    "from": "Florence",
+    "to": "Siena",
+    "what": "pounds",
+    "value": "lb 100 = lb 104"
+   }
+  ]
+ },
+ {
+  "a": "Catalonia",
+  "b": "Pisa",
+  "count": 1,
+  "examples": [
+   {
+    "page": "024",
+    "from": "Catalonia",
+    "to": "Pisa",
+    "what": "quintal of wool, net of tares",
+    "value": "lb 140 i(n) 142"
    }
   ]
  },
@@ -2106,108 +3604,150 @@
   "examples": [
    {
     "page": "024",
-    "from": "Fiandra",
-    "to": "Genova",
-    "what": "barrel weight",
-    "value": "+1¼"
+    "from": "Flanders",
+    "to": "Genoa",
+    "what": "tun reckoned for freight",
+    "value": "botte 1 1/2 di gienova"
    }
   ]
  },
  {
-  "a": "Burgundy",
+  "a": "Florence",
+  "b": "France",
+  "count": 1,
+  "examples": [
+   {
+    "page": "024",
+    "from": "France",
+    "to": "Florence",
+    "what": "cost of salt moggio, francs into Florentine florins",
+    "value": "franchi iiij° 1/2 ragiona ff iiij° di firenze"
+   }
+  ]
+ },
+ {
+  "a": "Aigues-Mortes",
   "b": "Florence",
   "count": 1,
   "examples": [
    {
-    "page": "033",
-    "from": "Burgundy",
-    "to": "Firenze",
-    "what": "price of oro filato (per doina/mazzo)",
-    "value": "s 12 ¼ la doyna; s 9 i(n) 10½ al mazzo"
+    "page": "024",
+    "from": "Aigues-Mortes",
+    "to": "Florence",
+    "what": "freight per moggio, piccoli into Florentine florins",
+    "value": "ff 7 1/2 i(n) 8 piccholi ... ragiona ff 5 7/8 di firenze"
    }
   ]
  },
  {
-  "a": "Barbary (North Africa)",
-  "b": "Bruges",
+  "a": "Aigues-Mortes",
+  "b": "Pisa",
   "count": 1,
   "examples": [
    {
-    "page": "035",
-    "from": "Barberia",
-    "to": "Bruggia",
-    "what": "spice cargo valuation",
-    "value": "September 1419"
+    "page": "024",
+    "from": "Aigues-Mortes",
+    "to": "Pisa",
+    "what": "total cost of salt moggio to Tra' Due Ponti",
+    "value": "ff 11 1/8 il moggio"
    }
   ]
  },
  {
-  "a": "Barbary (North Africa)",
-  "b": "Venice",
+  "a": "Florence",
+  "b": "Provence",
   "count": 1,
   "examples": [
    {
-    "page": "035",
-    "from": "Barberia",
-    "to": "Vinegia",
-    "what": "spice/cotton cargo valuation",
-    "value": "December 1419"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Empoli",
-  "count": 1,
-  "examples": [
-   {
-    "page": "036",
-    "from": "Barceloneta",
-    "to": "Empoli",
-    "what": "price of grain/wool per staio",
-    "value": "lb 2 d 3, staio d[..] 84[?]"
+    "page": "024",
+    "from": "Provence",
+    "to": "Florence",
+    "what": "cantar",
+    "value": "lb 118 i(n) 120"
    }
   ]
  },
  {
   "a": "Avignon",
-  "b": "Empoli",
+  "b": "Provence",
   "count": 1,
   "examples": [
    {
-    "page": "036",
-    "from": "Empoli",
-    "to": "Avignone[?] (asegua)",
-    "what": "freight (nolo)",
-    "value": "lb 20"
+    "page": "026",
+    "from": "Avignon/Provence",
+    "to": "Provence",
+    "what": "carica of goods",
+    "value": "a charicho che sono tre q(u)intari"
    }
   ]
  },
  {
-  "a": "Genoa",
-  "b": "Marseille",
+  "a": "Avignon",
+  "b": "Pisa",
+  "count": 1,
+  "examples": [
+   {
+    "page": "026",
+    "from": "Avignon/Provence",
+    "to": "Pisa",
+    "what": "corda of linens and canvases",
+    "value": "can(n)e 5 1/4"
+   }
+  ]
+ },
+ {
+  "a": "Aigues-Mortes",
+  "b": "Montpellier",
+  "count": 1,
+  "examples": [
+   {
+    "page": "027",
+    "from": "Montpellier",
+    "to": "Aigues-Mortes",
+    "what": "costs on Languedoc cloths until loaded on ship",
+    "value": "9 p(er) c(ent)o"
+   }
+  ]
+ },
+ {
+  "a": "Montivilliers",
+  "b": "Pisa",
+  "count": 1,
+  "examples": [
+   {
+    "page": "028",
+    "from": "Montivilliers",
+    "to": "Pisa",
+    "what": "length of a Montivilliers cloth",
+    "value": "ca(nne) 5 1/2 i(n) 6"
+   }
+  ]
+ },
+ {
+  "a": "Aigues-Mortes",
+  "b": "Genoa",
   "count": 1,
   "examples": [
    {
     "page": "037",
-    "from": "Marsilia",
-    "to": "Genova",
-    "what": "oil measure (ogno -> ony 3 1/8)",
-    "value": "3 1/8"
+    "from": "Aigues-Mortes",
+    "to": "Genoa",
+    "what": "grain: sestieri to the mina",
+    "value": "Sestieri 2 1/4 ... mina una"
    }
   ]
  },
  {
-  "a": "Genoa",
-  "b": "Lucca",
+  "a": "Arles",
+  "b": "Genoa",
   "count": 1,
   "examples": [
    {
-    "page": "039",
-    "from": "Genova",
-    "to": "Lucca",
-    "what": "money/cambio",
-    "value": null
+    "page": "037",
+    "from": "Arles",
+    "to": "Genoa",
+    "what": "grain: sestieri to the mina",
+    "value": "Sestieri due ... una mina"
    }
   ]
  },
@@ -2217,347 +3757,95 @@
   "count": 1,
   "examples": [
    {
-    "page": "039",
-    "from": "Genova",
-    "to": "Ancona",
-    "what": "money/cambio",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Famagusta",
-  "b": "Genoa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "039",
-    "from": "Genova",
-    "to": "Famagosta",
-    "what": "money/cambio",
-    "value": "5¾ bisanti = 1 ducato"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Mytilene (Lesbos)",
-  "count": 1,
-  "examples": [
-   {
-    "page": "039",
-    "from": "Genova",
-    "to": "Metellino",
-    "what": "money/cambio",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Romagna",
-  "count": 1,
-  "examples": [
-   {
-    "page": "039",
-    "from": "Genova",
-    "to": "Romagna",
-    "what": "money (grossi)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Verona",
-  "count": 1,
-  "examples": [
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Verona",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "89"
-   }
-  ]
- },
- {
-  "a": "Cremona",
-  "b": "Genoa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Cremona/Brescia",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "92"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Lugano",
-  "count": 1,
-  "examples": [
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Lugano",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "88"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Provence",
-  "count": 1,
-  "examples": [
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Provence",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "58"
-   }
-  ]
- },
- {
-  "a": "Geneva",
-  "b": "Genoa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Geneva",
-    "what": "weight (lb 100 fine -> lb)",
-    "value": "95"
-   }
-  ]
- },
- {
-  "a": "Barletta",
-  "b": "Genoa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "040",
-    "from": "Barletta",
-    "to": "Genova",
-    "what": "weight of saffron (lb 100 -> lb)",
-    "value": "106"
-   }
-  ]
- },
- {
-  "a": "Damascus",
-  "b": "Genoa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "040",
-    "from": "Genova",
-    "to": "Damascus",
-    "what": "weight (migliaio grosso -> cantaro)",
-    "value": "2.5"
-   }
-  ]
- },
- {
-  "a": "Bologna",
-  "b": "Norway",
-  "count": 1,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Bologna",
-    "what": "money (ducat exchange)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Mantua",
-  "b": "Norway",
-  "count": 1,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Mantua",
-    "what": "money (ducat exchange)",
-    "value": "pari[?]"
-   }
-  ]
- },
- {
-  "a": "Norway",
-  "b": "Padua",
-  "count": 1,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Padua",
-    "what": "money (ducat exchange)",
-    "value": "pari[?]"
-   }
-  ]
- },
- {
-  "a": "Norway",
-  "b": "Rome",
-  "count": 1,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Rome",
-    "what": "money (ducats vs fiorini di camera)",
-    "value": null
+    "page": "037",
+    "from": "Ancona",
+    "to": "Genoa",
+    "what": "grain: salma",
+    "value": "mine 1 4/7"
    }
   ]
  },
  {
   "a": "Naples",
-  "b": "Norway",
+  "b": "Venice",
   "count": 1,
   "examples": [
    {
-    "page": "041",
-    "from": "Norway",
+    "page": "040",
+    "from": "Venice",
     "to": "Naples",
-    "what": "money (grossi per oncia)",
-    "value": "60 carlini = 1 oncia, … in 12 grossi"
+    "what": "100 light pounds",
+    "value": "lb 88"
    }
   ]
  },
  {
-  "a": "Milan",
-  "b": "Norway",
+  "a": "Venice",
+  "b": "Verona",
   "count": 1,
   "examples": [
    {
-    "page": "041",
-    "from": "Norway",
-    "to": "Milan",
-    "what": "money (vs imperiali)",
-    "value": "22 lire"
+    "page": "040",
+    "from": "Venice",
+    "to": "Verona",
+    "what": "100 light pounds",
+    "value": "lb 89"
    }
   ]
  },
  {
-  "a": "Avignon",
-  "b": "Norway",
+  "a": "Cremona",
+  "b": "Venice",
   "count": 1,
   "examples": [
    {
-    "page": "041",
-    "from": "Norway",
-    "to": "Avignon",
-    "what": "money (vs fiorini di camera)",
-    "value": null
+    "page": "040",
+    "from": "Venice",
+    "to": "Cremona",
+    "what": "100 light pounds",
+    "value": "lb 92"
    }
   ]
  },
  {
-  "a": "Montpellier",
-  "b": "Norway",
+  "a": "Brescia",
+  "b": "Venice",
   "count": 1,
   "examples": [
    {
-    "page": "041",
-    "from": "Norway",
-    "to": "Montpellier",
-    "what": "money (ducat / franchi)",
-    "value": null
+    "page": "040",
+    "from": "Venice",
+    "to": "Brescia",
+    "what": "100 light pounds",
+    "value": "lb 92"
    }
   ]
  },
  {
-  "a": "Barcelona",
-  "b": "Norway",
+  "a": "Feodosia (Caffa)",
+  "b": "Venice",
   "count": 1,
   "examples": [
    {
-    "page": "041",
-    "from": "Norway",
-    "to": "Barcelona",
-    "what": "money (vs barzalonesi)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Norway",
-  "b": "Valencia",
-  "count": 1,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Valencia",
-    "what": "money (vs barzalonesi)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Norway",
-  "b": "Paris",
-  "count": 1,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Paris",
-    "what": "money (grossi vs franco)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Bruges",
-  "b": "Norway",
-  "count": 1,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "Bruges",
-    "what": "money (grossi vs franco)",
-    "value": "33 grossi = 1 franco; 34 in 38"
-   }
-  ]
- },
- {
-  "a": "London",
-  "b": "Norway",
-  "count": 1,
-  "examples": [
-   {
-    "page": "041",
-    "from": "Norway",
-    "to": "London",
-    "what": "money (ducat vs sterling)",
-    "value": "36 in 40 starlini = 1 ducato"
+    "page": "040",
+    "from": "Venice",
+    "to": "Feodosia (Caffa)",
+    "what": "100 light pounds",
+    "value": "lb 93"
    }
   ]
  },
  {
   "a": "Florence",
-  "b": "Siena",
+  "b": "Paris",
   "count": 1,
   "examples": [
    {
     "page": "042",
-    "from": "Firenze",
-    "to": "Siena",
-    "what": "exchange (cambio per conto)",
-    "value": null
+    "from": "Florence",
+    "to": "Paris",
+    "what": "exchange of florins for francs",
+    "value": "ff chontro a franchi"
    }
   ]
  },
@@ -2568,10 +3856,80 @@
   "examples": [
    {
     "page": "042",
-    "from": "Firenze",
+    "from": "Florence",
     "to": "Alexandria",
-    "what": "weight (1 libbra di Firenze)",
-    "value": "pesi 112 (mochoresi)"
+    "what": "pound weight (silver)",
+    "value": "pesi 112 di miglioresi"
+   }
+  ]
+ },
+ {
+  "a": "Gaeta",
+  "b": "Rome",
+  "count": 1,
+  "examples": [
+   {
+    "page": "043",
+    "from": "Rome",
+    "to": "Gaeta",
+    "what": "exchange: florin of the Camera against carlini",
+    "value": "simile si cha(n)bia p(er) ghaeta"
+   }
+  ]
+ },
+ {
+  "a": "Naples",
+  "b": "Pisa",
+  "count": 1,
+  "examples": [
+   {
+    "page": "043",
+    "from": "Naples",
+    "to": "Pisa",
+    "what": "cogno of greco wine in horned barrels / Neapolitan butt",
+    "value": "barili 7 chornuti che sono botte una napoletana"
+   }
+  ]
+ },
+ {
+  "a": "Naples",
+  "b": "Valencia",
+  "count": 1,
+  "examples": [
+   {
+    "page": "043",
+    "from": "Naples",
+    "to": "Valencia",
+    "what": "butt of wine in arrobas (rove)",
+    "value": "rove 44 i(n) 45"
+   }
+  ]
+ },
+ {
+  "a": "Barletta",
+  "b": "Messina",
+  "count": 1,
+  "examples": [
+   {
+    "page": "044",
+    "from": "Messina",
+    "to": "Barletta",
+    "what": "silver mark",
+    "value": "oncie 8"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Messina",
+  "count": 1,
+  "examples": [
+   {
+    "page": "044",
+    "from": "Messina",
+    "to": "Florence",
+    "what": "silver mark",
+    "value": "oncie 7 d 12"
    }
   ]
  },
@@ -2583,79 +3941,37 @@
    {
     "page": "044",
     "from": "Messina",
-    "to": "Genova",
-    "what": "silver marco weight",
-    "value": "onçe 8 d. 1"
+    "to": "Genoa",
+    "what": "silver mark",
+    "value": "oncie 8 d 1"
    }
   ]
  },
  {
-  "a": "Bologna",
-  "b": "Modena",
-  "count": 1,
-  "examples": [
-   {
-    "page": "044",
-    "from": "Bologna",
-    "to": "Modena",
-    "what": "silver marco weight",
-    "value": "onçe 8 d. 2"
-   }
-  ]
- },
- {
-  "a": "Lisbon",
-  "b": "Montpellier",
-  "count": 1,
-  "examples": [
-   {
-    "page": "045",
-    "from": "Lisbona",
-    "to": "Montpellier",
-    "what": "money exchange (affranzio)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Lisbon",
-  "count": 1,
-  "examples": [
-   {
-    "page": "045",
-    "from": "Lisbona",
-    "to": "Barcelona",
-    "what": "money exchange (soldi barzalonesi)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Lisbon",
-  "b": "Paris",
-  "count": 1,
-  "examples": [
-   {
-    "page": "045",
-    "from": "Lisbona",
-    "to": "Parigi",
-    "what": "money exchange (franzio)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Bologna",
+  "a": "France",
   "b": "Montpellier",
   "count": 1,
   "examples": [
    {
     "page": "046",
-    "from": "Monpolieri",
-    "to": "Bologna",
-    "what": "money (florin vs grossi)",
-    "value": null
+    "from": "Montpellier",
+    "to": "France",
+    "what": "king's écus against francs",
+    "value": "vagliono meglio 12 1/2 p(er) c°"
+   }
+  ]
+ },
+ {
+  "a": "Barcelona",
+  "b": "Sicily",
+  "count": 1,
+  "examples": [
+   {
+    "page": "046",
+    "from": "Barcelona",
+    "to": "Sicily",
+    "what": "exchange: soldi against 6 tari = 1 florin",
+    "value": "6 tari che sono ff 1°"
    }
   ]
  },
@@ -2665,67 +3981,53 @@
   "count": 1,
   "examples": [
    {
-    "page": "046",
-    "from": "Barzalona",
-    "to": "Aragona",
-    "what": "weight/measure of merchandise (calibra)",
-    "value": "ß per 7 abarzalonesi"
-   }
-  ]
- },
- {
-  "a": "Catalonia",
-  "b": "Florence",
-  "count": 1,
-  "examples": [
-   {
     "page": "047",
-    "from": "Catalonia",
-    "to": "Florence",
-    "what": "cafisso of grain",
-    "value": "1 cafisso = ca. 8½ staia (mr 30)"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Catalonia",
-  "count": 1,
-  "examples": [
-   {
-    "page": "047",
-    "from": "Catalonia",
+    "from": "Aragon",
     "to": "Barcelona",
-    "what": "pound (weight standard)",
-    "value": "11 Barcelona lb = 1 Aragon lb"
+    "what": "florin of Aragon in soldi of barzalonesi (rate at Valencia)",
+    "value": "s 11 barzalo(nesi) il ff daraghona"
+   }
+  ]
+ },
+ {
+  "a": "Florence",
+  "b": "Granada",
+  "count": 1,
+  "examples": [
+   {
+    "page": "048",
+    "from": "Granada",
+    "to": "Florence",
+    "what": "cantar (weight)",
+    "value": "e tutto uno cho llo peso d(i) firenze"
    }
   ]
  },
  {
   "a": "Flanders",
-  "b": "Paris",
+  "b": "Seville",
   "count": 1,
   "examples": [
    {
-    "page": "049",
-    "from": "Parigi",
-    "to": "Fiandra",
-    "what": "silk per pound (once)",
-    "value": "16¼ once"
+    "page": "048",
+    "from": "Flanders",
+    "to": "Seville",
+    "what": "tun of oil in Seville rove",
+    "value": "rove 80"
    }
   ]
  },
  {
-  "a": "Alexandria",
-  "b": "Venice",
+  "a": "Genoa",
+  "b": "Majorca",
   "count": 1,
   "examples": [
    {
-    "page": "050",
-    "from": "Alessandria",
-    "to": "Vinegia",
-    "what": "weight: cantaro querni",
-    "value": "700 lb"
+    "page": "048",
+    "from": "Majorca",
+    "to": "Genoa",
+    "what": "botte of wine",
+    "value": "mezzeruole 5"
    }
   ]
  },
@@ -2736,10 +4038,24 @@
   "examples": [
    {
     "page": "050",
-    "from": "Inghilterra",
-    "to": "Genova",
-    "what": "weight: 12 lb England",
-    "value": "g (illegible)"
+    "from": "England",
+    "to": "Genoa",
+    "what": "English ells",
+    "value": "alle 12 = chan(n)e 5"
+   }
+  ]
+ },
+ {
+  "a": "Cyprus",
+  "b": "Damascus",
+  "count": 1,
+  "examples": [
+   {
+    "page": "052",
+    "from": "Damascus",
+    "to": "Cyprus",
+    "what": "dirhems to the bezant",
+    "value": "daremi 4 = bisanti uno"
    }
   ]
  },
@@ -2750,37 +4066,37 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Venice",
-    "what": "weight (centenaro of argi)",
+    "what": "cantar",
     "value": "lb 750"
    }
   ]
  },
  {
-  "a": "Cremona",
-  "b": "Cyprus",
+  "a": "Cyprus",
+  "b": "Genoa",
   "count": 1,
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
-    "to": "Cremona",
-    "what": "weight (centenaro of argi)",
-    "value": "lb 720"
+    "from": "Cyprus",
+    "to": "Genoa",
+    "what": "cantar",
+    "value": "lb 710"
    }
   ]
  },
  {
   "a": "Cyprus",
-  "b": "France",
+  "b": "Florence",
   "count": 1,
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
-    "to": "France",
-    "what": "weight (centenaro of argi)",
+    "from": "Cyprus",
+    "to": "Florence",
+    "what": "cantar",
     "value": "lb 656"
    }
   ]
@@ -2792,9 +4108,9 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Rome",
-    "what": "weight (centenaro of argi)",
+    "what": "cantar",
     "value": "lb 631"
    }
   ]
@@ -2806,9 +4122,9 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Naples",
-    "what": "weight (centenaro of argi)",
+    "what": "cantar",
     "value": "lb 661"
    }
   ]
@@ -2820,9 +4136,9 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Bologna",
-    "what": "weight (centenaro of argi)",
+    "what": "cantar",
     "value": "lb 627"
    }
   ]
@@ -2834,9 +4150,9 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Milan",
-    "what": "weight (centenaro of argi)",
+    "what": "cantar",
     "value": "lb 668"
    }
   ]
@@ -2848,10 +4164,10 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Avignon",
-    "what": "weight (centenaro of argi)",
-    "value": "lb 670"
+    "what": "cantar",
+    "value": "lb 570"
    }
   ]
  },
@@ -2862,10 +4178,10 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Montpellier",
-    "what": "weight (centenaro of argi)",
-    "value": "lb 670"
+    "what": "cantar",
+    "value": "lb 570"
    }
   ]
  },
@@ -2876,9 +4192,9 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Barcelona",
-    "what": "weight (centenaro of argi)",
+    "what": "cantar",
     "value": "lb 554"
    }
   ]
@@ -2890,9 +4206,9 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Seville",
-    "what": "weight (centenaro of argi)",
+    "what": "cantar",
     "value": "lb 590"
    }
   ]
@@ -2904,402 +4220,24 @@
   "examples": [
    {
     "page": "052",
-    "from": "Cipri",
+    "from": "Cyprus",
     "to": "Paris",
-    "what": "weight (centenaro of argi)",
-    "value": "lb 948"
+    "what": "cantar",
+    "value": "lb 448"
    }
   ]
  },
  {
   "a": "Constantinople",
-  "b": "Florence",
-  "count": 1,
-  "examples": [
-   {
-    "page": "053",
-    "from": "Costantinopoli",
-    "to": "Firenze",
-    "what": "weight (cantaro grosso = Florence pounds)",
-    "value": "lib. 145"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Valencia",
-  "count": 1,
-  "examples": [
-   {
-    "page": "053",
-    "from": "Genova",
-    "to": "Valenza",
-    "what": "money (proceeding danari)",
-    "value": "da 18 in 24"
-   }
-  ]
- },
- {
-  "a": "Avignon",
-  "b": "Carpentras",
-  "count": 1,
-  "examples": [
-   {
-    "page": "054",
-    "from": "Carpentras",
-    "to": "Avignon",
-    "what": "saffron (origin to market)",
-    "value": null
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Lyon",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Lyon",
-    "what": "exchange usance",
-    "value": "g 5 vista, s'à pancese"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Rome",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Rome",
-    "what": "exchange usance",
-    "value": "g xc̄ vista, s'à padovese"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Naples",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Naples",
-    "what": "exchange usance",
-    "value": "g xc̄ vista"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Gaeta",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Gaeta",
-    "what": "exchange usance",
-    "value": "g xc̄ vista"
-   }
-  ]
- },
- {
-  "a": "Milan",
-  "b": "Palermo",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Palermo",
-    "to": "Milan",
-    "what": "exchange usance",
-    "value": "g xpc̄ vista"
-   }
-  ]
- },
- {
-  "a": "Milan",
-  "b": "Montpellier",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Montpellier",
-    "to": "Milan",
-    "what": "exchange usance",
-    "value": "per mese, la fatta"
-   }
-  ]
- },
- {
-  "a": "Florence",
-  "b": "Normandy",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Firenze",
-    "to": "Normandy",
-    "what": "exchange usance",
-    "value": "mesi [..] alla fatta"
-   }
-  ]
- },
- {
-  "a": "Perugia",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Perugia",
-    "what": "exchange usance",
-    "value": "g 3 vista, s'à padovese"
-   }
-  ]
- },
- {
-  "a": "Bologna",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Bologna",
-    "what": "exchange usance",
-    "value": "g 5 vista, s'à dla"
-   }
-  ]
- },
- {
-  "a": "Milan",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Milan",
-    "what": "exchange usance",
-    "value": "g xc̄ vista, s'à pancese"
-   }
-  ]
- },
- {
-  "a": "Pisa",
-  "b": "Rome",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Rome",
-    "what": "exchange usance",
-    "value": "g xc̄ vista, s'à padovese"
-   }
-  ]
- },
- {
-  "a": "Montpellier",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Montpellier",
-    "what": "exchange usance",
-    "value": "mesi ... fatta"
-   }
-  ]
- },
- {
-  "a": "Avignon",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Avignon",
-    "what": "exchange usance",
-    "value": "mesi ... fatta"
-   }
-  ]
- },
- {
-  "a": "Naples",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Naples",
-    "what": "exchange usance",
-    "value": "g xc̄ vista"
-   }
-  ]
- },
- {
-  "a": "Gaeta",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Gaeta",
-    "what": "exchange usance",
-    "value": "g xc̄ vista"
-   }
-  ]
- },
- {
-  "a": "Paris",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Paris",
-    "what": "exchange usance",
-    "value": "mesi ... fatta"
-   }
-  ]
- },
- {
-  "a": "Bruges",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Bruges",
-    "what": "exchange usance",
-    "value": "mesi ... fatta"
-   }
-  ]
- },
- {
-  "a": "Barcelona",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "Barcelona",
-    "what": "exchange usance",
-    "value": "g xpp̄ vista, s'à dla"
-   }
-  ]
- },
- {
-  "a": "London",
-  "b": "Pisa",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Pisa",
-    "to": "London",
-    "what": "exchange usance",
-    "value": "mesi tre alla fatta"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Lyon",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Lyon",
-    "what": "exchange usance",
-    "value": "g xpc̄ fatta, s'à padovese"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Rome",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Rome",
-    "what": "exchange usance",
-    "value": "g xc̄ vista, s'à pancese"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Perugia",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Perugia",
-    "what": "exchange usance",
-    "value": "g xc̄ vista, s'à padovese"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "London",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "London",
-    "what": "exchange usance",
-    "value": "mesi tre fatta, s'à pancese"
-   }
-  ]
- },
- {
-  "a": "Gaeta",
   "b": "Genoa",
   "count": 1,
   "examples": [
    {
-    "page": "055",
-    "from": "Genova",
-    "to": "Gaeta",
-    "what": "exchange usance",
-    "value": "g 15 vista, s'à padovese"
-   }
-  ]
- },
- {
-  "a": "Genoa",
-  "b": "Naples",
-  "count": 1,
-  "examples": [
-   {
-    "page": "055",
-    "from": "Genova",
-    "to": "Naples",
-    "what": "exchange usance",
-    "value": "g 15 vista, s'à padovese"
+    "page": "053",
+    "from": "Constantinople",
+    "to": "Genoa",
+    "what": "great hundredweight (140 small lb)",
+    "value": "lb 160"
    }
   ]
  },
@@ -3310,9 +4248,23 @@
   "examples": [
    {
     "page": "056",
-    "from": "Milano",
-    "to": "Parigi/Bruggia",
-    "what": "usance (term) of bill of exchange",
+    "from": "Milan",
+    "to": "Paris",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "mesi due alla fatta"
+   }
+  ]
+ },
+ {
+  "a": "Bruges",
+  "b": "Milan",
+  "count": 1,
+  "examples": [
+   {
+    "page": "056",
+    "from": "Milan",
+    "to": "Bruges",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
     "value": "mesi due alla fatta"
    }
   ]
@@ -3324,10 +4276,38 @@
   "examples": [
    {
     "page": "056",
-    "from": "Milano",
-    "to": "Avignone/Monpolieri",
-    "what": "usance",
-    "value": "dì x vista"
+    "from": "Milan",
+    "to": "Avignon",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di x vista"
+   }
+  ]
+ },
+ {
+  "a": "Milan",
+  "b": "Montpellier",
+  "count": 1,
+  "examples": [
+   {
+    "page": "056",
+    "from": "Milan",
+    "to": "Montpellier",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di x vista"
+   }
+  ]
+ },
+ {
+  "a": "Bologna",
+  "b": "Milan",
+  "count": 1,
+  "examples": [
+   {
+    "page": "056",
+    "from": "Milan",
+    "to": "Bologna",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di x vista"
    }
   ]
  },
@@ -3338,10 +4318,66 @@
   "examples": [
    {
     "page": "056",
-    "from": "Milano",
-    "to": "Perugia/Siena",
-    "what": "usance",
-    "value": "dì x vista"
+    "from": "Milan",
+    "to": "Perugia",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di x vista"
+   }
+  ]
+ },
+ {
+  "a": "Milan",
+  "b": "Siena",
+  "count": 1,
+  "examples": [
+   {
+    "page": "056",
+    "from": "Milan",
+    "to": "Siena",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di x vista"
+   }
+  ]
+ },
+ {
+  "a": "Bologna",
+  "b": "Paris",
+  "count": 1,
+  "examples": [
+   {
+    "page": "056",
+    "from": "Bologna",
+    "to": "Paris",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "mesi due alla fatta"
+   }
+  ]
+ },
+ {
+  "a": "Bologna",
+  "b": "Bruges",
+  "count": 1,
+  "examples": [
+   {
+    "page": "056",
+    "from": "Bologna",
+    "to": "Bruges",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "mesi due alla fatta"
+   }
+  ]
+ },
+ {
+  "a": "Bologna",
+  "b": "Rome",
+  "count": 1,
+  "examples": [
+   {
+    "page": "056",
+    "from": "Bologna",
+    "to": "Rome",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di x vista"
    }
   ]
  },
@@ -3354,22 +4390,22 @@
     "page": "056",
     "from": "Bologna",
     "to": "Perugia",
-    "what": "usance",
-    "value": "dì x vista"
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di x vista"
    }
   ]
  },
  {
   "a": "Bologna",
-  "b": "Siena",
+  "b": "Ferrara",
   "count": 1,
   "examples": [
    {
     "page": "056",
     "from": "Bologna",
-    "to": "Siena",
-    "what": "usance",
-    "value": "dì 3 vista"
+    "to": "Ferrara",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di 3 vista"
    }
   ]
  },
@@ -3382,50 +4418,22 @@
     "page": "056",
     "from": "Bologna",
     "to": "Lucca",
-    "what": "usance",
-    "value": "dì 5 vista"
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "di 5 vista"
    }
   ]
  },
  {
   "a": "Avignon",
-  "b": "Montpellier",
+  "b": "Bruges",
   "count": 1,
   "examples": [
    {
     "page": "056",
-    "from": "Avignone",
-    "to": "Monpolieri",
-    "what": "usance",
-    "value": "dì 2 vista"
-   }
-  ]
- },
- {
-  "a": "Avignon",
-  "b": "Paris",
-  "count": 1,
-  "examples": [
-   {
-    "page": "056",
-    "from": "Avignone",
-    "to": "Parigi/Bruggia",
-    "what": "usance",
+    "from": "Avignon",
+    "to": "Bruges",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
     "value": "mese uno alla fatta"
-   }
-  ]
- },
- {
-  "a": "Bruges",
-  "b": "Montpellier",
-  "count": 1,
-  "examples": [
-   {
-    "page": "056",
-    "from": "Monpolieri",
-    "to": "Bruggia",
-    "what": "usance",
-    "value": "dì 40 fatta"
    }
   ]
  },
@@ -3436,24 +4444,24 @@
   "examples": [
    {
     "page": "056",
-    "from": "Parigi",
-    "to": "Londra",
-    "what": "usance",
+    "from": "Paris",
+    "to": "London",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
     "value": "mese uno fatta"
    }
   ]
  },
  {
-  "a": "Barcelona",
-  "b": "Paris",
+  "a": "Bruges",
+  "b": "Rome",
   "count": 1,
   "examples": [
    {
     "page": "056",
-    "from": "Barzalona",
-    "to": "Parigi/Bruggia",
-    "what": "usance",
-    "value": "dì xxx[?] vista"
+    "from": "Bruges",
+    "to": "Rome",
+    "what": "usance (term of payment) of a bill of exchange (and the reverse)",
+    "value": "mese uno fatta"
    }
   ]
  }

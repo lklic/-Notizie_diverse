@@ -1,0 +1,929 @@
+{
+ "page": "051",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "25",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "+ Alissandria d(e)gitto",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Alessandria",
+      "Alissandria"
+     ],
+     "chosen": "Alissandria",
+     "why": "the letter after l is a minim with its dot above; e in this hand is an undotted c-stroke with tongue"
+    },
+    {
+     "options": [
+      "d(e)gitto",
+      "degitto"
+     ],
+     "chosen": "d(e)gitto",
+     "why": "only d + gitto is written, with no separate e stroke; the supplied vowel goes in round brackets"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "In nalessandria si vendono alchuna chose sottili a saggio che saggi 6 fan(n)o",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "nalessandria",
+      "nalissandria"
+     ],
+     "chosen": "nalessandria",
+     "why": "here the vowel before the double long s is an undotted c-shaped stroke (dotted i only in lines 2, 5, 11)"
+    },
+    {
+     "options": [
+      "fa(n)no",
+      "sono"
+     ],
+     "chosen": "fan(n)o",
+     "why": "first letter has the cross-bar of f (long s has none), then a + n + o with a bar curling back over the word; notation fan(n)o as in HAND.md"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "una oncia torna in gienova oncia una",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "once(?)",
+      "oncia"
+     ],
+     "chosen": "oncia",
+     "why": "o + four minims + a as in the first oncia; the extra tongued stroke after the a is a final flourish, and the singular agrees with 'una'"
+    }
+   ],
+   "flag": "Both readers have 'genova'; I count g + four strokes (i, e, n) before o, as in gienova in line 30, so I print 'gienova'."
+  },
+  {
+   "n": 5,
+   "text": "Tutte chose si vendono in nalissandria a bisanti che vale duca(ti) 1 1/8 i(n) 1/3",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "nalessandria",
+      "nalissandria"
+     ],
+     "chosen": "nalissandria",
+     "why": "dotted minim before the double long s"
+    },
+    {
+     "options": [
+      "dira(m)(?)",
+      "duca(ti)"
+     ],
+     "chosen": "duca(ti)",
+     "why": "d + two minims (u) + c + a with a wavy overline: no r and no i; a bisante valued in ducats also fits line 6 (48 migliaresi to the bisante)"
+    }
+   ],
+   "flag": "The denominator of the last fraction is a stepped 3 with a tail (1/3); both readers marked it doubtful. Sense: 1 1/8 to 1 1/3 ducats."
+  },
+  {
+   "n": 6,
+   "text": "sechondo bisogni e a tanti(?) migliaresi che 48 migliaresi fan(n)o uno bisante",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cotanti(?)",
+      "e(?) a tanti(?) /"
+     ],
+     "chosen": "e a tanti(?)",
+     "why": "a c/e stroke, then a separate a (bowl + single stem), then tanti; there is no o. The 'virgule' of R2 is the tail of the n of 'In' from line 5 running down into this line"
+    },
+    {
+     "options": [
+      "98",
+      "48"
+     ],
+     "chosen": "48",
+     "why": "first digit is the q-like 4 with its bar to the right; 9 in this hand has no bar"
+    },
+    {
+     "options": [
+      "fa(n)no",
+      "sono"
+     ],
+     "chosen": "fan(n)o",
+     "why": "barred f + a + n + o with nasal bar, same word as at the end of line 3"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "La libra dellariento torna in nalessandria pesi 127 di migliaresi",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "del ariento",
+      "dellariento"
+     ],
+     "chosen": "dellariento",
+     "why": "written in one piece with two l; elisions are kept joined as written"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Oglio di botte si vende i(n) nalessandria a chant(ar)i gieruii(?) e sbattesi 1/4 p(er) botte",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Oglio",
+      "Olio"
+     ],
+     "chosen": "Oglio",
+     "why": "between O and l there is a second round shape, the reduced sigma-form g; cf. oglio in line 14"
+    },
+    {
+     "options": [
+      "grevi(?)",
+      "gieruii(?)"
+     ],
+     "chosen": "gieruii(?)",
+     "why": "g + i + e + r + about four minims ending in a descender, too many strokes for grevi and no tall v; Pegolotti's 'cantaro gerui' of Alexandria"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Frutte vi si vendono a lonpeso(?) che chantari x(?) gieruii(?)",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "bon(?) peso",
+      "lonpeso(?)"
+     ],
+     "chosen": "lonpeso(?)",
+     "why": "a + tall l + o + n + peso written together; the tall letter has no bowl, so it is l and not b"
+    },
+    {
+     "options": [
+      "10(?) grevi",
+      "x(?) gieruii(?)"
+     ],
+     "chosen": "x(?) gieruii(?)",
+     "why": "a single cross-shaped sign with looped return and long lower tail, i.e. Roman x, not the two digits 1 0; then the same word as in lines 8 and 10"
+    }
+   ],
+   "flag": "The clause looks incomplete (no equivalent after the measure); a line-filling dash follows 'chantari'. Sense of 'lonpeso' not established."
+  },
+  {
+   "n": 10,
+   "text": "Chantari 10 1/2 gieruii(?) sono cant(ar)i j° di frutte di napoli",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "E",
+      ""
+     ],
+     "chosen": "",
+     "why": "the 'E' is the wide lying oval of the capital C of Chantari with its inner stroke; no separate letter precedes"
+    },
+    {
+     "options": [
+      "1/1(?) grevi",
+      "1/2(?) gieruii(?)"
+     ],
+     "chosen": "1/2 gieruii(?)",
+     "why": "stroke - bar - tick is this scribe's 1/2 (HAND.md: it looks like 1/1); the measure word as in line 8"
+    },
+    {
+     "options": [
+      "cant(ar)i(?)",
+      "chant(ar)i"
+     ],
+     "chosen": "cant(ar)i",
+     "why": "here c is followed directly by a: no h ascender, unlike Chantari at the head of the line"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Trasi dalissandria / chotoni / spezie assai / drappi di seta / fregi doro / [del: gioie(?)]",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Trasi",
+      "Traesi"
+     ],
+     "chosen": "Trasi",
+     "why": "T + r + a + long s + i; no e stroke between a and s"
+    },
+    {
+     "options": [
+      "dalessandria",
+      "dalissandria"
+     ],
+     "chosen": "dalissandria",
+     "why": "dotted minim before the double long s, as in lines 2 and 5"
+    },
+    {
+     "options": [
+      "[del: gioie(?)]",
+      "[del: perle(?)]"
+     ],
+     "chosen": "[del: gioie(?)]",
+     "why": "under the cancelling stroke a closed-loop descender of g type at the start and no tall l; the scribe struck it and started again with 'perle e altre gioie' in line 12"
+    }
+   ],
+   "flag": "'fregi' (doubted by both) is confirmed by 'fregio doro' in line 31."
+  },
+  {
+   "n": 12,
+   "text": "perle e altre gioie",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 13,
+   "text": "Mettevisi pan(n)i di firenze / lonbardi / linghuadocho / di genova(?) / chanovacci /",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "genova(?)",
+      "molsa(?)"
+     ],
+     "chosen": "genova(?)",
+     "why": "lying looped letter (g) + three minims + o + tall looped v + a; the tall letter is the same v as in gienova (line 30), not l + long s"
+    },
+    {
+     "options": [
+      "chanevacci(?)",
+      "chanovacci(?)"
+     ],
+     "chosen": "chanovacci",
+     "why": "the vowel before the tall v is left open like c, exactly as in giengiovo and zettovaria where it must be o; same word in line 32"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "mele / oglio / mandorle / zafferano / nocelle / chastagne / stagnio in verghe /",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "oglio",
+      "olio"
+     ],
+     "chosen": "oglio",
+     "why": "two round shapes before the l (o + reduced g)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "rame / mercie da melano / ariento vivo / salnitro / ciera di romania / e choralli //",
+   "conf": 0.7,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "merce",
+      "mercie(?)"
+     ],
+     "chosen": "mercie",
+     "why": "after r: c + i + e, one stroke more than merce; the scribe's usual cie spelling"
+    },
+    {
+     "options": [
+      "b[...]do",
+      "sodo(?)"
+     ],
+     "chosen": "vivo",
+     "why": "neither: tall looped v + i + tall looped v + o; the second tall letter was taken for d. Same item 'ariento vivo' in line 20"
+    },
+    {
+     "options": [
+      "cera",
+      "uva"
+     ],
+     "chosen": "ciera",
+     "why": "neither exactly: c + i + e + r + a (five strokes); R1 is one minim short, and there is no tall v for uva. Wax of Romania"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "+ Domascho",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "damascho",
+      "Domascho"
+     ],
+     "chosen": "Domascho",
+     "why": "heading: D joined to a closed o with no stem, then m (three minims) + a + scho"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Vendevisi a chantare / il pepe / giengiovi dogni ragione / chanella dogni ra",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d ogni",
+      "dogni"
+     ],
+     "chosen": "dogni",
+     "why": "written joined; elision kept as written"
+    },
+    {
+     "options": [
+      "d ogni",
+      "dogni"
+     ],
+     "chosen": "dogni",
+     "why": "as above"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "gione / zucheri del paese(?) / zucheri chandi / polvere di zuchero / indacho ba",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di l[...] parte(?)",
+      "dilparse(?)"
+     ],
+     "chosen": "del paese(?)",
+     "why": "neither: d-ligature + l, then p + a + one c-shaped stroke (e) + long s + e; no r and no t. 'Sugars of the country'"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "chaddeo / incenso tolosino(?) / verzino cholonbino / sandali dogni ragione /",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "tolesino(?)",
+      "tolosino(?)"
+     ],
+     "chosen": "tolosino(?)",
+     "why": "the vowel after l is a closed bowl (o), not the open tongued e; meaning of the epithet not established"
+    },
+    {
+     "options": [
+      "d ogni",
+      "dogni"
+     ],
+     "chosen": "dogni",
+     "why": "written joined"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "laccha / lisciadra / ariento vivo / cinabro / orpimento / stagnio i(n) verghe /",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lisciadro(?)",
+      "lisciadra(?)"
+     ],
+     "chosen": "lisciadra",
+     "why": "final letter is bowl + stem with the tail leaving from the baseline (a), not a closed o"
+    },
+    {
+     "options": [
+      "Ariento",
+      "lariento"
+     ],
+     "chosen": "ariento",
+     "why": "alpha-shaped A followed by the majuscule-form r; there is no separate tall l before it"
+    },
+    {
+     "options": [
+      "stagno",
+      "stagnio"
+     ],
+     "chosen": "stagnio",
+     "why": "three minims between g and o (n + i), as in line 14"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "rame dalamagna / rame turchiescho / ghalla / mastici / ciera / zaorra(?) /",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "d alemagna",
+      "dalamagna"
+     ],
+     "chosen": "dalamagna",
+     "why": "closed a bowl after the l; written joined"
+    },
+    {
+     "options": [
+      "e cera",
+      "ciera(?)"
+     ],
+     "chosen": "ciera",
+     "why": "the supposed 'e' is the lying oval of the capital C; then i + e + r + a"
+    },
+    {
+     "options": [
+      "zaorra(?)",
+      "zavorra(?)"
+     ],
+     "chosen": "zaorra(?)",
+     "why": "z + a + o + double r + a; no tall v and no two extra minims for a low v"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "allumi dogni ragione / chotoni i(n) lana / e chotoni filati //",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d ogni",
+      "dogni"
+     ],
+     "chosen": "dogni",
+     "why": "written joined"
+    },
+    {
+     "options": [
+      "e",
+      ""
+     ],
+     "chosen": "",
+     "why": "before the first chotoni there is only the oval capital C of Chotoni, no conjunction"
+    },
+    {
+     "options": [
+      "e",
+      ""
+     ],
+     "chosen": "e",
+     "why": "before the second chotoni there is a separate z/7-shaped Tironian e"
+    }
+   ],
+   "flag": "The word after 'i' seems to be written with two tall l ('i llana', assimilated from 'in lana'); the mark over i may be only its dot. Unanimous 'i(n) lana' kept."
+  },
+  {
+   "n": 23,
+   "text": "A ruotolo vi si vende / gherofani / macie / nocie moschade / zettovaria(?) /",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "gharofani",
+      "gherofani"
+     ],
+     "chosen": "gherofani",
+     "why": "no closed bowl after gh, only the open tongued stroke of e"
+    },
+    {
+     "options": [
+      "mace",
+      "macie"
+     ],
+     "chosen": "macie",
+     "why": "after a: c + a dotted minim + e"
+    }
+   ],
+   "flag": "Both readers have 'noce'; I count o + c + i + e (one stroke more), parallel to macie beside it, and print 'nocie'. 'zettovaria' has the o before tall v left open."
+  },
+  {
+   "n": 24,
+   "text": "chubeba / fiore di channella / ghalingha / tuzia / spighonardi / giengiovo(?) cho",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ghalingha(?)",
+      "ghalangha"
+     ],
+     "chosen": "ghalingha",
+     "why": "between l and gh there are three plain minims (i + n) and no a bowl"
+    },
+    {
+     "options": [
+      "spighonardi",
+      "spigho nardi"
+     ],
+     "chosen": "spighonardi",
+     "why": "written without a gap"
+    }
+   ],
+   "flag": "giengiovo: one or two minims more than the spelling needs; kept doubtful as both readers have it."
+  },
+  {
+   "n": 25,
+   "text": "nfetto / gengiovo in naqua / aloe paticho / chardamomi / mirra / armonia",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "giengiovo",
+      "gengiovo"
+     ],
+     "chosen": "gengiovo",
+     "why": "only three strokes between the first g and the second (e + n), against five in line 24"
+    },
+    {
+     "options": [
+      "chardamomi",
+      "chardamoni"
+     ],
+     "chosen": "chardamomi",
+     "why": "three minims and then the long final i after the second o"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "cho / schamonea / man(n)a granata / riobarbaro / tolletta(?) / choralli da lavoro /",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Riobarbero",
+      "riobarbaro"
+     ],
+     "chosen": "riobarbaro",
+     "why": "closed bowl + stem (a) before the last r; the majuscule-form R is this scribe's ordinary r"
+    },
+    {
+     "options": [
+      "da lavoro(?)",
+      "dalamoro(?)"
+     ],
+     "chosen": "da lavoro",
+     "why": "written 'dal avoro': the low medial v is two minims, so 'm' has one minim too many; corals for working"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "pepe lungho / e meleghetta",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "mele ghette",
+      "meleghetta"
+     ],
+     "chosen": "meleghetta",
+     "why": "the tail of the last letter leaves from the baseline (a); the small gap after mele is inside one word"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "A cientinaio di pesi vi si vende / zafferano turchiescho / chamucha di j° viso(?) /",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "centinaro(?)",
+      "cantinaio"
+     ],
+     "chosen": "cientinaio",
+     "why": "neither: hooked c + four minims before t (i + e + n) and no closed a bowl, unlike the two clear a of -naio; the scribe's cie spelling. Ending is a + i + o, not r + o"
+    },
+    {
+     "options": [
+      "d or(?)",
+      "vi"
+     ],
+     "chosen": "vi",
+     "why": "tall looped v (ascender + bowl) + i, the same group as in 'vi si vende' of line 23"
+    },
+    {
+     "options": [
+      "turchescho",
+      "turchiescho"
+     ],
+     "chosen": "turchiescho",
+     "why": "two strokes (i + e) between h and long s, as in line 21"
+    },
+    {
+     "options": [
+      "viso",
+      "verso"
+     ],
+     "chosen": "viso(?)",
+     "why": "tall v whose lower bowl is blotted, then one single zigzag stroke before the long s: room for one letter (i), not for e + r. Same word in the plural in line 29"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "chamucha di due visi(?) / anbra fine / ariento viniziano / ariento di",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "visi",
+      "versi"
+     ],
+     "chosen": "visi(?)",
+     "why": "v (slanting stroke + closed bowl), one zigzag stroke, long s, i: again only one letter between v and s; 'versi' cannot be excluded if the stroke is a 2-shaped r with e omitted"
+    },
+    {
+     "options": [
+      "ambra",
+      "anbra"
+     ],
+     "chosen": "anbra",
+     "why": "a (bowl + stem) + two minims before b"
+    },
+    {
+     "options": [
+      "fine",
+      "fina"
+     ],
+     "chosen": "fine",
+     "why": "last letter is the c-stroke with a tongue at mid-height, no bowl"
+    },
+    {
+     "options": [
+      "Ariento",
+      "lariento"
+     ],
+     "chosen": "ariento",
+     "why": "alpha-shaped A + majuscule-form r, no l"
+    },
+    {
+     "options": [
+      "Ariento",
+      "lariento"
+     ],
+     "chosen": "ariento",
+     "why": "as above"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "gienova / gigliati di napoli / e zafferano horta(?) e dogni ragione zafferani //",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "four strokes between g and o (i + e + n)"
+    },
+    {
+     "options": [
+      "horta(?)",
+      "dorta(?)"
+     ],
+     "chosen": "horta(?)",
+     "why": "tall looped ascender with a limb curving far below the line to the left, the form of h (cf. the h of ch), not the round d with back-loop; saffron of Orta/Horta"
+    },
+    {
+     "options": [
+      "d ogni",
+      "dogni"
+     ],
+     "chosen": "dogni",
+     "why": "written joined"
+    }
+   ],
+   "flag": "'horta' ends in a dark blot followed by a dash: the final a is over-inked or a further letter was cancelled. A 2-shaped Tironian e follows."
+  },
+  {
+   "n": 31,
+   "text": "Vendevisi a saggio / moscho in forni(?) / tratti dinforni(?) / fregio doro / e perle dogni ragione /",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "foni",
+      "forni(?)"
+     ],
+     "chosen": "forni(?)",
+     "why": "f + o + three minims + long i: 'foni' is one stroke short; whether the first of the three is r cannot be seen"
+    },
+    {
+     "options": [
+      "din(?) foni",
+      "dinforni(?)"
+     ],
+     "chosen": "dinforni(?)",
+     "why": "written in one piece: d + i + n + f + o + three minims + dotted i (= d'in forni, 'taken out of' them)"
+    },
+    {
+     "options": [
+      "d oro",
+      "doro"
+     ],
+     "chosen": "doro",
+     "why": "written joined"
+    },
+    {
+     "options": [
+      "d ogni",
+      "dogni"
+     ],
+     "chosen": "dogni",
+     "why": "written joined"
+    }
+   ],
+   "flag": "The word for the musk container (forni / fomi / fonii by minims) is not identified in the lexicon."
+  },
+  {
+   "n": 32,
+   "text": "Vendevisi a cientinaio di picchi / tele tedesche / tele di rino(?) / tele di chapagnia e chanovacci /",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "centinaio",
+      "cantinaio"
+     ],
+     "chosen": "cientinaio",
+     "why": "neither: after the a of 'a', hooked c + four minims before t and no closed bowl; same spelling as line 28"
+    },
+    {
+     "options": [
+      "di rino(?)",
+      "dimino(?)"
+     ],
+     "chosen": "di rino(?)",
+     "why": "d + three minims + accented i + n + o; in 'dinforni' (line 31) the minim after d is the i of di, which leaves only two strokes (r or n) before the accented i, one too few for m"
+    },
+    {
+     "options": [
+      "chanpagnia(?)",
+      "chapagnia"
+     ],
+     "chosen": "chapagnia",
+     "why": "ch + a + p directly, with no n and no bar over the a; the mark above belongs to the i of -gnia"
+    },
+    {
+     "options": [
+      "e",
+      ""
+     ],
+     "chosen": "e",
+     "why": "a 7-shaped Tironian e stands between chapagnia and the next word, and no virgule"
+    },
+    {
+     "options": [
+      "chanevacci(?)",
+      "chanovacci"
+     ],
+     "chosen": "chanovacci",
+     "why": "same word as in line 13, with the open o before tall v"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Vendevisi a migliaio / vai orghanini(?) / vai grusmai(?) / e vai sciamoni(?)",
+   "conf": 0.4,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "orghannini(?)",
+      "orghanini(?)"
+     ],
+     "chosen": "orghanini(?)",
+     "why": "after the a bowl about six strokes and the long final i (stem + n + i + n), too few for a double n"
+    },
+    {
+     "options": [
+      "grisimai(?)",
+      "cursmai(?)"
+     ],
+     "chosen": "grusmai(?)",
+     "why": "neither fits fully: the first letter has a loop below the line (sigma-form g, with R1), then a tongued stroke and two joined minims, then long s + m + a + i with no i between s and m (with R2). geusmai / griismai equally possible"
+    }
+   ],
+   "flag": "Three names of vair furs, none found in the lexicon; all three stay doubtful."
+  },
+  {
+   "n": 34,
+   "text": "Vendevisi a pezza bochacini di cipri // pan(n)i di firenze fini / pan(n)i di firenze",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bocharini(?)",
+      "bochacini"
+     ],
+     "chosen": "bochacini",
+     "why": "after ch + a only minims with an i mark, no r form; cf. Bocchaccini in HAND.md"
+    },
+    {
+     "options": [
+      "pa(n)ni",
+      "panni"
+     ],
+     "chosen": "pan(n)i",
+     "why": "p + a + n + i under an arc: the bar stands for the second n (HAND.md notation)"
+    }
+   ],
+   "flag": "'cipri' is written with a large enclosing capital C and a stroke through the descender of p."
+  },
+  {
+   "n": 35,
+   "text": "bassi / pan(n)i di borsella / pan(n)i di nerbona / saie dirlanda / e ermellini",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "d irlanda(?)",
+      "dirlanda"
+     ],
+     "chosen": "dirlanda",
+     "why": "d + i + r + l + a + n + d + a in one piece"
+    },
+    {
+     "options": [
+      "ermellini(?)",
+      "armellini"
+     ],
+     "chosen": "ermellini",
+     "why": "the first letter is an open c-shaped stroke with no closed bowl (e), then r + m + e + ll + i + n + i"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "lattizi / e tele di renzo(?) //",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [],
+   "flag": "Readers agree, including the doubt: capital R + e + n + z with a large angular tail + o; cf. 'tele di Rensa' (Reims) in Pegolotti."
+  }
+ ],
+ "hand_notes": "Leaf 051. i/e: Alissandria has a dotted i in lines 2, 5, 11 but nalessandria an undotted e in lines 3, 7, 8, so the scribe wavers and each case must be read from the dot. Capital C is a wide lying oval enclosing a short stroke (Chantari l.10, Ciera l.21, Chotoni l.22); it was read as 'e c-'. o before the tall looped v is often left open like c (giengiovo, zettovaria, chanovacci ll.13, 32) but is closed in gienova. Tall looped v at word start and also medially (vivo ll.15, 20; vi l.28; viniziano l.29); low medial v is two minims (lavoro l.26). 'ariento' begins with an alpha-shaped A followed by the majuscule-form r (ll.20, 29): not 'lariento'. cie/gie spellings are regular: ciera, mercie, macie, nocie, gienova, turchiescho, and cientinaio (c + four minims before t, ll.28, 32). g before l is a reduced sigma (Oglio l.8, oglio l.14); the same sigma g with a faint lower loop opens the fur name in l.33. h has a limb curving far below the line to the left (horta l.30). f always carries a cross-bar, long s never (fan(n)o ll.3, 6, not sono). Nasal bar: curls back from the final o in fan(n)o, a long arc over pan(n)i and man(n)a. Tironian e is z/7/2-shaped before ch- and d- (ll.15, 22, 30, 32). Figures: 4 is q-like with a bar to the right (48 l.6), 9 has no bar; 1/2 is stroke-bar-tick; 3 is stepped with a tail (1/3 l.5); Roman x with a long lower tail (l.9). The tail of a final n ('In', l.5) can run down into the next line and look like a virgule. The d of 'di' is a round bowl with a back-looped ascender; the i is the first minim after it (dinforni l.31, di rino l.32). Line-filling dashes after chantari (l.9), tele (l.32), firenze (l.34).",
+ "page_note": "Folio 25: '+ Alissandria d(e)gitto' (lines 2-15) and '+ Domascho' (lines 16-36). One notation throughout, as close to the writing as possible: nasal bar as pan(n)i, fan(n)o, man(n)a; i with a mark as i(n); chant(ar)i / cant(ar)i; duca(ti); p(er); j°; a letter not written is supplied in round brackets (d(e)gitto). Elisions and run-together groups are kept joined as written: dogni, doro, dellariento, dalissandria, dalamagna, dirlanda, dinforni, spighonardi; 'di' + place name is separated (di firenze, di cipri). Lower case inside the lines (the majuscule-form R and the J-shaped I are ordinary letters); a capital only at the head of an entry. The measure word of lines 8-10 is read 'gieruii' (Pegolotti's cantaro gerui) in all three places. Readings of my own against both readers: vivo and ciera (l.15), del paese(?) (l.18), cientinaio (ll.28, 32), grusmai(?) (l.33); unanimous readings changed and flagged: gienova (l.4), nocie (l.23). Still doubtful: tanti (6), gieruii (8-10), lonpeso and x (9), the cancelled gioie (11), genova (13), del paese (18), tolosino (19), zaorra (21), zettovaria (23), giengiovo (24), tolletta (26), viso/visi (28-29), horta (30), forni/dinforni (31), di rino (32), the three vair names (33), renzo (36)."
+}

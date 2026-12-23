@@ -1,0 +1,919 @@
+{
+ "page": "021",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "10",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "+ Ap(re)sso faro nota di robe che ssono buone p(er) tutta romania e spezial",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Readers agree. A short minim stands between the p (descender with a looped foot) and ss, so Ap(r)esso is equally possible. 'che' is written out (ch + e with tongue), not abbreviated. spezial|mente runs on into l.3."
+  },
+  {
+   "n": 3,
+   "text": "mente in chostantinopoli p(er) che patiscie(?) assai chose / p(er) chaffa . la tana e",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Ghostantinopoli",
+      "chostantinopoli"
+     ],
+     "chosen": "chostantinopoli",
+     "why": "first letter is the hooked c + h with long tail, the same ch as in chose and chaffa on this line; no closed g-bowl"
+    },
+    {
+     "options": [
+      "p(er)ch(é)",
+      "p(er) che"
+     ],
+     "chosen": "p(er) che",
+     "why": "crossed p, then ch followed by a written e whose tongue runs into a long dash; nothing is abbreviated after ch"
+    },
+    {
+     "options": [
+      "patisca",
+      "partisine(?)"
+     ],
+     "chosen": "patiscie(?)",
+     "why": "p, a (bowl + separate stem), t with bar, i, long s, two minims, e with mid-height tongue. No r: compare 'partire' l.43 where the pointed r takes its own space between a and t. No h-descender, so not -scha. The two minims are c + i (ci looks like n in this hand), the last letter has the e-tongue, not the baseline tail of a: patiscie = patisce. partiscie cannot be wholly excluded"
+    },
+    {
+     "options": [
+      ".",
+      ""
+     ],
+     "chosen": ".",
+     "why": "a clear inked point stands after chaffa at mid-height, well clear of the final a"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "laltre luoghora del mare maggiore",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 5,
+   "text": "Vino grande e dolcie p(er) chabbi auto fuocho non porta",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dolce",
+      "dolcie(?)"
+     ],
+     "chosen": "dolcie",
+     "why": "after l there are two minims (hooked c + i) before the e with tongue; same ci+e spelling as Ciera l.21, cienere ll.32, 38"
+    },
+    {
+     "options": [
+      "chabbi",
+      "ch(e) abbi"
+     ],
+     "chosen": "chabbi",
+     "why": "ch is followed directly by the a-bowl, then bb and long j; no e and no abbreviation mark, the elision is the scribe's"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Charte dogni ragone fioretti miglioramenti e fini e reali",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dog(n)i",
+      "d(o)gni"
+     ],
+     "chosen": "dogni",
+     "why": "two-bowl d+o ligature, g with looped descender, n (two minims) and long j are all written; the bar above adds no letter that is missing, so nothing is put in brackets (same form on ll.8, 14, 22, 30, 38)"
+    }
+   ],
+   "flag": "Unanimous 'ragione' changed to 'ragone': R, a, the small closed g with a short tick, then o, n, e, with no minim between g and o. The same on ll.8, 12, 14, 22, 30, 38, whereas ragioni (ll.13, 35) and Ragiona (l.46) have the g with full descender followed by a written i."
+  },
+  {
+   "n": 7,
+   "text": "Tele tovaglie e tovagluole p(er) che sieno use no(n) porta abbino belle teste",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "todesche",
+      "tovaglie"
+     ],
+     "chosen": "tovaglie",
+     "why": "t, o, the tall b-shaped v (as in volta, vantaggati), a, small closed g, l, i, e; there is no d, no s and no ch-descender"
+    },
+    {
+     "options": [
+      "todeschuole",
+      "tovagliuole(?)"
+     ],
+     "chosen": "tovagluole",
+     "why": "same stem t-o-v-a-g-l; after the l only two minims (u) before ole, so the Florentine spelling -gluole without i"
+    },
+    {
+     "options": [
+      "p(er)ch(é)",
+      "p(er) che"
+     ],
+     "chosen": "p(er) che",
+     "why": "e with tongue is written after ch, as in l.3"
+    }
+   ],
+   "flag": "The T of Tele is the cross-shaped initial joined to 'ele'. belle teste: both final letters have the e-tongue."
+  },
+  {
+   "n": 8,
+   "text": "Fustani dogni ragone todini(?) e lonbardi // e stoppa e chanevacci",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "todini(?)",
+      "tedini(?)"
+     ],
+     "chosen": "todini(?)",
+     "why": "second letter is a closed round o, not the c-with-tongue e; then uncial d and minims ending in long j. I count three, perhaps four strokes after d (todni / todini). Sense requires 'todeschi' (German fustians beside Lombard ones) but no abbreviation mark is visible; the stroke above belongs to the p(er) of l.7"
+    },
+    {
+     "options": [
+      "schandari(?)",
+      "chanebacci(?)"
+     ],
+     "chosen": "chanevacci",
+     "why": "Tironian e, then ch (hook + h with long tail), a, n, e, the tall b-shaped v, a, and three minims with final flourish = cci (cc/ci look like n/m here): chanevacci, canvas, which goes with stoppa. v printed by value as in tovaglie"
+    }
+   ],
+   "flag": "ragone as in l.6."
+  },
+  {
+   "n": 9,
+   "text": "Mandorle o in charatelli o in saccha o chol ghuscio o sanza ghuscio",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "saccha confirmed: long s, a, two minims (cc) and h, the same cch group as laccha l.37. charatelli has one r."
+  },
+  {
+   "n": 10,
+   "text": "Zafferano / argento / stagnio / pionbo pocho",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pionbo pocho",
+      "c[...]o rbo(?) porcho"
+     ],
+     "chosen": "pionbo pocho",
+     "why": "an arched approach stroke, then p-descender, i, o, n, b, o; second word p, o, ch with long tail, o, no r. The opening arch is the lead-in of p (possibly a small Tironian e), not a c"
+    }
+   ],
+   "flag": "Unanimous 'stagno' changed to 'stagnio': after the g there are three minims (n + i) before o, as in gugnio l.44."
+  },
+  {
+   "n": 11,
+   "text": "Remi no(n) chonci(?) / e de chonci(?) da ghalea",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Pa(n)ni",
+      "Remi"
+     ],
+     "chosen": "Remi",
+     "why": "the initial is the scribe's majuscule R (tall stem, looped foot, bar), the same form as Ragiona l.46, not the bowled P of ll.12, 14; then e, three minims, long j. The bar stands over the next word, not over this one"
+    },
+    {
+     "options": [
+      "norchoni(?)",
+      "no(n)choni(?)"
+     ],
+     "chosen": "no(n) chonci(?)",
+     "why": "n, o under a bar = no(n); what R1 takes as r is the hooked c of ch; then o, n, a hooked minim and long j: chonci"
+    },
+    {
+     "options": [
+      "dichonsi(?)",
+      "de choni(?)"
+     ],
+     "chosen": "de chonci(?)",
+     "why": "d-ligature with e, then the same word as before: ch, o, n, hooked c, tall final j. Worked and unworked oars for galleys; cf. choncio l.37"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Pan(n)i fiorentini della sechonda ragone di san martino / e de chiari(?) da ff xx i(n)",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chiari(?)",
+      "ch[...]ri"
+     ],
+     "chosen": "chiari(?)",
+     "why": "after the h: a minim, a bowl with stem, the pointed r and long j, i.e. i-a-r-i. No tall letter stands in the word, so 'gharbi', which the sense (the two Florentine grades San Martino and Garbo, 'amendue dette ragioni' l.13) would lead one to expect, is not what is written"
+    },
+    {
+     "options": [
+      "in",
+      "i(n)"
+     ],
+     "chosen": "i(n)",
+     "why": "a single minim under a 2-shaped tilde"
+    }
+   ],
+   "flag": "ragone as in l.6. The price range continues in l.13."
+  },
+  {
+   "n": 13,
+   "text": "xxij la pezza e cholorati amendue dette ragioni alla chostuma del paese e simile alla piegha",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "xxvj",
+      "xxij"
+     ],
+     "chosen": "xxij",
+     "why": "two x, each a stroke with looped return as in the xx of l.12, then only one short minim joined to the long j; a v would need a further stroke. The range is fl. 20 to 22"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Pan(n)i chatalaneschi di piu bassi // e ppanani(?) bigielli dogni ragone",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "de",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "the 8-shaped d-ligature followed directly by the p of piu; no e is written"
+    },
+    {
+     "options": [
+      "p(er)pignani(?)",
+      "ppan(n)i(?)"
+     ],
+     "chosen": "ppanani(?)",
+     "why": "E with long bar, two p-descenders without any cross-stroke, a, n, a second bowl with stem, n, long j with a tick above. No g and no per-stroke, so perpignani is not written, and there is one letter too many for ppanni. Perpignan cloths are probably meant"
+    }
+   ],
+   "flag": "ragone as in l.6."
+  },
+  {
+   "n": 15,
+   "text": "Sapone biancho p(er) tutto a grande chondizione . ma vuole essere bene stagionato",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      ".",
+      ""
+     ],
+     "chosen": ".",
+     "why": "a separate round point stands after the dash of chondizione, before ma"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "cioe asciutto e chon bella pasta e simile bella forma di pezza questo e il piu",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "questo ends in an ink blot; piu confirmed by 'delle volte' in l.17."
+  },
+  {
+   "n": 17,
+   "text": "delle volte danari chontanti",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 18,
+   "text": "Vuole essere jª balla di pan(n)i 6 cholorati p(er) as[...]o / 2 paghonazzi / j° rosso / 2",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chaso",
+      "as[...]o"
+     ],
+     "chosen": "as[...]o",
+     "why": "crossed p, then a (bowl and stem), a long s with looped head and no cross-bar, one short letter (i or r) and o. There is no ch: the tall letter has no hook before it and no h-tail. asio / asro gives no word I can defend"
+    },
+    {
+     "options": [
+      "1a",
+      "1ª"
+     ],
+     "chosen": "jª",
+     "why": "long j with raised a, and long j with raised o in ll.18-19; printed jª, j° as on the earlier leaves"
+    }
+   ],
+   "flag": "The count 2 + 1 + 2 + 1 = 6 confirms the numerals. Continues in l.19."
+  },
+  {
+   "n": 19,
+   "text": "cilestri e j° turchino",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 20,
+   "text": "+ Trasene di paesi sopradetti",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 21,
+   "text": "Ciera",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 22,
+   "text": "Chuoi di bufoli / di chamello / e di bue dogni peso e dogni ragone",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [],
+   "flag": "ragone as in l.6 (unanimous 'ragione' changed). The first dogni has the bar, the second has none."
+  },
+  {
+   "n": 23,
+   "text": "Chotoni ermeschi(?) di piu paesi vantaggati luno dalaltro filati e sodi",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ermeschi(?)",
+      "cireschi(?)"
+     ],
+     "chosen": "ermeschi(?)",
+     "why": "five minims, the first hooked, before e-s-ch-i: too many for c-i-r. Read as e, r, m: cotton of Erminia, which Pegolotti ranks among the cotton sorts; the next entry has the Turkish ones"
+    },
+    {
+     "options": [
+      "vantaggati",
+      "vantaggiati"
+     ],
+     "chosen": "vantaggati",
+     "why": "after vanta two small closed g, then at once the a-bowl; no minim between (also ll.24, 29)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "Chotoni turchiessi(?) sodi e filati p(er) lo simile vantaggati daluno paese al altro",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "turcheschi",
+      "turchiessi(?)"
+     ],
+     "chosen": "turchiessi(?)",
+     "why": "after turch come i and e, then two tall s-shaped strokes and a short i. The second tall stroke has no hooked c before it and no h-tail, unlike -schi in ermeschi l.23. turchieschi is meant"
+    },
+    {
+     "options": [
+      "vantaggati",
+      "vantaggiati"
+     ],
+     "chosen": "vantaggati",
+     "why": "as l.23"
+    },
+    {
+     "options": [
+      "alaltro",
+      "al altro"
+     ],
+     "chosen": "al altro",
+     "why": "a, a small raised l, then altro with its own a: two l are written"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Sete di piu paesi sechondo vi si trovasse fornito / e simile grane [del: p(er)] ma pocho se ne truovano",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "p(er)",
+      "[del: [...]]"
+     ],
+     "chosen": "[del: p(er)]",
+     "why": "a crossed p with a further stroke through its head: p(er) begun and cancelled before 'ma'"
+    },
+    {
+     "options": [
+      "truvano(?)",
+      "truovano(?)"
+     ],
+     "chosen": "truovano",
+     "why": "t, three minims (r, u), a bowl, the tall v, a, n, o: four bowls in all, one more than truvano has"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Chermisi di piu paesi e p(er) lo simile sechondo vi si trovasse alchuna volta bene",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dog(n)i(?)",
+      "di piu"
+     ],
+     "chosen": "di piu",
+     "why": "under the blot: d-ligature with a dot above, a descender ending in a loop, then i, u and the long final stroke, exactly as 'di piu' is written in ll.14, 25. The loop is the foot of p, not a g. Matches 'Sete di piu paesi' in the line above"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "dovizia e alchuna manchamento",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dovizia",
+      "divizia(?)"
+     ],
+     "chosen": "dovizia",
+     "why": "the word opens with the two-bowl d+o ligature of dogni, not the d with descending i of 'di'"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Sevi cholati e sodi // tappeti e alchuna volta lini alessandrini",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 29,
+   "text": "Allumi minuti e di roccha si traghono dalle foglie e dalla schorpiata e vantaggati",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "tragghono",
+      "traghono"
+     ],
+     "chosen": "traghono",
+     "why": "one g-bowl only between the a and the h"
+    },
+    {
+     "options": [
+      "vantaggati",
+      "vantaggiati"
+     ],
+     "chosen": "vantaggati",
+     "why": "as l.23"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Alchuna volta schade che vi si truova gran derrata di spezierie dogni ragone e spezial",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "granderrata",
+      "grande [...]ata"
+     ],
+     "chosen": "gran derrata",
+     "why": "g-r-a-n-d-e followed by two pointed r, then ata, written without a break. R1's letters are right; divided gran derrata it is a regular phrase and nothing is missing"
+    }
+   ],
+   "flag": "ragone as in l.6. spezial|mente runs on into l.31."
+  },
+  {
+   "n": 31,
+   "text": "mente riobarbero . e schamonea . giengiovi pepe sechondo che que merchatanti ermini(?)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      ".",
+      ""
+     ],
+     "chosen": ".",
+     "why": "clear point after riobarbero"
+    },
+    {
+     "options": [
+      ".",
+      ""
+     ],
+     "chosen": ".",
+     "why": "clear point after schamonea"
+    },
+    {
+     "options": [
+      "e uomini",
+      "ermini(?)"
+     ],
+     "chosen": "ermini(?)",
+     "why": "e followed by about eight minims and long j, with no o-bowl anywhere, so 'uomini' is not written. e-r-m-i-n-i and e + u-m-i-n-i have the same stroke count; Armenian merchants bringing rhubarb, pearls and stones fit the passage and l.23"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "alle volte venghono // ed anchora arechano perle e pietre cioe gioe / assai cienere cioe",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e danchora",
+      "ed anchora"
+     ],
+     "chosen": "ed anchora",
+     "why": "written edanchora without a break; division only, the d belongs to the conjunction"
+    },
+    {
+     "options": [
+      "cenere",
+      "cienere"
+     ],
+     "chosen": "cienere",
+     "why": "two minims (c + i) before the first e, as in cioe beside it"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "soda da bichieri / alchuna volta schiave sono chare e alchuna volta vili sechondo tenpi //",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "tenpi",
+      "tempi"
+     ],
+     "chosen": "tenpi",
+     "why": "two minims after e, then the hooked lead-in of p. The scribe writes n before b and p elsewhere on the leaf (pionbo, lonbardi, cianbellotti)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "+ Andando in cipri assai di queste chose sono p(er) la / e trasene",
+   "conf": 0.85,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "cipri: two minims (ci), p, pointed r, long j. Confirmed by the Cypriot goods that follow."
+  },
+  {
+   "n": 35,
+   "text": "Datteri / chotoni soriani fini sodi e filati polvere di cipi di piu ragioni in chasse in",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "cipri(?)",
+      "cipi(?)"
+     ],
+     "chosen": "cipi",
+     "why": "ci, p and one short i; the pointed r of cipri in l.34 is not there. Scribal slip for cipri (polvere di zucchero di Cipri), printed as written"
+    }
+   ],
+   "flag": "cipi sic for cipri. ragioni here has the full g followed by a written i."
+  },
+  {
+   "n": 36,
+   "text": "giarre e in charatelli / giengiovi belledi e michini / zuccheri(?) / chassia / cianamomo / cha",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "michini",
+      "mechini(?)"
+     ],
+     "chosen": "michini",
+     "why": "m, then one minim before the hook of ch; no e with tongue"
+    },
+    {
+     "options": [
+      "cinamomo(?)",
+      "cianamomo(?)"
+     ],
+     "chosen": "cianamomo",
+     "why": "ci (two minims), a, n, a, m, o, m, o: an a-bowl follows the first two minims"
+    }
+   ],
+   "flag": "Unanimous 'zucheri' doubted: between the z and the h I count four minims (u + cc), the cch group of saccha and laccha, so zuccheri(?). cha|nnella runs on into l.37."
+  },
+  {
+   "n": 37,
+   "text": "nnella / incienso / choiame choncio e crudo / indacho / laccha / e spezierie minute /",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "incenso",
+      "incienso(?)"
+     ],
+     "chosen": "incienso",
+     "why": "after In come two minims (c + i) before the e, as in cienere"
+    },
+    {
+     "options": [
+      ".",
+      ""
+     ],
+     "chosen": "",
+     "why": "the mark after spezierie is the end of the long tongue of the final e, inside the phrase 'spezierie minute'; not a point"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "cianbellotti dogni ragone / cienere / peghola / lana sucida e llavata //",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "cianbellotti",
+      "ciambellotti"
+     ],
+     "chosen": "cianbellotti",
+     "why": "after the a-bowl three strokes before b: the stem of a and the two minims of n"
+    },
+    {
+     "options": [
+      "cenere",
+      "cienere"
+     ],
+     "chosen": "cienere",
+     "why": "two minims before the first e, as in l.32"
+    },
+    {
+     "options": [
+      "lavata",
+      "llavata"
+     ],
+     "chosen": "llavata",
+     "why": "two looped l after the Tironian e"
+    }
+   ],
+   "flag": "ragone as in l.6. sucida: long s, four minims (u, c, i), d, a."
+  },
+  {
+   "n": 39,
+   "text": "Q",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Detached initial of Queste, l.40."
+  },
+  {
+   "n": 40,
+   "text": "ueste sono le chose che sono da mettere p(er) romania // e demi(?) rodi e ssalonichi e scio",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "[..]mi(?)",
+      "di[...]"
+     ],
+     "chosen": "demi(?)",
+     "why": "after the conjunction e: the d-ligature with e, three minims and a dot above the last. Letters d-e-m-i (or d-e-n-i / de in); perhaps for 'idem', the same goods for the three ports that follow"
+    },
+    {
+     "options": [
+      "Scio(?)",
+      "sio(?)"
+     ],
+     "chosen": "scio",
+     "why": "long s, two minims (c + i), o: Chios, after Rhodes and Salonica"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "che ffacendo una nave alchune di queste schale are(?) molto agovare / chan",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chafferando",
+      "che ffacendo"
+     ],
+     "chosen": "che ffacendo",
+     "why": "ch, e, two crossed f, a, hooked c, e, n, d, o; no r. A ship 'making' some of these ports of call"
+    },
+    {
+     "options": [
+      "alchuna",
+      "alchune"
+     ],
+     "chosen": "alchune",
+     "why": "the final letter has the mid-height e-tongue; agrees with schale"
+    },
+    {
+     "options": [
+      "aria(?)",
+      "are(?)"
+     ],
+     "chosen": "are(?)",
+     "why": "a, the two-stroke pointed r, e with tongue: the same -are as at the end of agovare. No a-bowl at the end. The form (for arebbe?) stays doubtful"
+    }
+   ],
+   "flag": "Unanimous 'agiovare' changed to 'agovare': a, small closed g, o, tall v, a, r, e, with no minim after g (R1's own note spells it so). chan|dia runs on into l.42."
+  },
+  {
+   "n": 42,
+   "text": "dia e luoghi di vinegia non tocchare p(er) mettervi",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dela morea(?)",
+      "di vinegia(?)"
+     ],
+     "chosen": "di vinegia",
+     "why": "d-ligature, then the tall b-shaped v (looped ascender with bowl, which R1 took for l + a), i-n (three minims), e, g, i with dot, a. Candia and the Venetian places"
+    },
+    {
+     "options": [
+      "tocchare",
+      "tochare"
+     ],
+     "chosen": "tocchare",
+     "why": "two minims (cc) before the h"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "text": "Il partire duna nave pe romania vuole ess(er)e a mezzo febraio / o p(er) lo meno a",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "L",
+      "Il"
+     ],
+     "chosen": "Il",
+     "why": "a large J-shaped I stands in the margin before the tall l"
+    },
+    {
+     "options": [
+      "peromania",
+      "pe Romania"
+     ],
+     "chosen": "pe romania",
+     "why": "written peromania with a single small pointed r; division only"
+    },
+    {
+     "options": [
+      "ess(er)e",
+      "esse(re)"
+     ],
+     "chosen": "ess(er)e",
+     "why": "the stroke crosses the two long s and a final e with tongue is written after them"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "text": "chalendi di marzo e ffia torna di qua p(er) tutto maggio / o al piu tutto gugnio",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ssia",
+      "ffia(?)"
+     ],
+     "chosen": "ffia",
+     "why": "a cross-bar runs through both tall stems; long s is never crossed in this hand. fia torna(ta)"
+    },
+    {
+     "options": [
+      "gugnio(?)",
+      "giugnio(?)"
+     ],
+     "chosen": "gugnio",
+     "why": "capital G, two minims (u), g, then n + i (three minims) and o; no i after the G"
+    }
+   ],
+   "flag": "torna sic, for tornata."
+  },
+  {
+   "n": 45,
+   "text": "aspettando nel paese un mese a grande agio",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      ".",
+      ""
+     ],
+     "chosen": "",
+     "why": "the dot sits at the end of the tongue-dash of grande, inside the phrase 'a grande agio'; pen rest, not punctuation"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "text": "Ragiona che l chintare di la ti torni in firenze / o in pisa fatto chogni chalo lb 140",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chel",
+      "che l"
+     ],
+     "chosen": "che l",
+     "why": "written chel; division only, conjunction and article separated"
+    },
+    {
+     "options": [
+      "chantare",
+      "chintare(?)"
+     ],
+     "chosen": "chintare",
+     "why": "three minims between the h and the t and no a-bowl: chintare (= quintare)"
+    },
+    {
+     "options": [
+      "dela",
+      "di la"
+     ],
+     "chosen": "di la",
+     "why": "the 8-shaped d-ligature that stands for di (di piu, di vinegia), then la; no e"
+    },
+    {
+     "options": [
+      "dog(n)i",
+      "chogni"
+     ],
+     "chosen": "chogni",
+     "why": "the word opens with the hooked c + h with long tail, identical to the ch of chalo beside it, not with the two-bowl d of dogni"
+    }
+   ],
+   "flag": "140: the middle digit is the q-like 4 (closed loop, descender, cross-tick)."
+  }
+ ],
+ "hand_notes": "Mercantesca, one hand. a = bowl + separate stem. e = c with a tongue, drawn into a long mid-height dash at word end; final a has a baseline tail: this separates patiscie, alchune, are from -a readings. r = pointed two-stroke v-shape, easily taken for u or for a second minim (gran derrata, are). c = one hooked minim, so ci and cc look like n: cie- in ciera, cienere, incienso, dolcie, patiscie; cch = two minims + h (saccha, laccha, tocchare, zuccheri?). ch = hooked c + h with a long tail to the lower left (chogni l.46, no(n) chonci l.11); gh = closed bowl + h. g has two forms: a full g with looped descender, followed by a written i (ragioni, Ragiona, giengiovi, bigielli, agio), and a small closed bowl with a short tick, after which no i is written before o, a, u: ragone, vantaggati, agovare, gugnio. gn + i before o: stagnio, gugnio. Tall b-shaped v with looped ascender and bowl (tovaglie, chanevacci, vinegia, volta, truova), not to be read as l + a or as d. p = descender with a hooked lead-in and no bowl of its own; in piu the descender ends in a loop, which under the blot of l.26 looks like a g. f always crossed, long s never (ffia l.44). d: uncial with curled-back ascender; 8-shaped d-ligature = di; two-bowl ligature = d + o (dogni, dovizia, dolcie). A bar over dogni adds no letter. Nasal before b/p is n (pionbo, lonbardi, cianbellotti, tenpi). Initial doubling after e/che (che ssono, che ffacendo, e ssalonichi, e llavata, e ffia, e ppanani). Majuscule R (tall stem, looped foot, bar) is the ordinary word-initial r and also the entry initial of Remi l.11 and Ragiona l.46; minuscule r in pe romania l.43. x has a looped return; 4 is q-like; i(n) = minim under a 2-shaped tilde; jª / j° = long j with raised letter. Tironian 2-shaped e beside epsilon-shaped e with a long bar.",
+ "page_note": "Leaf 021 (fol. 10), 46 boxes, one hand. Goods that sell in Romania, above all at Constantinople for Caffa, Tana and the Black Sea (ll.2-19); goods drawn from there (heading l.20, ll.21-33); Cyprus (heading l.34, ll.35-38); Rhodes, Salonica, Chios and sailing times (ll.39-45); the chintare reckoned at lb 140 in Florence or Pisa (l.46). Box 1 is the folio number, box 39 the detached Q of l.40. Continuation lines: 3-4, 13, 16-17, 19, 27, 31-33, 36-38, 40-42, 44-45 (spezial|mente twice, cha|nnella, chan|dia). ONE notation for the notation-only differences, as close to the ink as possible: (1) only letters that are not written go in round brackets: p(er), no(n), pan(n)i, i(n), ess(er)e; 'che' is printed in full wherever the e is written (che ssono, p(er) che) and the scribe's own elisions stay as written (chabbi, chogni, laltre, luno dalaltro, duna); (2) dogni everywhere, without brackets, because d+o ligature, g, n and i are all written and the bar adds nothing; (3) the 8-shaped d-ligature is 'di' (di piu, di vinegia, di la); (4) words run together are divided, without apostrophe: che l, ed anchora, pe romania, gran derrata, al altro; (5) lower case inside the line, also for place names and for the majuscule-form R (romania, rodi, ragone, robe); capitals only for the three headings and the enlarged entry initials; (6) v/u by value, also for the tall b-shaped letter; long final j printed i; (7) jª / j° for long j with raised letter, Arabic numerals as digits, lb for the crossed weight siglum; (8) inked points are printed '.' where they stand clear between clauses or items (ll.3, 15, 31 twice) and not where the dot is only the end of an e-tongue inside a phrase (ll.37, 45); / and // as written; (9) scribal spellings are kept (ragone, vantaggati, agovare, gugnio, stagnio, tovagluole, cipi, torna). In each decision the options are given as [R1, R2]. Tally: 67 decisions. Readings: 32 with R2, 19 with R1, 4 combining both, 2 my own. Notation only: 6 in R2's form, 2 in R1's, 2 in a form of my own. Unanimous readings changed: ragione > ragone (ll.6, 8, 12, 14, 22, 30, 38), stagno > stagnio (l.10), agiovare > agovare (l.41); zucheri doubted in favour of zuccheri(?) (l.36). Remaining doubt: patiscie(?) l.3; todini(?) l.8; chonci(?) twice l.11; chiari(?) l.12 (gharbi expected, not written); ppanani(?) l.14 (perpignani probably meant); as[...]o l.18; ermeschi(?) l.23; turchiessi(?) l.24; ermini(?) l.31; zuccheri(?) l.36; demi(?) l.40; are(?) l.41. Evidence used beside the ink: 2 + 1 + 2 + 1 = 6 cloths (ll.18-19); Pegolotti's cotton of Erminia and polvere di zucchero di Cipri, and his 100 lb grosse of Constantinople = 147 lb of Florence beside the lb 140 'fatto chogni chalo' of l.46 (parallels only). No work/reference/HAND.md exists; letterforms were established from this leaf and from the hand notes of the earlier consensus files. Disclosure: work/reference/CONCORDANCE.md, which is not among the listed inputs, was opened once for its first table (rare forms from leaves 019, 033, 035, none from this leaf); it lists Vinegia as a spelling of this scribe, which agrees with di vinegia in l.42, a reading taken from the ink (tall v, three minims, e, g, i, a) beforehand. Nothing else was drawn from it."
+}

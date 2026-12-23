@@ -1,0 +1,1789 @@
+{
+  "page": "007",
+  "adjudicator": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "3(?)",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "c"
+          ],
+          "chosen": "",
+          "why": "R1: Il tratto a C avvolge e sottolinea il numero: lo considero una cornice, non una lettera autonoma."
+        }
+      ],
+      "flag": "Numero di carta isolato; il 3 conserva dubbio, perché il tratto inferiore può ricordare un 2. Il grande arco non entra nella trascrizione."
+    },
+    {
+      "n": 2,
+      "text": "Chastiglione / buonona(?) / villa rreale / niebole(?) / xexi(?) / almenara / Bellaghuarda(?) /",
+      "conf": 0.61,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "buonona(?)",
+            "buoriana(?)"
+          ],
+          "chosen": "buonona(?)",
+          "why": "R1: Dopo buo si vedono due gruppi ad arco separati da un o; non distinguo la sequenza -riana. Il primo gruppo resta ambiguo n/r."
+        },
+        {
+          "options": [
+            "niebola(?)",
+            "nubole(?)"
+          ],
+          "chosen": "niebole(?)",
+          "why": "Lettura autonoma: Nel ritaglio allargato sono visibili un piccolo tratto prima di e, un b ad ansa alta e la finale -ole; il ritaglio automatico taglia l'inizio."
+        },
+        {
+          "options": [
+            "rrem(?)",
+            "xicxi(?)"
+          ],
+          "chosen": "xexi(?)",
+          "why": "Lettura autonoma: La prima e la terza lettera hanno andamento angolare; al centro c'è e, in coda un tratto discendente. Le due x restano dubbie."
+        },
+        {
+          "options": [
+            "Balladiguarda(?)",
+            "bellaghuarda(?)"
+          ],
+          "chosen": "Bellaghuarda(?)",
+          "why": "R2: Dopo la doppia l viene a e poi il gruppo gh con discendente; non vedo il di di R1. La vocale dopo B rimane poco netta."
+        }
+      ],
+      "flag": "Conservo villa rreale: prima di reale il doppio tratto r è visibile nella riga completa, benché non abbia un ritaglio di disputa autonomo."
+    },
+    {
+      "n": 3,
+      "text": "morvedre / la valle duxo(?) / artana / sono chattive lane e grosse e tinose(?) / ton",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "morvedre",
+            "morvedro"
+          ],
+          "chosen": "morvedre",
+          "why": "R1: La finale ha il piccolo occhiello aperto e il tratto d'uscita della e, non l'ovale chiuso di o."
+        },
+        {
+          "options": [
+            "di uio(?)",
+            "duxo"
+          ],
+          "chosen": "duxo(?)",
+          "why": "R2: Dopo d la sequenza è stretta e unita, con un tratto obliquo nel gruppo ux; non si vede un di autonomo. La x è dubbia."
+        },
+        {
+          "options": [
+            "terrose",
+            "timose(?)"
+          ],
+          "chosen": "tinose(?)",
+          "why": "Lettura autonoma: Dopo t conto circa tre minimi prima dell'ovale o: preferisco i+n, non le due r di R1 né con sicurezza i+m di R2."
+        },
+        {
+          "options": [
+            "ten",
+            "ton"
+          ],
+          "chosen": "ton",
+          "why": "R2: La vocale è un o chiuso; il gruppo continua con delle all'inizio della riga seguente."
+        }
+      ],
+      "flag": "ton continua con delle a L4; non inserisco lettere né trattino nel testo."
+    },
+    {
+      "n": 4,
+      "text": "delle a d(i) 5 daprile(?) an(n)o d(i) porto poste a mare d 12 sacho si no(n) e gra(n)de richiesta nella terra(?)",
+      "conf": 0.64,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ad 9(?) doppie(?)",
+            "a s 5 dozzile(?)"
+          ],
+          "chosen": "a d(i) 5 daprile(?)",
+          "why": "Lettura autonoma: Il segno dopo a è d, non s; la cifra ha la stessa testa aperta del 5 in 150/500. Il termine seguente mostra d, p discendente e l alta: propongo daprile con riserva."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "sanza(?) [...]",
+            "sacho(?) sinon(n)e(?)"
+          ],
+          "chosen": "sacho si no(n) e",
+          "why": "R2: Il gruppo s-a-ch-o ricorre identico a L12 e nelle cancellature L13-14; seguono si/no con segno nasale ed e. Non è sanza."
+        },
+        {
+          "options": [
+            "[...]",
+            "richiesta"
+          ],
+          "chosen": "richiesta",
+          "why": "R2: Sono riconoscibili r iniziale, il gruppo ch con ansa e la sequenza -iesta, compresa la t."
+        },
+        {
+          "options": [
+            "tina",
+            "tona(?)"
+          ],
+          "chosen": "terra(?)",
+          "why": "Lettura autonoma: Dopo nella si vedono t e più tratti bassi prima di a; propongo e+rr, ma la fusione non consente certezza. Non riconosco un o netto."
+        }
+      ],
+      "flag": "Lettura autonoma della probabile indicazione di tosatura: ton|delle a d(i) 5 daprile(?). Il mese e terra rimangono dubbi, non ricostruzioni certe."
+    },
+    {
+      "n": 5,
+      "text": "Orivola / lachantaria(?) / chartagenia(?) / nola / murxa / e tutte quelle circhusta(n)za(?)",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Orriola(?)",
+            "Orivola"
+          ],
+          "chosen": "Orivola",
+          "why": "R2: L'O grande appartiene al nome; nel ritaglio allargato seguono ri, il v a due archi, o e l alta."
+        },
+        {
+          "options": [
+            "chonfontaina(?)",
+            "lachantaria(?)"
+          ],
+          "chosen": "lachantaria(?)",
+          "why": "R2: L'iniziale è l ad ansa, seguita da a e dal gruppo ch discendente; il centro -ant- è visibile, mentre la coda resta incerta."
+        },
+        {
+          "options": [
+            "chartogena(?)",
+            "chartagenia(?)"
+          ],
+          "chosen": "chartagenia(?)",
+          "why": "R2: Dopo chart si distingue una vocale aperta; seguono g discendente e un gruppo di minimi prima della a finale. Mantengo il dubbio sul centro."
+        },
+        {
+          "options": [
+            "mola(?)",
+            "nola"
+          ],
+          "chosen": "nola",
+          "why": "R2: Prima dell'ovale o il corpo iniziale ha due minimi, più compatibile con n che con m; l alta e a finale sono chiare."
+        },
+        {
+          "options": [
+            "murza",
+            "murxa"
+          ],
+          "chosen": "murxa",
+          "why": "R2: Il segno prima di a ha incrocio e coda discendente, come la x dello stesso nome in L8, non una z a due tratti."
+        },
+        {
+          "options": [
+            "tutte quelle verghu(spo)ngha(?)",
+            "tutta quella circhusta(n)za(?)"
+          ],
+          "chosen": "tutte quelle circhusta(n)za(?)",
+          "why": "Lettura mista: Le finali di tutte/quelle sono aperte, come in R1; l'ultima parola presenta il gruppo cir-ch-us-t e un segno nasale, come proposto da R2. La desinenza resta dubbia."
+        }
+      ],
+      "flag": "La terminazione di circhusta(n)za e l'accordo con tutte quelle restano dubbi; non correggo l'accordo grammaticale per congettura."
+    },
+    {
+      "n": 6,
+      "text": "sono assai buone lani d(i) pelo ma chorte e bianchastrine(?) e chi(?) ne(?) chonpera",
+      "conf": 0.69,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "buone lane",
+            "buona lani"
+          ],
+          "chosen": "buone lani",
+          "why": "Lettura mista: La e finale di buone è aperta, come a L21; l'ultima lettera di lani scende sotto il rigo, come a L30, e non forma un occhiello e."
+        },
+        {
+          "options": [
+            "forte(?) abianchassina(?)",
+            "chorte"
+          ],
+          "chosen": "chorte",
+          "why": "R2: Si vede il gruppo ch con ansa e discendente, seguito dall'ovale o e da rt; non l'asta di f."
+        },
+        {
+          "options": [
+            "no(n) richompera(?)",
+            "bianchastrina(?) e ch(e) si chonpera"
+          ],
+          "chosen": "bianchastrine(?) e chi(?) ne(?) chonpera",
+          "why": "Lettura autonoma: La prima parola termina con minimi e una e aperta. Nel seguito distinguo due gruppi ch, con piccoli tratti fra essi: propongo chi ne, senza riconoscere no(n) o una s lunga. Restano dubbi."
+        }
+      ],
+      "flag": "Conservo lani, benché la forma buone lani sia grammaticalmente insolita; il tratto finale discendente ricorre in L30."
+    },
+    {
+      "n": 7,
+      "text": "si vuole torre a rrove(?) d(i) valenza e franche d(i) passaggi e poste a charta",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[...]",
+            "a rrova(?)"
+          ],
+          "chosen": "a rrove(?)",
+          "why": "Lettura autonoma: Dopo torre si riconoscono a, brevi tratti r, un o e il v a due archi; la finale sembra e. Il gruppo iniziale è molto legato."
+        },
+        {
+          "options": [
+            "franche(?)",
+            "francho"
+          ],
+          "chosen": "franche",
+          "why": "R1: La finale dopo ch è aperta e prolungata, non un o chiuso; concorda graficamente con altre e finali."
+        },
+        {
+          "options": [
+            "posta in charetta(?)",
+            "poste a charta"
+          ],
+          "chosen": "poste a charta",
+          "why": "R2: Dopo poste compare a e quindi ch-art-a; la continuazione genia in L8 conferma il taglio del toponimo a fine riga."
+        }
+      ],
+      "flag": "charta continua con genia a L8."
+    },
+    {
+      "n": 8,
+      "text": "genia / quella del rengnio d(i) murxa q(ue)lla duella(?) non pagha dritto d(i)",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "gierra(?)",
+            "genia"
+          ],
+          "chosen": "genia",
+          "why": "R2: Si leggono g, e, minimi ni e a: non c'è il doppio r di gierra. Completa charta-genia."
+        },
+        {
+          "options": [
+            "",
+            "del rengnio(?)"
+          ],
+          "chosen": "del rengnio",
+          "why": "R2: Fra quella e il successivo d(i) murxa sono visibili d/l, poi r e il gruppo -engnio con g discendente."
+        },
+        {
+          "options": [
+            "berangnio(?) di murza",
+            "murxa"
+          ],
+          "chosen": "murxa",
+          "why": "R2: Il nome ripete m-u-r-x-a di L5; berangnio appartiene alla lettura errata del segmento precedente."
+        },
+        {
+          "options": [
+            "di uella(?)",
+            "duella(?)"
+          ],
+          "chosen": "duella(?)",
+          "why": "R2: Il gruppo è unito: d seguita da due minimi e da e-ll-a; non individuo una i separata. Il valore della u resta incerto."
+        },
+        {
+          "options": [
+            "diritto",
+            "dritto"
+          ],
+          "chosen": "dritto",
+          "why": "R2: Tra d e r non compare un minimo autonomo i; il tratto alto appartiene alla r. Le due t sono visibili."
+        }
+      ],
+      "flag": "La sequenza duella è conservata senza identificazione geografica né separazione congetturale in di Uella."
+    },
+    {
+      "n": 9,
+      "text": "chastella ma van(n)o a noli(?) poi a valenza p(er) mare e an(n)o d(i) spesa s 4 p(er) rova",
+      "conf": 0.73,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ch’abian(o)(?) an(n)ali(?)",
+            "ma van(n)o anch(e)(?)"
+          ],
+          "chosen": "ma van(n)o a noli(?)",
+          "why": "Lettura autonoma: L'inizio mostra ma e il v a forma di b, con segno nasale su van(n)o. Il termine successivo ha o, una l ad ansa e coda i: propongo a noli con riserva."
+        },
+        {
+          "options": [
+            "nave co(n) ogni(?)",
+            "mare an(n)o"
+          ],
+          "chosen": "mare e an(n)o",
+          "why": "Lettura autonoma (vicina a R2): Dopo ma si distingue una r bassa e la e finale; seguono una e breve e an(n)o con titulus. Non vedo la v di nave né ogni."
+        },
+        {
+          "options": [
+            "lb(?)",
+            "s"
+          ],
+          "chosen": "s",
+          "why": "R2: Il segno ha un'asta stretta e due piccole anse sovrapposte, uguale a L9/25/36/42/45; non presenta l'asta e la barra di lb."
+        },
+        {
+          "options": [
+            "roba(?)",
+            "rrova(?)"
+          ],
+          "chosen": "rova",
+          "why": "Lettura autonoma (vicina a R2): Il gruppo finale mostra r, o e v a due archi, seguito da a; manca l'asta alta di b. Non duplico la r, non distinguibile qui."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "+ termini d(i) tieruolo(?) e r° d(i) termini",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "tiruolo(?)",
+            "tieruolo(?)"
+          ],
+          "chosen": "tieruolo(?)",
+          "why": "R2: Fra l'asta iniziale e il gruppo ruolo compaiono piccoli tratti compatibili con ie; la legatura resta poco separabile. Confronto con L14 e teruolo nelle righe successive."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Laventosa(?) r° 300 buone ma ttenghono lappole a d(i) porto fino a valenza",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Lavintosa(?) n°(?)",
+            "Laventosa(?) r°"
+          ],
+          "chosen": "Laventosa(?) r°",
+          "why": "R2: Dopo Lav la vocale sembra e, seguita da n-t-o-s-a; il nome resta dubbio. Il segno successivo è la stessa r° dell'intestazione."
+        },
+        {
+          "options": [
+            "buone mattengheno(?) e uppola(?) ad",
+            "buona ma tenghono lappole a di"
+          ],
+          "chosen": "buone ma ttenghono lappole a d(i)",
+          "why": "Lettura mista: Buone ha e aperta; seguono ma e due aste ravvicinate di t, quindi -enghono. Lappole presenta l alta e doppio p, non e uppola; a d è la formula di porto."
+        }
+      ],
+      "flag": "Non normalizzo il possibile raddoppiamento tt in ma ttenghono. La riga continua in L12."
+    },
+    {
+      "n": 12,
+      "text": "d 14 sacho e r° d(i) teruolo",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "sanza(?)",
+            "sacho(?)"
+          ],
+          "chosen": "sacho",
+          "why": "R2: Si leggono s lunga, a, ch legato e o chiuso. Lo stesso gruppo è cancellato a L13-14; non c'è la z di sanza."
+        }
+      ],
+      "flag": "Continuazione di L11. Il piccolo o finale è collegato all'uscita della l di teruolo, non una seconda quantità."
+    },
+    {
+      "n": 13,
+      "text": "Santo aghostino r° 200 buone a d(i) porto a valenza d 14 [del: sacho] r°",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Monto rogosino(?) n°(?)",
+            "Santo aghostino r°"
+          ],
+          "chosen": "Santo aghostino r°",
+          "why": "R2: La S iniziale è circolare e barrata come in Sono; seguono -anto, a-g-h-o-s-t-i-n-o. Mancano M e il gruppo rogo di R1."
+        },
+        {
+          "options": [
+            "buone ad",
+            "buona a di"
+          ],
+          "chosen": "buone a d(i)",
+          "why": "Lettura mista: La e finale di buone è confrontabile con L11 e L21; dopo la pausa si legge a seguita dalla preposizione d abbreviata."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "sanza(?)] n°(?)",
+            "sacho] r°"
+          ],
+          "chosen": "sacho] r°",
+          "why": "R2: La parola sotto la barra conserva s lunga e il gruppo ch-o; dopo la cancellatura è aggiunta r°."
+        }
+      ],
+      "flag": "sacho è cancellato e r° scritto a destra, non un'integrazione interlineare."
+    },
+    {
+      "n": 14,
+      "text": "El toro r° 200 buone d(i) r° d(i) tieruolo(?) a d(i) porto a valenza d 14 [del: sacho] r°",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "El toro n°(?)",
+            "Eltoro r°"
+          ],
+          "chosen": "El toro r°",
+          "why": "R2: L'iniziale a incrocio seguita da l forma El; seguono toro e il segno r°. La separazione El toro è solo grafica/editoriale."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "R1: La vocale finale ha occhiello aperto e uscita orizzontale, come buone a L21; differisce dalla a chiusa di buona a L23 e L44."
+        },
+        {
+          "options": [
+            "tiruolo ad",
+            "tieruolo a di"
+          ],
+          "chosen": "tieruolo(?) a d(i)",
+          "why": "R2: Il nome ripete il gruppo iniziale compresso dell'intestazione; seguono r-u-o-l-o e a d. Conservo il dubbio sulla sequenza ie."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "sanza(?) n°(?)",
+            "[del: sacho] r°"
+          ],
+          "chosen": "[del: sacho] r°",
+          "why": "R2: La barra attraversa la parola sacho, non è un semplice tratto d'uscita; r° segue come correzione, analogamente a L13."
+        }
+      ],
+      "flag": "sacho è cancellato, analogamente a L13."
+    },
+    {
+      "n": 15,
+      "text": "Mazzanera(?) r° 1000 buone e d(i) r° tr°(?) a d(i) porto a valenza d 14 r°",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Mazzanera(?) n°(?) 600 buone",
+            "Manzanera r° 1000 buona"
+          ],
+          "chosen": "Mazzanera(?) r° 1000 buone",
+          "why": "Lettura mista: Le due lettere dopo Ma hanno code discendenti compatibili con zz; il numero ha quattro posizioni, 1 seguito da tre zeri, non 600. Buone termina con e aperta."
+        },
+        {
+          "options": [
+            "diritti ad",
+            "d(i) r° t(e)r(uol)o(?) a di"
+          ],
+          "chosen": "d(i) r° tr°(?) a d(i)",
+          "why": "R2: Il gruppo contratto dopo d è confrontabile con la sigla di peso e con tr° nelle righe sottostanti. L'affollamento rende la separazione incerta; evito di espandere il toponimo."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Il gruppo r° tr° è particolarmente contratto e rimane incerto; non trasformato in una parola piena diritti."
+    },
+    {
+      "n": 16,
+      "text": "Archos r° 150 chomune r° d(i) tr° a d(i) porto a valenza d 16 r°",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Terces(?) n°(?)",
+            "Archos r°"
+          ],
+          "chosen": "Archos r°",
+          "why": "R2: L'iniziale ha il disegno aperto di A; seguono r, ch con ansa, o e s. Il segno successivo è r°."
+        },
+        {
+          "options": [
+            "d(ett)o ad",
+            "d(i) t(e)r(uol)o a di"
+          ],
+          "chosen": "d(i) tr° a d(i)",
+          "why": "R2: Dopo d si riconoscono t-r e o, come nel gruppo abbreviato ripetuto a L16-18/27; segue a d della formula di porto. Conservo tr° senza espansione."
+        },
+        {
+          "options": [
+            "s 16 n°(?)",
+            "d 14 r°"
+          ],
+          "chosen": "d 16 r°",
+          "why": "Lettura mista: La cifra finale ha un'ansa inferiore e un lungo attacco alto, come il 6 di L17, non la traversa del 4 di L15. Le sigle sono d e r°."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Torgias(?) r° 150 chomune r° d(i) tr° a d(i) porto a valenza d 16 r°",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Longares(?) n°(?)",
+            "Torigias(?) r°"
+          ],
+          "chosen": "Torgias(?) r°",
+          "why": "Lettura autonoma: L'iniziale è una T cruciforme, diversa dalla L ad ansa di L11; dopo Tor compare g discendente. I minimi successivi restano ambigui: propongo -gias, senza normalizzare il luogo."
+        },
+        {
+          "options": [
+            "d(ett)o ad",
+            "d(i) t(e)r(uol)o a di"
+          ],
+          "chosen": "d(i) tr° a d(i)",
+          "why": "R2: Dopo d si riconoscono t-r e o, come nel gruppo abbreviato ripetuto a L16-18/27; segue a d della formula di porto. Conservo tr° senza espansione."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Chamarona(?) r° 300 buone r° d(i) tr° a d(i) p(ort)o a v(alenz)a d 18 r° // chastielfabbro(?) r° 250 chattive a d(i) p(ort)o a v(alenz)a d 18 r°",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Chamarona(?) n°(?)",
+            "Chamarena r°"
+          ],
+          "chosen": "Chamarona(?) r°",
+          "why": "Lettura mista: Dopo Chama-r il piccolo o sembra chiuso, come in R1; la sigla successiva è r°. La vocale del nome resta dubbia."
+        },
+        {
+          "options": [
+            "d(ett)o ad",
+            "d(i) t(e)r(uol)o a d(i)"
+          ],
+          "chosen": "d(i) tr° a d(i)",
+          "why": "R2: Dopo d si riconoscono t-r e o, come nel gruppo abbreviato ripetuto a L16-18/27; segue a d della formula di porto. Conservo tr° senza espansione."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "ad",
+            "a d(i)"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Due voci separate da //; chastielfabbro, dubbio in entrambi i lettori, rimane dubbio anche dopo il controllo della riga completa."
+    },
+    {
+      "n": 19,
+      "text": "Sadone(?) r° 1000 chomunale a d(i) p(ort)o a v(alenz)a d 14 r° // la polla d(i) valdera(?) 800 r° buone",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Badone(?) n°(?) 600 chomunale ad",
+            "Sabone(?) r° 1000 chomunali a d(i)"
+          ],
+          "chosen": "Sadone(?) r° 1000 chomunale a d(i)",
+          "why": "Lettura autonoma: L'iniziale ripete S di Santo; dopo a vedo l'ansa di d, non b. Il numero mostra 1 e tre zeri. Chomunale ha e finale, mentre la formula seguente è a d abbreviato."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "la polla(?) de valdera(?)",
+            "Lapobla(?) d(i) valvera(?)"
+          ],
+          "chosen": "la polla d(i) valdera(?)",
+          "why": "R1: Il nome ha due aste ad ansa ll dopo po, senza un distinto b; nel secondo gruppo si vedono val-d-e-r-a. La lettura non viene adeguata a un nome geografico moderno."
+        },
+        {
+          "options": [
+            "n°(?) buone",
+            "r° buona"
+          ],
+          "chosen": "r° buone",
+          "why": "Lettura mista: La sigla ha o soprascritto e corpo r; buone presenta e con tratto d'uscita orizzontale, non la a di buona a L23."
+        }
+      ],
+      "flag": "La seconda voce continua nella riga 20; non tratto Il venditore come un ulteriore luogo."
+    },
+    {
+      "n": 20,
+      "text": "Il venditore e(?) chattivo a d(i) porto a valenza d 15 r°",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Xeranditora(?)",
+            "Il(?) venditore m(?)"
+          ],
+          "chosen": "Il venditore e(?)",
+          "why": "Lettura autonoma (vicina a R2): L'inizio mostra I/l e poi venditore con d alta, non un unico toponimo. Prima di chattivo c'è un piccolo gruppo ambiguo, qui letto e con riserva."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Continuazione del giudizio sulla seconda voce di L19; il piccolo segno prima di chattivo rimane dubbio."
+    },
+    {
+      "n": 21,
+      "text": "Lo formighe d(i) ghiusano | r° 400 buone lane e chattivo venditore a d(i) spesa d(i)",
+      "conf": 0.84,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "La formighe(?)",
+            "Leformiche"
+          ],
+          "chosen": "Lo formighe",
+          "why": "Lettura autonoma: Dopo la L ad ansa si vede un piccolo o chiuso; il nome presenta g discendente e h, non ch. Mantengo la forma Lo, ripetuta a L22."
+        },
+        {
+          "options": [
+            "sotto",
+            "ghiusano"
+          ],
+          "chosen": "ghiusano",
+          "why": "R2: Il gruppo ha discendente g, minimi e s lunga seguita da -ano; non presenta le due t di sotto. La voce è contrapposta a di sopra nella riga seguente."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        }
+      ],
+      "flag": "La barra verticale collega i due luoghi delle righe 21-22 a un'unica quantità di 400; il testo a destra continua a L22."
+    },
+    {
+      "n": 22,
+      "text": "Lo formighe d(i) sopra | porto a valenza d 15 r° chonprando dallui chon buona pena(?)",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "La formighe(?)",
+            "Leformiche"
+          ],
+          "chosen": "Lo formighe",
+          "why": "Lettura autonoma: La L e il piccolo o ripetono L21; il gruppo finale ha g ad ansa discendente. Non normalizzo l'articolo né sostituisco g con c."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?) chomprando dalli(n)(?) senbuona(?)",
+            "r° chonperando dallui(?) chon buona"
+          ],
+          "chosen": "r° chonprando dallui chon buona",
+          "why": "Lettura mista: Confermo r° e dallui/chon buona di R2; nel verbo non distinguo una e fra n e p. Il gruppo dopo cho è compatibile con n: conservo chonprando."
+        }
+      ],
+      "flag": "Conservo pena(?) concorde nei due lettori: p discendente e finale -na sono leggibili, ma il gruppo centrale resta poco chiaro."
+    },
+    {
+      "n": 23,
+      "text": "Rubilos(?) r° 1500 no(n) molta buona lana",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Possibile errore concorde: entrambi leggono Rubielos, ma fra b e l non distinguo una e autonoma. Registro Rubilos(?) senza normalizzare il nome. Confermo 1500."
+    },
+    {
+      "n": 24,
+      "text": "Mora a chattive lane r° d(i) teruolo a d(i) porto a valenza d 14 r°",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "teruelo ad",
+            "teruolo a di"
+          ],
+          "chosen": "teruolo a d(i)",
+          "why": "R2: Dopo teru il piccolo o è chiuso e precede l alta; segue a d come nelle altre indicazioni di porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Linas(?) r° 500 chattive grosse e fungose(?) a d(i) porto a panischola s 2 r° e a chastiglione d 18 r°",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Linas(?) n°(?)",
+            "Linars(?) r°"
+          ],
+          "chosen": "Linas(?) r°",
+          "why": "Lettura mista: Prima della s finale non individuo una r distinta; il gruppo appare Li-n-a-s, come R1. Il segno della quantità è r°."
+        },
+        {
+          "options": [
+            "fungose(?) ad",
+            "tinghose(?) a di"
+          ],
+          "chosen": "fungose(?) a d(i)",
+          "why": "Lettura mista: L'iniziale è f alta con traversa, confrontabile con fino; seguono circa tre minimi u+n e g discendente. Non leggo t iniziale né h sicura. Segue a d abbreviato."
+        },
+        {
+          "options": [
+            "lb",
+            "s"
+          ],
+          "chosen": "s",
+          "why": "R2: Il segno ha un'asta stretta e due piccole anse sovrapposte, uguale a L9/25/36/42/45; non presenta l'asta e la barra di lb."
+        },
+        {
+          "options": [
+            "n°(?) con",
+            "r° e a"
+          ],
+          "chosen": "r° e a",
+          "why": "R2: Dopo la sigla r° si distinguono il piccolo segno di e e una a prima di chastiglione; non vedo una n finale di con."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Porto d(i) mo(n)chalbona(?) r° 400 chattivissime a r° e r° d(i) valenza a d(i) porto a chastiglione d 15 r°",
+      "conf": 0.77,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "mo(n)talbona(?) n°(?)",
+            "mo(n)chalbona(?) r°"
+          ],
+          "chosen": "mo(n)chalbona(?) r°",
+          "why": "R2: Sul primo gruppo è presente il segno nasale; segue ch con ansa e discendente, non una t isolata, poi al-b-o-na. Il toponimo resta dubbio."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Confermo graficamente la sequenza a r° e r°, comune ai lettori, pur senza attribuirle un'espansione semantica certa."
+    },
+    {
+      "n": 27,
+      "text": "Moschueruola(?) r° 200 tra buone e terse(?) r° d(i) tr° d(i) porto a panischola d 20 r°",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Moschuerola(?) n°(?)",
+            "Moschueruola r°"
+          ],
+          "chosen": "Moschueruola(?) r°",
+          "why": "R2: Dopo Mosch si riconosce u-e-r e un gruppo a due archi prima di o-l-a; la legatura ru è poco separabile, perciò mantengo il dubbio."
+        },
+        {
+          "options": [
+            "talbuone(?)",
+            "tra buone"
+          ],
+          "chosen": "tra buone",
+          "why": "R2: Il breve tratto dopo t appartiene alla r e precede a; l'asta successiva è il b di buone, non una l aggiunta a tal."
+        },
+        {
+          "options": [
+            "terse(?)",
+            "triste"
+          ],
+          "chosen": "terse(?)",
+          "why": "R1: Dopo t sembra esserci una piccola e seguita da r e s lunga; non distinguo con sicurezza la sequenza -rist- né una seconda t. Mantengo la forma visibile con dubbio."
+        },
+        {
+          "options": [
+            "d(ett)o",
+            "d(i) t(e)r(uol)o"
+          ],
+          "chosen": "d(i) tr°",
+          "why": "R2: Dopo d si vedono t, un piccolo r e il segno finale o: confronto con le forme estese teruolo. Conservo tr° senza espandere, anziché leggerlo detto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "text": "Chatalanoha(?) r° 500 chattive r° d(i) valenza a d(i) porto poste a mare d 18 i(n) 20 r°",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Chatalavha(?) n°(?)",
+            "Chatalanolia(?) r°"
+          ],
+          "chosen": "Chatalanoha(?) r°",
+          "why": "Lettura autonoma: Il gruppo iniziale Chatal- è leggibile; nel seguito distinguo minimi, o e un'ansa alta prima di a. Propongo -anoha, ma non sciolgo con sicurezza il gruppo centrale."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "L'intervallo è 18 i(n) 20: la n è indicata dal segno sopra i."
+    },
+    {
+      "n": 29,
+      "text": "Mirabello a poche lane e chattive r° d(i) valenza a d(i) porto a mare d",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        }
+      ],
+      "flag": "Dopo d non è scritta alcuna cifra; lascio la tariffa incompleta, senza inventare un importo."
+    },
+    {
+      "n": 30,
+      "text": "Furtomeri(?) r° 1200 assai chomune lani r° d(i) valenza a d(i) porto a panischola d 20 i(n) 22 r°",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Puertomeri(?) n°(?)",
+            "Furtaneri(?) r°"
+          ],
+          "chosen": "Furtomeri(?) r°",
+          "why": "Lettura autonoma: L'iniziale ha asta discendente e traversa di f, non P; dopo urt la vocale appare arrotondata e segue un gruppo di circa tre minimi. La sequenza -omeri resta dubbia."
+        },
+        {
+          "options": [
+            "lane",
+            "lani"
+          ],
+          "chosen": "lani",
+          "why": "R2: La lettera finale è un tratto stretto che scende, senza il piccolo occhiello della e; confronto con lo stesso lani a L6 e lane a L21."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Confermo 1200 e l'intervallo 20 i(n) 22; lani ha la medesima coda finale di L6."
+    },
+    {
+      "n": 31,
+      "text": "Tronnona(?) / bordona(?) / villaleugha(?) r° 1000 d(i) piu p(er)sone chattivissime lane e r°",
+      "conf": 0.69,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Tennona(?)",
+            "Tronnona(?)"
+          ],
+          "chosen": "Tronnona(?)",
+          "why": "R2: Dopo la T si distingue un breve r e poi un o; il gruppo seguente presenta minimi e una seconda vocale arrotondata. Il centro resta incerto."
+        },
+        {
+          "options": [
+            "beudina(?)",
+            "Bordona(?)"
+          ],
+          "chosen": "bordona(?)",
+          "why": "R2: Sono visibili b ad ansa, o, r e d alta, seguiti da una vocale arrotondata e na; non riconosco eu né una i netta."
+        },
+        {
+          "options": [
+            "villaleuissa(?) n°(?) 600",
+            "villaluengha(?) r° 1000"
+          ],
+          "chosen": "villaleugha(?) r° 1000",
+          "why": "Lettura autonoma: Dopo villa la sequenza sembra l-e-u-gh-a: la g scende e l'h sale, escludendo -issa. Non distinguo una n autonoma. Confermo r° e quattro cifre 1000."
+        }
+      ],
+      "flag": "La voce continua a L32; villaleugha(?) è una lettura grafica, non la normalizzazione di un toponimo."
+    },
+    {
+      "n": 32,
+      "text": "d(i) valenza a d(i) porto fino a panischola d 18 r°",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Continuazione di L31."
+    },
+    {
+      "n": 33,
+      "text": "Edalvars(?) r° 500 buone r° d(i) valenza a d(i) porto a panischola d 18 r°",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Xalvas(?) n°(?)",
+            "Edalbiars(?) r°"
+          ],
+          "chosen": "Edalvars(?) r°",
+          "why": "Lettura autonoma: L'iniziale a incrocio è confrontabile con E di El toro; seguono d ad ansa, al e un gruppo basso var-s. Non vedo un b distinto né un'i sicura. Nome dubbio."
+        },
+        {
+          "options": [
+            "ad",
+            "a di"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "text": "Mirametto(?) / villaroggia(?) r° 400 chattive e grume(?) d(i) terra r° d(i) v(alenz)a a d(i) p(ort)o a panischola d 18 r°",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Miravetto(?)",
+            "Miranbetto(?)"
+          ],
+          "chosen": "Mirametto(?)",
+          "why": "Lettura autonoma: Dopo Mira il gruppo è basso e a più minimi; non vedo una b con asta alta. Propongo m seguito da e e dalle due t, con riserva."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "grume(?)",
+            "piene(?)"
+          ],
+          "chosen": "grume(?)",
+          "why": "R1: Il primo segno scende in un'ansa, seguito da r e da un gruppo di minimi: preferisco grume. Non distinguo la successione p-i-e-n di piene; resta una lettura incerta."
+        },
+        {
+          "options": [
+            "ad",
+            "a d(i)"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        },
+        {
+          "options": [
+            "s",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "R2: Il segno monetario è largo e annodato, con ansa alta e uscita inferiore: la d ripetuta nelle tariffe 14-20, distinta dalla s stretta a doppia ansa davanti a 2."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Villaroggia, concorde ma dubbio nei lettori, rimane dubbio nel gruppo mediano dopo il controllo allargato."
+    },
+    {
+      "n": 35,
+      "text": "Champos / formichot(?) / asnares(?) / amischiata(?) da(?) r° 1000 buone a d(i) porto fino a panis",
+      "conf": 0.66,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Champos",
+            "Chanpos"
+          ],
+          "chosen": "Champos",
+          "why": "R1: Il gruppo fra a e p contiene tre minimi: m. Il p ha discendente distinto e la s finale è ad ansa."
+        },
+        {
+          "options": [
+            "formichot(?)",
+            "formichos(?)"
+          ],
+          "chosen": "formichot(?)",
+          "why": "R1: La lettera finale ha asta e traversa prolungata, dunque t e non s; il gruppo mediano -ich- resta compresso."
+        },
+        {
+          "options": [
+            "alvaris(?)",
+            "asuarch(?)"
+          ],
+          "chosen": "asnares(?)",
+          "why": "Lettura autonoma: Dopo a compare un'asta lunga, poi minimi e una finale ad ansa di s; propongo s-n-a-r-e-s, senza riconoscere una h finale. Nome molto dubbio."
+        },
+        {
+          "options": [
+            "",
+            "dov(?) r° 1000 buona a"
+          ],
+          "chosen": "da(?) r° 1000 buone a",
+          "why": "Lettura mista: Il gruppo prima di r° sembra d seguito da una vocale aperta, letta a con riserva. Sono visibili 1000 e la e finale di buone. Questo blocco si sovrappone al successivo."
+        },
+        {
+          "options": [
+            "r°(?) 600 buone ad",
+            ""
+          ],
+          "chosen": "r° 1000 buone a d(i)",
+          "why": "Lettura mista: Il numero ha quattro posizioni e tre ovali dopo 1; buone ha e finale. Mantengo una sola occorrenza della sequenza: i due blocchi automatici riguardano lo stesso tratto."
+        }
+      ],
+      "flag": "panis continua con chola a L36. I blocchi d4/d5 sono due allineamenti sovrapposti della stessa sequenza, trascritta una volta sola. Anche amischiata rimane dubbio."
+    },
+    {
+      "n": 36,
+      "text": "chola s 2 r° // e r° d(i) teruolo e tutte sono della valle d(i) suarcha(?)",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "s"
+          ],
+          "chosen": "s",
+          "why": "R2: Il segno ha un'asta stretta e due piccole anse sovrapposte, uguale a L9/25/36/42/45; non presenta l'asta e la barra di lb."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "narza(?)",
+            "suarcha(?)"
+          ],
+          "chosen": "suarcha(?)",
+          "why": "R2: L'iniziale è s lunga seguita da minimi, a e un gruppo r-ch con discendente; narza non rende l'asta iniziale né l'ansa centrale. Restano dubbi sui minimi."
+        }
+      ],
+      "flag": "Continuazione di L35; non identifico la valle dal solo contesto geografico."
+    },
+    {
+      "n": 37,
+      "text": "Chalmues(?) r° 300 buone / ferors(?) r° 150 buone / montaghuto r° 300 buone / aquilara",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Chalmes(?) n°(?)",
+            "Chalmues(?) r°"
+          ],
+          "chosen": "Chalmues(?) r°",
+          "why": "R2: Dopo Chal il gruppo conta circa cinque minimi prima di e-s, compatibile con m+u e più lungo del solo m; conservo il dubbio."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "R1: La vocale finale ha occhiello aperto e uscita orizzontale, come buone a L21; differisce dalla a chiusa di buona a L23 e L44."
+        },
+        {
+          "options": [
+            "ferors(?) n°(?)",
+            "sarais(?) r°"
+          ],
+          "chosen": "ferors(?) r°",
+          "why": "Lettura mista: L'iniziale ha asta lunga e un breve tratto trasversale, simile a f di fabalurrio; preferisco e-r-o-r-s di R1, ma le vocali sono incerte. La sigla è r°."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "R1: La vocale finale ha occhiello aperto e uscita orizzontale, come buone a L21; differisce dalla a chiusa di buona a L23 e L44."
+        },
+        {
+          "options": [
+            "montaghuto n°(?)",
+            "monteaghuto r°"
+          ],
+          "chosen": "montaghuto r°",
+          "why": "Lettura mista: Fra mont e aghuto non vedo una e autonoma; il gruppo procede direttamente a a-g-h. Confermo r°."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "R1: La vocale finale ha occhiello aperto e uscita orizzontale, come buone a L21; differisce dalla a chiusa di buona a L23 e L44."
+        },
+        {
+          "options": [
+            "aquilonia(?)",
+            "aquilaria(?)"
+          ],
+          "chosen": "aquilara",
+          "why": "Lettura autonoma: Dopo aqui si leggono l alta, a, r e a: non compaiono n di -lonia né una i dopo r. Non espando il toponimo."
+        }
+      ],
+      "flag": "L'ultima località, aquilara, continua con quantità e qualità all'inizio di L38."
+    },
+    {
+      "n": 38,
+      "text": "r° 250 buone / alpobo r° 500 chomunali / ebres(?) r° 400 buone / alinpozzoli(?) r° 700 chomu",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "edres(?) n°(?)",
+            "elnes(?) r°"
+          ],
+          "chosen": "ebres(?) r°",
+          "why": "Lettura autonoma: Dopo e il segno ha un'ansa alta e un piccolo occhiello basso compatibili con b, poi tratti r-e-s. Non leggo con sicurezza né dr né ln."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "R1: La vocale finale ha occhiello aperto e uscita orizzontale, come buone a L21; differisce dalla a chiusa di buona a L23 e L44."
+        },
+        {
+          "options": [
+            "alimpoggh(i)(?) n°(?)",
+            "alinpozzoli(?) r°"
+          ],
+          "chosen": "alinpozzoli(?) r°",
+          "why": "R2: Dopo ali compaiono minimi, p discendente, o, due tratti discendenti zz e una l alta con coda i. Il numero dei minimi centrali rimane dubbio."
+        }
+      ],
+      "flag": "Confermo 250, non 150: la prima cifra è curva e a due tratti, confrontabile con gli altri 2. Chomu continua con nali a L39."
+    },
+    {
+      "n": 39,
+      "text": "nali / fabalurrio(?) r° 700 bonissime / qualva(?) r° 800 buone / sarole(?) r° 300 buone /",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "fabalunio(?) n°(?)",
+            "fabalurrio(?) r°"
+          ],
+          "chosen": "fabalurrio(?) r°",
+          "why": "R2: Dopo fabalu il tratto superiore spezzato è più compatibile con rr che con un n regolare; segue una i marcata e o. Mantengo il dubbio sul gruppo rr."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "R1: La vocale finale ha occhiello aperto e uscita orizzontale, come buone a L21; differisce dalla a chiusa di buona a L23 e L44."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "R1: La vocale finale ha occhiello aperto e uscita orizzontale, come buone a L21; differisce dalla a chiusa di buona a L23 e L44."
+        }
+      ],
+      "flag": "Possibile errore concorde: la finale del terzo nome sembra e, non a; registro sarole(?). Anche qualva rimane dubbio dopo il controllo dell'immagine."
+    },
+    {
+      "n": 40,
+      "text": "vilalda(?) r° 200 buone / andrina(?) r° 400 chomunali / valdelinars(?) r° 500 chomunali",
+      "conf": 0.77,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "vilalta n°(?)",
+            "vilalda(?) r°"
+          ],
+          "chosen": "vilalda(?) r°",
+          "why": "R2: La penultima consonante ha ansa superiore chiusa, come d, non una t con traversa; nome ancora dubbio. Il numero seguente è 200."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "R1: La vocale finale ha occhiello aperto e uscita orizzontale, come buone a L21; differisce dalla a chiusa di buona a L23 e L44."
+        },
+        {
+          "options": [
+            "gudrra(?) n°(?)",
+            "andrina(?) r°"
+          ],
+          "chosen": "andrina(?) r°",
+          "why": "R2: L'inizio non ha discendente g; si vedono a, minimi n, d alta e un gruppo basso -rina. Il centro rimane poco separabile."
+        },
+        {
+          "options": [
+            "valdelinares(?) n°(?)",
+            "valdalinars(?) r°"
+          ],
+          "chosen": "valdelinars(?) r°",
+          "why": "Lettura autonoma: Dopo vald leggo una piccola vocale aperta, l alta e -inars; non vedo una e distinta prima di s. Propongo valdelinars senza adeguarlo al nome moderno."
+        }
+      ],
+      "flag": "Confermo 200, 400 e 500; non inserisco lettere per adeguare i toponimi a forme moderne."
+    },
+    {
+      "n": 41,
+      "text": "Sono tutti li sopraditti 13 luoghi del champo d(i) monte aghuto nel termi(n)e d(i) teruolo",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sopraditti",
+            "sopradetti"
+          ],
+          "chosen": "sopraditti",
+          "why": "R1: Fra d e le due aste di t c'è un minimo stretto, senza occhiello e; preferisco i."
+        },
+        {
+          "options": [
+            "champo",
+            "chanpo"
+          ],
+          "chosen": "champo",
+          "why": "R1: Il gruppo prima di p ha tre minimi, come Champos a L35: m, non n."
+        },
+        {
+          "options": [
+            "ne la visina(?)",
+            "nel termine"
+          ],
+          "chosen": "nel termi(n)e",
+          "why": "R2: Sono riconoscibili n-e-l, t attraversata, er e minimi con segno nasale prima di e; la macchia non impedisce la lettura termine."
+        }
+      ],
+      "flag": "Il numero 13 è confermato dall'elenco: quattro nomi a L37, tre nuovi a L38, tre a L39 e tre a L40. Termi(n)e conserva il segno nasale."
+    },
+    {
+      "n": 42,
+      "text": "e rova d(i) teruolo chosta d(i) porto fino a penischola(?) s 2 i(n) 3 r° e in tutte dette",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "r°(?)",
+            "rova"
+          ],
+          "chosen": "rova",
+          "why": "R2: Il vocabolo è scritto per esteso: r, o, v a due archi, a. Non è la sigla r° delle quantità."
+        },
+        {
+          "options": [
+            "peniscola lb",
+            "panischola s"
+          ],
+          "chosen": "penischola(?) s",
+          "why": "Lettura mista: La prima vocale del toponimo appare e, come in R1, ma il gruppo finale presenta ch. Il segno monetario è la s a doppia ansa di L25/36/45, non lb."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        },
+        {
+          "options": [
+            "tutte dette",
+            "tutta detta"
+          ],
+          "chosen": "tutte dette",
+          "why": "R1: Le due finali hanno tratto orizzontale e forma aperta di e; non vedo le a chiuse della lettura R2."
+        }
+      ],
+      "flag": "Conservo la possibile variante penischola(?) rispetto a panischola altrove; non uniformo le vocali dei nomi. L'intervallo è s 2 i(n) 3."
+    },
+    {
+      "n": 43,
+      "text": "circhustanze sono buone lane e buone p(er)sone da ffare cholloro",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "verghustonze(?)",
+            "circhustanza"
+          ],
+          "chosen": "circhustanze",
+          "why": "Lettura mista: L'inizio è il gruppo cir-ch-us-t come in R2; la finale è una e aperta, coerente graficamente con tutte dette in L42. Non mantengo il gruppo vergh- di R1."
+        }
+      ],
+      "flag": "La finale plurale circhustanze è una lettura autonoma rispetto al circhustanza di R2; l'avvio circhust- ricorre a L5. Controllato anche cholloro sotto la macchia."
+    },
+    {
+      "n": 44,
+      "text": "Cundrella(?) r° 400 tiene un pocho d(i) terra p(er) altro e buona e r° d(i) teruolo a d(i)",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Cundriella(?) n°(?)",
+            "Cundreolla(?) r°"
+          ],
+          "chosen": "Cundrella(?) r°",
+          "why": "Lettura autonoma: Dopo C si vedono minimi un, d ad ansa, r, una e e due l; non distinguo un o o una i aggiuntivi fra e e ll. Mantengo il dubbio sul nome."
+        },
+        {
+          "options": [
+            "ad",
+            "a d(i)"
+          ],
+          "chosen": "a d(i)",
+          "why": "R2: Si vedono a e d legata prima di porto/spesa; rendo uniformemente d(i) la preposizione contratta della formula ripetuta a d(i) porto."
+        }
+      ],
+      "flag": "La voce continua a L45; il segno finale è a d abbreviato, reso con la notazione uniforme a d(i)."
+    },
+    {
+      "n": 45,
+      "text": "porto fino a valenza s 2 r°",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "lb",
+            "s"
+          ],
+          "chosen": "s",
+          "why": "R2: Il segno ha un'asta stretta e due piccole anse sovrapposte, uguale a L9/25/36/42/45; non presenta l'asta e la barra di lb."
+        },
+        {
+          "options": [
+            "n°(?)",
+            "r°"
+          ],
+          "chosen": "r°",
+          "why": "R2: Il corpo ha l'attacco ricurvo della r e un o soprascritto, come in L10 e nelle altre quantità; non ha i due minimi di n. Conservo la sigla senza espansione."
+        }
+      ],
+      "flag": "Continuazione di L44. Il costo è s 2 r°, con s a doppia ansa, non lb."
+    }
+  ],
+  "hand_notes": "Su questa carta la e finale è spesso un occhiello aperto con lungo tratto orizzontale: buone (L11, L21, L37) si distingue da buona con a chiusa (L23, L44). La i finale può scendere molto, come in lani (L6, L30). La r delle sigle ha due varianti, una breve ricurva e una alta simile a 2, sempre con o soprascritto: r°. La s monetaria è stretta, a due anse sovrapposte e coda sinistra; la d monetaria è più larga e annodata. Il 5 ha testa aperta, quasi a c, e asta inferiore: confronto L4 con 150 e 500; il 6 ha ansa inferiore e lungo attacco, visibile nelle tariffe di L16-17. Le iniziali S possono essere circolari e barrate (Santo, Sono); E ha disegno a incrocio (El toro); T è cruciforme, L invece ad ansa. Il gruppo ch presenta frequentemente ansa e discendente, da non confondere con f. Tituli nasali visibili in an(n)o, no(n), i(n); p e v con o/a soprascritti valgono qui p(ort)o e v(alenz)a. La sequenza d + tr° ricorre a L16-18 e L27; la sua relazione con teruolo è sostenuta dalle forme estese, ma viene conservata senza espansione. Le osservazioni non rendono certe le letture marcate (?).",
+  "page_note": "Esaminate visivamente tutte le 45 righe, l'overview e tutti i 173 ritagli di disputa elencati nel confronto anonimizzato R1/R2; i ritagli tagliati o fuori centro sono stati verificati con ingrandimenti ricavati da work/full/007.jpg. Consultati il protocollo READER e il LEXICON; work/reference/HAND.md non è presente. Nessun toponimo è stato sostituito automaticamente con una forma geografica moderna. Notazione uniforme: r° resta non sciolto; la preposizione contratta a forma di d è sempre d(i), anche in a d(i) porto; la sigla del luogo è tr° senza espansione; le lettere finali soprascritte sono conservate in p(ort)o e v(alenz)a; le monete sono d e s, senza scioglimento. Non si impone rova alle sigle: rova a L9 e L42 è trascritto per esteso dove si vedono le lettere. Non introduco accenti né modernizzo ortografia o accordi. Slash e doppio slash seguono i separatori; | a L21-22 rappresenta la graffa verticale che unisce due luoghi a una sola voce. Le continuazioni fra righe sono lasciate separate. Le 13 località di L37-40 confermano il totale di L41; le cifre sono state ricontrollate. Le 173 decisioni corrispondono ai blocchi della scheda, compresi i due blocchi sovrapposti L35_d4/d5; options è sempre in ordine R1, R2. Adesioni sostanziali, ignorando sola notazione e maiuscole: R1 20, R2 111; letture miste 17 e autonome 25. Restano dubbi espliciti nei testi, soprattutto nei toponimi e in L3-6, L9, L15, L20, L22, L25, L27 e L34-35."
+}

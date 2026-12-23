@@ -1,0 +1,59 @@
+{
+ "page": "001",
+ "lines": [
+  {
+   "n": 1,
+   "text": "1409(?) p(er)(?) Comodo di Ritrovare questo Libro",
+   "conf": 0.8,
+   "status": "uncertain",
+   "sources": "both adjudicators",
+   "note": "The number is underlined by a flourish beginning with a hook at the left; it is a shelf/inventory number ('for convenience in finding this book'), not necessarily a year. / The numeral is underlined with a left-hand flourish. The flourish is not an additional digit. The number is not assumed to be a date or corrected to the notebook's date range."
+  },
+  {
+   "n": 2,
+   "text": "Libro H(?): 22. Spogliato",
+   "conf": 0.75,
+   "status": "uncertain",
+   "sources": "debate",
+   "why": "Provisionally prefer A's H, but accept neither adjudicator's unqualified reading. The original-image enlargement shows two long, nearly parallel sloping stems crossed by a continuous transverse stroke with an upturned right end, supporting H. A fine rising hairline also reaches the head of the second stem; B's alternative N with an abbreviation stroke therefore remains possible. The transverse stroke's extension beyond the stems alone does not establish that it abbreviates Numero. The ornate N of Notizie is too different in construction to settle this isolated form, and there is no secure matching H on the leaf. Retain H(?) rather than suppress the doubt; alternative N(?). The colon, both digits of 22, following point, and Spogliato are supported by the full-line crop.",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "text": "Notizie diverse raccolte da Stoldo Frescobaldi",
+   "conf": 0.97,
+   "status": "agreed",
+   "sources": "both adjudicators",
+   "note": "Both readings confirmed against the complete line. The narrow binding strip reaches the lower edge of Stoldo but does not require a missing-letter supplement."
+  },
+  {
+   "n": 4,
+   "text": "p(er)(?) l'Esercizio della Mercatura circa i generi,",
+   "conf": 0.9,
+   "status": "uncertain",
+   "sources": "both adjudicators",
+   "note": "The initial sign belongs to this line although it falls left of its supplied box. The remaining words and the final comma are confirmed. The binding strip separates Mercatura from circa without concealing an expected word."
+  },
+  {
+   "n": 5,
+   "text": "pesi, misure, valore, e Ragguagli da(?) una Piazza",
+   "conf": 0.88,
+   "status": "uncertain",
+   "sources": "both adjudicators",
+   "note": "Shared uncertainty retained: da(?). The looped d is clear, and una has four discernible strokes for u/n followed by a, but a dense blot covers the intervening letter. Enlargement and grayscale contrast adjustment do not recover a secure a; a faint curved stroke immediately to the right of the blot does not establish an apostrophe or a deletion. The alternative d'una remains possible. The da of line 3 supplies a comparison, not grounds for restoring the obscured letter. No definite unanimous lexical error was found."
+  },
+  {
+   "n": 6,
+   "text": "all'Altra",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "sources": "both adjudicators",
+   "note": ""
+  }
+ ],
+ "page_note": "Cover/title leaf with six lines by a later archival hand (18th c.), no 15th-century text: a shelf number with a finding note (line 1), 'Libro N: 22. Spogliato' (line 2), and the title 'Notizie diverse raccolte da Stoldo Frescobaldi p(er) l'Esercizio della Mercatura circa i generi, pesi, misure, valore, e Ragguagli da una Piazza all'Altra' (lines 3-6). The rest of the leaf is blank (stains, sewing holes, a binding slip crossing lines 3-5). Notation settled for this leaf: the looped 'per' sign is always written p(er) (both occurrences, no (?)); the N with abbreviation stroke is written 'N:' as it stands, not expanded to N(umero); long s is written s; enlarged minuscule letters serving as capitals are written as capitals (Altra). Remaining doubts: the third figure of the number in line 1 (1409, less likely 1419) and the blotted letter of 'da' in line 5.",
+ "hand_notes": {
+  "fable": "NOT the hand of the notebook: this is a later (18th-century) italic/cursive archival hand that wrote a title on the cover leaf. Do not use these forms for Stoldo's mercantesca in HAND.md. Features of this later hand: 'per' = two converging slanted strokes crossed by a horizontal with a loop at the left (lines 1 and 4); N(umero) = two slanted stems with a long crossing stroke hooked up at the right, followed by a colon; long s inside words (questo, Esercizio, pesi, misure, Frescobaldi); d with ascender looping back to the left (di, da, Stoldo, Frescobaldi); z with descender (Notizie, Esercizio) beside a short z (Piazza); tall first figures (1, 4) but bowl-high 0 and a 9 with a long tail; nouns capitalised (Libro, Comodo, Mercatura, Ragguagli, Piazza); large flourished initials L, N, S, R; long terminal dash after final a/e.",
+  "astra": "These observations concern the large, flourished hand of the cover annotation and should not be transferred automatically to the notebook's running mercantesca. Long s is used in questo, Frescobaldi, Esercizio, pesi and misure; it is transcribed s. The d has a conspicuous upper loop, clearly comparable in Comodo, di and da. Capital N in Notizie is ornamental and looped; the isolated H of line 2 has two sloping stems crossed by an extended transverse stroke. The 2s have curved heads and feet; 4 has an open top and crossbar; 9 has an oval head and a long descending tail. The proposed two-stroke open 0 remains provisional, not an established numeral allograph. Final letters often send a fine horizontal flourish into the following space. The matching crossed, double-stroke signs in lines 1 and 4 are provisionally expanded p(er)(?)."
+ }
+}

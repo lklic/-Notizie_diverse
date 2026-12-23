@@ -1,0 +1,428 @@
+{
+  "page": "055",
+  "reader": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "27",
+      "conf": 0.99,
+      "note": "Folio number with a curved stroke around it."
+    },
+    {
+      "n": 2,
+      "text": "+ Ap(r)esso(?) scriveremo i tenpi delle",
+      "conf": 0.85,
+      "note": "The p has a return stroke. The first word may be Apresso. Heading continues in 4."
+    },
+    {
+      "n": 3,
+      "text": "+ Firenze",
+      "conf": 0.99
+    },
+    {
+      "n": 4,
+      "text": "lettere del(?) chanbio",
+      "conf": 0.86,
+      "note": "Continuation of 2. A tall loop immediately before ch suggests del, possibly di."
+    },
+    {
+      "n": 5,
+      "text": "Da gienova(?) a barzalona d(ì) xx vista e ssi d(i) la",
+      "conf": 0.87,
+      "note": "Possible genova. The short ending reads dla with no separate i."
+    },
+    {
+      "n": 6,
+      "text": "Da firenze a pisa d(ì) 3 vista e ssi p(er) averso",
+      "conf": 0.94
+    },
+    {
+      "n": 7,
+      "text": "Da g(enov)a a firenze d(ì) 8 vista e ssi p(er) averso",
+      "conf": 0.94
+    },
+    {
+      "n": 8,
+      "text": "Da firenze a perugia d(ì) 5 vista e ssi p(er) averso",
+      "conf": 0.94
+    },
+    {
+      "n": 9,
+      "text": "Da g(enov)a a pisa d(ì) 5 vista e ssi p(er) averso",
+      "conf": 0.96
+    },
+    {
+      "n": 10,
+      "text": "Da firenze a Roma d(ì) x vista e ssi p(er) averso",
+      "conf": 0.94
+    },
+    {
+      "n": 11,
+      "text": "Da g(enov)a a luccha(?) d(ì) 5 vista e ssi p(er) averso",
+      "conf": 0.87,
+      "note": "The minims before h run together. Possibly lucha."
+    },
+    {
+      "n": 12,
+      "text": "Da firenze a napoli e ghaeta(?) d(ì) x",
+      "conf": 0.88,
+      "note": "Tall pen stroke in the last place name. Continues in 14."
+    },
+    {
+      "n": 13,
+      "text": "Da g(enov)a a vinegia d(ì) x vista e ssi p(er) averso",
+      "conf": 0.92
+    },
+    {
+      "n": 14,
+      "text": "vista e ssi p(er) averso",
+      "conf": 0.96,
+      "note": "Continuation of 12."
+    },
+    {
+      "n": 15,
+      "text": "Da g(enov)a [del: [...]] a melano d(ì) 5 vista e ssi p(er) averso",
+      "conf": 0.84,
+      "note": "Small inked-out group under the raised a, possibly just the retraced abbreviation stroke."
+    },
+    {
+      "n": 16,
+      "text": "Da firenze a barzalona mesi due alla",
+      "conf": 0.96,
+      "note": "Continues in 18."
+    },
+    {
+      "n": 17,
+      "text": "Da g(enov)a a Roma(?) d(ì) x vista e ssi p(er) averso",
+      "conf": 0.79,
+      "note": "The initial of the place name is overwritten. Only oma is clear."
+    },
+    {
+      "n": 18,
+      "text": "fatta e ssi p(er) averso",
+      "conf": 0.93,
+      "note": "Continuation of 16."
+    },
+    {
+      "n": 19,
+      "text": "Da g(enov)a a napoli e ghaeta d(ì) x vista e ssi p(er) averso",
+      "conf": 0.92
+    },
+    {
+      "n": 20,
+      "text": "Da firenze a bologna d(ì) 3 vista e ssi p(er) averso(?)",
+      "conf": 0.88,
+      "note": "The vowel after the p stroke looks open, almost like e."
+    },
+    {
+      "n": 21,
+      "text": "Da g(enov)a a palermo d(ì) x vista e da paler",
+      "conf": 0.95,
+      "note": "Palermo is split between 21 and 23."
+    },
+    {
+      "n": 22,
+      "text": "Da firenze a vinegia d(ì) 5 vista e da vinegia",
+      "conf": 0.94,
+      "note": "Continues in 24."
+    },
+    {
+      "n": 23,
+      "text": "mo a genova d(ì) xx vista",
+      "conf": 0.97,
+      "note": "Completes paler in 21."
+    },
+    {
+      "n": 24,
+      "text": "a ffirenze(?) d(ì) xx fatta",
+      "conf": 0.89,
+      "note": "Continuation of 22. Heavy doubled or retraced f."
+    },
+    {
+      "n": 25,
+      "text": "Da g(enov)a a bologna d(ì) x vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 26,
+      "text": "Da firenze a melano d(ì) x vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 27,
+      "text": "Da g(enov)a a vignone d(ì) x vista e ssi p(er) averso",
+      "conf": 0.91,
+      "note": "The initial a joins v. Also possible as avignone."
+    },
+    {
+      "n": 28,
+      "text": "Da firenze a vignone d(ì) xxx fatta e da",
+      "conf": 0.93,
+      "note": "Continues in 30. One a before the first v."
+    },
+    {
+      "n": 29,
+      "text": "Da g(enov)a a monpolieri(?) d(ì) x vista e da mon",
+      "conf": 0.87,
+      "note": "The last letters of the name are cramped. The second occurrence continues in 31."
+    },
+    {
+      "n": 30,
+      "text": "vignone a firenze d(ì) 45 fatta",
+      "conf": 0.97,
+      "note": "Continuation of 28."
+    },
+    {
+      "n": 31,
+      "text": "polieri(?) a genova jº mese la(?) fatta",
+      "conf": 0.77,
+      "note": "Completes mon in 29. Long j with a small raised circle. The group before fatta could be le."
+    },
+    {
+      "n": 32,
+      "text": "Da firenze a monpolieri(?) d(ì) 45 fatta e ssi p(er) averso",
+      "conf": 0.89,
+      "note": "The m after a has an unusually long descending stroke."
+    },
+    {
+      "n": 33,
+      "text": "Da g(enov)a a valenza d(ì) 30 vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 34,
+      "text": "Da firenze a parigi e bruggia due",
+      "conf": 0.94,
+      "note": "Continues in 36."
+    },
+    {
+      "n": 35,
+      "text": "Da g(enov)a a parigi e bruggia d(ì) x vista e",
+      "conf": 0.94,
+      "note": "Continues in 37."
+    },
+    {
+      "n": 36,
+      "text": "mesi alla fatta e ssi p(er) averso",
+      "conf": 0.96,
+      "note": "Continuation of 34."
+    },
+    {
+      "n": 37,
+      "text": "d(i) la a genova mesi due alla fatta",
+      "conf": 0.91,
+      "note": "Continuation of 35. The first group is written dla."
+    },
+    {
+      "n": 38,
+      "text": "Da firenze a londra tre fatti(?) alla fatta e ssi p(er) averso",
+      "conf": 0.79,
+      "note": "The first f group appears to read fatti, possibly fatta. No clear mesi before it."
+    },
+    {
+      "n": 39,
+      "text": "Da g(enov)a a londra 3 mesi fatta e ssi p(er) averso",
+      "conf": 0.96
+    },
+    {
+      "n": 40,
+      "text": "+ Vinegia",
+      "conf": 0.94
+    },
+    {
+      "n": 41,
+      "text": "Da g(enov)a a sibilia d(ì) xx vista e da sibilia",
+      "conf": 0.94,
+      "note": "Continues in 42."
+    },
+    {
+      "n": 42,
+      "text": "a g(enov)a d(ì) xxx vista",
+      "conf": 0.98,
+      "note": "Continuation of 41."
+    },
+    {
+      "n": 43,
+      "text": "Da v(inegi)a a melano d(ì) x vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 44,
+      "text": "Da v(inegi)a a pisa d(ì) xx fatta e ssi p(er) averso",
+      "conf": 0.96
+    },
+    {
+      "n": 45,
+      "text": "+ pisa",
+      "conf": 0.99
+    },
+    {
+      "n": 46,
+      "text": "Da v(inegi)a a luccha(?) d(ì) xx fatta e ssi p(er) averso",
+      "conf": 0.87,
+      "note": "Possibly lucha as in 11."
+    },
+    {
+      "n": 47,
+      "text": "Da pisa a perugia d(ì) 8 vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 48,
+      "text": "Da v(inegi)a a Roma d(ì) x vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 49,
+      "text": "Da pisa a siena(?) d(ì) 3 vista e ssi d(i) la",
+      "conf": 0.87,
+      "note": "The strokes after s could also read ina."
+    },
+    {
+      "n": 50,
+      "text": "Da v(inegi)a a perugia d(ì) x vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 51,
+      "text": "Da v(inegi)a a bologna d(ì) 15 fatta e da bologna",
+      "conf": 0.96,
+      "note": "Continues in 53."
+    },
+    {
+      "n": 52,
+      "text": "Da pisa a bologna d(ì) 5 vista e ssi d(i) la",
+      "conf": 0.96
+    },
+    {
+      "n": 53,
+      "text": "a vinegia d(ì) 5 vista",
+      "conf": 0.95,
+      "note": "Continuation of 51."
+    },
+    {
+      "n": 54,
+      "text": "Da pisa a melano d(ì) x vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 55,
+      "text": "Da pisa a Roma d(ì) x vista e ssi p(er) averso",
+      "conf": 0.95
+    },
+    {
+      "n": 56,
+      "text": "Da v(inegi)a a parigi e bruggia mesi due a",
+      "conf": 0.95,
+      "note": "Alla is split between 56 and 57."
+    },
+    {
+      "n": 57,
+      "text": "lla fatta e ssi p(er) averso",
+      "conf": 0.95,
+      "note": "Completes a in 56. No further writing in 58."
+    },
+    {
+      "n": 58,
+      "text": "",
+      "conf": 0.98,
+      "note": "No text / bleed-through to the right of 57."
+    },
+    {
+      "n": 59,
+      "text": "Da pisa a monpolieri(?) e vignone me",
+      "conf": 0.87,
+      "note": "Mesi is split between 59 and 61. No distinct a before vignone."
+    },
+    {
+      "n": 60,
+      "text": "Da v(inegi)a a barzalona mesi due fatta e ssi p(er) averso",
+      "conf": 0.94
+    },
+    {
+      "n": 61,
+      "text": "si uno fatta e ssi p(er) averso",
+      "conf": 0.95,
+      "note": "Completes me in 59."
+    },
+    {
+      "n": 62,
+      "text": "Da v(inegi)a a londra mesi tre fatta e ssi p(er) averso",
+      "conf": 0.96
+    },
+    {
+      "n": 63,
+      "text": "Da pisa a napoli e ghaeta d(ì) x",
+      "conf": 0.95,
+      "note": "The terminal stroke of x extends into 64. Entry continues in 66."
+    },
+    {
+      "n": 64,
+      "text": "",
+      "conf": 0.99,
+      "note": "Only the long terminal stroke of x in 63, no separate character."
+    },
+    {
+      "n": 65,
+      "text": "Da v(inegi)a ghaeta e napoli d(ì) 15 vista e ssi p(er) averso",
+      "conf": 0.9,
+      "note": "No separate a visible before ghaeta."
+    },
+    {
+      "n": 66,
+      "text": "vista e ssi p(er) averso",
+      "conf": 0.96,
+      "note": "Continuation of 63."
+    },
+    {
+      "n": 67,
+      "text": "Da v(inegi)a a vignone mesi due fatta e ssi p(er) averso",
+      "conf": 0.91,
+      "note": "The a and v are joined."
+    },
+    {
+      "n": 68,
+      "text": "Da pisa a parigi e bruggia mesi due",
+      "conf": 0.95,
+      "note": "Continues in 70."
+    },
+    {
+      "n": 69,
+      "text": "Da v(inegi)a a monpolieri(?) mesi due fatta e ssi p(er) averso",
+      "conf": 0.89
+    },
+    {
+      "n": 70,
+      "text": "fatta e ssi p(er) averso",
+      "conf": 0.96,
+      "note": "Continuation of 68."
+    },
+    {
+      "n": 71,
+      "text": "+ Napoli",
+      "conf": 0.99
+    },
+    {
+      "n": 72,
+      "text": "Da pisa a barzalona d(ì) xxx vista e ssi d(i) la",
+      "conf": 0.95
+    },
+    {
+      "n": 73,
+      "text": "Da napoli a palermo d(ì) x vista e ssi p(er) averso",
+      "conf": 0.96
+    },
+    {
+      "n": 74,
+      "text": "Da pisa a londra mesi tre alla fatta e ssi d(i) la",
+      "conf": 0.94
+    },
+    {
+      "n": 75,
+      "text": "Da napoli a Roma d(ì) 8 vista e ssi p(er) averso",
+      "conf": 0.95
+    }
+  ],
+  "page_note": "Two columns with separate sequences of exchange terms. The numbering interleaves them. The left column opens with the heading in 2 and 4, then Genova and Pisa. The right has Firenze, Vinegia and Napoli. A smaller 27 at upper right has a curved surround. Some entries occupy two lines, with the second indented.",
+  "letterforms": "The large double loop at the start of entries is D in Da. The smaller loop with a descending tail before a numeral is read d(ì). The Roman x has a loop on the right and a returning tail, sometimes drawn out across the margin. The v in vista and averso alternates between a high loop and a low zigzag. A raised a after g or v marks the abbreviated place name. Final i often drops well below the baseline."
+}

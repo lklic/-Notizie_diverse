@@ -1,0 +1,1048 @@
+{
+ "page": "015",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 32,
+  "mean_agreement": 0.95,
+  "lines_identical": 8,
+  "n_diffs": 44
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "7",
+    "fable": "7"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Folio number with a curved stroke around it.",
+    "fable": "fragment: folio number '7' enclosed in a C-shaped loop, top right corner"
+   },
+   "htr": "L",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "+ Bruggia chon barzalona",
+    "fable": "+ Bruggia chon barzalona"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.95
+   },
+   "notes": {
+    "fable": "section heading"
+   },
+   "htr": "⁊ bunggia chonbanialona",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "Chanbiasi a bruggia p(er)(?) barzalona a schudo che(?) ssi ragiona grossi 22 / quello",
+    "fable": "+ chambiasi a bruggia p(er) barzalona a schudo che ssi ragiona grossi 22 / quello"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Darkened sign before barzalona. The vowel immediately before ss could be i.",
+    "fable": "line opens with a paragraph sign (C with inner stroke); 'chessiragiona' written as one word; the slash before 'quello' may only be a pen lead-in"
+   },
+   "htr": "C hombiasi abunsaa ꝙbangalona aschudo chessiuogiona grossii re squello",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "Chanbiasi",
+     "fable": "+ chambiasi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L03_d1.jpg",
+     "astra": "Chanbiasi",
+     "fable": "+ chambiasi"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "della marchatantia(?) si ragiona grossi 24 Il francho vale d 36 q(ue)llo della me",
+    "fable": "della monecha tomba(?) si ragiona grossi 24 Il francho vale gro(ssi) 36 q(ue)llo della mone"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "First vowel after m could be e. Final me continues in L05.",
+    "fable": "'monecha': the letters read mone+c+h(with descender)+a, the same spelling as line 26 where the sense is clearly 'moneta' (perhaps 'monetha'). 'tomba' very uncertain (t-o-3 minims-b/h-a: tomba / tonuba / toniha) - a qualifier of the money, not understood. 'Il' could be 'El'. Before 36: g with raised ro/i = gro(ssi). Line end: after 'della' five minims + e ('mne'/'mone'), word continues on line 5"
+   },
+   "htr": "dellamorrhatantia siraciona cosi it Ifroinchy uale dee ⁊s ꝙelo lebone",
+   "agreement": 0.861,
+   "diffs": [
+    {
+     "astra": "marchatantia(?)",
+     "fable": "monecha tomba(?)"
+    },
+    {
+     "astra": "d",
+     "fable": "gro(ssi)"
+    },
+    {
+     "astra": "me",
+     "fable": "mone"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L04_d1.jpg",
+     "astra": "marchatantia(?)",
+     "fable": "monecha tomba(?)"
+    },
+    {
+     "file": "work/disputes/015/L04_d2.jpg",
+     "astra": "d",
+     "fable": "gro(ssi)"
+    },
+    {
+     "file": "work/disputes/015/L04_d3.jpg",
+     "astra": "me",
+     "fable": "mone"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "rchatantia quello di chanbi si ragiona p(er) parigi grossi 33 // Il grosso vale 1° d grossi(?)",
+    "fable": "[.]cha tomba(?) quello de chambi si ragiona p(er) parigi grossi 33 // Il grosso vale j° d(i) grossj(?)"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Continues me from L04. The last letters are crowded and heavily inked.",
+    "fable": "continues 'mone-' from line 4: first glyph (an r/e/t-like stroke) + 'cha', then the same unclear word 'tomba'. 'parigi' fairly clear (pariigi). Last word squeezed and smeared at the margin: d + g? + strokes 'ssj' - read 'd(i) grossj', alternatives 'den...' / 'd(enaro) sterl...'"
+   },
+   "htr": "i chotantia quello de pembi siroaona ꝓpanigi crossi ⁊3  Algrossio uolle ͦ deussy",
+   "agreement": 0.901,
+   "diffs": [
+    {
+     "astra": "rchatantia",
+     "fable": "[.]cha tomba(?)"
+    },
+    {
+     "astra": "di chanbi",
+     "fable": "de chambi"
+    },
+    {
+     "astra": "1° d",
+     "fable": "j° d(i)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L05_d1.jpg",
+     "astra": "rchatantia",
+     "fable": "[.]cha tomba(?)"
+    },
+    {
+     "file": "work/disputes/015/L05_d2.jpg",
+     "astra": "di chanbi",
+     "fable": "de chambi"
+    },
+    {
+     "file": "work/disputes/015/L05_d3.jpg",
+     "astra": "1° d",
+     "fable": "j° d(i)"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "La charicha di bruggia e lb 400 // e lb 95 di bruggia fan(n)o in barzalona q(u)intare uno",
+    "fable": "La charicha di bruggia e lb 400 // e lb 95 di bruggia fan(n)o in barzalona quintaro uno"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "large initial L. numerals 400 and 95 clear"
+   },
+   "htr": "Lachanicha abungeiar clii roo / elib̃ ꝯs abingia faño iborutilona ꝙ intara uno",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "q(u)intare",
+     "fable": "quintaro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L06_d1.jpg",
+     "astra": "q(u)intare",
+     "fable": "quintaro"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "Zafferano belingieri(?) chonperato s 40(?) lb a di spesa a mandarlo p(er) terra di ve",
+    "fable": "Zafferano belinguerj(?) chonperato s 40 lb a di spesa a mandarlo p(er) terra dj ve"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The word after Zafferano may begin bi or bo. The second figure after s has been inked over. Ve continues in L08.",
+    "fable": "large Z in margin. 'belinguerj': B-e-(odd s/o-like glyph)-l-i-n-g-u-e-r-j, could be 'berlinguerj'/'belinghierj' (saffron of Balaguer). 'lb' written lib with a 7-like suspension (libra). 's 40': the 0 is blotted. Word broken 've|ttura'"
+   },
+   "htr": "Naifforono biglingion chonperato ẜeo lib adsresa amandarlo ꝑterra dRoc",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "belingieri(?)",
+     "fable": "belinguerj(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L07_d1.jpg",
+     "astra": "belingieri(?)",
+     "fable": "belinguerj(?)"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "ttura / passaggi e altri diritti e tutte spese dal di(?) che chonperato insino ven",
+    "fable": "ttura p(er) passaggj e altrj dirittj e tutte spese dal dj che chonperato insino ven"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Completes vettura from L07. The same compact form after spesa occurs in L10. Ven continues in L09.",
+    "fable": "'p(er) passaggj': a looped p(er)-like sign fused with the p of passaggj - possibly just 'passaggj'. 'che chonperato' = ch'e chonperato. word broken 'ven|duto'"
+   },
+   "htr": "Ottura ypoiffogoi eailtii auit etutte spose dalq hechonporato dysino uun",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "/",
+     "fable": "p(er)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L08_d1.jpg",
+     "astra": "/",
+     "fable": "p(er)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "duto cholo(?) d 11 barzalonesi c(iasche)d(una)(?) libra di barzalona",
+    "fable": "duto e chalo d 11 barzalonesi e da(?) libra di barzalona"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Completes venduto from L08. A separate round mark between ch and lo may be o. The sign before libra looks like cd.",
+    "fable": "'e chalo' (could be 'e cholo'). After 'barzalonesi' a small word: c/e + looped d + long dash - 'e da', 'ed', 'e di'? uncertain. 'd' = denari sign (d with crossed flourish)"
+   },
+   "htr": "dito ccholo dyl ut bagalonesi ede libra abargoilona",
+   "agreement": 0.881,
+   "diffs": [
+    {
+     "astra": "cholo(?)",
+     "fable": "e chalo"
+    },
+    {
+     "astra": "c(iasche)d(una)(?)",
+     "fable": "e da(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L09_d1.jpg",
+     "astra": "cholo(?)",
+     "fable": "e chalo"
+    },
+    {
+     "file": "work/disputes/015/L09_d2.jpg",
+     "astra": "c(iasche)d(una)(?)",
+     "fable": "e da(?)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Pan(n)i vervi(?) o choltrai(?) an(n)o di spesa dal di(?) chonperati insino venduti in",
+    "fable": "Pan(n)j vervj o choltraj an(n)o di spesa dal dj chonperatj insino vendutj in"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The names before and after o have long descending final strokes. Read as names of cloth.",
+    "fable": "large P; cloths of Wervik or Courtrai ('choltraj' with l)"
+   },
+   "htr": "Panĩ uenui ocholticii ão asgesa dolq houpirat insino uandus qn",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "barzalona venendo p(er) terra s 65 pan(n)o e p(er) mare s 41 p(er) via di maiolicha",
+    "fable": "barzalona venendo p(er) terra s 65 pan(n)o e p(er) mare s 41 p(er) l(a) via(?) di maiolicha"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "'p(er) l via': after p(er) I see l + two minims + a ('lna'/'lvia'), no separate a for 'la'. numerals 65 and 41 checked"
+   },
+   "htr": "barricilona uenendo ꝑtoria ẜbs pome eꝓmare ẜdi ꝓuia amouolicha",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "l(a)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L11_d1.jpg",
+     "astra": "",
+     "fable": "l(a)"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "s 45 1/2 no(n) chontando sichurta / a p(er)(?) nolo(?) s 15 pan(n)o",
+    "fable": "s 45 1/2 no(n) chontando sichurta / o chomolo(?) s 15 pan(n)o"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The fraction has a vertical stroke above and below a bar. The group after the slash is tightly linked and may be a single word.",
+    "fable": "after 45 a cross-like sign with a tick = 1/2. 'o chomolo': o-c-h-o-3 minims-o/e-l-o; not understood - perhaps 'e cho(n) nolo' (cf. line 16 'e chonolo') or 'a chamelo'"
+   },
+   "htr": "Pest nõchontonss siehunta / oypinolo ẜis pomne",
+   "agreement": 0.891,
+   "diffs": [
+    {
+     "astra": "a p(er)(?) nolo(?)",
+     "fable": "o chomolo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L12_d1.jpg",
+     "astra": "a p(er)(?) nolo(?)",
+     "fable": "o chomolo(?)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "Panni di mellina(?) venendo p(er) terra an(n)o di spesa dal chonperargli(?) fino",
+    "fable": "Pan(n)j di mellina venendo p(er) terra an(n)o di spesa dal chonperarglj(?) fino"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Two adjacent tall loops in the place name. The ending before fino could also be li.",
+    "fable": "large P; 'mellina' = Malines. 'chonperar' + u/g-o-l-j: 'chonperarglj' or 'chonperaruolj'"
+   },
+   "htr": "so anni dimellina uanondo ꝓtouna anõ chyesa d ailchonpircrrgli fino",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "venduti in barzalona s 85 barzalonesi pan(n)o",
+    "fable": "vendutj in barzalona s 85 barzalonesi pan(n)o"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "ueindili mnbaregalona ẜ ẜh bauglonifi pand",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "E riso a di spesa insino charicho in mare a valenza s 6 1/2 barzalo(nesi) la charicha /",
+    "fable": "+ Riso a di spesa insino charicho in nave a valenza s 6 1/2 barzalo(ne)s(i)(?) la charicha /"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Initial resembles that in L32. Horizontal abbreviation stroke over the end of barzalo.",
+    "fable": "paragraph sign then capital R. 1/2 sign as in line 12. 'Barzalos' with flourish = barzalonesi abbreviated. final slash"
+   },
+   "htr": "C Riso adisgesa insino chaucho innane. a ualangar ẜs ⁊ baugãlo ecchorrecha",
+   "agreement": 0.963,
+   "diffs": [
+    {
+     "astra": "E",
+     "fable": "+"
+    },
+    {
+     "astra": "mare",
+     "fable": "nave"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L15_d1.jpg",
+     "astra": "E",
+     "fable": "+"
+    },
+    {
+     "file": "work/disputes/015/L15_d2.jpg",
+     "astra": "mare",
+     "fable": "nave"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "e cho nolo insino venduto a bruggia chon tutte spese salvo sichurta s 4 d 10",
+    "fable": "e chonolo insino venduto a bruggia chon tutte spese salvo sichurta s 4 d 10"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The amount appears to continue in L17.",
+    "fable": "'e chonolo' = e cho(n) nolo? (e-c-h-o-n-o-l-o). 'd 10': d with stroke, then '10' written like 'w'"
+   },
+   "htr": "echonclo insino uanduto abiuggia fentutte spefe faluo sirburta per de co",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "cho nolo",
+     "fable": "chonolo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L16_d1.jpg",
+     "astra": "cho nolo",
+     "fable": "chonolo"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "i(n)(?) 11 di grossi e a di tara(?) a usato(?) lb 6 pondo Resta(?) quelle spese a quello",
+    "fable": "i(n) 11 di grossj e a di toma(?) a resato(?) lb 6 pondo(?) resta quello spese(?) a quello"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "The opening looks like a short minim under a wavy bar before 11. Uncertain division of the letters between grossi and lb.",
+    "fable": "hardest line. 'i(n)': i with a hooked macron. 'eaditoma': e-a-d(looped)-t-o-3 minims-a = 'e a di toma'/'tara'/'toria'? 'aresato': a-r/n-e/o-s-a-t-o. 'pondo': p(looped descender)-o-n-d-o (not 'p(er) cento'?). 'resta' could be 'netta'. 'spese': long s + p with looped descender + ese ('sp(er)ese', 'si pese'?); brown spot next to it"
+   },
+   "htr": "⁊u egrossi eoiatana ausato lid̃ s pondo tasta quelle sese aquabo",
+   "agreement": 0.936,
+   "diffs": [
+    {
+     "astra": "tara(?)",
+     "fable": "toma(?)"
+    },
+    {
+     "astra": "usato(?)",
+     "fable": "resato(?)"
+    },
+    {
+     "astra": "quelle",
+     "fable": "quello"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L17_d1.jpg",
+     "astra": "tara(?)",
+     "fable": "toma(?)"
+    },
+    {
+     "file": "work/disputes/015/L17_d2.jpg",
+     "astra": "usato(?)",
+     "fable": "resato(?)"
+    },
+    {
+     "file": "work/disputes/015/L17_d3.jpg",
+     "astra": "quelle",
+     "fable": "quello"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "di valenza 1° p(er) c(ento) o ppiu",
+    "fable": "di valenza j° p(er) c° o ppiu"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'1 per cento o piu'; 'oppiu' written together"
+   },
+   "htr": "Roollane ͦ .ꝑͦ o rpui",
+   "agreement": 0.873,
+   "diffs": [
+    {
+     "astra": "1°",
+     "fable": "j°"
+    },
+    {
+     "astra": "c(ento)",
+     "fable": "c°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L18_d1.jpg",
+     "astra": "1°",
+     "fable": "j°"
+    },
+    {
+     "file": "work/disputes/015/L18_d2.jpg",
+     "astra": "c(ento)",
+     "fable": "c°"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Vendesi a bruggia riso e mandole(?) a lb(?) di starlini // e laltre speze",
+    "fable": "Vendesi a bruggia Riso e mandorle a lb di starlinj // e l altre speze"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The crossed sign after a recurs in L20 and L30 and may denote s. Speze continues in L20.",
+    "fable": "large V. 'starlinj' (the vowel looks like a; could be 'sterlinj'). word broken 'speze|rie'"
+   },
+   "htr": "U ancesi abunggie eiso emandoila ab hstarlini, claltre Ieene",
+   "agreement": 0.984,
+   "diffs": [
+    {
+     "astra": "mandole(?)",
+     "fable": "mandorle"
+    },
+    {
+     "astra": "laltre",
+     "fable": "l altre"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L19_d1.jpg",
+     "astra": "mandole(?)",
+     "fable": "mandorle"
+    },
+    {
+     "file": "work/disputes/015/L19_d2.jpg",
+     "astra": "laltre",
+     "fable": "l altre"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "rie a lb(?) di grossi",
+    "fable": "rie a lb di grossj"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Completes spezerie from L19. The unit resembles a crossed loop.",
+    "fable": "end of 'spezerie'"
+   },
+   "htr": "ne as d grossiꝰ",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "+ Maiolicha chon barzalona",
+    "fable": "+ Maiolicha chon barzalona"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.95
+   },
+   "notes": {
+    "fable": "section heading"
+   },
+   "htr": "⁊ myouoliche chonbari oilone",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "La charicha di maiolicha e lb 300 e lo q(u)int(a)r(e)(?) e lb 100 e q(ue)sti lb 100 fa a barzalona",
+    "fable": "La charicha di maiolicha e lb 300 el q(u)intar(?) e lb 100 e q(ue)ste(?) lb 100 ffa(?) a barzalona"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Contracted ending of the unit after lo.",
+    "fable": "'elqintar' with a final r-flourish (el quintar/quintale). 'e q(ue)ste': e + q with stroke and raised i + st + dash. 'ffa' could be 'e fa'"
+   },
+   "htr": "Lachauicha duncuolicha elib ⁊oo elqunn elib̃ ioo eqrstr lib ioo cfor aberugoloa",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "e lo q(u)int(a)r(e)(?)",
+     "fable": "el q(u)intar(?)"
+    },
+    {
+     "astra": "q(ue)sti",
+     "fable": "q(ue)ste(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L22_d1.jpg",
+     "astra": "e lo q(u)int(a)r(e)(?)",
+     "fable": "el q(u)intar(?)"
+    },
+    {
+     "file": "work/disputes/015/L22_d2.jpg",
+     "astra": "q(ue)sti",
+     "fable": "q(ue)ste(?)"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "q(u)intare 1° lb 1° e a vinegia lb [del: [...]] 140",
+    "fable": "quintar j° lb j° E a vinegia lb [del: ...] 140"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The deleted number is obscured by a thick horizontal stroke. The following number is clear.",
+    "fable": "'vinegia': v(lead-in + loop)-ine-gia; alternative reading 'E a roma gia'. One word heavily inked out between lb and 140 (illegible, ~4 characters)"
+   },
+   "htr": "oy uruut iͦ liliͦ eciuineqia lib tarto iRo",
+   "agreement": 0.937,
+   "diffs": [
+    {
+     "astra": "q(u)intare 1°",
+     "fable": "quintar j°"
+    },
+    {
+     "astra": "1°",
+     "fable": "j°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L23_d1.jpg",
+     "astra": "q(u)intare 1°",
+     "fable": "quintar j°"
+    },
+    {
+     "file": "work/disputes/015/L23_d2.jpg",
+     "astra": "1°",
+     "fable": "j°"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Le 100 chan(n)e di maiolicha fan(n)o a barzalona can(n)e(?) 102 e chosi vi si da le riprese(?)",
+    "fable": "Le 100 cha(n)ne di maiolicha fan(n)o a barzalona ca(n)ne(?) 102 e chosi vi si da(?) la presa(?)"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The unit before 102 begins differently from the one after 100. Small ink marks above chosi.",
+    "fable": "large L. 'cha(n)ne': chane with macron (could be read 'chome' + macron). The second measure word looks like r/c-o/a-ne with macron: 'ca(n)ne' / 'rove'? ink blot above 'chosi'. 'visida' = vi si da / usida. 'la presa' or 'la pesa' / 'la pensa'"
+   },
+   "htr": "l ẽ ioo chomer dimonolicha fom̃o abauglona com̃e ior ochosi uisida laprese",
+   "agreement": 0.961,
+   "diffs": [
+    {
+     "astra": "le riprese(?)",
+     "fable": "la presa(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L24_d1.jpg",
+     "astra": "le riprese(?)",
+     "fable": "la presa(?)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "chome a barzalona",
+    "fable": "chome a barzalona"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "chome abangalona",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "Lo marcho di maiolicha e chome q(ue)llo di barzalona / o 1ª pichola chosa piu che ne da(?) a d[...]",
+    "fable": "La monecha di maiolicha e chome q(ue)lla di barzalona / o ja pichola chosa piu chon[..]ta(?) a dan(ari)(?)"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Overlapping strokes and a flourish obscure the last few words. The last group may read a dir.",
+    "fable": "'monecha' as in line 4 (= moneta). 'ja' = j with superscript a (una). Word after 'piu': chon + e/c + tall letter with a long wavy stroke over it + a/o: 'chonta(n)ta', 'chonetta', 'choneda'? last word 'adan' + stroke"
+   },
+   "htr": "Fomcurcho amcuolicha ethome ꝙpello abcregalona /o iͦ punhola chosa pui chondba adue",
+   "agreement": 0.857,
+   "diffs": [
+    {
+     "astra": "Lo marcho",
+     "fable": "La monecha"
+    },
+    {
+     "astra": "q(ue)llo",
+     "fable": "q(ue)lla"
+    },
+    {
+     "astra": "1ª",
+     "fable": "ja"
+    },
+    {
+     "astra": "che ne da(?)",
+     "fable": "chon[..]ta(?)"
+    },
+    {
+     "astra": "d[...]",
+     "fable": "dan(ari)(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L26_d1.jpg",
+     "astra": "Lo marcho",
+     "fable": "La monecha"
+    },
+    {
+     "file": "work/disputes/015/L26_d2.jpg",
+     "astra": "q(ue)llo",
+     "fable": "q(ue)lla"
+    },
+    {
+     "file": "work/disputes/015/L26_d3.jpg",
+     "astra": "1ª",
+     "fable": "ja"
+    },
+    {
+     "file": "work/disputes/015/L26_d4.jpg",
+     "astra": "che ne da(?)",
+     "fable": "chon[..]ta(?)"
+    },
+    {
+     "file": "work/disputes/015/L26_d5.jpg",
+     "astra": "d[...]",
+     "fable": "dan(ari)(?)"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "Le robe di maiolicha paghano p(er) passaggio una volta e no(n) piu tra vitichale(?)",
+    "fable": "Le robe di maiolicha paghano p(er) passaggio una volta e no(n) piu tra vetichale(?)"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The first letter of the last word has a tall loop. Possibly vetichale.",
+    "fable": "large L. 'volta' written with b-like v. last word: tra + b/v-e-t(blotted)-i-ch-a-l-e, 'vetichale/betichale' (vectigal?) - final e blotted"
+   },
+   "htr": "Leuobe. dimaiolicha pashano ꝓpassoisgio una uolta e nõpin traditichoile",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "vitichale(?)",
+     "fable": "vetichale(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L27_d1.jpg",
+     "astra": "vitichale(?)",
+     "fable": "vetichale(?)"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "e lle lelde(?) d 5",
+    "fable": "e lla lelda d 5"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The word before d has two tall l forms, possibly leuda.",
+    "fable": "'lelda' = leuda toll"
+   },
+   "htr": "elle lelda doxs",
+   "agreement": 0.857,
+   "diffs": [
+    {
+     "astra": "lle lelde(?)",
+     "fable": "lla lelda"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L28_d1.jpg",
+     "astra": "lle lelde(?)",
+     "fable": "lla lelda"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "Cera chonperata a maiolicha q(uintal)i 15 lb 83 torna a barzalona q(uintal)i 16 lb 5",
+    "fable": "+ cera(?) chonperata a maiolicha q(uintar)i 15 lb 83 torna a barzalona q(uintar)i 16 lb 5"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The two unit signs have a short raised stroke.",
+    "fable": "paragraph sign; 'cera' or 'ciera'. q with crossed descender and raised i = quintari. numerals 15, 83, 16, 5 checked"
+   },
+   "htr": "⁊ iona chonparata, cimaiolicha ꝙ is lib d torna abarialona ꝙ ib libs",
+   "agreement": 0.963,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "+"
+    },
+    {
+     "astra": "q(uintal)i",
+     "fable": "q(uintar)i"
+    },
+    {
+     "astra": "q(uintal)i",
+     "fable": "q(uintar)i"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L29_d1.jpg",
+     "astra": "",
+     "fable": "+"
+    },
+    {
+     "file": "work/disputes/015/L29_d2.jpg",
+     "astra": "q(uintal)i",
+     "fable": "q(uintar)i"
+    },
+    {
+     "file": "work/disputes/015/L29_d3.jpg",
+     "astra": "q(uintal)i",
+     "fable": "q(uintar)i"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "a di spesa dal chonperatore(?) a charicho in mare s 1° p(er) lb(?) / insino venduta in ba",
+    "fable": "a di spesa dal chonperatore(?) a charicho in nave s j° p(er) lb / insino venduta in ba"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The word after dal might also end in are. The crossed sign after p(er) resembles that in L20. Ba continues in L31.",
+    "fable": "'chonperatore' ending unclear (-toiea / -tora / -to a). 'p(er) lb' = per lira. word broken 'ba|rzalona'"
+   },
+   "htr": "adisefa dallchonporatore achauiho Innaue pͦ ꝓd ⁊ saisino uandute Iyla",
+   "agreement": 0.962,
+   "diffs": [
+    {
+     "astra": "mare",
+     "fable": "nave"
+    },
+    {
+     "astra": "1°",
+     "fable": "j°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L30_d1.jpg",
+     "astra": "mare",
+     "fable": "nave"
+    },
+    {
+     "file": "work/disputes/015/L30_d2.jpg",
+     "astra": "1°",
+     "fable": "j°"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "rzalona d 9 p(er) ch(a)r(ich)a(?)",
+    "fable": "rzalona d 9 p(er) lira(?)"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Completes barzalona from L30. The final abbreviation has a long bar extending from ch to the last letter.",
+    "fable": "'lira' has a horizontal stroke through it (could be 'libra' / lb with suspension)"
+   },
+   "htr": "uclona de q ꝓclira",
+   "agreement": 0.773,
+   "diffs": [
+    {
+     "astra": "ch(a)r(ich)a(?)",
+     "fable": "lira(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L31_d1.jpg",
+     "astra": "ch(a)r(ich)a(?)",
+     "fable": "lira(?)"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "E vi 1° q(u)intare di lb 100 sono 117 a Raona(?) pesasi chuoia stagni(?) e simile chose",
+    "fable": "+ Evj j° quintaro di lb 100 sono 117 a Araona(?) pesasi chuoia stagni e simile chose"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The group following 117 appears to start with a and a high angular stroke. The consonants after chuoia are compressed.",
+    "fable": "paragraph sign; 'Evj' (E + v + j = evvi). Place/word after 117: a + tall A/l-like letter + raona - 'a Araona' (Aragona?), 'alraona', 'atraona'"
+   },
+   "htr": "E uoi i quitore dlil ioo sono uz abaiona pefasi chuoia stoignn ⁊ simle chose",
+   "agreement": 0.949,
+   "diffs": [
+    {
+     "astra": "E vi 1° q(u)intare",
+     "fable": "+ Evj j° quintaro"
+    },
+    {
+     "astra": "Raona(?)",
+     "fable": "Araona(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/015/L32_d1.jpg",
+     "astra": "E vi 1° q(u)intare",
+     "fable": "+ Evj j° quintaro"
+    },
+    {
+     "file": "work/disputes/015/L32_d2.jpg",
+     "astra": "Raona(?)",
+     "fable": "Araona(?)"
+    }
+   ]
+  }
+ ]
+}

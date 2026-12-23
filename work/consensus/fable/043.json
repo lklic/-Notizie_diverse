@@ -1,0 +1,705 @@
+{
+ "page": "043",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "21",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 2,
+   "text": "+ Sardignia",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 3,
+   "text": "Trasi di sardignia pionbo alchuni pellami e lani grosse assai grascia",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Trasi",
+      "Traesi"
+     ],
+     "chosen": "Trasi",
+     "why": "[R2] after the cross-shaped T come r (v-stroke + hook), a (bowl + stem), long s, i; there is no e-stroke between the a and the long s. Same in lines 28 and 32"
+    },
+    {
+     "options": [
+      "sardigna",
+      "Sardignia"
+     ],
+     "chosen": "sardignia",
+     "why": "[R1] three minims stand between the g and the final a (n + i), the scribe's -gni- spelling as in the heading of line 2; printed lower case inside the line"
+    },
+    {
+     "options": [
+      "grasia(?)",
+      "grascia(?)"
+     ],
+     "chosen": "grascia",
+     "why": "[R1] long s + two minims + a, i.e. s-c-i-a; grasia would have one minim. The word (victuals) is then itemised in line 4, so the (?) is dropped"
+    }
+   ],
+   "flag": "lani: the last letter drops below the line and is dotted, so final i (lani grosse, as pan(n)i lani in line 21)."
+  },
+  {
+   "n": 4,
+   "text": "chome formaggio charne di porcho sevo grano chavalli e altre chose",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sebo",
+      "sevo(?)"
+     ],
+     "chosen": "sevo",
+     "why": "[R1] long s + e + the tall looped letter + o. The tall looped letter is this hand's form for both b and v (nuovi 8, vino 24-26, ginovini 7), so the shape cannot decide; the word does: sevo, tallow, in a list of animal produce (Pegolotti has sevo)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Mettevisi(?) alchune spezierie e mercie minute di pochi danari /",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Mettivisi(?)",
+      "Mettensi"
+     ],
+     "chosen": "Mettevisi(?)",
+     "why": "[neither] after tt there is one hooked stroke and then four feet before the long s. Mettensi needs only three strokes in all, so it is too short; -evisi (e + u + i) or -ivisi fit. The first stroke after tt has the hook of e, and the same verb is written out Mettevisi in line 29; kept with (?) because the count is one foot longer than expected"
+    },
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "[R1] a thin slanting virgule stands after danari"
+    },
+    {
+     "options": [
+      "merce",
+      "merce"
+     ],
+     "chosen": "mercie",
+     "why": "[neither] unanimous reading corrected: after the r come two joined feet (c + i, n-shaped) and then the e with its long dash; merce would have one. Same spelling in lines 30 and 34"
+    }
+   ],
+   "flag": "Both readers have 'merce'; the ink has mercie here and in 30 and 34. danari is clear (open a after d)."
+  },
+  {
+   "n": 6,
+   "text": "+ Roma",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 7,
+   "text": "A roma chorrono ff di chamera che ssintende ff romani ginovini [del: ducati(?)]",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "fi(orini)"
+     ],
+     "chosen": "ff",
+     "why": "[R2] notation only: the scribe writes the florin sign (two crossed long strokes), not a word; kept as ff and never expanded (twice on this line)"
+    },
+    {
+     "options": [
+      "che ssintende",
+      "che s'intende"
+     ],
+     "chosen": "che ssintende",
+     "why": "[R2] two long s are written after che; the doubled initial is kept and the elision left joined, without apostrophe"
+    },
+    {
+     "options": [
+      "genovini(?)",
+      "ginovini"
+     ],
+     "chosen": "ginovini",
+     "why": "[R1] g + three plain minims (i, n) + o + tall looped v + ini; there is no c-shaped e with a tongue after the g, unlike gienova in lines 24-25"
+    }
+   ],
+   "flag": "The struck-out last word is probably ducati (both readers). The X-shaped sign before roma is the capital A, as in lines 13 and 15."
+  },
+  {
+   "n": 8,
+   "text": "ff di firenze nuovi",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "fi(orini)"
+     ],
+     "chosen": "ff",
+     "why": "[R2] notation only: the scribe writes the florin sign (two crossed long strokes), not a word; kept as ff and never expanded"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "P(er) napoli si chanbia ff j° di chamera chontro a tanti charlini e simile si cha(n)bia p(er) ghaeta //",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "fi(orini)"
+     ],
+     "chosen": "ff",
+     "why": "[R2] notation only: the scribe writes the florin sign (two crossed long strokes), not a word; kept as ff and never expanded"
+    },
+    {
+     "options": [
+      "1°",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "[R1] notation only: a long j dropping below the line with a raised ring, printed j° as on the neighbouring leaves"
+    },
+    {
+     "options": [
+      "",
+      "//"
+     ],
+     "chosen": "//",
+     "why": "[R1] two parallel virgules close the entry after ghaeta"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "P(er) melano si chanbia ff j° di chamera chontra ff di s 32 dinperiali luno",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "fi(orini)"
+     ],
+     "chosen": "ff",
+     "why": "[R2] notation only: the scribe writes the florin sign (two crossed long strokes), not a word; kept as ff and never expanded"
+    },
+    {
+     "options": [
+      "1°",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "[R1] notation only: a long j dropping below the line with a raised ring, printed j° as on the neighbouring leaves"
+    },
+    {
+     "options": [
+      "ff di",
+      "fi(orini)"
+     ],
+     "chosen": "ff di",
+     "why": "[R2] between the florin sign and the tall soldi sign stands a separate 8-shaped di ligature; the soldi sign of the hand atlas has no such loop. 'ff di s 32' = a florin of 32 soldi, the same wording as on leaf 045"
+    },
+    {
+     "options": [
+      "dinperiali(?) luno",
+      "d'inp(e)riali l'uno"
+     ],
+     "chosen": "dinperiali luno",
+     "why": "[R2] notation only: written joined, so no apostrophe; the p has no abbreviation stroke and a hooked e follows it, so the e is written, not supplied. The middle of the word is blotted but every letter is accounted for"
+    }
+   ],
+   "flag": "32: the first figure has the tail of 3 below the line, the second sits on the line."
+  },
+  {
+   "n": 11,
+   "text": "E da melano a roma p(er) lo simile",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 12,
+   "text": "P(er) firenze / siena / luccha / e perugia si chanbia ff di chamera chontro a ff di sugello /",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "fi(orini)"
+     ],
+     "chosen": "ff",
+     "why": "[R2] notation only: the scribe writes the florin sign (two crossed long strokes), not a word; kept as ff and never expanded (twice on this line)"
+    },
+    {
+     "options": [
+      "sugello(?)",
+      "sugiello"
+     ],
+     "chosen": "sugello",
+     "why": "[R2] a single hooked stroke (e) stands between the g and the double l; sugiello would need a further minim"
+    },
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "[R1] a virgule follows sugello"
+    }
+   ],
+   "flag": "luccha: four strokes before the h (u + cc)."
+  },
+  {
+   "n": 13,
+   "text": "Ariento vi si vende a legha di fine",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "X-shaped capital A followed by the majuscule-form r; a-r-i-e-n-t-o is all there."
+  },
+  {
+   "n": 14,
+   "text": "+ Napoli e ghaeta",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 15,
+   "text": "A napoli la moneta loro sono gigliato di peso che a chanbio e merchatantia",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "gigliato ends in a closed o without descender, a singular beside 'sono'; kept as written."
+  },
+  {
+   "n": 16,
+   "text": "li x sintendono ff j° e chanbiansi p(er) ogni parte oncie(?) e gigliati chontro",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "fi(orini)"
+     ],
+     "chosen": "ff",
+     "why": "[R2] notation only: the scribe writes the florin sign (two crossed long strokes), not a word; kept as ff and never expanded"
+    },
+    {
+     "options": [
+      "1°",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "[R1] notation only: a long j dropping below the line with a raised ring, printed j° as on the neighbouring leaves"
+    },
+    {
+     "options": [
+      "sintendono",
+      "s'intendono"
+     ],
+     "chosen": "sintendono",
+     "why": "[R2] notation only: written joined, no apostrophe"
+    },
+    {
+     "options": [
+      "once(?)",
+      "oncia(?)"
+     ],
+     "chosen": "oncie(?)",
+     "why": "[neither] o + four minims (n, c, i) + a blotted closed final letter with a dash leaving from its top right, which is this hand's e, not a (whose tail leaves at the baseline); oncie is the scribe's usual spelling. A second lower stroke overlies the ending, so (?) stays"
+    },
+    {
+     "options": [
+      "e",
+      "60"
+     ],
+     "chosen": "e",
+     "why": "[R2] the sign is the barred conjunction e with its entry stroke from the left, identical to the e of 'e chanbiansi' earlier in the line and unlike the 6 of line 18 (ff 6) and line 27 (106); the supposed 0 is the bowl of the first g of gigliati"
+    }
+   ],
+   "flag": "x = roman ten with a long lower tail (10 carlini = 1 florin; 60 to the oncia of ff 6, lines 17-18). The sentence runs on into line 17."
+  },
+  {
+   "n": 17,
+   "text": "a moneta di quella terra 10 charlini sono 5 tari e j° tari e 20",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "1",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "[R1] a long j with the ring attached at its top, the same sign as in lines 9, 10 and 16"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "grani e 30 tari sono unon(ci)a di ff 6",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "un o(n)ca(?)",
+      "un'onc(i)a"
+     ],
+     "chosen": "unon(ci)a",
+     "why": "[neither] written in one piece under a bar: low u + n + o + two minims + a. Read as un'oncia abbreviated; joined as written, the two minims taken as n and the bar as the missing ci. uno(n)cia is an equally possible resolution of the same strokes; the word itself is not in doubt"
+    },
+    {
+     "options": [
+      "ff",
+      "fi(orini)"
+     ],
+     "chosen": "ff",
+     "why": "[R2] notation only: the scribe writes the florin sign (two crossed long strokes), not a word; kept as ff and never expanded"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "Il chogno del grecho torna in pisa barili 7 chornuti(?) che sono botte una",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chornuti(?)",
+      "chorenti"
+     ],
+     "chosen": "chornuti(?)",
+     "why": "[R2] after the o comes a forked r, then four minims (n + u), then t and i; chorenti would have three strokes (e + n) and no forked r before them. The same word recurs in line 20. The sense (barile cornuto, a large barrel) is not confirmed from the lexicon, so (?) stays"
+    }
+   ],
+   "flag": "botte: the final vowel has a tail at the baseline like a; botta is possible (also in 24-26)."
+  },
+  {
+   "n": 20,
+   "text": "napoletana e q(ue)sti barili 7 chornuti(?) tornano in firenze barili x 1/2 fiorentini /",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chornuti(?)",
+      "chorenti"
+     ],
+     "chosen": "chornuti(?)",
+     "why": "[R2] same word and same strokes as in line 19: forked r + four minims + t + i"
+    },
+    {
+     "options": [
+      "",
+      "/"
+     ],
+     "chosen": "/",
+     "why": "[R1] a virgule closes the line"
+    }
+   ],
+   "flag": "x 1/2: the same long-tailed roman ten as in line 16, then the half sign (stroke above the bar, tick below). 7 large barrels = 10 1/2 Florentine barrels, in line with a cogno of about 10 barili."
+  },
+  {
+   "n": 21,
+   "text": "Vendevisi in tutto il regno pan(n)i lani e tele a una misura si chiama",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendevisi",
+      "Vendensi"
+     ],
+     "chosen": "Vendevisi",
+     "why": "[R2] after the d a small hooked e and then three minims (u + i) before the long s; Vendensi has two. In chanbiansi (line 16) the last minim of n runs straight into the s, so every foot here is a real minim"
+    },
+    {
+     "options": [
+      "ad",
+      "a"
+     ],
+     "chosen": "a",
+     "why": "[R1] only one tall looped letter stands between the a and the n, and it is the initial u of una; there is no d"
+    }
+   ],
+   "flag": "regno could be regnio; the minims before the o are not clear enough to decide."
+  },
+  {
+   "n": 22,
+   "text": "channa che palmi 8 torna in firenze 8/9 di chan(n)a innanzi meno che",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 23,
+   "text": "ppiu ragionali che lla chan(n)a di firenze sia palmi 9 1/2 di detti palmi",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Ragionali(?)",
+      "Ragionasi"
+     ],
+     "chosen": "ragionali",
+     "why": "[R2] the word ends in a tall looped l and an i dropping below the line; there is no long s with a separate i. Sense: ragiona + li (reckon them). The majuscule-form R inside the line is this hand's ordinary r and is printed lower case"
+    },
+    {
+     "options": [
+      "che lla",
+      "che la"
+     ],
+     "chosen": "che lla",
+     "why": "[R2] two tall loops after che; the doubled initial is kept"
+    },
+    {
+     "options": [
+      "d(e)",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "[R1] the 8-shaped di ligature, printed di throughout"
+    }
+   ],
+   "flag": "ppiu with two p-stems, completing 'innanzi meno che ppiu' from line 22."
+  },
+  {
+   "n": 24,
+   "text": "Botte una di vino di napoli tiene barili 7 dolio di gienova",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dolio",
+      "d'olio"
+     ],
+     "chosen": "dolio",
+     "why": "[R2] notation only: written joined, no apostrophe"
+    },
+    {
+     "options": [
+      "genova",
+      "Genova"
+     ],
+     "chosen": "gienova",
+     "why": "[neither] unanimous reading corrected: after the g a short i-stroke and then the c-shaped e with its tongue before the n; the scribe's gie- spelling, as in line 25"
+    }
+   ],
+   "flag": "Both readers have 'genova'; the ink has gienova."
+  },
+  {
+   "n": 25,
+   "text": "Botte una di vino di napoli tiene barili 10 di vino di gienova",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "Gienova(?)"
+     ],
+     "chosen": "gienova",
+     "why": "[R1] four strokes between the g and the o (i, e, n); the (?) is dropped, the place name lower case inside the line"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Botte una di vino di napoli tiene rove 44 i(n) 45 di valenza",
+   "conf": 0.84,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "An ink blot between the d and vino; a dotted i is visible before the tall v, so di. i(n) = i under a bar between the two figures."
+  },
+  {
+   "n": 27,
+   "text": "Libre 100 di zafferano di barletta torna in vinegia lb 106",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 28,
+   "text": "Trasi di napoli e ghaeta ogli assai nocelle chastagnie vini e saponi duri",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Trasi",
+      "Traesi"
+     ],
+     "chosen": "Trasi",
+     "why": "[R2] T + r + a + long s + i, no e between a and s (as in line 3)"
+    },
+    {
+     "options": [
+      "chastagne",
+      "chastagnie"
+     ],
+     "chosen": "chastagnie",
+     "why": "[R1] three minims (n + i) and then e after the g; the scribe's -gnie spelling"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Mettevisi in tutta puglia pan(n)i assai dogni ragione e spezierie",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dogni",
+      "d'ogni"
+     ],
+     "chosen": "dogni",
+     "why": "[R2] notation only: written joined, no apostrophe"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "mercie e armadure di melano",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "merce",
+      "merce"
+     ],
+     "chosen": "mercie",
+     "why": "[neither] unanimous reading corrected: after the r two joined feet (c + i) and then the e with its dash; merce would have one"
+    }
+   ],
+   "flag": "Both readers have 'merce'; the ink has mercie (also 5 and 34). Continuation of line 29."
+  },
+  {
+   "n": 31,
+   "text": "T",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Fragment: the detached cross-shaped initial of Trasi, line 32."
+  },
+  {
+   "n": 32,
+   "text": "rasi di chalavria vini assai / fustani / [del: formaggio] formento / formaggio /",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "rasi",
+      "raesi"
+     ],
+     "chosen": "rasi",
+     "why": "[R2] r + a + long s + i after the T of box 31; no e between a and s (as in lines 3 and 28)"
+    }
+   ],
+   "flag": "chalavria here with the low v (two minims) + r + i + a; the tall looped form is used in line 34. fustani and the struck-out formaggio are clear."
+  },
+  {
+   "n": 33,
+   "text": "charne insalata e frutte p(er) levante",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "levante",
+      "le bonte(?)"
+     ],
+     "chosen": "levante",
+     "why": "[R2] p(er) + l + e + the tall looped letter + a closed bowl followed by three feet + t + e with a long dash. Three feet after the bowl give a (bowl + stem) + n, where bonte would have only two; the tall looped letter is v or b and the word decides: salted meat and fruit for the Levant"
+    }
+   ],
+   "flag": "The stem of the a stands slightly clear of its bowl, which is why it can be taken for o."
+  },
+  {
+   "n": 34,
+   "text": "Mettesi in [...] chalavria pan(n)i e alchune mercie",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "[...]",
+      "[del: ch(?)]"
+     ],
+     "chosen": "[...]",
+     "why": "[R2] a small blotted sign (an arch, a thick stroke with a dot inside, a level base stroke) touching the descender from the line above; no letter can be made out and no clear cancelling stroke is seen"
+    },
+    {
+     "options": [
+      "chalabria",
+      "Chalavria"
+     ],
+     "chosen": "chalavria",
+     "why": "[R1] the tall looped letter here is this hand's v/b form and the shape does not decide; the same scribe writes the name with the low v two lines above (32), so v; lower case inside the line"
+    },
+    {
+     "options": [
+      "alchune",
+      "alchuna"
+     ],
+     "chosen": "alchune",
+     "why": "[R2] the final letter is the closed triangular bowl with the dash leaving from its top right, this hand's e; the a has its tail at the baseline. It agrees with the plural mercie, as alchune spezierie in line 5"
+    },
+    {
+     "options": [
+      "merce",
+      "merce"
+     ],
+     "chosen": "mercie",
+     "why": "[neither] unanimous reading corrected: r + two feet (c + i) + e with a long dash, as in lines 5 and 30"
+    }
+   ],
+   "flag": "The sign between in and chalavria is probably an abandoned false start of the place name. Both readers have 'merce'; the ink has mercie."
+  },
+  {
+   "n": 35,
+   "text": "La salma di puglia torna a maiolicha quarte(?) 3 3/4",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "quarte(?)",
+      "quart(ier)e(?)"
+     ],
+     "chosen": "quarte(?)",
+     "why": "[R2] written q-u-a-r-t and a small final loop, from which a thin hairline runs down to the left; no bar or thick abbreviation stroke of the kind the scribe uses elsewhere. Printed as written; the hairline may be an abbreviation mark (see flag)"
+    }
+   ],
+   "flag": "The measure meant is the quartiere of Majorca (Pegolotti: 100 salme of Apulian grain = 364 quartiere at Majorca, i.e. 3.64 against 3 3/4 here), so quart(ier)e is possible if the hairline is an abbreviation. maiolicha: a + m + a + i + o (rather open) + l + i + ch + a; the tall letter is l, not r. The numerator of the fraction stands beside a stain but has the same shape as the preceding 3."
+  }
+ ],
+ "hand_notes": "Leaf 043 is in the working hand of the neighbouring leaves and the habits of the hand atlas hold. Capitals: the X-shaped A opens the entries of lines 7, 13 and 15 (A roma, Ariento, A napoli) and is followed by a majuscule-form r; the cross-shaped T of Trasi (3, 28, 32) is not a heading cross and in line 32 stands detached in the margin (box 31); tailed M (Mettevisi, Mettesi); looped V (Vendevisi 21); marginal P(er) with a long looped stroke (9, 10, 12). The majuscule-form R inside the line is ordinary r (roma, romani, ragionali, ragione, rove). r = v-stroke + hook, so Trasi has r + a and no e. The tall looped letter serves as v, b and initial u (una, vino, vinegia, valenza, nuovi, ginovini, sevo, levante, chalavria 34); medial v is also written low as two minims (Vendevisi, Mettevisi, chalavria 32). Spellings by minim count: -gni- / -gnie (sardignia, chastagnie), gie- (gienova), -cie (mercie, oncie), against plain ginovini and sugello. Final e = hooked stroke or closed triangular bowl with a dash leaving from the top right (alchune, mercie, levante, oncie); final a has its tail at the baseline; final i drops below the line (lani, ppiu, ragionali). The conjunction e in its barred form with an entry stroke from the left can be mistaken for the figure 6 (line 16); the true 6 is a tall arc over a low closed bowl (ff 6, 106). x with a long lower tail = roman ten (16, 20); j° = long j with the ring attached; 1/2 = stroke above the bar and tick below; 3 has its tail below the line, 2 sits on it (32). Signs: ff for the florin; the soldi sign is a single tall s and is here preceded by the 8-shaped di ligature (ff di s 32); lb crossed; bar for the nasal (pan(n)i, chan(n)a, cha(n)bia, i(n)) and over unon(ci)a.",
+ "page_note": "Folio 21. Three sections under crossed headings: Sardignia (2-5), Roma (6-13), Napoli e ghaeta (14-35): exports and imports, coins current, exchange usages, wine and cloth measures, then Naples and Gaeta, Apulia and Calabria. One hand; corrections: a struck-out word at the end of line 7, formaggio struck out and rewritten in line 32, a blotted false start in line 34. Box 1 is the folio number, box 31 the detached initial T of line 32. Sentences run on 7-8, 16-18, 19-20, 21-23, 29-30, 32-33. ONE NOTATION, as close to the ink as possible, applied throughout where the readers differed only in notation: (1) the florin sign is printed ff and never expanded; soldi s, libbre lb; (2) 'one' written as long j with a raised ring is printed j°, never 1 or 1°; other numbers as written (x = ten, arabic figures, 1/2, 8/9, 3/4); (3) elisions and proclitics written joined stay joined, without apostrophe: sintendono, dinperiali, luno, dolio, dogni, unon(ci)a; only the doubled initial after che is divided (che ssintende, che lla); (4) abbreviations are resolved in round brackets only where a mark is written: p(er), q(ue)sti, pan(n)i, chan(n)a, cha(n)bia, i(n), unon(ci)a; letters that are written are not bracketed (dinperiali); (5) the 8-shaped ligature is printed di; (6) capitals only for the enlarged entry initials (A, T, P(er), E, Il, V, B, L, M) and the headings; inside the line everything is lower case, including place names (roma, napoli, firenze, gienova, chalavria) and words opened by the majuscule-form R (ragionali, ragione, rove); (7) virgules / and // are kept where written. Readings where neither reader is followed: Mettevisi(?) (5), oncie(?) (16), unon(ci)a (18), and three unanimous readings corrected by minim count: mercie for merce (5, 30, 34) and gienova for genova (24). Words left doubtful: Mettevisi(?) 5, the deleted ducati(?) 7, oncie(?) 16, chornuti(?) 19-20, the illegible false start [...] 34, quarte(?) 35. Checks against Pegolotti (evidence only): sevo; the Majorcan quartiere (3.64 to the Apulian salma there, 3 3/4 here); the cogno of about 10 barili. The figures of the notebook are kept as written."
+}

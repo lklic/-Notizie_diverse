@@ -1,0 +1,71 @@
+{
+  "page": "003",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "N(umer)o(?) xxij.",
+      "conf": 0.81,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": ["xxij.", "xxij"],
+          "chosen": "xxij.",
+          "why": "Two crossed x forms precede two joined minims, the second descending and hooking left. A separate dark point follows at mid-height."
+        }
+      ],
+      "flag": "The box covers only the second x. The whole heading is given here. Both readers' N(umer)o is tentative. The sign has a nearly horizontal crossbar between two uprights, a long hooked right descender and a raised o. No other capital N on this leaf confirms the expansion."
+    },
+    {
+      "n": 2,
+      "text": "q(uest)o(?) . libro . e . di . stoldo . di lionardo . frescob(aldi)(?)",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": ["q(uest)o(?)", "Q(uest)o"],
+          "chosen": "q(uest)o(?)",
+          "why": "The small bowl and right descender form a minuscule q. Its returning stroke makes the large outer arc. The extra loop below the raised o could include a u, so the division of the contraction is uncertain."
+        },
+        {
+          "options": [".", ""],
+          "chosen": ".",
+          "why": "A detached point sits below and to the right of the raised o, before the tall l of libro."
+        },
+        {
+          "options": [".", ""],
+          "chosen": ".",
+          "why": "A dark point stands clear of both the closed o of libro and the stroked e."
+        },
+        {
+          "options": [".", ""],
+          "chosen": ".",
+          "why": "A small point below the tip of the rising stroke of e is separate from that stroke and the following d."
+        },
+        {
+          "options": [".", ""],
+          "chosen": ".",
+          "why": "The point after the first di is above the left end of the s of stoldo, with clear paper between the two."
+        },
+        {
+          "options": [".", ""],
+          "chosen": ".",
+          "why": "A short, fine point lies midway up the gap between the last o of stoldo and the second di."
+        },
+        {
+          "options": [".", ""],
+          "chosen": ".",
+          "why": "A fine horizontal point after lionardo matches the one after stoldo and is detached from the crossbar of f."
+        },
+        {
+          "options": ["frescob(aldi)(?)", "fresco(baldi)"],
+          "chosen": "frescob(aldi)(?)",
+          "why": "The open curve after the f crossbar matches r in libro. Above the final o a taller left loop carries a smaller right bowl, suggesting b. Its stem is less distinct than in libro. The long trailing stroke yields no further letters."
+        }
+      ],
+      "flag": "The i of the second di runs directly into the looped l of lionardo. There is no intervening point."
+    }
+  ],
+  "hand_notes": "The r in libro and lionardo has a flat head and an open, c-shaped lower curve. The l of lionardo has a looped ascender where libro and stoldo have plain shafts. The isolated e has a long oblique upstroke. The final numeral j curves left well below the preceding i.",
+  "page_note": "Short heading above an ownership inscription. A faint curled mark around a 1 at upper right falls outside the numbered boxes. Each visible text point is transcribed as a period, spaced between words and attached at the end of the heading. Raised letters are written inline, supplied letters in parentheses. The surname's raised cluster is tentatively read as b. The lexicon supports the family name but cannot settle the shape of the abbreviation."
+}

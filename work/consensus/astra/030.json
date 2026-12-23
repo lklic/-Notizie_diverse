@@ -1,0 +1,652 @@
+{
+  "page": "030",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Valuta di pan(n)i di firenze dogni ragione e lle tinture",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e lle tinture",
+            "alla tintura"
+          ],
+          "chosen": "e lle tinture",
+          "why": "The low open hook before the two tall l loops matches the e at the end of 5. A second open hook follows ll. The last letter turns out into the rule like the e of ragione, unlike the a in tintura in 24."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Panni di lana dinghilterra di biancho",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Panni has the full run of minims here. Compare the stroke over the shorter form in 1."
+    },
+    {
+      "n": 3,
+      "text": "Fini da ff 51 i(n) 53 pan(n)o // la sechonda ragione ff 44 i(n) 46 // la terza ragione ff 36 i(n) 38 p(anno)(?)",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "The inked digit in 51 tapers to a single foot as in 31 in 5. All three ranges rise by two. At the edge after 38 a small bowl and descender sit inside a return stroke. The expansion as the unit pan(n)o is tentative."
+    },
+    {
+      "n": 4,
+      "text": "+ tintilani di lana di sa(n) matteo",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Three short descents between the t strokes, one before the tall l, then a, n and a long final i. The same wool name recurs in 18 and 22."
+    },
+    {
+      "n": 5,
+      "text": "Di peluzzo ff 31 i(n) 33 pan(n)o // fini ff 27 i(n) 29 pan(n)o // di sechonda ff 23 i(n) 25 pan(n)o e",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e",
+            ""
+          ],
+          "chosen": "e",
+          "why": "A separate open curl with a short inward hook precedes the horizontal flourish. It matches the e before di lana in 18 and links the next grade in 6."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "de terzi si fa pochi sechondo sono",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 7,
+      "text": "Chostano di cholore e sopradetti pan(n)i sechondo i cholori chome diremo ap(r)esso",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The short stroke across p is followed by a separate e and paired long s, as in the ap(r)esso exemplar on leaf 016, line 4. Both readers put e inside the expansion."
+    },
+    {
+      "n": 8,
+      "text": "1 azurro ff 8 di cholore / vogliendolo verde bruno chosta ff 10",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "A single long downstroke with a turned foot opens the aligned series. The heading crosses in 4 and 22 have a distinct transverse bar."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "1 Cilestro ff 4 vogliendolo verde bruno chosta ff 6 vogliendolo paghonazzo ff 9",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1 Celestro",
+            "+ Cilestro"
+          ],
+          "chosen": "1 Cilestro",
+          "why": "The separate pointed upright repeats 8. After the large C a single short minim runs up into l. Compare the broader open e after l and the same Ci in 25."
+        }
+      ],
+      "flag": "The last figure is a closed head with a long falling tail, 9. There is no fraction beside it."
+    },
+    {
+      "n": 10,
+      "text": "1 Sbiadato pieno ff 3 verde ff 5 paghonazzo ff 8 1/2",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "One thick head tapering down, with the horizontal lead of S starting well to its right."
+        },
+        {
+          "options": [
+            "primo",
+            "pieno"
+          ],
+          "chosen": "pieno",
+          "why": "A separate pointed i follows the p bowl. Then come the open lower hook of e and two joined minims of n before o. The r of primo would have to precede the i."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "1 Sbiadato al dritto ff 2 1/2 verde ff 4 1/2 paghonazzo ff 8",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "The isolated upright has the same wedge at the top as in 9. The next horizontal belongs to S."
+        },
+        {
+          "options": [
+            "al dritto(?)",
+            "aldiritto(?)"
+          ],
+          "chosen": "al dritto",
+          "why": "After the loop of d the shouldered r, short i and paired t strokes match ritto in scritto in 19. There is no separate minim between d and r."
+        }
+      ],
+      "flag": "The cross stroke of 4 meets the fraction bar. The strokes above and below it agree with the half after 2."
+    },
+    {
+      "n": 12,
+      "text": "1 turchino a due volte ff 2 verde ff 4 paghonazzo ff 7 1/2",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "A narrow upright, then a gap before the long crossbar of t. The two strokes are separate."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "1 turchino riforbito ff 1 1/2 verde ff 3 1/2 paghonazzo ff 6 1/2",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "The stroke has a thick head and descends below the letters just as in 8–9. No bar crosses it."
+        },
+        {
+          "options": [
+            "riforbito(?)",
+            "isforbito(?)"
+          ],
+          "chosen": "riforbito",
+          "why": "The short angled initial with an upturned stroke repeats the r between o and b in the same word. A single i leads into the tall crossed f. There is no long s as in scharlattino below."
+        }
+      ],
+      "flag": "The final open-topped 6 and the half sign are clear. As in 9 the difference from the first price is 5, despite the rule in 21."
+    },
+    {
+      "n": 14,
+      "text": "1 scharlattino sanza verzino ff 3 / chon verzino ff 5",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "There is a single unbarred stroke to the left of the separate loop and descending stem of s."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "1 chupo da ff 8 i(n) 9",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "The zoom cuts off the left margin. The full leaf shows the thin upright aligned with those in 14 and 16, well before ch."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "1 tane ff 3 e p(er) ghuado ff 2 1/2 i(n) 3",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "A heavy head narrows into a curved upright. The crossing stroke farther right belongs to the t of tane."
+        },
+        {
+          "options": [
+            "p(ro)(?)",
+            "p(er)"
+          ],
+          "chosen": "p(er)",
+          "why": "The line crosses the shaft of p from the bowl and loops back up into the following word, as in the p(er) exemplar on leaf 012, line 29. The closed head it reaches belongs to gh."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "1 gharofanato ff 3 e p(er) ghuado ff 4",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "The short, slightly curved downstroke stands free at the same offset from the ruling as in 16."
+        },
+        {
+          "options": [
+            "p(ro)(?)",
+            "p(er)"
+          ],
+          "chosen": "p(er)",
+          "why": "The cross stroke returns well to the left of the shaft, just as in 16 and the p(er) on leaf 019, line 42. The two adjoining bowls after it match the g of ghuado in 21."
+        }
+      ],
+      "flag": "The pale crossed f separates gharo from anato. The last price has the open foot and crossbar of 4."
+    },
+    {
+      "n": 18,
+      "text": "1 pan(n)o biancho lattato de fini ff 3 luno / e di lana di sa(n) matteo ff /",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "1",
+            "+"
+          ],
+          "chosen": "1",
+          "why": "One curved upright before the p, aligned with the previous ten strokes. Here the noun pan(n)o follows it directly."
+        },
+        {
+          "options": [
+            "de",
+            "di"
+          ],
+          "chosen": "de",
+          "why": "The d has a second small hooked letter on the right, with a horizontal exit to f. Compare de terzi in 6 and the shorter di before lana later in this line."
+        },
+        {
+          "options": [
+            "/",
+            "1(?)"
+          ],
+          "chosen": "/",
+          "why": "A long fine oblique falls well below the baseline at the same angle as the divider after luno. The 1 in the price in 13 is shorter and much more upright."
+        }
+      ],
+      "flag": "No amount is securely written after the second ff. The closing stroke is preserved as a slash."
+    },
+    {
+      "n": 19,
+      "text": "Chome di sopra e scritto / ogni pan(n)o derba ff 2 / e tanto piu q(u)anto",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di erba",
+            "derba"
+          ],
+          "chosen": "derba",
+          "why": "The d ends in the same small e hook as de in 18, followed immediately by the low r and looped b. There is only one vowel trace between d and r."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "chosta di ghuado che ssi fan(n)o di cilestri / azurri / di sbiadati / e turchini / e il pa",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "che ssi",
+            "chessi"
+          ],
+          "chosen": "che ssi",
+          "why": "The h returns into the small crossed e. There is a pen lift and a visible interval before the two tall parallel s strokes and short i."
+        },
+        {
+          "options": [
+            "celestri(?)",
+            "cilestri"
+          ],
+          "chosen": "cilestri",
+          "why": "The tightly joined ci has a short downstroke going straight into l. Compare the same sequence in 9 and 25 and the hooked e after l in all three."
+        },
+        {
+          "options": [
+            "isbiadati",
+            "di sbiadati"
+          ],
+          "chosen": "di sbiadati",
+          "why": "The sign before the long s has an upper and a lower bowl, matching the di before sopra in 19. An initial i alone would give a single minim."
+        }
+      ],
+      "flag": "The final pa is continued by ghonazzo in 21."
+    },
+    {
+      "n": 21,
+      "text": "ghonazzo ff 5 1/2 e tanto piu q(u)anto chosta di ghuado",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes pa in 20. The stated addition of 5 1/2 fits 10–12. The prices in 9 and 13 are each half a florin lower than this calculation."
+    },
+    {
+      "n": 22,
+      "text": "+ Stametti di sa(n) matteo",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 23,
+      "text": "Di peluzzo da ff 26 i(n) 28 // fini ff 22 i(n) 24 // sechondi ff 17 i(n) 19 // terzi ff 14 i(n) 15 //",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The last range is only one florin wide. Its first figure ends in a crossed 4 and its second in the descending hook of 5."
+    },
+    {
+      "n": 24,
+      "text": "Chosta la tintura dello scharlattino ff 2 1/2 i(n) 3 // Lazurro stametto",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "l azurro",
+            "Lazurro"
+          ],
+          "chosen": "Lazurro",
+          "why": "The large single loop of L has a long, continuous baseline stroke into a, like the initial in la libra in 36. I keep the elided article attached."
+        }
+      ],
+      "flag": "The price for Lazurro stametto starts 25."
+    },
+    {
+      "n": 25,
+      "text": "ff 3 // Cilestrino ff 2 1/4 // sbiadato ff 1 3/4 // chupo ff 5 i(n) 6",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Celestrino",
+            "Cilestrino"
+          ],
+          "chosen": "Cilestrino",
+          "why": "In the wider crop the stroke after C is a single low i curving up to l, just as in 9. The e after l has a separate downturned hook."
+        }
+      ],
+      "flag": "Both denominators have the loop and cross stroke of 4. The second numerator is a high 3 directly below and to the left of the 3 in 24."
+    },
+    {
+      "n": 26,
+      "text": "+ p(r)egi di drapperie di firenze possonsi mal dire se no(n) si vede cholocchio mal",
+      "conf": 0.93,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "In both 26 and 27 the return from p leads into a visible hooked e before g. In cholocchio two short c strokes precede h. The last group has a descending m, a closed a and a tall final l. It runs on into 27."
+    },
+    {
+      "n": 27,
+      "text": "chonsueto de(?) p(r)egi sono questi a tempo di mesi viij",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "e",
+            "di"
+          ],
+          "chosen": "de(?)",
+          "why": "Two superposed loops form d. A small dark return with a level exit toward p looks like the e in de richamati in 39. The join is inked over, so di remains possible."
+        }
+      ],
+      "flag": "After mesi the looped v matches the initial of Valuta in 1. Two short minims and a third with a long descending tail give viij."
+    },
+    {
+      "n": 28,
+      "text": "Zetani di cremusi avelutato e brochato doro questo no si puo sapere se non si vede",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "cremisi(?)",
+            "cremusi(?)"
+          ],
+          "chosen": "cremusi",
+          "why": "The hooked e leads into five downstrokes, three for m and two for u, before the looped long s. Compare the mu of chomuni in 29 and the clearer repetition in 35."
+        }
+      ],
+      "flag": "There is one tall l in avelutato. The stroke above the first no is the end of the numeral in 27. I see no separate nasal bar."
+    },
+    {
+      "n": 29,
+      "text": "[del: cholocchio(?)] q(u)antoro ve dentro ma chomuni vagliono ff 8 il braccio piu e meno secho(n)do sono",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chol ochio(?)] q(u)ant oro",
+            "cholocchio(?)] q(u)antoro"
+          ],
+          "chosen": "cholocchio(?)] q(u)antoro",
+          "why": "The initial ch, raised l and second descending h survive the cancellation. Two short feet between o and h fit cholocchio in 26, though the middle is obscured. After the looped q the cross stroke of t joins the o of oro."
+        },
+        {
+          "options": [
+            "drento",
+            "dentro"
+          ],
+          "chosen": "dentro",
+          "why": "A short e against d leads into two minims of n. A distinct short shoulder stands between the crossed t and final o, placing r there."
+        },
+        {
+          "options": [
+            "vagliono",
+            "Ragiono"
+          ],
+          "chosen": "vagliono",
+          "why": "The two loops of the initial match V in Valuta. A tall l after the descending g touches the q from questo above, and a short i follows it. Compare gli in vogliendolo in 8."
+        }
+      ],
+      "flag": "The pale run in chomuni divides into mu and a final ni with descending i. The cancellation ends before the q."
+    },
+    {
+      "n": 30,
+      "text": "Zetani verde brochato doro ff 5 1/2 i(n) 6 il braccio // e zetani nero brochato doro ff 5 il braccio",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 31,
+      "text": "Zetani chanpo chermusi avellutato di nero e biancho ff 3 1/2 il braccio",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "champo chermisi",
+            "chanpo chremusi(?)"
+          ],
+          "chosen": "chanpo chermusi",
+          "why": "After the closure of a there are two short minims before the shaft of p. After ch comes the downturned e as in verde, then the low forked r. Five descents follow before long s, as in cremusi in 28, 33 and 35."
+        }
+      ],
+      "flag": "Both l loops are visible in avellutato."
+    },
+    {
+      "n": 32,
+      "text": "Zetani nero vellutato ff 2 1/5 il braccio // e vellutato nero ff 1 2/3 il braccio",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Two high loops overlap in the first vellutato and stand apart in the second. The first denominator has the two curves and short left foot of the 1/5 in HAND.md, leaf 011, line 24. Compare the straight lower tick in 31 and the stepped 3 of 2/3 here."
+    },
+    {
+      "n": 33,
+      "text": "Velutato di cremusi piano ff 3 1/4 il braccio // e domaschino di grana ff 2 1/3 i(n) 1/2 il braccio",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "cremisi(?)",
+            "cremusi(?)"
+          ],
+          "chosen": "cremusi",
+          "why": "Between the short hooked e and the tall s there are three close minims and a further pair. The last pair makes the same u as in 35."
+        }
+      ],
+      "flag": "Only one l here. The upper end of the range has the half sign alone after i(n). The rounded o after d recurs twice in 34."
+    },
+    {
+      "n": 34,
+      "text": "Domaschino nero e verde ff 2 1/8 il braccio // e domaschino allessandrino ff 2 1/8 il braccio",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Both denominators consist of two closed loops, with no cross stroke."
+    },
+    {
+      "n": 35,
+      "text": "Zetani piano di cremusi ff 16 libra // e zetani azurro piano ff 8 libra",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "cremisi(?)",
+            "cremusi(?)"
+          ],
+          "chosen": "cremusi",
+          "why": "The e has an open lower curve and an extended exit. Five distinct descents follow it before s, with a higher pair at the end for u. Only the final i has an accent stroke."
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "text": "Zetani nero piano ff 6 1/2 la libra //",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "After the long exit of libra there is a short diagonal beside a longer one, the double separator seen in 35 and 38."
+    },
+    {
+      "n": 37,
+      "text": "T",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The box catches the marginal T belonging to the word continued in 38. Its crossbar extends to the left of the box."
+    },
+    {
+      "n": 38,
+      "text": "affetta di firenze nero ff 6 2/3 libra // e taffetta di grana di firenze ff 9 libra",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "affetta",
+            "Taffetta"
+          ],
+          "chosen": "affetta",
+          "why": "The single marginal T is assigned to 37. The text to its right starts with a and the two long f strokes, as in the second taffetta."
+        }
+      ],
+      "flag": "Read 37 and 38 together as Taffetta."
+    },
+    {
+      "n": 39,
+      "text": "La terna de richamati bianchi e libre 15 vale ff 43 i(n) 44 la pezza",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "terna(?) de richamati",
+            "terena(?) di rechamati(?)"
+          ],
+          "chosen": "terna de richamati",
+          "why": "The fork of r leads straight to two n minims, as in 40 and in torna on leaf 011, line 28. The d has an added low e hook as in 18. After r a single plain minim leads into ch, as after the large r in 40."
+        }
+      ],
+      "flag": "The numeral after libre is 15. The next price in 40 repeats the upper end of the range here."
+    },
+    {
+      "n": 40,
+      "text": "Terna di richamati vermigli ff 44 la pezza",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Terna(?)",
+            "terena(?)"
+          ],
+          "chosen": "Terna",
+          "why": "The marginal crossed T is followed by an open e, a single forked r and two minims before a. There is no further e hook as would be needed for terena. Compare 39."
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "text": "Inperiali vermigli e bianchi ff 38 i(n) 39",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The enlarged left margin shows the initial I in full. Two joined short strokes, the second extended below the line, precede the p. The unit is in 42."
+    },
+    {
+      "n": 42,
+      "text": "la pezza",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The right-hand end of the same physical line as 41, with a long finishing stroke from a."
+    }
+  ],
+  "hand_notes": "An uncrossed upright with a thick head and sometimes a curved foot repeats down the left margin in 8–18. Heading crosses have arms on both sides. A widely barred marginal T can be part of a word (37–38, 40). Compare the forked r in terna with both instances of r in riforbito. A single short i leads into l in Cilestro and Cilestrino. The e after l curves down and out. A low hook after d distinguishes de in 18 and 39 from the compact di ligature. The tall double loop of v in viij and vagliono resembles the initial of Valuta. In chanpo there are three short descents after the bowl, including the stem of a. The five descents before long s in cremusi are particularly distinct in 35. The 1 of 51 and 31 holds a bead of ink above a narrow foot. The small denominator 5 has an S curve with a leftward foot.",
+  "page_note": "One column of Florentine cloth prices and dye charges. The list of drapperie begins in 26. The prices change from braccio to libra in 35 and to pezza in 39. I use + for heading crosses and 1 throughout 8–18 for the separate upright item stroke, without adding it to the prices. I retain ff, single and double slashes and the written endpoints of ranges. I use i(n) between figures, pan(n)o, pan(n)i and fan(n)o for the nasal bar, di for the ligature and q(u) for crossed q. I use p(er) for the stroke through p before ghuado and p(r) before a written e in ap(r)esso and p(r)egi. I keep elisions joined and use the same joined form cholocchio in 26 and 29. In 20–21 pa and ghonazzo form one word. Boxes 37–38 share Taffetta and 41–42 share a line. Each letter is counted once. Decisions follow the 37 crop groups in sheet order, with R1 first and R2 second. Flags also record differences in spelling and marks that the sheet groups as agreement."
+}

@@ -1,0 +1,2670 @@
+{
+ "page": "009",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 57,
+  "mean_agreement": 0.873,
+  "lines_identical": 2,
+  "n_diffs": 163
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ del chanpo darocha(?)",
+    "fable": "+ d(e)l chanpo droccha(?)"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The vowel between d and r is very compressed, possibly drocha. Compare 5, 10–11, 18 and 22.",
+    "fable": "heading; place-name = Daroca. Glyphs d + r (wedge with hook) + o + c + cha; alt. 'daroccha' / 'd(i) roccha'"
+   },
+   "htr": "⁊ de lihempo auocha",
+   "agreement": 0.974,
+   "diffs": [
+    {
+     "astra": "darocha(?)",
+     "fable": "droccha(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L01_d1.jpg",
+     "astra": "darocha(?)",
+     "fable": "droccha(?)"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "9",
+    "fable": "9"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Folio numeral within a long curved flourish.",
+    "fable": "folio number, top right (fragment box)"
+   },
+   "htr": "7",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "Visiedo(?) / bona / arguente(?) / chorvarton(?) / chossa / rommoni(?) / lespeontes(?) / e choniza(?) / or(?)",
+    "fable": "Visedo / bonia / augiermo(?) / chorvattonj(?) / chossa / vannon / lospeomtas(?) / achoniza(?) / are(?)"
+   },
+   "conf": {
+    "astra": 0.52,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Large detached V before isiedo. The third name may read arguento. The two letters after the final slash may run on into 4.",
+    "fable": "large initial V. 'augiermo' alt. arguimo/augiarno; 'chorvattonj' alt. chorvartori; 'lospeomtas' alt. lesparomtas; 'achoniza' alt. achoriza; final 'are' may be 'ar' running on into next line ('ar|choma')"
+   },
+   "htr": "Uisideo/ boma aigiama, houiartori, hossa, ucinnoi, lespecintas, ehamia, ar",
+   "agreement": 0.745,
+   "diffs": [
+    {
+     "astra": "Visiedo(?)",
+     "fable": "Visedo"
+    },
+    {
+     "astra": "bona",
+     "fable": "bonia"
+    },
+    {
+     "astra": "arguente(?)",
+     "fable": "augiermo(?)"
+    },
+    {
+     "astra": "chorvarton(?)",
+     "fable": "chorvattonj(?)"
+    },
+    {
+     "astra": "rommoni(?)",
+     "fable": "vannon"
+    },
+    {
+     "astra": "lespeontes(?)",
+     "fable": "lospeomtas(?)"
+    },
+    {
+     "astra": "e choniza(?)",
+     "fable": "achoniza(?)"
+    },
+    {
+     "astra": "or(?)",
+     "fable": "are(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L03_d1.jpg",
+     "astra": "Visiedo(?)",
+     "fable": "Visedo"
+    },
+    {
+     "file": "work/disputes/009/L03_d2.jpg",
+     "astra": "bona",
+     "fable": "bonia"
+    },
+    {
+     "file": "work/disputes/009/L03_d3.jpg",
+     "astra": "arguente(?)",
+     "fable": "augiermo(?)"
+    },
+    {
+     "file": "work/disputes/009/L03_d4.jpg",
+     "astra": "chorvarton(?)",
+     "fable": "chorvattonj(?)"
+    },
+    {
+     "file": "work/disputes/009/L03_d5.jpg",
+     "astra": "rommoni(?)",
+     "fable": "vannon"
+    },
+    {
+     "file": "work/disputes/009/L03_d6.jpg",
+     "astra": "lespeontes(?)",
+     "fable": "lospeomtas(?)"
+    },
+    {
+     "file": "work/disputes/009/L03_d7.jpg",
+     "astra": "e choniza(?)",
+     "fable": "achoniza(?)"
+    },
+    {
+     "file": "work/disputes/009/L03_d8.jpg",
+     "astra": "or(?)",
+     "fable": "are(?)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "chonna(?) / chortes / Josa / la matta / los cholmos / panchardo(?) / nella serra del chanpo",
+    "fable": "choma / chortas(?) / Josa / Lamatta / Loscholmos / paranchorudo(?) / nella serra d(e)l chanpo"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The last name could also read panchrudo. The phrase continues in 5.",
+    "fable": "'chortas' alt. choetas/chortos; 'paranchorudo' very unsure in the middle (p-a-r-?-n-ch-?-r-u-d-o), alt. panchardo / panchrudo"
+   },
+   "htr": "honna/, choutes, Tosa, lanctta, loscholmol, parichardo, nellaseira delchompo",
+   "agreement": 0.921,
+   "diffs": [
+    {
+     "astra": "chonna(?)",
+     "fable": "choma"
+    },
+    {
+     "astra": "chortes",
+     "fable": "chortas(?)"
+    },
+    {
+     "astra": "la matta",
+     "fable": "Lamatta"
+    },
+    {
+     "astra": "los cholmos",
+     "fable": "Loscholmos"
+    },
+    {
+     "astra": "panchardo(?)",
+     "fable": "paranchorudo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L04_d1.jpg",
+     "astra": "chonna(?)",
+     "fable": "choma"
+    },
+    {
+     "file": "work/disputes/009/L04_d2.jpg",
+     "astra": "chortes",
+     "fable": "chortas(?)"
+    },
+    {
+     "file": "work/disputes/009/L04_d3.jpg",
+     "astra": "la matta",
+     "fable": "Lamatta"
+    },
+    {
+     "file": "work/disputes/009/L04_d4.jpg",
+     "astra": "los cholmos",
+     "fable": "Loscholmos"
+    },
+    {
+     "file": "work/disputes/009/L04_d5.jpg",
+     "astra": "panchardo(?)",
+     "fable": "paranchorudo(?)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "darocha(?) sono chomunali lane",
+    "fable": "droccha(?) sono chomunali lane"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Possibly di rocha. The last two letters of chomunali are joined and descend.",
+    "fable": "same place-name as line 1"
+   },
+   "htr": "diorha sono chomunol lana",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "darocha(?)",
+     "fable": "droccha(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L05_d1.jpg",
+     "astra": "darocha(?)",
+     "fable": "droccha(?)"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "Muschata(?) / delischos(?) / morol / monfort / perafetta / munes / font ditos(?) / alafonsi(?) /",
+    "fable": "Mischiatta(?) / delischos / morol / monfort / perafetta / munes(?) / font ditos / alafons /"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The two detached strokes at left appear to form an initial M. The letter following font is inked over.",
+    "fable": "initial M set out in margin"
+   },
+   "htr": "dischicita, delischos , mouol/ monr fort/ peuarfetta/ munes/ cfont Ritos ala fonsi/",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "Muschata(?)",
+     "fable": "Mischiatta(?)"
+    },
+    {
+     "astra": "alafonsi(?)",
+     "fable": "alafons"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L06_d1.jpg",
+     "astra": "Muschata(?)",
+     "fable": "Mischiatta(?)"
+    },
+    {
+     "file": "work/disputes/009/L06_d2.jpg",
+     "astra": "alafonsi(?)",
+     "fable": "alafons"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "olarfezi(?) / pelop(?) / monsa(?) / penaroggia(?) / obonj / ovenj(?) / blese(?) / mart son(?) / las chuevas(?) di",
+    "fable": "olafezi / pelop(?) / monisa / penaroggia / oboni / o venj(?) / blesa / maretson(?) / leschorras(?) d"
+   },
+   "conf": {
+    "astra": 0.57,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The ending after mart could be son or som. The last di is tight against the edge and leads into 8.",
+    "fable": "'maretson' has a long stroke between 'maret' and 'son'; final 'd' (stained) probably d(i) continuing into line 8"
+   },
+   "htr": "oloifezi / pelor / monifa /, panaroggia, oboni / o uaiui, blese, Mart son, les hourras di",
+   "agreement": 0.887,
+   "diffs": [
+    {
+     "astra": "olarfezi(?)",
+     "fable": "olafezi"
+    },
+    {
+     "astra": "monsa(?)",
+     "fable": "monisa"
+    },
+    {
+     "astra": "ovenj(?)",
+     "fable": "o venj(?)"
+    },
+    {
+     "astra": "blese(?)",
+     "fable": "blesa"
+    },
+    {
+     "astra": "mart son(?)",
+     "fable": "maretson(?)"
+    },
+    {
+     "astra": "las chuevas(?) di",
+     "fable": "leschorras(?) d"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L07_d1.jpg",
+     "astra": "olarfezi(?)",
+     "fable": "olafezi"
+    },
+    {
+     "file": "work/disputes/009/L07_d2.jpg",
+     "astra": "monsa(?)",
+     "fable": "monisa"
+    },
+    {
+     "file": "work/disputes/009/L07_d3.jpg",
+     "astra": "ovenj(?)",
+     "fable": "o venj(?)"
+    },
+    {
+     "file": "work/disputes/009/L07_d4.jpg",
+     "astra": "blese(?)",
+     "fable": "blesa"
+    },
+    {
+     "file": "work/disputes/009/L07_d5.jpg",
+     "astra": "mart son(?)",
+     "fable": "maretson(?)"
+    },
+    {
+     "file": "work/disputes/009/L07_d6.jpg",
+     "astra": "las chuevas(?) di",
+     "fable": "leschorras(?) d"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "chastiglia / montalban duno e daltro / chastello di charbes(?) / asinbruj(?) / carombla /",
+    "fable": "chastiglia / montalban dino(?) edoaltro(?) / chastello d(i) chabras / alfanbra(?) / Larombla(?) /"
+   },
+   "conf": {
+    "astra": 0.76,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The penultimate name has a tall s and a series of low joined strokes. Also possible asenbrij.",
+    "fable": "'dino edoaltro' perhaps 'd'uno e d'altro'; 'Larombla' alt. Lazombla"
+   },
+   "htr": "chastiglia / Montalbemi amo adailtro, chastello achoibes, asauliui larombla",
+   "agreement": 0.875,
+   "diffs": [
+    {
+     "astra": "duno e daltro",
+     "fable": "dino(?) edoaltro(?)"
+    },
+    {
+     "astra": "charbes(?)",
+     "fable": "chabras"
+    },
+    {
+     "astra": "asinbruj(?)",
+     "fable": "alfanbra(?)"
+    },
+    {
+     "astra": "carombla",
+     "fable": "Larombla(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L08_d1.jpg",
+     "astra": "duno e daltro",
+     "fable": "dino(?) edoaltro(?)"
+    },
+    {
+     "file": "work/disputes/009/L08_d2.jpg",
+     "astra": "charbes(?)",
+     "fable": "chabras"
+    },
+    {
+     "file": "work/disputes/009/L08_d3.jpg",
+     "astra": "asinbruj(?)",
+     "fable": "alfanbra(?)"
+    },
+    {
+     "file": "work/disputes/009/L08_d4.jpg",
+     "astra": "carombla",
+     "fable": "Larombla(?)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "parte(?) arido(?) / meschit / valda(?) choibos(?) / buengna(?) / d[...]olo / orobios / saluera(?) /",
+    "fable": "porta arudo(?) / meschit(?) / valta choibos(?) / buengina(?) / d(e)l annolo(?) / orobios / daluera(?)"
+   },
+   "conf": {
+    "astra": 0.57,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "First pair possibly porte arido. The name between buengna and orobios has a dark initial with a cross stroke.",
+    "fable": "most names uncertain; 'arudo' alt. arerdo; 'daluera' alt. dalnera"
+   },
+   "htr": "parte auuo, meschut, uoilla hoibos/ buongna,/ Arumnolo, orobios/, daluona",
+   "agreement": 0.877,
+   "diffs": [
+    {
+     "astra": "parte(?) arido(?)",
+     "fable": "porta arudo(?)"
+    },
+    {
+     "astra": "valda(?)",
+     "fable": "valta"
+    },
+    {
+     "astra": "buengna(?)",
+     "fable": "buengina(?)"
+    },
+    {
+     "astra": "d[...]olo",
+     "fable": "d(e)l annolo(?)"
+    },
+    {
+     "astra": "saluera(?) /",
+     "fable": "daluera(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L09_d1.jpg",
+     "astra": "parte(?) arido(?)",
+     "fable": "porta arudo(?)"
+    },
+    {
+     "file": "work/disputes/009/L09_d2.jpg",
+     "astra": "valda(?)",
+     "fable": "valta"
+    },
+    {
+     "file": "work/disputes/009/L09_d3.jpg",
+     "astra": "buengna(?)",
+     "fable": "buengina(?)"
+    },
+    {
+     "file": "work/disputes/009/L09_d4.jpg",
+     "astra": "d[...]olo",
+     "fable": "d(e)l annolo(?)"
+    },
+    {
+     "file": "work/disputes/009/L09_d5.jpg",
+     "astra": "saluera(?) /",
+     "fable": "daluera(?)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "tutti qu(e)sti luoghi sono maghona(?) alla serra / e parte sono nel chanpo d",
+    "fable": "tutti questi luoghi sono inaghona alla serra + E parte(?) sono nel chanpo d"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The word after sono looks like maghona. The final d continues with rocha in 11.",
+    "fable": "'inaghona' sic (= in Aragona); small cross before 'E'; final 'd' continues into line 11"
+   },
+   "htr": "tuti questi luocchi sono mighona ollaseura, eE pante ouo nelchomno d",
+   "agreement": 0.963,
+   "diffs": [
+    {
+     "astra": "maghona(?)",
+     "fable": "inaghona"
+    },
+    {
+     "astra": "/",
+     "fable": "+"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L10_d1.jpg",
+     "astra": "maghona(?)",
+     "fable": "inaghona"
+    },
+    {
+     "file": "work/disputes/009/L10_d2.jpg",
+     "astra": "/",
+     "fable": "+"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "rocha e an(n)o buone lane",
+    "fable": "roccha(?) e sono buone lane"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Continuation of 10. A bar spans the middle of anno.",
+    "fable": "continues 'd' of line 10 (d|roccha)"
+   },
+   "htr": "uorcha E om̃o buona lana",
+   "agreement": 0.933,
+   "diffs": [
+    {
+     "astra": "an(n)o",
+     "fable": "sono"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L11_d1.jpg",
+     "astra": "an(n)o",
+     "fable": "sono"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "ontes / sentet / chantalonbos(?) / latorna / tornos / valle sa(n) marti / charchomo(?) /",
+    "fable": "Fontes / Sentet / chomtalonbos(?) / Latorna / tornos / valle sa(n)marti / chorchomo(?) /"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The initial f of fontes is in box 13. The end of the last name could also be -onno.",
+    "fable": "large initial F is box 13"
+   },
+   "htr": "ontes, sentet /, homtalonbos, latorna, toruos , ualle somart, charchomo",
+   "agreement": 0.938,
+   "diffs": [
+    {
+     "astra": "ontes",
+     "fable": "Fontes"
+    },
+    {
+     "astra": "chantalonbos(?)",
+     "fable": "chomtalonbos(?)"
+    },
+    {
+     "astra": "sa(n) marti",
+     "fable": "sa(n)marti"
+    },
+    {
+     "astra": "charchomo(?)",
+     "fable": "chorchomo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L12_d1.jpg",
+     "astra": "ontes",
+     "fable": "Fontes"
+    },
+    {
+     "file": "work/disputes/009/L12_d2.jpg",
+     "astra": "chantalonbos(?)",
+     "fable": "chomtalonbos(?)"
+    },
+    {
+     "file": "work/disputes/009/L12_d3.jpg",
+     "astra": "sa(n) marti",
+     "fable": "sa(n)marti"
+    },
+    {
+     "file": "work/disputes/009/L12_d4.jpg",
+     "astra": "charchomo(?)",
+     "fable": "chorchomo(?)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "f",
+    "fable": "F"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Large looping initial of fontes, split from box 12.",
+    "fable": "fragment: large paragraph initial belonging to line 12 (Fontes)"
+   },
+   "htr": "6",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "villafrancha / ligro(?) / vello / juverella(?) / ambria(?) / torregno(?) / el pou(?) / chamin real /",
+    "fable": "villafrancha / lizo(?) / rolle(?) / Juruella(?) / andria(?) / tormagno(?) / elpoio / chameral(?) /"
+   },
+   "conf": {
+    "astra": 0.71,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "The second name has a loop below the line. The final strokes of pou look like a w.",
+    "fable": "alts: violle, Jureruella, anbria, toremagno, chamereal"
+   },
+   "htr": "uilla ficincha, lirio, uello, Iuencella, andua trrmegnio, elpoio rlamo ucal,",
+   "agreement": 0.784,
+   "diffs": [
+    {
+     "astra": "ligro(?)",
+     "fable": "lizo(?)"
+    },
+    {
+     "astra": "vello",
+     "fable": "rolle(?)"
+    },
+    {
+     "astra": "juverella(?)",
+     "fable": "Juruella(?)"
+    },
+    {
+     "astra": "ambria(?)",
+     "fable": "andria(?)"
+    },
+    {
+     "astra": "torregno(?)",
+     "fable": "tormagno(?)"
+    },
+    {
+     "astra": "el pou(?)",
+     "fable": "elpoio"
+    },
+    {
+     "astra": "chamin real",
+     "fable": "chameral(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L14_d1.jpg",
+     "astra": "ligro(?)",
+     "fable": "lizo(?)"
+    },
+    {
+     "file": "work/disputes/009/L14_d2.jpg",
+     "astra": "vello",
+     "fable": "rolle(?)"
+    },
+    {
+     "file": "work/disputes/009/L14_d3.jpg",
+     "astra": "juverella(?)",
+     "fable": "Juruella(?)"
+    },
+    {
+     "file": "work/disputes/009/L14_d4.jpg",
+     "astra": "ambria(?)",
+     "fable": "andria(?)"
+    },
+    {
+     "file": "work/disputes/009/L14_d5.jpg",
+     "astra": "torregno(?)",
+     "fable": "tormagno(?)"
+    },
+    {
+     "file": "work/disputes/009/L14_d6.jpg",
+     "astra": "el pou(?)",
+     "fable": "elpoio"
+    },
+    {
+     "file": "work/disputes/009/L14_d7.jpg",
+     "astra": "chamin real",
+     "fable": "chameral(?)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "forens(?) / clara / ghualba(?) / los chontes di val di santo(?) / sonj(?) del puerto / foruelas(?) /",
+    "fable": "formos(?) / alara(?) / ghualba(?) / Loschonteros(?) d(i) valdisorto(?) / Soni d(e)l porto / fomelas(?) /"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "The pair after val could read di sarto. The final name has a large looped f.",
+    "fable": "alts: foremos, alaria, valdesoreto, fonielas"
+   },
+   "htr": "forans, elara, shualba, loschontres a ualasarto, soui delporto, Ranolas",
+   "agreement": 0.853,
+   "diffs": [
+    {
+     "astra": "forens(?)",
+     "fable": "formos(?)"
+    },
+    {
+     "astra": "clara",
+     "fable": "alara(?)"
+    },
+    {
+     "astra": "los chontes",
+     "fable": "Loschonteros(?)"
+    },
+    {
+     "astra": "val di santo(?)",
+     "fable": "valdisorto(?)"
+    },
+    {
+     "astra": "puerto",
+     "fable": "porto"
+    },
+    {
+     "astra": "foruelas(?)",
+     "fable": "fomelas(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L15_d1.jpg",
+     "astra": "forens(?)",
+     "fable": "formos(?)"
+    },
+    {
+     "file": "work/disputes/009/L15_d2.jpg",
+     "astra": "clara",
+     "fable": "alara(?)"
+    },
+    {
+     "file": "work/disputes/009/L15_d3.jpg",
+     "astra": "los chontes",
+     "fable": "Loschonteros(?)"
+    },
+    {
+     "file": "work/disputes/009/L15_d4.jpg",
+     "astra": "val di santo(?)",
+     "fable": "valdisorto(?)"
+    },
+    {
+     "file": "work/disputes/009/L15_d5.jpg",
+     "astra": "puerto",
+     "fable": "porto"
+    },
+    {
+     "file": "work/disputes/009/L15_d6.jpg",
+     "astra": "foruelas(?)",
+     "fable": "fomelas(?)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "tustos(?) / sedala(?) / ghualebins(?) / fuset / chalpenes(?) / torabba / de lagrueres(?) / orrios(?) /",
+    "fable": "tinpoio(?) / sichala(?) / ghualebano(?) / fuset / chalpendes(?) / toralba d(e)lagioras(?) / orros(?) /"
+   },
+   "conf": {
+    "astra": 0.59,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "The first name may read tustos or tustas. The loops in torabba resemble bb or lb. The group after de is faint.",
+    "fable": "most names uncertain"
+   },
+   "htr": "tinstas, si uala,/ chualabans/ fuset / chalponas / toiaibba belgioues / omos",
+   "agreement": 0.782,
+   "diffs": [
+    {
+     "astra": "tustos(?)",
+     "fable": "tinpoio(?)"
+    },
+    {
+     "astra": "sedala(?)",
+     "fable": "sichala(?)"
+    },
+    {
+     "astra": "ghualebins(?)",
+     "fable": "ghualebano(?)"
+    },
+    {
+     "astra": "chalpenes(?)",
+     "fable": "chalpendes(?)"
+    },
+    {
+     "astra": "torabba",
+     "fable": "toralba d(e)lagioras(?)"
+    },
+    {
+     "astra": "de lagrueres(?)",
+     "fable": "orros(?)"
+    },
+    {
+     "astra": "orrios(?) /",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L16_d1.jpg",
+     "astra": "tustos(?)",
+     "fable": "tinpoio(?)"
+    },
+    {
+     "file": "work/disputes/009/L16_d2.jpg",
+     "astra": "sedala(?)",
+     "fable": "sichala(?)"
+    },
+    {
+     "file": "work/disputes/009/L16_d3.jpg",
+     "astra": "ghualebins(?)",
+     "fable": "ghualebano(?)"
+    },
+    {
+     "file": "work/disputes/009/L16_d4.jpg",
+     "astra": "chalpenes(?)",
+     "fable": "chalpendes(?)"
+    },
+    {
+     "file": "work/disputes/009/L16_d5.jpg",
+     "astra": "torabba",
+     "fable": "toralba d(e)lagioras(?)"
+    },
+    {
+     "file": "work/disputes/009/L16_d6.jpg",
+     "astra": "de lagrueres(?)",
+     "fable": "orros(?)"
+    },
+    {
+     "file": "work/disputes/009/L16_d7.jpg",
+     "astra": "orrios(?) /",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "font / palomar / chuebes(?) / burebanghana(?) / [del: l[...]ch[...]] bernet(?) riba / maiches /",
+    "fable": "font / palomare / churebes(?) / burbanghona(?) / [del: luccho] benet(?) riba / maiches(?) /"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "A heavy horizontal stroke obscures nearly all of the name before bernet riba. The fourth name may read burbanghana.",
+    "fable": "struck word looks the same as 'luccho' in line 20; alts: burbaghena, mainches"
+   },
+   "htr": "fant / palomar/ hucrebes/ buubanghana, lincheo banet aba/ M aiches",
+   "agreement": 0.935,
+   "diffs": [
+    {
+     "astra": "palomar",
+     "fable": "palomare"
+    },
+    {
+     "astra": "chuebes(?)",
+     "fable": "churebes(?)"
+    },
+    {
+     "astra": "burebanghana(?)",
+     "fable": "burbanghona(?)"
+    },
+    {
+     "astra": "l[...]ch[...]] bernet(?)",
+     "fable": "luccho] benet(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L17_d1.jpg",
+     "astra": "palomar",
+     "fable": "palomare"
+    },
+    {
+     "file": "work/disputes/009/L17_d2.jpg",
+     "astra": "chuebes(?)",
+     "fable": "churebes(?)"
+    },
+    {
+     "file": "work/disputes/009/L17_d3.jpg",
+     "astra": "burebanghana(?)",
+     "fable": "burbanghona(?)"
+    },
+    {
+     "file": "work/disputes/009/L17_d4.jpg",
+     "astra": "l[...]ch[...]] bernet(?)",
+     "fable": "luccho] benet(?)"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "+ Sono tutti luoghi dellalda(?) di darocha e sono tutte bonissime lane",
+    "fable": "+ Sono tutti luoghi dell alda d(i) daroccha(?) e sono tutte bonissima lana"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The middle group looks like dellalda or delle alda. The second d of di darocha is clear.",
+    "fable": "'alda' = aldea; closing remark of the paragraph"
+   },
+   "htr": "Hono tuti luoghi dellalda ddarocha esono tutte boniss una lance",
+   "agreement": 0.961,
+   "diffs": [
+    {
+     "astra": "dellalda(?)",
+     "fable": "dell alda"
+    },
+    {
+     "astra": "bonissime lane",
+     "fable": "bonissima lana"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L18_d1.jpg",
+     "astra": "dellalda(?)",
+     "fable": "dell alda"
+    },
+    {
+     "file": "work/disputes/009/L18_d2.jpg",
+     "astra": "bonissime lane",
+     "fable": "bonissima lana"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "+",
+    "fable": "[...]"
+   },
+   "conf": {
+    "astra": 0.76,
+    "fable": 0.3
+   },
+   "notes": {
+    "astra": "Curved X-like marginal sign before the line in box 20. It may be an initial.",
+    "fable": "fragment: marginal X-like mark / paragraph initial before line 20; not a readable word"
+   },
+   "htr": "5",
+   "agreement": 0.0,
+   "diffs": [
+    {
+     "astra": "+",
+     "fable": "[...]"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L19_d1.jpg",
+     "astra": "+",
+     "fable": "[...]"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "olalia(?) / e chutanta(?) / choladnos(?) / barchana(?) / luncho / noros / ochodos / aluema(?) / fonte",
+    "fable": "Vlalia(?) / achutanta(?) / choladinos(?) / baracchina(?) / luccho(?) / noros / ghodos / alueua(?) / fonte"
+   },
+   "conf": {
+    "astra": 0.61,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The second place may read chutonta. The last word joins fria in 21.",
+    "fable": "alts: Olalia, luncho, barachina; 'fonte' continues with 'fria' in line 21"
+   },
+   "htr": "ulalia/ ethutanta/ choaidons/ bachoma/ lucho / noros/ chodos/ aluana/ fonter",
+   "agreement": 0.892,
+   "diffs": [
+    {
+     "astra": "olalia(?)",
+     "fable": "Vlalia(?)"
+    },
+    {
+     "astra": "e chutanta(?)",
+     "fable": "achutanta(?)"
+    },
+    {
+     "astra": "choladnos(?)",
+     "fable": "choladinos(?)"
+    },
+    {
+     "astra": "barchana(?)",
+     "fable": "baracchina(?)"
+    },
+    {
+     "astra": "luncho",
+     "fable": "luccho(?)"
+    },
+    {
+     "astra": "ochodos",
+     "fable": "ghodos"
+    },
+    {
+     "astra": "aluema(?)",
+     "fable": "alueua(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L20_d1.jpg",
+     "astra": "olalia(?)",
+     "fable": "Vlalia(?)"
+    },
+    {
+     "file": "work/disputes/009/L20_d2.jpg",
+     "astra": "e chutanta(?)",
+     "fable": "achutanta(?)"
+    },
+    {
+     "file": "work/disputes/009/L20_d3.jpg",
+     "astra": "choladnos(?)",
+     "fable": "choladinos(?)"
+    },
+    {
+     "file": "work/disputes/009/L20_d4.jpg",
+     "astra": "barchana(?)",
+     "fable": "baracchina(?)"
+    },
+    {
+     "file": "work/disputes/009/L20_d5.jpg",
+     "astra": "luncho",
+     "fable": "luccho(?)"
+    },
+    {
+     "file": "work/disputes/009/L20_d6.jpg",
+     "astra": "ochodos",
+     "fable": "ghodos"
+    },
+    {
+     "file": "work/disputes/009/L20_d7.jpg",
+     "astra": "aluema(?)",
+     "fable": "alueua(?)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "fria / lecha(?) / alcholad(?) / di pena sarva(?) / sa(n) marti di valcho(n)ate(?) / Sono del chanpo",
+    "fable": "fria / Locagha(?) / alcholado(?) / dipenastara(?) / samarti d(i) valcha(n)nate(?) / Sono d(e)l chanpo"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Continuation of fonte from 20. A small raised arc is visible over cho. The last phrase continues in 22."
+   },
+   "htr": "fua/ uoegha, alcholodo / dipcastaua, somcarti didoalchõnate, dono delehempo",
+   "agreement": 0.91,
+   "diffs": [
+    {
+     "astra": "lecha(?)",
+     "fable": "Locagha(?)"
+    },
+    {
+     "astra": "alcholad(?)",
+     "fable": "alcholado(?)"
+    },
+    {
+     "astra": "",
+     "fable": "dipenastara(?) / samarti"
+    },
+    {
+     "astra": "pena sarva(?) / sa(n) marti di valcho(n)ate(?)",
+     "fable": "valcha(n)nate(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L21_d1.jpg",
+     "astra": "lecha(?)",
+     "fable": "Locagha(?)"
+    },
+    {
+     "file": "work/disputes/009/L21_d2.jpg",
+     "astra": "alcholad(?)",
+     "fable": "alcholado(?)"
+    },
+    {
+     "file": "work/disputes/009/L21_d3.jpg",
+     "astra": "",
+     "fable": "dipenastara(?) / samarti"
+    },
+    {
+     "file": "work/disputes/009/L21_d4.jpg",
+     "astra": "pena sarva(?) / sa(n) marti di valcho(n)ate(?)",
+     "fable": "valcha(n)nate(?)"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "di rocha sono tutte buone lane e anene(?) delle vantaggiate(?)",
+    "fable": "d(i) Roccha(?) sono tutte buone lane e avene(?) della vantagiate"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The faint word after e could be amene. The last word has two looped descenders.",
+    "fable": "tall R + blotted o; 'e avene' alt. 'e ancho'"
+   },
+   "htr": "a ronha sono futte buona lane Eancne della uantorssote",
+   "agreement": 0.962,
+   "diffs": [
+    {
+     "astra": "anene(?) delle",
+     "fable": "avene(?) della"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L22_d1.jpg",
+     "astra": "anene(?) delle",
+     "fable": "avene(?) della"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Burito(?) / ambel / fonte di sallo / o / de salues(?) / borgia / Sono luoghi di ribiera",
+    "fable": "Avanto(?) / ambel / fonte d(i) sallo / o / d(i) salinos(?) / borgia / Sono luoghi d(i) ribiera"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The large detached initial looks like B. The following letters could also read urto.",
+    "fable": "large initial A; 'salinos' alt. saluros/salmos"
+   },
+   "htr": "Q unto anbel fonte asallo /o, ce falucs, borgia / dono luoghi, a eioieua",
+   "agreement": 0.905,
+   "diffs": [
+    {
+     "astra": "Burito(?)",
+     "fable": "Avanto(?)"
+    },
+    {
+     "astra": "de salues(?)",
+     "fable": "d(i) salinos(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L23_d1.jpg",
+     "astra": "Burito(?)",
+     "fable": "Avanto(?)"
+    },
+    {
+     "file": "work/disputes/009/L23_d2.jpg",
+     "astra": "de salues(?)",
+     "fable": "d(i) salinos(?)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "ioe(?) p(r)esso a rrio(?) e non sono si buone chome di serra",
+    "fable": "zoe(?) p(r)esso arrio(?) e non sono si buone chome d(i) serra"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The opening looks like ioe or roe. A return stroke crosses the p of pesso.",
+    "fable": "first word glyphs 'ʌoe' + long dash (zoe/roe/noe); 'arrio' alt. arerio / 'a rio'"
+   },
+   "htr": "noe ꝑefso auio e nonsono fibuone home aseura",
+   "agreement": 0.969,
+   "diffs": [
+    {
+     "astra": "ioe(?)",
+     "fable": "zoe(?)"
+    },
+    {
+     "astra": "a rrio(?)",
+     "fable": "arrio(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L24_d1.jpg",
+     "astra": "ioe(?)",
+     "fable": "zoe(?)"
+    },
+    {
+     "file": "work/disputes/009/L24_d2.jpg",
+     "astra": "a rrio(?)",
+     "fable": "arrio(?)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Cetareas(?) / monte negre / villabella / charamone(?) / novara(?) / ghuaschonsias(?) / fonbona(?) /",
+    "fable": "Cetaras(?) / monte negre(?) / villabella / charamona(?) / navarra(?) / ghuaschonoias(?) / fonbonia(?) /"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "First name has an isolated C. There is a blot in the middle of the name after charamone.",
+    "fable": "large initial C"
+   },
+   "htr": "Cetarao, monte negie, uillabolla, houcimonie, naugia, chuashongias, fonbons,",
+   "agreement": 0.941,
+   "diffs": [
+    {
+     "astra": "Cetareas(?)",
+     "fable": "Cetaras(?)"
+    },
+    {
+     "astra": "charamone(?)",
+     "fable": "charamona(?)"
+    },
+    {
+     "astra": "novara(?)",
+     "fable": "navarra(?)"
+    },
+    {
+     "astra": "ghuaschonsias(?)",
+     "fable": "ghuaschonoias(?)"
+    },
+    {
+     "astra": "fonbona(?)",
+     "fable": "fonbonia(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L25_d1.jpg",
+     "astra": "Cetareas(?)",
+     "fable": "Cetaras(?)"
+    },
+    {
+     "file": "work/disputes/009/L25_d2.jpg",
+     "astra": "charamone(?)",
+     "fable": "charamona(?)"
+    },
+    {
+     "file": "work/disputes/009/L25_d3.jpg",
+     "astra": "novara(?)",
+     "fable": "navarra(?)"
+    },
+    {
+     "file": "work/disputes/009/L25_d4.jpg",
+     "astra": "ghuaschonsias(?)",
+     "fable": "ghuaschonoias(?)"
+    },
+    {
+     "file": "work/disputes/009/L25_d5.jpg",
+     "astra": "fonbona(?)",
+     "fable": "fonbonia(?)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "nel chanpo di chaligante(?) sono lani chomuni e no(n) molte buone",
+    "fable": "nel chanpo d(i) chalataiute(?) sono lani chomuni e no(n) molte buone"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The end of the place name is pale. The first letter of sono looks like a long s with a small attached o.",
+    "fable": "place = Calatayud; middle of the name unclear"
+   },
+   "htr": "nelihempo achaligiante sono lani chomuni ⁊ nõ molte buoue",
+   "agreement": 0.942,
+   "diffs": [
+    {
+     "astra": "chaligante(?)",
+     "fable": "chalataiute(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L26_d1.jpg",
+     "astra": "chaligante(?)",
+     "fable": "chalataiute(?)"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "Epila / oregna(?) ferara(?) / lomana(?) / vesa(?) / anadon(?) / chousa(?) / chortes /",
+    "fable": "Epula / oruzina(?)   ferrera(?) / lamana(?) /   vesa / anadon / chorsa(?) / chortes /"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "One box covers the first row of all three columns. The middle begins with ferara and the right with vesa. Two names in the middle have heavy ink.",
+    "fable": "box spans the first row of all three columns (left / middle / right separated here by triple spaces); initial E; 'ferrera' and 'lamana' blotted; alts: orzina, chonsa"
+   },
+   "htr": "⁊ pula / ougina ⁊ foitara, lonoma,  Uesa,/ a nodom, chousa chortes/",
+   "agreement": 0.879,
+   "diffs": [
+    {
+     "astra": "Epila",
+     "fable": "Epula"
+    },
+    {
+     "astra": "oregna(?) ferara(?)",
+     "fable": "oruzina(?) ferrera(?)"
+    },
+    {
+     "astra": "lomana(?)",
+     "fable": "lamana(?)"
+    },
+    {
+     "astra": "chousa(?)",
+     "fable": "chorsa(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L27_d1.jpg",
+     "astra": "Epila",
+     "fable": "Epula"
+    },
+    {
+     "file": "work/disputes/009/L27_d2.jpg",
+     "astra": "oregna(?) ferara(?)",
+     "fable": "oruzina(?) ferrera(?)"
+    },
+    {
+     "file": "work/disputes/009/L27_d3.jpg",
+     "astra": "lomana(?)",
+     "fable": "lamana(?)"
+    },
+    {
+     "file": "work/disputes/009/L27_d4.jpg",
+     "astra": "chousa(?)",
+     "fable": "chorsa(?)"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Elforman(?) / chorba /",
+    "fable": "Elformani(?) / chorba"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Left column of row 2, split across 28–30. The detached initial could also be A.",
+    "fable": "left column"
+   },
+   "htr": "E⁊ l formain, houba",
+   "agreement": 0.968,
+   "diffs": [
+    {
+     "astra": "Elforman(?)",
+     "fable": "Elformani(?)"
+    },
+    {
+     "astra": "/",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L28_d1.jpg",
+     "astra": "Elforman(?)",
+     "fable": "Elformani(?)"
+    },
+    {
+     "file": "work/disputes/009/L28_d2.jpg",
+     "astra": "/",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "merchatal(?) / chasteletes /",
+    "fable": "merchatal / chastelates(?) /"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Middle column of row 2, split across 28–30. The first name may read merchetal.",
+    "fable": "middle column"
+   },
+   "htr": "Marcheitol/ choistalates",
+   "agreement": 0.952,
+   "diffs": [
+    {
+     "astra": "chasteletes",
+     "fable": "chastelates(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L29_d1.jpg",
+     "astra": "chasteletes",
+     "fable": "chastelates(?)"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "monba / marmola(?) / alimes(?) /",
+    "fable": "monba(?) / mamola(?) / alemes(?) /"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "Right column of row 2, split across 28–30. The middle name fades toward the end.",
+    "fable": "right column; alts: morba, alcaines"
+   },
+   "htr": "Monba/ mamola,/ alames/",
+   "agreement": 0.923,
+   "diffs": [
+    {
+     "astra": "marmola(?)",
+     "fable": "mamola(?)"
+    },
+    {
+     "astra": "alimes(?)",
+     "fable": "alemes(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L30_d1.jpg",
+     "astra": "marmola(?)",
+     "fable": "mamola(?)"
+    },
+    {
+     "file": "work/disputes/009/L30_d2.jpg",
+     "astra": "alimes(?)",
+     "fable": "alemes(?)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Longras / charearina(?)",
+    "fable": "Longras / chorarna(?)"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Left column of row 3, split across 31–33. The low strokes after char are hard to separate.",
+    "fable": "left column; alt. choreorena"
+   },
+   "htr": "Longras / eiuaena",
+   "agreement": 0.824,
+   "diffs": [
+    {
+     "astra": "charearina(?)",
+     "fable": "chorarna(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L31_d1.jpg",
+     "astra": "charearina(?)",
+     "fable": "chorarna(?)"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "e Jblor(?) / lochumes(?) /",
+    "fable": "e Jdlare(?) / Losghinoes(?) /"
+   },
+   "conf": {
+    "astra": 0.54,
+    "fable": 0.35
+   },
+   "notes": {
+    "astra": "Middle column of row 3, split across 31–33. The first three forms may belong together as ejblor.",
+    "fable": "middle column; very uncertain"
+   },
+   "htr": "E Iular, lochucres/",
+   "agreement": 0.629,
+   "diffs": [
+    {
+     "astra": "Jblor(?)",
+     "fable": "Jdlare(?)"
+    },
+    {
+     "astra": "lochumes(?)",
+     "fable": "Losghinoes(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L32_d1.jpg",
+     "astra": "Jblor(?)",
+     "fable": "Jdlare(?)"
+    },
+    {
+     "file": "work/disputes/009/L32_d2.jpg",
+     "astra": "lochumes(?)",
+     "fable": "Losghinoes(?)"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "monte forte / val de nes(?) / santa",
+    "fable": "monte forte / valdenaos(?) / santa"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Right column of row 3, split across 31–33. Santa appears to continue in 36.",
+    "fable": "right column; 'santa' continues in box 36"
+   },
+   "htr": "monte fonte/ ualdenes,/ fonta",
+   "agreement": 0.909,
+   "diffs": [
+    {
+     "astra": "val de nes(?)",
+     "fable": "valdenaos(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L33_d1.jpg",
+     "astra": "val de nes(?)",
+     "fable": "valdenaos(?)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "Rodano / panicha(?)",
+    "fable": "Rodomo(?) / paniccha(?)"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Left column of row 4, split across 34–36. The name following Rodano may read pannicha.",
+    "fable": "left column"
+   },
+   "htr": "Rodomo / ponuiccha",
+   "agreement": 0.857,
+   "diffs": [
+    {
+     "astra": "Rodano",
+     "fable": "Rodomo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L34_d1.jpg",
+     "astra": "Rodano",
+     "fable": "Rodomo(?)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "Santa asa(?) di no(n)cheres(?) /",
+    "fable": "Santa asa(?) d(i) nocheres(?) /"
+   },
+   "conf": {
+    "astra": 0.59,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Middle column of row 4, split across 34–36. A short bar stands over no. The first letter of asa is heavily inked.",
+    "fable": "middle column; 'asa' may be a cross sign or abbreviated 'c(ro)sa'; tilde over 'no'"
+   },
+   "htr": "denta asa dñochares",
+   "agreement": 0.977,
+   "diffs": [
+    {
+     "astra": "no(n)cheres(?)",
+     "fable": "nocheres(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L35_d1.jpg",
+     "astra": "no(n)cheres(?)",
+     "fable": "nocheres(?)"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "meris(?) / noghares / lombrere(?) /",
+    "fable": "mens(?) / nocheras / lonlara(?) /"
+   },
+   "conf": {
+    "astra": 0.66,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Right column of row 4, split across 34–36. The opening strokes may continue santa in 33. The third name could be lombere.",
+    "fable": "right column; 'mens' follows 'santa' of box 33"
+   },
+   "htr": "mons / nochras, Loinlane/",
+   "agreement": 0.591,
+   "diffs": [
+    {
+     "astra": "meris(?)",
+     "fable": "mens(?)"
+    },
+    {
+     "astra": "noghares",
+     "fable": "nocheras"
+    },
+    {
+     "astra": "lombrere(?)",
+     "fable": "lonlara(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L36_d1.jpg",
+     "astra": "meris(?)",
+     "fable": "mens(?)"
+    },
+    {
+     "file": "work/disputes/009/L36_d2.jpg",
+     "astra": "noghares",
+     "fable": "nocheras"
+    },
+    {
+     "file": "work/disputes/009/L36_d3.jpg",
+     "astra": "lombrere(?)",
+     "fable": "lonlara(?)"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "El munistero(?) della serra",
+    "fable": "Elmunistero della serra"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Left column of row 5, split across 37–39. The first vowel after m is a series of short strokes.",
+    "fable": "left column"
+   },
+   "htr": "⁊ lmuinistoro delasorra",
+   "agreement": 0.977,
+   "diffs": [
+    {
+     "astra": "El munistero(?)",
+     "fable": "Elmunistero"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L37_d1.jpg",
+     "astra": "El munistero(?)",
+     "fable": "Elmunistero"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "Loschos(?) / mesquita /",
+    "fable": "Loschoes(?) / mesquinta(?) /"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Middle column of row 5, split across 37–39. The vowel between ch and the tall final s is open.",
+    "fable": "middle column; alts: Loschos, mesquita"
+   },
+   "htr": "Loschyis/ mesquita,",
+   "agreement": 0.941,
+   "diffs": [
+    {
+     "astra": "Loschos(?)",
+     "fable": "Loschoes(?)"
+    },
+    {
+     "astra": "mesquita",
+     "fable": "mesquinta(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L38_d1.jpg",
+     "astra": "Loschos(?)",
+     "fable": "Loschoes(?)"
+    },
+    {
+     "file": "work/disputes/009/L38_d2.jpg",
+     "astra": "mesquita",
+     "fable": "mesquinta(?)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "lo isma(?) / villa delzi(?) / villareale /",
+    "fable": "Loisma / villadozi / villareale(?) /"
+   },
+   "conf": {
+    "astra": 0.7,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Right column of row 5, split across 37–39. The first group may be a single name, loisma.",
+    "fable": "right column"
+   },
+   "htr": "loisima/ uilladolyi / ullareala/",
+   "agreement": 0.906,
+   "diffs": [
+    {
+     "astra": "lo isma(?)",
+     "fable": "Loisma"
+    },
+    {
+     "astra": "villa delzi(?)",
+     "fable": "villadozi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L39_d1.jpg",
+     "astra": "lo isma(?)",
+     "fable": "Loisma"
+    },
+    {
+     "file": "work/disputes/009/L39_d2.jpg",
+     "astra": "villa delzi(?)",
+     "fable": "villadozi"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "readings": {
+    "astra": "Morella / e davel(?)",
+    "fable": "Morella(?) / edarol(?)"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Left column of row 6, split across 40–42. The first letter after e resembles a looped d or capital s.",
+    "fable": "left column; alt. Morlla"
+   },
+   "htr": "Moella, e daul",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "e davel(?)",
+     "fable": "edarol(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L40_d1.jpg",
+     "astra": "e davel(?)",
+     "fable": "edarol(?)"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "readings": {
+    "astra": "Pera fitta / alchoberes(?) /",
+    "fable": "parafitta / elcholardo(?) /"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Middle column of row 6, split across 40–42. The ending of the second name could also be -ers.",
+    "fable": "middle column"
+   },
+   "htr": "para fitta/ elchoarres,",
+   "agreement": 0.667,
+   "diffs": [
+    {
+     "astra": "Pera fitta",
+     "fable": "parafitta"
+    },
+    {
+     "astra": "alchoberes(?)",
+     "fable": "elcholardo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L41_d1.jpg",
+     "astra": "Pera fitta",
+     "fable": "parafitta"
+    },
+    {
+     "file": "work/disputes/009/L41_d2.jpg",
+     "astra": "alchoberes(?)",
+     "fable": "elcholardo(?)"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "readings": {
+    "astra": "marmur(?) / toramilla(?) / fino guinins(?) /",
+    "fable": "mainar(?) / toranilla(?) / finogiarins(?) /"
+   },
+   "conf": {
+    "astra": 0.55,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Right column of row 6, split across 40–42. The last name has a faint beginning and a long run of minims before the final s.",
+    "fable": "right column"
+   },
+   "htr": "mamor / toucuulla, finogiarans/",
+   "agreement": 0.764,
+   "diffs": [
+    {
+     "astra": "marmur(?)",
+     "fable": "mainar(?)"
+    },
+    {
+     "astra": "toramilla(?)",
+     "fable": "toranilla(?)"
+    },
+    {
+     "astra": "fino guinins(?)",
+     "fable": "finogiarins(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L42_d1.jpg",
+     "astra": "marmur(?)",
+     "fable": "mainar(?)"
+    },
+    {
+     "file": "work/disputes/009/L42_d2.jpg",
+     "astra": "toramilla(?)",
+     "fable": "toranilla(?)"
+    },
+    {
+     "file": "work/disputes/009/L42_d3.jpg",
+     "astra": "fino guinins(?)",
+     "fable": "finogiarins(?)"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "readings": {
+    "astra": "Vistabella / alandien(?)",
+    "fable": "Vistabella / alandren(?)"
+   },
+   "conf": {
+    "astra": 0.76,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Left column of row 7, split across 43–45. The second name could also end in -ier.",
+    "fable": "left column"
+   },
+   "htr": "Uistabella, alandien",
+   "agreement": 0.944,
+   "diffs": [
+    {
+     "astra": "alandien(?)",
+     "fable": "alandren(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L43_d1.jpg",
+     "astra": "alandien(?)",
+     "fable": "alandren(?)"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "readings": {
+    "astra": "larquirola(?) / almanar(?) /",
+    "fable": "Larequirola(?) / elmanmor(?) /"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "Middle column of row 7, split across 43–45. The first name could read larquiuola.",
+    "fable": "middle column"
+   },
+   "htr": "Larrquerola, el mamar",
+   "agreement": 0.842,
+   "diffs": [
+    {
+     "astra": "larquirola(?)",
+     "fable": "Larequirola(?)"
+    },
+    {
+     "astra": "almanar(?)",
+     "fable": "elmanmor(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L44_d1.jpg",
+     "astra": "larquirola(?)",
+     "fable": "Larequirola(?)"
+    },
+    {
+     "file": "work/disputes/009/L44_d2.jpg",
+     "astra": "almanar(?)",
+     "fable": "elmanmor(?)"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "readings": {
+    "astra": "ribaleggio(?) / Santo e Jus(?) di",
+    "fable": "ribalcoggio(?) / Santo e Juro(?) d(e)"
+   },
+   "conf": {
+    "astra": 0.57,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "Right column of row 7, split across 43–45. Two small loops descend in the first name, possibly ribalegogio. The last di leads into 48.",
+    "fable": "right column; continues in box 48 ('d(e)|lla serra')"
+   },
+   "htr": "inualegoio, dainto e durs le",
+   "agreement": 0.84,
+   "diffs": [
+    {
+     "astra": "ribaleggio(?)",
+     "fable": "ribalcoggio(?)"
+    },
+    {
+     "astra": "Jus(?) di",
+     "fable": "Juro(?) d(e)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L45_d1.jpg",
+     "astra": "ribaleggio(?)",
+     "fable": "ribalcoggio(?)"
+    },
+    {
+     "file": "work/disputes/009/L45_d2.jpg",
+     "astra": "Jus(?) di",
+     "fable": "Juro(?) d(e)"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "readings": {
+    "astra": "Chosos(?) / de laodees(?)",
+    "fable": "achosos(?) / d(e)laoderes(?)"
+   },
+   "conf": {
+    "astra": 0.58,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Left column of row 8, split across 46–48. Both long letters look like s. Also possible de laodecs.",
+    "fable": "left column; same initial glyph as 'achutanta' in line 20"
+   },
+   "htr": "Chysos , delaodee f",
+   "agreement": 0.882,
+   "diffs": [
+    {
+     "astra": "Chosos(?)",
+     "fable": "achosos(?)"
+    },
+    {
+     "astra": "de laodees(?)",
+     "fable": "d(e)laoderes(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L46_d1.jpg",
+     "astra": "Chosos(?)",
+     "fable": "achosos(?)"
+    },
+    {
+     "file": "work/disputes/009/L46_d2.jpg",
+     "astra": "de laodees(?)",
+     "fable": "d(e)laoderes(?)"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "readings": {
+    "astra": "Chos(?) / mones / albes(?) /",
+    "fable": "echoes(?) / monis(?) / elbes(?) /"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "Middle column of row 8, split across 46–48. All three names end with a long s.",
+    "fable": "middle column"
+   },
+   "htr": "Chois  mones, elbes",
+   "agreement": 0.824,
+   "diffs": [
+    {
+     "astra": "Chos(?)",
+     "fable": "echoes(?)"
+    },
+    {
+     "astra": "mones",
+     "fable": "monis(?)"
+    },
+    {
+     "astra": "albes(?)",
+     "fable": "elbes(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L47_d1.jpg",
+     "astra": "Chos(?)",
+     "fable": "echoes(?)"
+    },
+    {
+     "file": "work/disputes/009/L47_d2.jpg",
+     "astra": "mones",
+     "fable": "monis(?)"
+    },
+    {
+     "file": "work/disputes/009/L47_d3.jpg",
+     "astra": "albes(?)",
+     "fable": "elbes(?)"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "readings": {
+    "astra": "llasina(?) ferarola(?)",
+    "fable": "lla serra fararola(?)"
+   },
+   "conf": {
+    "astra": 0.61,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Right column of row 8, split across 46–48. Two tall loops follow di in 45. The strokes after f are quite pale.",
+    "fable": "right column; continues box 45"
+   },
+   "htr": "lascina faraiola",
+   "agreement": 0.774,
+   "diffs": [
+    {
+     "astra": "llasina(?) ferarola(?)",
+     "fable": "lla serra fararola(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L48_d1.jpg",
+     "astra": "llasina(?) ferarola(?)",
+     "fable": "lla serra fararola(?)"
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "readings": {
+    "astra": "+ Sono in chomarcha + Sono moti(?) buoni luoghi e buone lane",
+    "fable": "+ Sono inchomarcha(?)   + Sono molti buoni luoghi e buone lane"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "One box contains two separate closing notes, the first under the left column and the second under the other two. No clear l in moti.",
+    "fable": "full-width box: left part closes the bracketed left column, right part closes the other two columns"
+   },
+   "htr": "⁊dono inchomacha. Idono aroti bnom e noghi e buone done",
+   "agreement": 0.982,
+   "diffs": [
+    {
+     "astra": "in chomarcha",
+     "fable": "inchomarcha(?)"
+    },
+    {
+     "astra": "moti(?)",
+     "fable": "molti"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L49_d1.jpg",
+     "astra": "in chomarcha",
+     "fable": "inchomarcha(?)"
+    },
+    {
+     "file": "work/disputes/009/L49_d2.jpg",
+     "astra": "moti(?)",
+     "fable": "molti"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "readings": {
+    "astra": "Jn Arussa(?) / modesos(?) / chodes / valvasil(?) / charras(?) / vues / chemeles(?) / rovilos / mazaret(?) /",
+    "fable": "Jn Ruzza(?) / modesos(?) / chodes / valvasil / chorvas(?) / vicos(?) / chermeles(?) / covilos(?) / mazaret(?) /"
+   },
+   "conf": {
+    "astra": 0.64,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "The opening may be one name. There is a second high initial after Jn. The two middle strokes of valvasil are closely joined.",
+    "fable": "opening very unsure: large initial (J/I or enlarged M) + n-like glyph + tall R; alts: Aruzza, rovilos"
+   },
+   "htr": "¶n eussa/ modesos / chodeꝭ ualuafil / Somias/ unoo / chemmolas / eo uilos / mxegont/",
+   "agreement": 0.906,
+   "diffs": [
+    {
+     "astra": "Arussa(?)",
+     "fable": "Ruzza(?)"
+    },
+    {
+     "astra": "charras(?)",
+     "fable": "chorvas(?)"
+    },
+    {
+     "astra": "vues",
+     "fable": "vicos(?)"
+    },
+    {
+     "astra": "chemeles(?)",
+     "fable": "chermeles(?)"
+    },
+    {
+     "astra": "rovilos",
+     "fable": "covilos(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L50_d1.jpg",
+     "astra": "Arussa(?)",
+     "fable": "Ruzza(?)"
+    },
+    {
+     "file": "work/disputes/009/L50_d2.jpg",
+     "astra": "charras(?)",
+     "fable": "chorvas(?)"
+    },
+    {
+     "file": "work/disputes/009/L50_d3.jpg",
+     "astra": "vues",
+     "fable": "vicos(?)"
+    },
+    {
+     "file": "work/disputes/009/L50_d4.jpg",
+     "astra": "chemeles(?)",
+     "fable": "chermeles(?)"
+    },
+    {
+     "file": "work/disputes/009/L50_d5.jpg",
+     "astra": "rovilos",
+     "fable": "covilos(?)"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "readings": {
+    "astra": "Siruoles(?) / maranso(?) / Judes / lamia / luson / anguita / larata / la riba / cortesola(?) /",
+    "fable": "siroles(?) / maramso(?) / Judres(?) / Lamia(?) / luson / anguita / larata(?) / lariba / lortusola(?)"
+   },
+   "conf": {
+    "astra": 0.76,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The opening looks like S with a horizontal stroke, as in Sono. The name after it ends in a long s and o.",
+    "fable": "alts: Laina, lortinsola"
+   },
+   "htr": "diuolas/ moraniso, didas, lama, luson / anguita, larata, lauiba, lontusola",
+   "agreement": 0.932,
+   "diffs": [
+    {
+     "astra": "Siruoles(?)",
+     "fable": "siroles(?)"
+    },
+    {
+     "astra": "maranso(?)",
+     "fable": "maramso(?)"
+    },
+    {
+     "astra": "Judes",
+     "fable": "Judres(?)"
+    },
+    {
+     "astra": "la riba",
+     "fable": "lariba"
+    },
+    {
+     "astra": "cortesola(?) /",
+     "fable": "lortusola(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L51_d1.jpg",
+     "astra": "Siruoles(?)",
+     "fable": "siroles(?)"
+    },
+    {
+     "file": "work/disputes/009/L51_d2.jpg",
+     "astra": "maranso(?)",
+     "fable": "maramso(?)"
+    },
+    {
+     "file": "work/disputes/009/L51_d3.jpg",
+     "astra": "Judes",
+     "fable": "Judres(?)"
+    },
+    {
+     "file": "work/disputes/009/L51_d4.jpg",
+     "astra": "la riba",
+     "fable": "lariba"
+    },
+    {
+     "file": "work/disputes/009/L51_d5.jpg",
+     "astra": "cortesola(?) /",
+     "fable": "lortusola(?)"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "readings": {
+    "astra": "blanch(?) / ort arnalt(?) / ribo ronda / serachosa(?) / anchalio(?) / Yruera(?) / s[...]chuares /",
+    "fable": "blanns(?) / ort(?) arnalt(?) / urbo(?) ronda / sirnaghosa(?) / archalio(?) / Jzurea(?) / sprochnoras(?) /"
+   },
+   "conf": {
+    "astra": 0.55,
+    "fable": 0.35
+   },
+   "notes": {
+    "astra": "The letter after blan has a straight descender. The two names at the right are especially difficult, with an X-like initial and several intersecting loops.",
+    "fable": "hardest line of the leaf: nearly every name uncertain"
+   },
+   "htr": "blanch, out aunalt, ubo uonda, serashosa, achalio Tnura, syesꝰnores,",
+   "agreement": 0.806,
+   "diffs": [
+    {
+     "astra": "blanch(?)",
+     "fable": "blanns(?)"
+    },
+    {
+     "astra": "ribo",
+     "fable": "urbo(?)"
+    },
+    {
+     "astra": "serachosa(?)",
+     "fable": "sirnaghosa(?)"
+    },
+    {
+     "astra": "anchalio(?)",
+     "fable": "archalio(?)"
+    },
+    {
+     "astra": "Yruera(?)",
+     "fable": "Jzurea(?)"
+    },
+    {
+     "astra": "s[...]chuares",
+     "fable": "sprochnoras(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L52_d1.jpg",
+     "astra": "blanch(?)",
+     "fable": "blanns(?)"
+    },
+    {
+     "file": "work/disputes/009/L52_d2.jpg",
+     "astra": "ribo",
+     "fable": "urbo(?)"
+    },
+    {
+     "file": "work/disputes/009/L52_d3.jpg",
+     "astra": "serachosa(?)",
+     "fable": "sirnaghosa(?)"
+    },
+    {
+     "file": "work/disputes/009/L52_d4.jpg",
+     "astra": "anchalio(?)",
+     "fable": "archalio(?)"
+    },
+    {
+     "file": "work/disputes/009/L52_d5.jpg",
+     "astra": "Yruera(?)",
+     "fable": "Jzurea(?)"
+    },
+    {
+     "file": "work/disputes/009/L52_d6.jpg",
+     "astra": "s[...]chuares",
+     "fable": "sprochnoras(?)"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "readings": {
+    "astra": "chanales / salsa chorba / chanpo rododo / utor / domados(?) / chortes / los anchos(?) /",
+    "fable": "chamalas(?) / salsa chorba / chanpo rododo(?) / utore(?) / lomades(?) / chortas(?) / losanichno(?) /"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "No clear n before the last d of rododo. The group after los may read amchos."
+   },
+   "htr": "chomalas/ salsa chorba / cheunpo iododo / utor / Rocmades / chotas/ losanchus",
+   "agreement": 0.889,
+   "diffs": [
+    {
+     "astra": "chanales",
+     "fable": "chamalas(?)"
+    },
+    {
+     "astra": "utor",
+     "fable": "utore(?)"
+    },
+    {
+     "astra": "domados(?)",
+     "fable": "lomades(?)"
+    },
+    {
+     "astra": "chortes",
+     "fable": "chortas(?)"
+    },
+    {
+     "astra": "los anchos(?)",
+     "fable": "losanichno(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L53_d1.jpg",
+     "astra": "chanales",
+     "fable": "chamalas(?)"
+    },
+    {
+     "file": "work/disputes/009/L53_d2.jpg",
+     "astra": "utor",
+     "fable": "utore(?)"
+    },
+    {
+     "file": "work/disputes/009/L53_d3.jpg",
+     "astra": "domados(?)",
+     "fable": "lomades(?)"
+    },
+    {
+     "file": "work/disputes/009/L53_d4.jpg",
+     "astra": "chortes",
+     "fable": "chortas(?)"
+    },
+    {
+     "file": "work/disputes/009/L53_d5.jpg",
+     "astra": "los anchos(?)",
+     "fable": "losanichno(?)"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "readings": {
+    "astra": "sotto dos / villareggio / salmaze(?) / padilla / tortonda / fomaro(?) mudea(?) / Sancha(?) /",
+    "fable": "Sotto dos / villareggio(?) / salnaze(?) / padella / tortonda / fornara(?) rinolda(?) / somocha(?) /"
+   },
+   "conf": {
+    "astra": 0.75,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The two groups before the last slash are pale and separated by a gap. The end may read sancho."
+   },
+   "htr": "lato coo / uillaregaio, saluaie /, padella, tortonda, fomara nuoloai./ donsho",
+   "agreement": 0.828,
+   "diffs": [
+    {
+     "astra": "salmaze(?)",
+     "fable": "salnaze(?)"
+    },
+    {
+     "astra": "padilla",
+     "fable": "padella"
+    },
+    {
+     "astra": "fomaro(?) mudea(?)",
+     "fable": "fornara(?) rinolda(?)"
+    },
+    {
+     "astra": "Sancha(?)",
+     "fable": "somocha(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L54_d1.jpg",
+     "astra": "salmaze(?)",
+     "fable": "salnaze(?)"
+    },
+    {
+     "file": "work/disputes/009/L54_d2.jpg",
+     "astra": "padilla",
+     "fable": "padella"
+    },
+    {
+     "file": "work/disputes/009/L54_d3.jpg",
+     "astra": "fomaro(?) mudea(?)",
+     "fable": "fornara(?) rinolda(?)"
+    },
+    {
+     "file": "work/disputes/009/L54_d4.jpg",
+     "astra": "Sancha(?)",
+     "fable": "somocha(?)"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "readings": {
+    "astra": "arbussuolo(?) / almular(?) del ghatto(?) / medina / achutamcho(?) / rambill(?) // Sono fine",
+    "fable": "arbussuolo / aluilare(?) d(e)l chasto(?) / medna(?) / archutancho(?) / cambill // Sono fine"
+   },
+   "conf": {
+    "astra": 0.66,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "The beginning of del is retraced. The group before the double slash has two tall final loops. The comment continues in 56.",
+    "fable": "'chasto' alt. chastro; 'medna' probably Medina with unmarked abbreviation; double slash before the remark, which continues in line 56"
+   },
+   "htr": "cribuss uolo, aliular delshoito meana, achutacho, eauilil /, Rono fine",
+   "agreement": 0.905,
+   "diffs": [
+    {
+     "astra": "almular(?)",
+     "fable": "aluilare(?)"
+    },
+    {
+     "astra": "ghatto(?)",
+     "fable": "chasto(?)"
+    },
+    {
+     "astra": "medina",
+     "fable": "medna(?)"
+    },
+    {
+     "astra": "achutamcho(?)",
+     "fable": "archutancho(?)"
+    },
+    {
+     "astra": "rambill(?)",
+     "fable": "cambill"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L55_d1.jpg",
+     "astra": "almular(?)",
+     "fable": "aluilare(?)"
+    },
+    {
+     "file": "work/disputes/009/L55_d2.jpg",
+     "astra": "ghatto(?)",
+     "fable": "chasto(?)"
+    },
+    {
+     "file": "work/disputes/009/L55_d3.jpg",
+     "astra": "medina",
+     "fable": "medna(?)"
+    },
+    {
+     "file": "work/disputes/009/L55_d4.jpg",
+     "astra": "achutamcho(?)",
+     "fable": "archutancho(?)"
+    },
+    {
+     "file": "work/disputes/009/L55_d5.jpg",
+     "astra": "rambill(?)",
+     "fable": "cambill"
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "readings": {
+    "astra": "lani e del t(e)rmine(?) da medina",
+    "fable": "Lani e d(e)l termine d(i) medna(?)"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Continuation of Sono fine in 55. A small dot occurs just after the t. The last group may also read damedina.",
+    "fable": "continues 'Sono fine' of line 55; 'd(i) medna' alt. 'da zedna'"
+   },
+   "htr": "Comi e delti umuine Aayeelua",
+   "agreement": 0.945,
+   "diffs": [
+    {
+     "astra": "da medina",
+     "fable": "d(i) medna(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L56_d1.jpg",
+     "astra": "da medina",
+     "fable": "d(i) medna(?)"
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "readings": {
+    "astra": "+ Sono tutti buoni luoghi e di(?) buone lani sono del chanpo della mancha(?) e della serra /",
+    "fable": "+ Sono tutti buoni luoghi e di(?) buona lanj sono d(e)l chanpo della roccha e della serra /"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The group before buone is small and closely joined. The ink in mancha is faint.",
+    "fable": "'e di' written as a ligatured sign; 'della roccha' = same place as line 1"
+   },
+   "htr": "⁊Bono tutz buoui luoghi rabuona lan sono delhompo delaonpa ellllasoria/",
+   "agreement": 0.956,
+   "diffs": [
+    {
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "astra": "mancha(?)",
+     "fable": "roccha"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/009/L57_d1.jpg",
+     "astra": "buone",
+     "fable": "buona"
+    },
+    {
+     "file": "work/disputes/009/L57_d2.jpg",
+     "astra": "mancha(?)",
+     "fable": "roccha"
+    }
+   ]
+  }
+ ]
+}

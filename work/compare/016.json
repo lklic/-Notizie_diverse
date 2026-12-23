@@ -1,0 +1,1443 @@
+{
+ "page": "016",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 37,
+  "mean_agreement": 0.947,
+  "lines_identical": 5,
+  "n_diffs": 75
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Maiolicha p(er) lane(?) di sina(?)",
+    "fable": "+ Maiolicha p(er) se medesima"
+   },
+   "conf": {
+    "astra": 0.64,
+    "fable": 0.93
+   },
+   "notes": {
+    "astra": "The last long stem resembles s. Possible fina or suma.",
+    "fable": "heading"
+   },
+   "htr": "t Mzaiolicha ꝑsemedesima",
+   "agreement": 0.8,
+   "diffs": [
+    {
+     "astra": "lane(?) di sina(?)",
+     "fable": "se medesima"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L01_d1.jpg",
+     "astra": "lane(?) di sina(?)",
+     "fable": "se medesima"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "Lane si fan(n)o nel isola di maiolicha pesano a sancho(?) a sancho(?) e da di tara lb 4 p(er)",
+    "fable": "Lana si fan(n)o nelisola di maiolicha pesano a sacho a sacho e da di tara lb 4 p(er)"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Repeated expression could read a soncho. The unit after p(er) is on line 3.",
+    "fable": "'fan(n)o': stroke over -no (partly merged with the descender of M from line 1); 'pesano' or 'pesanno' (minim count unclear); 'e da' has a stroke over 'da' (perhaps 'ed à' / 'e dà(nno)'); 4 = looped medieval 4"
+   },
+   "htr": "Lomna si fomo nelisola aincuolicha pefomo asanfo asamho elci detana Rs ⁊ ꝑ",
+   "agreement": 0.969,
+   "diffs": [
+    {
+     "astra": "Lane",
+     "fable": "Lana"
+    },
+    {
+     "astra": "nel isola",
+     "fable": "nelisola"
+    },
+    {
+     "astra": "sancho(?)",
+     "fable": "sacho"
+    },
+    {
+     "astra": "sancho(?)",
+     "fable": "sacho"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L02_d1.jpg",
+     "astra": "Lane",
+     "fable": "Lana"
+    },
+    {
+     "file": "work/disputes/016/L02_d2.jpg",
+     "astra": "nel isola",
+     "fable": "nelisola"
+    },
+    {
+     "file": "work/disputes/016/L02_d3.jpg",
+     "astra": "sancho(?)",
+     "fable": "sacho"
+    },
+    {
+     "file": "work/disputes/016/L02_d4.jpg",
+     "astra": "sancho(?)",
+     "fable": "sacho"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "q(ui)ntare e tosasi p(er) tutto di 25 di maggio e da q(ui)ntari 4500",
+    "fable": "q(u)intare e tosasi p(er) tutto di 15 di maggio e da q(u)intari 4500"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "continues line 2. '4500': second digit is the G-shaped 5 of this hand (same form as in '15'), not 9"
+   },
+   "htr": "quitonier etosasi ꝑtrtto q is dimaggio eda ꝙ intani ⁊hoo",
+   "agreement": 0.983,
+   "diffs": [
+    {
+     "astra": "25",
+     "fable": "15"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L03_d1.jpg",
+     "astra": "25",
+     "fable": "15"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "+ ap(re)sso i luoghi della lana",
+    "fable": "+ apresso i luoghi della lana"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.92
+   },
+   "notes": {
+    "fable": "sub-heading"
+   },
+   "htr": "⁊ apesso Iluoghi dellalana",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Andrai(?) / Chaliba(?) / e puiggi(?) puggnete(?) / questi tre luoghi sono in montagna e",
+    "fable": "Andraci / Chaliva(?) / e Puccii(?) . Puggiato(?) / questi tre luoghi sono in montagnia e"
+   },
+   "conf": {
+    "astra": 0.71,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The first two names recur in 28, with different strokes in the second. Small dot between the two parts of the third name.",
+    "fable": "place names (Andratx, Calvià, Puigpunyent?). 'Chaliva': b-shaped v, could be read 'Chaliba'; an odd a-like stroke precedes it (capital C or 'e'?). 'e puccii . puggiato': gg-ligature as in 'maggio'; alt 'pugigiato' / 'pugnato'"
+   },
+   "htr": "T ndicin / Chaliba ⁊puegi pugoiete /quest tre luoghi sono Iy montagia e",
+   "agreement": 0.904,
+   "diffs": [
+    {
+     "astra": "Andrai(?)",
+     "fable": "Andraci"
+    },
+    {
+     "astra": "Chaliba(?)",
+     "fable": "Chaliva(?)"
+    },
+    {
+     "astra": "puiggi(?) puggnete(?)",
+     "fable": "Puccii(?) . Puggiato(?)"
+    },
+    {
+     "astra": "montagna",
+     "fable": "montagnia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L05_d1.jpg",
+     "astra": "Andrai(?)",
+     "fable": "Andraci"
+    },
+    {
+     "file": "work/disputes/016/L05_d2.jpg",
+     "astra": "Chaliba(?)",
+     "fable": "Chaliva(?)"
+    },
+    {
+     "file": "work/disputes/016/L05_d3.jpg",
+     "astra": "puiggi(?) puggnete(?)",
+     "fable": "Puccii(?) . Puggiato(?)"
+    },
+    {
+     "file": "work/disputes/016/L05_d4.jpg",
+     "astra": "montagna",
+     "fable": "montagnia"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "dallato alla montagna passano a pochenza(?) e sonvi p(er)fette lani delle piu van",
+    "fable": "dallato alla montagnia passano a pochisima(?) e sonvi p(er)fette lane delle piu van"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The middle of pochenza is indistinct, possibly polenza. Final van continues on 7.",
+    "fable": "'apochisima' with final flourish, sense unclear (alt 'a pochisimo'); 'sonvi' with b-shaped v; word 'van/taggiate' split over lines 6-7"
+   },
+   "htr": "dallato alamontagia passano apochania, efoudoi ꝓ fette lani debe gun uoin",
+   "agreement": 0.931,
+   "diffs": [
+    {
+     "astra": "montagna",
+     "fable": "montagnia"
+    },
+    {
+     "astra": "pochenza(?)",
+     "fable": "pochisima(?)"
+    },
+    {
+     "astra": "lani",
+     "fable": "lane"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L06_d1.jpg",
+     "astra": "montagna",
+     "fable": "montagnia"
+    },
+    {
+     "file": "work/disputes/016/L06_d2.jpg",
+     "astra": "pochenza(?)",
+     "fable": "pochisima(?)"
+    },
+    {
+     "file": "work/disputes/016/L06_d3.jpg",
+     "astra": "lani",
+     "fable": "lane"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "taggiate del isola fa(nno)(?) quint(ar)i 1000 mille",
+    "fable": "taggiate delisola fa q(u)int(ari) 1000 mille"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues van from 6. The middle digits are inked over, with mille immediately following.",
+    "fable": "'taggiate' completes 'van-' of line 6; number given twice (1000 and in words)"
+   },
+   "htr": "taggiate de lisila fa qunty ioos mulle",
+   "agreement": 0.96,
+   "diffs": [
+    {
+     "astra": "del isola fa(nno)(?)",
+     "fable": "delisola fa"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L07_d1.jpg",
+     "astra": "del isola fa(nno)(?)",
+     "fable": "delisola fa"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "Aratea(?) / beluere(?) / manacho(?) / fan(n)o questi tre luoghi q(ui)ntari mille di lana",
+    "fable": "Aratta(?) / Belvere / Manacho / fan(n)o questi tre luoghi q(u)intari mille di lana"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The first name has an extra upright after the initial. The second may read belvere.",
+    "fable": "first name: large A + 'ratta' or 'rtata' (Artà?); 'Belvere' = Beluere; 'Manacho' fairly clear; 'fan(n)o' with macron"
+   },
+   "htr": "Eeate / belucne / monticho / cfoño quesii tra luoghi ꝙuitari mulli a oma",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "Aratea(?)",
+     "fable": "Aratta(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L08_d1.jpg",
+     "astra": "Aratea(?)",
+     "fable": "Aratta(?)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "buone ma no(n) sono p(er)fette chome quelle di sopra",
+    "fable": "buone ma no(n) sono p(er)fette chome quelle di sopra"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.92
+   },
+   "notes": {},
+   "htr": "buone Mzanĩsono ꝑfette chome quelle dsopra",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Felanice(?) / stangni(?) / poreres(?) / Canpomares(?) / alcharis(?) / montori(?) / sanseolies(?) / sines(?) /",
+    "fable": "Felanie(?) / Santagni / Poreres(?) / Lapomanes(?) / Alchaudi(?) / Montoni(?) / Sanselies(?) / Sines /"
+   },
+   "conf": {
+    "astra": 0.47,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "The large f begins left of the box. Several groups of minims and the endings of the names are difficult, especially the fourth and seventh.",
+    "fable": "list of place names, final -s written as 8-shaped round s. 'Felanie' or 'Felanice'; 'Poreres' or 'Porenes'; 'Lapomanes' (initial like the L of 'Lana'; alt 'Chapomanes' / 'Lapomares'); 'Alchaudi'; 'Montoni' or 'Montoiri'; 'Sanselies' or 'Sanseolies'; 'Sines' fairly clear"
+   },
+   "htr": "eloumne / sangni / porans/ Loipomais, alchaudi / Montoni, sanseslies / sines,",
+   "agreement": 0.882,
+   "diffs": [
+    {
+     "astra": "Felanice(?)",
+     "fable": "Felanie(?)"
+    },
+    {
+     "astra": "stangni(?)",
+     "fable": "Santagni"
+    },
+    {
+     "astra": "Canpomares(?)",
+     "fable": "Lapomanes(?)"
+    },
+    {
+     "astra": "alcharis(?)",
+     "fable": "Alchaudi(?)"
+    },
+    {
+     "astra": "montori(?)",
+     "fable": "Montoni(?)"
+    },
+    {
+     "astra": "sanseolies(?)",
+     "fable": "Sanselies(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L10_d1.jpg",
+     "astra": "Felanice(?)",
+     "fable": "Felanie(?)"
+    },
+    {
+     "file": "work/disputes/016/L10_d2.jpg",
+     "astra": "stangni(?)",
+     "fable": "Santagni"
+    },
+    {
+     "file": "work/disputes/016/L10_d3.jpg",
+     "astra": "Canpomares(?)",
+     "fable": "Lapomanes(?)"
+    },
+    {
+     "file": "work/disputes/016/L10_d4.jpg",
+     "astra": "alcharis(?)",
+     "fable": "Alchaudi(?)"
+    },
+    {
+     "file": "work/disputes/016/L10_d5.jpg",
+     "astra": "montori(?)",
+     "fable": "Montoni(?)"
+    },
+    {
+     "file": "work/disputes/016/L10_d6.jpg",
+     "astra": "sanseolies(?)",
+     "fable": "Sanselies(?)"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Sa(n)(?) giovan(n)i di sineo(?) / perra(?) / santa margherita / muro / Lapolla(?) / Incha /",
+    "fable": "Sa(n) Giovan(n)i de Sineo(?) / Petra / Santa Margherita / Muro / Lapolla / Incha(?) /"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The group after di could also be read fineo. Perra possibly petra, Lapolla possibly Lapobla.",
+    "fable": "place names continue. 'Sa giovani' with macron; 'desineo'; 'Petra' could be 'Perra'; 'Lapolla' (La Pobla); last name 'Jncha' with an extra initial hook"
+   },
+   "htr": "sa gieuom̃s defireo / peria, sonta marehe nita, miro, Eopolla / equehar",
+   "agreement": 0.975,
+   "diffs": [
+    {
+     "astra": "di",
+     "fable": "de"
+    },
+    {
+     "astra": "perra(?)",
+     "fable": "Petra"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L11_d1.jpg",
+     "astra": "di",
+     "fable": "de"
+    },
+    {
+     "file": "work/disputes/016/L11_d2.jpg",
+     "astra": "perra(?)",
+     "fable": "Petra"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Sono tutti q(ue)sti luoghi in piano e chomunemente sono grosse e chariche",
+    "fable": "Sono tutti q(ue)sti luoghi in piano e chomunemente sono grosse e chariche"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'inpiano' written together; last word 'chariche' (continues 'di terra' on line 13)"
+   },
+   "htr": "dono tutt qesti luoghi inpiano ẽchomune manto sono grossie ⁊chomche",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "di terra le lani vi se ne trae(?) / fannsi da quintari dumila cinq(ue)cento(?) di",
+    "fable": "di terra . le lane visimetrae(?) / fannosi da q(u)intari dumila ma p(ar)imente(?) di"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "The letters between lani and the slash run together. The hundreds after dumila appear contracted, possibly cinq(ue)cento.",
+    "fable": "'visimetrae' read letter by letter, sense unclear (vi si met...?); after 'dumila' a word 'mo/ma' + p with per/par-flourish + 'imente': 'ma p(ar)imente'? alternatives 'magiormente', 'mezanamente'"
+   },
+   "htr": "hteria le oni uisanetiae, tauisi daꝗuitari dmila anoyxacinto d",
+   "agreement": 0.818,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "."
+    },
+    {
+     "astra": "lani vi se ne trae(?)",
+     "fable": "lane visimetrae(?)"
+    },
+    {
+     "astra": "fannsi",
+     "fable": "fannosi"
+    },
+    {
+     "astra": "cinq(ue)cento(?)",
+     "fable": "ma p(ar)imente(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L13_d1.jpg",
+     "astra": "",
+     "fable": "."
+    },
+    {
+     "file": "work/disputes/016/L13_d2.jpg",
+     "astra": "lani vi se ne trae(?)",
+     "fable": "lane visimetrae(?)"
+    },
+    {
+     "file": "work/disputes/016/L13_d3.jpg",
+     "astra": "fannsi",
+     "fable": "fannosi"
+    },
+    {
+     "file": "work/disputes/016/L13_d4.jpg",
+     "astra": "cinq(ue)cento(?)",
+     "fable": "ma p(ar)imente(?)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "lane ma chostumano mescholarle q(ue)lle di montagna chon q(ue)lle del piano",
+    "fable": "lane ma chostumano mescholalle q(ue)lle di montagnia chon q(ue)lle del piano"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'di montagnia' written a little irregularly (dimontaglia?)"
+   },
+   "htr": "lane machoscumano mescholalle qelle amontaslia chonꝙelle de lioiomo",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "mescholarle",
+     "fable": "mescholalle"
+    },
+    {
+     "astra": "montagna",
+     "fable": "montagnia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L14_d1.jpg",
+     "astra": "mescholarle",
+     "fable": "mescholalle"
+    },
+    {
+     "file": "work/disputes/016/L14_d2.jpg",
+     "astra": "montagna",
+     "fable": "montagnia"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "Vendevisi a q(ui)ntare piccholo lb 104 di chalapone(?) che sono a peso di [...] romana(?) lb cento",
+    "fable": "Vendesi a quintare picholo lb 104 di Chalapione(?) che sono a peso di Genova(?) lb cento"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The two weight designations are difficult. First may read chalaprone, second has a dark crossed group before romana.",
+    "fable": "large initial V. 'dichalapione' or 'dichalamone' - unclear word; 'di Genova': capital G/A-like letter + 'enoua'; numerals 104 and 'cento' clear"
+   },
+   "htr": "U ande usi aqunitare pucholo bs ioq disoasnone hesono apeso qͥ etomina lel iointo",
+   "agreement": 0.933,
+   "diffs": [
+    {
+     "astra": "Vendevisi",
+     "fable": "Vendesi"
+    },
+    {
+     "astra": "chalapone(?)",
+     "fable": "Chalapione(?)"
+    },
+    {
+     "astra": "[...] romana(?)",
+     "fable": "Genova(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L15_d1.jpg",
+     "astra": "Vendevisi",
+     "fable": "Vendesi"
+    },
+    {
+     "file": "work/disputes/016/L15_d2.jpg",
+     "astra": "chalapone(?)",
+     "fable": "Chalapione(?)"
+    },
+    {
+     "file": "work/disputes/016/L15_d3.jpg",
+     "astra": "[...] romana(?)",
+     "fable": "Genova(?)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "Agnelline vi sono di tre ragioni mortine(?) che sono picchole e chompronsi(?) dalloro(?)",
+    "fable": "Agnelline vi sono di tre ragioni Mortume(?) che sono pichole e conpronsi(?) dalloro"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The opening A extends left of the box. Last word perhaps da lloro.",
+    "fable": "large initial A. 'Mortume' or 'Mortiune'; 'conpronsi' (c with left bar, o, n, p with flourish, 'onsi'), alt 'chonp(er)onsi'; 'dalloro' = da lloro"
+   },
+   "htr": "quulline uisono qtia ctoigioni apetinne chesono purhole Ron nonsi daoro",
+   "agreement": 0.954,
+   "diffs": [
+    {
+     "astra": "mortine(?)",
+     "fable": "Mortume(?)"
+    },
+    {
+     "astra": "chompronsi(?)",
+     "fable": "conpronsi(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L16_d1.jpg",
+     "astra": "mortine(?)",
+     "fable": "Mortume(?)"
+    },
+    {
+     "file": "work/disputes/016/L16_d2.jpg",
+     "astra": "chompronsi(?)",
+     "fable": "conpronsi(?)"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "dassi 13 p(er) 12 sogliono valere s 4 i(n) 6 la d(o)zzina",
+    "fable": "dassi 13 p(er) 12 sogliono valere s 4 i(n) 6 la dozzina"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.82
+   },
+   "notes": {
+    "fable": "'13 per 12': first number ends in 3 (ʒ), second in 2 with long tail; 'i' with macron = in"
+   },
+   "htr": "dossi r ꝑ ri sogliono ualare ẜe i s ladoppina",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "Lontali(?) sono agnelli morti al macello e sono agnelli di latte da 1/2 marzo",
+    "fable": "Rontali(?) sono agnielli morti al macello e sono agnielli di latte da 1/2 marzo"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The looped and crossed initial could also be R. The half sign recurs in 19.",
+    "fable": "initial is the same R-like capital as in 'Ragionasi' (line 33) + 'ontali'; alt 'Bontali' / 'Montali'. '1/2' written as the half-sign (stroke with 1 below)"
+   },
+   "htr": "R ontol dono agnielli mout almanello Ebono agniell alatte da ÷ inaiuro",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "Lontali(?)",
+     "fable": "Rontali(?)"
+    },
+    {
+     "astra": "agnelli",
+     "fable": "agnielli"
+    },
+    {
+     "astra": "agnelli",
+     "fable": "agnielli"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L18_d1.jpg",
+     "astra": "Lontali(?)",
+     "fable": "Rontali(?)"
+    },
+    {
+     "file": "work/disputes/016/L18_d2.jpg",
+     "astra": "agnelli",
+     "fable": "agnielli"
+    },
+    {
+     "file": "work/disputes/016/L18_d3.jpg",
+     "astra": "agnelli",
+     "fable": "agnielli"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "a 1/2 maggio li pelli crude sogliono valere d(o)zzina s 15 dassi 12 p(er) 13",
+    "fable": "a 1/2 maggio Lupelli(?) runde(?) sogliono valere dozzina s 15 dassi 12 p(er) 13"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The order 12 p(er) 13 is reversed from 17.",
+    "fable": "two unclear words after 'maggio': L/C-like capital + 'u/n' + p/z-like descender + 'elli' ('Lupelli', 'Luzelli', 'le pelli'?), then 'runde' / 'rende' / 'ruide'. Note order of numbers here is '12 per 13' (line 17 has '13 per 12')"
+   },
+   "htr": "at moggio lipell cuude sosliono ualure dopina pis dassui ir ꝓ i.",
+   "agreement": 0.962,
+   "diffs": [
+    {
+     "astra": "li pelli crude",
+     "fable": "Lupelli(?) runde(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L19_d1.jpg",
+     "astra": "li pelli crude",
+     "fable": "Lupelli(?) runde(?)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "Pastogne(?) sono pelli d agnellotti che an(n)o 4 i(n) 6 mesi dan(n)o(?) lana assai e",
+    "fable": "Pastrogna(?) sono pelli dagnellotti che an(n)o 4 i(n) 6 mesi e an(n)o lana assai e"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The mark between 4 and 6 looks like the barred i in 17 and 21.",
+    "fable": "first word P + 'astrogna' or 'asteogna'; 'an(n)o' twice with macron"
+   },
+   "htr": "Pastrognna sono pelli dagniellot heom̃o ⁊ i bmesi edom̃o Ecine asson s",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "Pastogne(?)",
+     "fable": "Pastrogna(?)"
+    },
+    {
+     "astra": "d agnellotti",
+     "fable": "dagnellotti"
+    },
+    {
+     "astra": "dan(n)o(?)",
+     "fable": "e an(n)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L20_d1.jpg",
+     "astra": "Pastogne(?)",
+     "fable": "Pastrogna(?)"
+    },
+    {
+     "file": "work/disputes/016/L20_d2.jpg",
+     "astra": "d agnellotti",
+     "fable": "dagnellotti"
+    },
+    {
+     "file": "work/disputes/016/L20_d3.jpg",
+     "astra": "dan(n)o(?)",
+     "fable": "e an(n)o"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "q(ue)sti(?) lani si dice(?) agnelline vale la d(o)zzina s 18 i(n) 22 di maiolicha d(o)zzina",
+    "fable": "q(ue)ste lane si dice agnelline vale la dozzina s 18 i(n) 22 di maiolicha dozzina"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "Opening group possibly q(ue)ste. Final pair of figures formed from two joined 2s.",
+    "fable": "'sidice'; numbers 18 and 22 clear"
+   },
+   "htr": "ꝙꝑrstr lani siane aguielline uale lacogmais i ue amaiolicha coyma",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "q(ue)sti(?) lani",
+     "fable": "q(ue)ste lane"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L21_d1.jpg",
+     "astra": "q(ue)sti(?) lani",
+     "fable": "q(ue)ste lane"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "+ ogli di maiolicha",
+    "fable": "+ oli di maiolicha"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "heading"
+   },
+   "htr": "⁊ ogh dmouolicha",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "ogli",
+     "fable": "oli"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L22_d1.jpg",
+     "astra": "ogli",
+     "fable": "oli"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Vendevisi ogli a q(ua)rtino che pesa(?) lb 9 on(c)e 2 netto e ragionasi quartini cento",
+    "fable": "Vendesi oli a q(u)artino che pesa lb 9 on(ce) 2 netto e ragionasi quartini cento"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The last vowel of pesa looks rounded. The count continues on 24.",
+    "fable": "large initial V; 'on' with tilde + superscript = once; 9 and 2 clear"
+   },
+   "htr": "Oandeuisi ocli aqartino chapesa lis q onͣce ⁊ netto cacionas quartin arnto",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "Vendevisi ogli",
+     "fable": "Vendesi oli"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L23_d1.jpg",
+     "astra": "Vendevisi ogli",
+     "fable": "Vendesi oli"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "q(u)atordici(?) una botte di maiolicha",
+    "fable": "q(u)aranta una botte di maiolicha"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Continues cento on 23. The ending of the number is compressed.",
+    "fable": "'qaranta' ends in a descending flourish before 'una' (possibly 'q(u)arantai una')"
+   },
+   "htr": "ꝙpatouan una lotte ꝯ maiolicha",
+   "agreement": 0.839,
+   "diffs": [
+    {
+     "astra": "q(u)atordici(?)",
+     "fable": "q(u)aranta"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L24_d1.jpg",
+     "astra": "q(u)atordici(?)",
+     "fable": "q(u)aranta"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "A sogliole(?) / bungnoli(?) / allaroi(?) / a selue / a valldimusa(?) / e a spules(?) / fassi i piu va",
+    "fable": "A Sogliole(?) / Bungnoli / Allaroni(?) / a Selva(?) / a Valdimusa / e a Spulas(?) / fassi i piu va"
+   },
+   "conf": {
+    "astra": 0.66,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Several close joins in the place names, particularly after vall and sp. Final va continues on 26.",
+    "fable": "place names (Sóller, Bunyola, Alaró, Selva, Valldemossa, Esporles?). 'Sogliole' with the same reduced g as 'sogliono'; 'aselua' could be 'aseluc'; 'e aspulas'; 'va-' continues 'ntaggiati' on line 26"
+   },
+   "htr": "L sosliole, bunginoh/ aboron/ aselue/ aualamusa/ e aspulas, fossi Ixm ua",
+   "agreement": 0.965,
+   "diffs": [
+    {
+     "astra": "allaroi(?)",
+     "fable": "Allaroni(?)"
+    },
+    {
+     "astra": "selue",
+     "fable": "Selva(?)"
+    },
+    {
+     "astra": "spules(?)",
+     "fable": "Spulas(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L25_d1.jpg",
+     "astra": "allaroi(?)",
+     "fable": "Allaroni(?)"
+    },
+    {
+     "file": "work/disputes/016/L25_d2.jpg",
+     "astra": "selue",
+     "fable": "Selva(?)"
+    },
+    {
+     "file": "work/disputes/016/L25_d3.jpg",
+     "astra": "spules(?)",
+     "fable": "Spulas(?)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "ntaggiati ogli e sono i primi a spantare(?) vale chomunalmente s 2 d 8 in s",
+    "fable": "ntaggiati oli e sono p(ri)mi a spaciare vale chomunalmente s 2 d 8 in s"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "Continues va from 25. Possibly spartare. The price after the last s is on 27.",
+    "fable": "completes 'va-' of line 25; price 's 2 d 8 in s' continues with '3 1/2' on line 27"
+   },
+   "htr": "ntagoiat ogli esono iꝑimi asgoniaue uale chomunalmante ẜ ⁊ qos dyẜ",
+   "agreement": 0.95,
+   "diffs": [
+    {
+     "astra": "ogli",
+     "fable": "oli"
+    },
+    {
+     "astra": "i",
+     "fable": ""
+    },
+    {
+     "astra": "spantare(?)",
+     "fable": "spaciare"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L26_d1.jpg",
+     "astra": "ogli",
+     "fable": "oli"
+    },
+    {
+     "file": "work/disputes/016/L26_d2.jpg",
+     "astra": "i",
+     "fable": ""
+    },
+    {
+     "file": "work/disputes/016/L26_d3.jpg",
+     "astra": "spantare(?)",
+     "fable": "spaciare"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "3 1/2 el q(ua)rtino posto a maiolicha",
+    "fable": "3 1/2 el q(u)artino posto a maiolicha"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Completes the price begun on 26.",
+    "fable": "'1/2' as half-sign"
+   },
+   "htr": "⁊ qͥ elgantino posto amouoliche",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Andrai(?) / chulvia(?) / pus pungnet(?) / pollenza / e a champo vada(?) / e sono i piu cha",
+    "fable": "Andraci / Chalvina(?) / Puspungnat(?) / Poglienza(?) / e Chanpo(?) Bada(?) / e sono i piu cha"
+   },
+   "conf": {
+    "astra": 0.7,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Compare 5 for the first three names. Final cha continues on 29.",
+    "fable": "place names (Andratx, Calvià, Puigpunyent, Pollença...). 'Chaluina' minims ambiguous; 'puspu[n]gnat' blotted in the middle; 'Poglienza' with reduced g; after 'e' a capital like the A of Andraci + 'chanpo', then 'Bada' / 'Vada' / 'Roda' (B-shaped initial); 'cha-' continues 'ttivi'"
+   },
+   "htr": "Enduciq/ chuilina, puspunigiet/ poblianza ⁊ chanpo uola, esono Ipui qa",
+   "agreement": 0.889,
+   "diffs": [
+    {
+     "astra": "Andrai(?)",
+     "fable": "Andraci"
+    },
+    {
+     "astra": "chulvia(?)",
+     "fable": "Chalvina(?)"
+    },
+    {
+     "astra": "pus pungnet(?)",
+     "fable": "Puspungnat(?)"
+    },
+    {
+     "astra": "pollenza",
+     "fable": "Poglienza(?)"
+    },
+    {
+     "astra": "a champo vada(?)",
+     "fable": "Chanpo(?) Bada(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L28_d1.jpg",
+     "astra": "Andrai(?)",
+     "fable": "Andraci"
+    },
+    {
+     "file": "work/disputes/016/L28_d2.jpg",
+     "astra": "chulvia(?)",
+     "fable": "Chalvina(?)"
+    },
+    {
+     "file": "work/disputes/016/L28_d3.jpg",
+     "astra": "pus pungnet(?)",
+     "fable": "Puspungnat(?)"
+    },
+    {
+     "file": "work/disputes/016/L28_d4.jpg",
+     "astra": "pollenza",
+     "fable": "Poglienza(?)"
+    },
+    {
+     "file": "work/disputes/016/L28_d5.jpg",
+     "astra": "a champo vada(?)",
+     "fable": "Chanpo(?) Bada(?)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "ttivi dell isola e non sono ogli da mandare in levante",
+    "fable": "ttivi dellisola e non sono oli da mandare in Levante"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues cha from 28.",
+    "fable": "'ttivi' written with b-shaped v (ttibi)"
+   },
+   "htr": "ttibi dellisola e nonsono ogli damandare. In la uante",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "dell isola",
+     "fable": "dellisola"
+    },
+    {
+     "astra": "ogli",
+     "fable": "oli"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L29_d1.jpg",
+     "astra": "dell isola",
+     "fable": "dellisola"
+    },
+    {
+     "file": "work/disputes/016/L29_d2.jpg",
+     "astra": "ogli",
+     "fable": "oli"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "Altri luoghi del isola no(n) nominati sono assai buoni ogli p(er) mannchare(?) e q(ua)ndo",
+    "fable": "Altri luoghi delisola no(n) nominati sono assai buoni oli p(er) manuchare(?) e q(u)ando"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "Initial A extends to the left of the rule. Possibly manichare.",
+    "fable": "large initial A; 'manuchare' or 'manichare' (minims)"
+   },
+   "htr": "Etii luoghi de lisola nõnominat sono asson buoni osli ꝑ monchare eꝗanss",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "del isola",
+     "fable": "delisola"
+    },
+    {
+     "astra": "ogli",
+     "fable": "oli"
+    },
+    {
+     "astra": "mannchare(?)",
+     "fable": "manuchare(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L30_d1.jpg",
+     "astra": "del isola",
+     "fable": "delisola"
+    },
+    {
+     "file": "work/disputes/016/L30_d2.jpg",
+     "astra": "ogli",
+     "fable": "oli"
+    },
+    {
+     "file": "work/disputes/016/L30_d3.jpg",
+     "astra": "mannchare(?)",
+     "fable": "manuchare(?)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "va bel tenpo vene gra(n) som(m)a da manchare(?)",
+    "fable": "va bel(?) tenpo vanne(?) gra(n) som(m)a da manichare"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.62
+   },
+   "notes": {
+    "astra": "Compare the end of 30, possibly da manichare.",
+    "fable": "'vabeltenpo' or 'va al tenpo'; 'vanne' or 'vanna'; 'gra' and 'soma' with macrons"
+   },
+   "htr": "uabolt aupo uana grosoma dcumn aingorna",
+   "agreement": 0.962,
+   "diffs": [
+    {
+     "astra": "vene",
+     "fable": "vanne(?)"
+    },
+    {
+     "astra": "manchare(?)",
+     "fable": "manichare"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L31_d1.jpg",
+     "astra": "vene",
+     "fable": "vanne(?)"
+    },
+    {
+     "file": "work/disputes/016/L31_d2.jpg",
+     "astra": "manchare(?)",
+     "fable": "manichare"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "E voglionsi chonperare pur duna volta amo(?) sia ben chiaro",
+    "fable": "E voglionsi chonperare piu duna volta accio(?) sia ben chiaro(?)"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The short group after volta could be ano or a mo.",
+    "fable": "'accio' could be 'anno'; last word(s) 'benchiaro' (b, e, minims, ch with long tail, 'iaro'), alt 'bianchi...' "
+   },
+   "htr": "E uooslionsi chonparare pui dana uolta, amo sia banchioneo",
+   "agreement": 0.956,
+   "diffs": [
+    {
+     "astra": "pur",
+     "fable": "piu"
+    },
+    {
+     "astra": "amo(?)",
+     "fable": "accio(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L32_d1.jpg",
+     "astra": "pur",
+     "fable": "piu"
+    },
+    {
+     "file": "work/disputes/016/L32_d2.jpg",
+     "astra": "amo(?)",
+     "fable": "accio(?)"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Ragionasi le spese degli ogli a trarre di maiolicha da rreali(?) 3 1/4 i(n) 3 1/2",
+    "fable": "Ragionasi le spese dolio(?) oli a trarre di maiolicha da reali 3 1/4 i(n) 3 1/2"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The sign for the last half has a short vertical lower stroke, as on 27. The currency word may be reali.",
+    "fable": "after 'spese': 'd' + 'olio' + 'olj' ('dolio olj', or 'deli oolj' = delli oli); fractions: 3 with 1 over 4, then 3 with half-sign"
+   },
+   "htr": "Lagonasi lespese deslioch atrana amaiolicsa doiteali ⁊ ⁊ i 2 I.",
+   "agreement": 0.965,
+   "diffs": [
+    {
+     "astra": "degli ogli",
+     "fable": "dolio(?) oli"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L33_d1.jpg",
+     "astra": "degli ogli",
+     "fable": "dolio(?) oli"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "la botte / o in 6(?) varre(?) alla be[...]onte",
+    "fable": "la botte / o in giarre(?) allavenante"
+   },
+   "conf": {
+    "astra": 0.48,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The stroke after in loops like a 6 and joins the following word. Last group possibly bemonte or benonte.",
+    "fable": "word after 'in' begins with a 6-like/σ letter without descender + 'iarre' ('giarre'? alt '6 varere'); 'allavenante' or 'allavanante'"
+   },
+   "htr": "labotte / o qn giarre alabanante",
+   "agreement": 0.814,
+   "diffs": [
+    {
+     "astra": "6(?) varre(?) alla be[...]onte",
+     "fable": "giarre(?) allavenante"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L34_d1.jpg",
+     "astra": "6(?) varre(?) alla be[...]onte",
+     "fable": "giarre(?) allavenante"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "D andrai(?) e delle montagne che sono atorno si fa il migliore oricello(?) de",
+    "fable": "Dandraci e della montagnia che sono atorno si fa il migliore oricello(?) de"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The place name also occurs on 5 and 28. Final de runs into l isola on 36.",
+    "fable": "large crossed D + 'andraci'; 'oricello' (o, r, i, c, e, ll, o) alt 'orvinello'; 'de' continues 'lisola' on line 36"
+   },
+   "htr": "S andian e delamontognie hesono atorno sifa Ilmidiore ounello de",
+   "agreement": 0.95,
+   "diffs": [
+    {
+     "astra": "D andrai(?)",
+     "fable": "Dandraci"
+    },
+    {
+     "astra": "delle montagne",
+     "fable": "della montagnia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L35_d1.jpg",
+     "astra": "D andrai(?)",
+     "fable": "Dandraci"
+    },
+    {
+     "file": "work/disputes/016/L35_d2.jpg",
+     "astra": "delle montagne",
+     "fable": "della montagnia"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "l isola e sono circha di q(ui)nt(ar)i 200 chomunemente vale s 5 a[...] q(uintare)(?) / o pocho piu",
+    "fable": "lisola e sono circha di q(u)int(ari) 200 e chomunemente vale s 5 a o(ro)(?) q(u)i(?) / o pocho piu"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Continues de from 35. A small barred group follows 5 before the looped q. Dark correction in chomunemente.",
+    "fable": "after 's 5': 'ao' under one long macron ('a oro'? 'anno'?) then 'q' + 'i' with tick (quintale/quintare abbreviated?) before the slash; '200' and '5' clear; blot in 'chomunemente'"
+   },
+   "htr": "lisola, Edono archa q quily ioo echomunemante uale ꝑs ao ꝙ / opocho pin",
+   "agreement": 0.926,
+   "diffs": [
+    {
+     "astra": "l isola",
+     "fable": "lisola"
+    },
+    {
+     "astra": "",
+     "fable": "e"
+    },
+    {
+     "astra": "q(uintare)(?)",
+     "fable": "o(ro)(?) q(u)i(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L36_d1.jpg",
+     "astra": "l isola",
+     "fable": "lisola"
+    },
+    {
+     "file": "work/disputes/016/L36_d2.jpg",
+     "astra": "",
+     "fable": "e"
+    },
+    {
+     "file": "work/disputes/016/L36_d3.jpg",
+     "astra": "q(uintare)(?)",
+     "fable": "o(ro)(?) q(u)i(?)"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "Fannovisi sete migliori del isola sono da polenze(?) e vale s 38 lb // laltre s 28 i(n) 30",
+    "fable": "Fannonsi(?) sete migliori delisola sono da Polenza e vale s 38 lb // laltre s 28 i(n) 30"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.62
+   },
+   "notes": {
+    "astra": "Place name possibly polenze or polençe. The descender of piu from 36 falls alongside 30.",
+    "fable": "first word: large F + 'ormansi' / 'annonsi' (minims ambiguous: 'Formansi' or 'Fannonsi'); 'sete'; 'lb' with usual stroke after 38; double slash; 'laltre' or 'laltro'; numbers 38, 28, 30"
+   },
+   "htr": "fomoiusi sote chiolioni de lisola, sono dcipolangr ealeẜ⁊s lib̃ / loltia ẜid ĩ po",
+   "agreement": 0.963,
+   "diffs": [
+    {
+     "astra": "Fannovisi",
+     "fable": "Fannonsi(?)"
+    },
+    {
+     "astra": "del isola",
+     "fable": "delisola"
+    },
+    {
+     "astra": "polenze(?)",
+     "fable": "Polenza"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/016/L37_d1.jpg",
+     "astra": "Fannovisi",
+     "fable": "Fannonsi(?)"
+    },
+    {
+     "file": "work/disputes/016/L37_d2.jpg",
+     "astra": "del isola",
+     "fable": "delisola"
+    },
+    {
+     "file": "work/disputes/016/L37_d3.jpg",
+     "astra": "polenze(?)",
+     "fable": "Polenza"
+    }
+   ]
+  }
+ ]
+}

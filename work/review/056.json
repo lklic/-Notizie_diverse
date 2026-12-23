@@ -1,0 +1,41 @@
+{
+  "page": "056",
+  "reviewer": "gpt-6.3-astra",
+  "changes": [
+    {
+      "n": 8,
+      "old": "Da bolognia [del: p(?)] a parigi e bruggia mesi due alla fatta e ssi p(er) averso",
+      "new": "Da bolognia [del: p] a parigi e bruggia mesi due alla fatta e ssi p(er) averso",
+      "conf": 0.9,
+      "why": "The narrow upright ends just to the right of the broad diagonal cancellation. Its hooked head and foot align with the top and bottom of the p in parigi a little farther right. The small lobe to the right of the shaft also survives below the strike. This reproduces the single p cancelled before a parigi on L2, down to the absence of a separate a stem."
+    },
+    {
+      "n": 12,
+      "old": "Da bolognia a ferrara(?) dì 3 vista e ssi p(er) averso",
+      "new": "Da bolognia a ferrara di 3 vista e ssi p(er) averso",
+      "conf": 0.89,
+      "why": "The close parallel is ferrara after bolognia at 034:8. Both show a short stroke hanging from the f bar, two low waves before the first a bowl, then a single r between the two a forms. The r hooks are clearer at 034:8. The same reduced e and paired r strokes occur in ferro at 048:35. The day sign has the unaccented figure-eight ligature and descending exit of di on L11 and L13."
+    },
+    {
+      "n": 29,
+      "old": "Da barzalona a valenza dì x(?) vista e ssi p(er) averso(?)",
+      "new": "Da barzalona a valenza di x(?) vista e ssi p(er) averso(?)",
+      "conf": 0.72,
+      "why": "Only the day sign changes. Its two loops and falling return give di as on L28, with no accent above the ligature. The detached dark tick lies over the left arm of the following numeral. Both doubtful readings stand."
+    }
+  ],
+  "checked": [
+    "L2 the horizontal cancellation leaves the hooked p and straight descender visible. There is too little ink for a further a. L2, 8 and 9 all have mesi due alla fatta, with a short i after the long s in mesi and a tall looped d in due.",
+    "L3–6, 10–11, 17 and the first term on L23 each have one x before vista. The right loop and lower return match 055:73 and HAND §3. The return is short on L6 and L11. The speck below the left arm on L4 is isolated.",
+    "L3, 14–17 vignione has three strokes between g and o and a high exit on final e, open most clearly on L16. The same three strokes precede a in bolognia on L5 and L7–13. L6 perugia matches L11 in the plain p, hooked r and closed g loop before ia. L13 luccha has four short strokes between l and h, as at 055:11.",
+    "L12 the 3 has a second bend and low foot as at 055:20 and 026:30. L15 the 2 has one bend and a flat baseline stroke. L13 the open head and leftward tail of 5 match 055:11 and 013:37.",
+    "L16, 20, 24 and 26 read mese uno, with the tall loop of initial u followed by n and a small o. Only L16 has alla between uno and fatta.",
+    "L19 the left bowl, short stem and bar running right into 0 match 40 at 018:39. A 9 has a long unbarred tail. The next stroke is the projecting bar of f in fatta, with no intervening alla.",
+    "L21 xij has two joined strokes after x, the second descending, as at 024:8. The tall loop of v is visible only in vista. The three terms on L15, 17 and 21 give 2, 10 and 12 days after sight. Although 2 + 10 = 12, these are independent routes.",
+    "L23 the slash separates Paris to Bruges, di x vista, from the reverse, mese j° alla fatta. The long j has a detached raised ring as at 020:27. Both terms are explicit, so the difference is intentional.",
+    "L28 three right loops joined by their lower returns give xxx as at 018:10. L29 the blot leaves the lower bowl of v and the following alenza legible, including the broad z descender.",
+    "L29 x(?) has the loop on the right, opposite the 4 on L19. The detached tick ends high, unlike a full i. The notebook uses additive viiij in xviiij° at 058:4 and 060:14. These favour x over ix, but the darker ink and unusually short diagonal tail leave the value uncertain.",
+    "L29 averso(?) is supported by 60 unmarked instances on 055–056. Beside the looped long s a second slanting stroke fades towards the foot. It lacks the clear second hooked head of ss in ssi on this line and in Ap(r)esso at 055:2. Retracing and aversso remain possible."
+  ],
+  "note": "All 29 boxes and all five translator doubts checked. The concordance candidate table has no entry assigned to 056. Seven headings introduce 22 entries with 23 payment terms, counting both directions on L23. There is no stated sum, fineness calculation or conversion chain. No numeral changed. The two di corrections follow the unaccented notation specified in the merged leaf note."
+}

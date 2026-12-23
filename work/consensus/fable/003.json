@@ -1,0 +1,66 @@
+{
+  "page": "003",
+  "adjudicator": "fable-5.2",
+  "lines": [
+    {
+      "n": 1,
+      "text": "N(umer)o(?) xxij .",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": ["xxij.", "xxij"],
+          "chosen": "xxij .",
+          "why": "A clear point stands at mid-height about one letter-width to the right of the long j (R2 omits it from the text but describes it in the note). It is detached from the numeral exactly like the word-dividing points of line 2, so it is given in the same free-standing notation."
+        }
+      ],
+      "flag": "The fragment box covers only the second x; the text is the whole short centred heading above line 2, same ink and pen as line 2. Numeral certain: x, x, one short minim, long j with left-curving tail = xxij. The sign before it has two uprights of equal height, each with its own wedge at the top, joined by a crossbar, the right one descending below the line into a left-curving tail, and a small raised o above: read as the H-shaped capital N with o = N(umer)o, i.e. a book number 22. Both readers read it so and both mark it (?); I keep the (?). Alternative not excluded: A(nn)o xxij as a short year ([14]22 falls within the notebook's dates), but the top of the letter is open with two separate wedges, which is against A. A small speck low to the left of the tail of the sign is at descender level, not at mid-height, and is taken as a stray speck, not a point."
+    },
+    {
+      "n": 2,
+      "text": "Qu(est)o . libro . e . di . stoldo . di lionardo . frescob(aldi)(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": ["q(uest)o(?) .", "Q(uest)o"],
+          "chosen": "Qu(est)o .",
+          "why": "Point after the word: present, a clear square dot at mid-height between the raised o and libro (R1). The word itself, own reading: the 9-shaped Q sits on the line and its large returning loop comes over the top and descends as the left stroke of a pointed, b-like letter with a bowl to the right, which is the v-form of u; the raised o stands above it. Written letters are therefore Q, u, o: Qu(est)o. The HTR also saw a u here and R2's note allows it. The word is not in doubt, so R1's (?) is dropped."
+        },
+        {
+          "options": ["libro .", "libro"],
+          "chosen": "libro .",
+          "why": "Clear point at mid-height after the final o, before the e-sign (R1)."
+        },
+        {
+          "options": ["e .", "e"],
+          "chosen": "e .",
+          "why": "Clear point after the stroked, &-like e-sign, which thus stands alone between two points (= è) (R1)."
+        },
+        {
+          "options": ["di . stoldo", "di stoldo"],
+          "chosen": "di . stoldo",
+          "why": "Smallest of the points, but real: at 8x a small dot of ink sits at mid-height between the i and the head-stroke of s, detached from both (R1)."
+        },
+        {
+          "options": ["stoldo .", "stoldo"],
+          "chosen": "stoldo .",
+          "why": "Short dash-like point at mid-height after the final o, before di (R1)."
+        },
+        {
+          "options": ["lionardo .", "lionardo"],
+          "chosen": "lionardo .",
+          "why": "Short dash-like point at mid-height after the final o, before the f of the surname (R1). No point stands between di and lionardo: the two are written without a break (dilionardo) and are divided editorially, as both readers do."
+        },
+        {
+          "options": ["frescob(aldi)(?)", "fresco(baldi)"],
+          "chosen": "frescob(aldi)(?)",
+          "why": "On the line: f, the c-like r joined to the bar of f (the same r as in libro and lionardo), a blotted e, s, c, o, so fresco, not fersco. The exit stroke of o rises, turns back and ends in a small raised glyph, heavily inked, with a taller loop on the left and a bowl on the right, from which the long wavy flourish runs down to the right. A letter is written there, so it is transcribed rather than supplied: most likely b (R1). It is blotted and could be something else (R2 suggests di), hence the (?). Only -aldi is supplied."
+        }
+      ],
+      "flag": "Unanimous q(uest)o corrected to Qu(est)o: a v-shaped u is written between the Q and the raised o. The surname is certainly Frescobaldi; the (?) concerns only the identity of the raised blotted letter."
+    }
+  ],
+  "hand_notes": "Upright, widely spaced mercantesca in a formal register (ownership inscription). Capital Q: 9-shaped body sitting on the baseline with a large returning loop that passes over the top and runs straight into the next letter. u after Q in the v-form: pointed foot, tall left stroke, bowl to the right, looks like b. Raised o as the general abbreviation sign (Qu(est)o, N(umer)o). Capital N H-shaped: two uprights with wedges, crossbar, right upright descending below the line into a left-curving tail. r is the low c-like form joined to the preceding letter (libro, lionardo, fresco) and is easily read as c. d upright with a tall, slightly right-leaning ascender ending in a hook; l with the same hooked ascender. Initial and medial s is the low round sigma-like form (stoldo, fresco), not long s. Standalone e/è is a stroked &-like sign. Roman numerals: final unit as long j with a left-curving tail, a point after the numeral. Words are divided by points at mid-height, some no more than a short dash; di is written joined to the following name (dilionardo). The surname is suspended with a raised letter and a long wavy flourish.",
+  "page_note": "Front flyleaf / title leaf, modern pencil foliation 1 in a circle at top right. Only two lines of ink text at the top: a short centred heading (line 1) and the ownership inscription (line 2); the rest of the page shows only show-through from the verso. The word-ends of the next leaf visible at the right edge are not part of this page. Notation settled for this leaf: (1) the scribe's word-dividing points are kept, each as a free-standing ' . ' token where a point is actually written (after Qu(est)o, libro, e, di, stoldo, lionardo, and after xxij in line 1); none is supplied where none is written (between di and lionardo). (2) Abbreviations show the letters written and put only the supplied ones in round brackets: Qu(est)o, N(umer)o, frescob(aldi). (3) The enlarged initial is given as capital Q; names stay lowercase as written. All six listed disagreements were this one notation question (points transcribed or left out) and are settled together in favour of transcribing them."
+}

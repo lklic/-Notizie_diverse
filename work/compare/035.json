@@ -1,0 +1,3340 @@
+{
+ "page": "035",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 131,
+  "mean_agreement": 0.88,
+  "lines_identical": 39,
+  "n_diffs": 97
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "17",
+    "fable": "17"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Folio number within a curved stroke.",
+    "fable": "folio number, circled, top right"
+   },
+   "htr": "612",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "+ Charicho di 4 ghalee di vine(?)",
+    "fable": "+ Charicho d(i) 4 ghalee d(i) Vine"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Last word continues in 3, possibly vini-.",
+    "fable": "heading, continues on line 3 (Vine|gia)"
+   },
+   "htr": "⁊ Chauicho d ⁊ chalre auuur",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "gia partite daprile 1419",
+    "fable": "gia partite d'aprile 1419"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Opening completes the place name from 2.",
+    "fable": "'daprile' written as one word"
+   },
+   "htr": "osier partitr daꝑilr iqꝰ",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "p(er) Bruggia(?)",
+    "fable": "p(er) Bruggia"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Two similar looped letters after Bru-."
+   },
+   "htr": "ꝓ benggia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Pepe p° 176",
+    "fable": "Pepe p(ond)o 176"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "unit is p with superscript o, read as pondo/pondi"
+   },
+   "htr": "Pape  pͦ ris",
+   "agreement": 0.8,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L05_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "Giengiovi di tutte sorti p° 234",
+    "fable": "Giengiovi d(i) tutte sorti p(ond)o 234"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "gicingoni ditutee sort pͦ ⁊⁊ q",
+   "agreement": 0.921,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L06_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "Channella p° 101",
+    "fable": "Channella p(ond)o 101"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Chommella pꝰ ioi",
+   "agreement": 0.839,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L07_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "Gherofani p° 33",
+    "fable": "Gherofani p(ond)o 33"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Last 3 has a long foot."
+   },
+   "htr": "shoro fani pͥ zi",
+   "agreement": 0.839,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L08_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "Semenzina p° 4",
+    "fable": "Semenzina p(ond)o 4"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.7
+   },
+   "notes": {
+    "fable": "S + 'emenzina'; minims ambiguous (Semenzina / Sermanzina)"
+   },
+   "htr": "Semanpina pꝰ ⁊",
+   "agreement": 0.839,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L09_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Macis(?) c° 8",
+    "fable": "Macis c(holl)o 8"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {},
+   "htr": "mncns ͦ 8",
+   "agreement": 0.783,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L10_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Uve passe c° 1",
+    "fable": "Uve passe c(holl)o 1"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "uue passia e",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L11_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Datteri c° 10",
+    "fable": "Datteri c(holl)o 10"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Sostouii cͦ io",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L12_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "Chapperi c° 1",
+    "fable": "Chapperi c(holl)o 1"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "small ink blot over the word"
+   },
+   "htr": "⁊harperxi cͦ",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L13_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "Zettodaria(?) c° 4",
+    "fable": "Zettovaria(?) c(holl)o 4"
+   },
+   "conf": {
+    "astra": 0.75,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Central loop may be d or v.",
+    "fable": "zedoary; middle letters unclear: Zettovaria or Zettodoaria"
+   },
+   "htr": "⁊ etto doina cͦ g",
+   "agreement": 0.774,
+   "diffs": [
+    {
+     "astra": "Zettodaria(?) c°",
+     "fable": "Zettovaria(?) c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L14_d1.jpg",
+     "astra": "Zettodaria(?) c°",
+     "fable": "Zettovaria(?) c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "Noci c° 15",
+    "fable": "Noci c(holl)o 15"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.8
+   },
+   "notes": {},
+   "htr": "Non cͦIS",
+   "agreement": 0.783,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L15_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "Aloe c° 1",
+    "fable": "Aloe c(holl)o 1"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "1 just to right of rule."
+   },
+   "htr": "ARoeͦ",
+   "agreement": 0.762,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L16_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Sete fardelli(?) 6",
+    "fable": "Sete fardelli 6"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Medial e in fardelli very compressed.",
+    "fable": "Sete or Seta"
+   },
+   "htr": "Sote fardelh 6",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "Ghalingha(?) c° 4",
+    "fable": "Ghalangha c(holl)o 4"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Possibly Ghalincha."
+   },
+   "htr": "s halingha eͦ et",
+   "agreement": 0.774,
+   "diffs": [
+    {
+     "astra": "Ghalingha(?) c°",
+     "fable": "Ghalangha c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L18_d1.jpg",
+     "astra": "Ghalingha(?) c°",
+     "fable": "Ghalangha c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Verzini fasci(?) 58",
+    "fable": "Verzini fasci 58(?)"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Final group of fasci compressed.",
+    "fable": "second digit blotted: 58 or 50"
+   },
+   "htr": "ueuini fasq s̃c",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "Spezie minute c° 126",
+    "fable": "Spezie minute c(holl)o 126"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Ending of first word close-set."
+   },
+   "htr": "S peuie mrunte cͦ irb",
+   "agreement": 0.884,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L20_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "Laccha(?) cholli 7",
+    "fable": "Laccha cholli 7"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Compare 46 and 76."
+   },
+   "htr": "E cnha cholli ⁊",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "Giechoma(?) cholli 2",
+    "fable": "Giechoma(?) cholli 2"
+   },
+   "conf": {
+    "astra": 0.54,
+    "fable": 0.3
+   },
+   "notes": {
+    "astra": "Gap after Gie, second group resembles choma.",
+    "fable": "initial blotted (G?), then 'ie' + long stroke + 'choma'; commodity not identified (curcuma?)"
+   },
+   "htr": "Tie choma Rolli ⁊",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Indacho c° 7",
+    "fable": "Indacho c(holl)o 7"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "ndarcho co ",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L23_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Giangiobi(?) verdi barili 45",
+    "fable": "Giengiovi v(er)di barili 45"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "First word may have -ov- for -ob-.",
+    "fable": "Giengiovi or Giengiovo"
+   },
+   "htr": "Sion giobi uara barih qs",
+   "agreement": 0.92,
+   "diffs": [
+    {
+     "astra": "Giangiobi(?)",
+     "fable": "Giengiovi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L24_d1.jpg",
+     "astra": "Giangiobi(?)",
+     "fable": "Giengiovi"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Fustani balle 3",
+    "fable": "Fustani balle 3"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Fustam Ballr ⁊",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "Chanfera(?) c° 1",
+    "fable": "Chanfora c(holl)o 1"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Vowel after f resembles e, possibly Chanfora. 1 beyond rule."
+   },
+   "htr": "Esan fara cͦ",
+   "agreement": 0.759,
+   "diffs": [
+    {
+     "astra": "Chanfera(?) c°",
+     "fable": "Chanfora c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L26_d1.jpg",
+     "astra": "Chanfera(?) c°",
+     "fable": "Chanfora c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "Charte ba(lle) 40",
+    "fable": "Charte(?) ba(lle) 40"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.5
+   },
+   "notes": {
+    "fable": "vowel after Ch looks like o: Charte / Chorite / Chonte; 'ba' with flourish"
+   },
+   "htr": "Czante ba co",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "p(er) Londra",
+    "fable": "p(er) Londra"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "xRondia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "Pepe p° 183",
+    "fable": "Pepe p(ond)o 183"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Pepe pͦ is⁊",
+   "agreement": 0.8,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L29_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "Giengiovi di tutte sorti p° 52",
+    "fable": "Giengiovi d(i) tutte sorti p(ond)o 52"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "g iongioni hfutte sorh pͦsi",
+   "agreement": 0.918,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L30_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Chanella(?) cholli 26",
+    "fable": "Chanella cholli 26"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Small break in ink before ll."
+   },
+   "htr": "Efomella choll ⁊b",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "Ghirofani(?) p° 25",
+    "fable": "Gherofani p(ond)o 25"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "First vowel very compressed, possibly Gharofani."
+   },
+   "htr": "Shero faini pͦ ⁊s",
+   "agreement": 0.788,
+   "diffs": [
+    {
+     "astra": "Ghirofani(?) p°",
+     "fable": "Gherofani p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L32_d1.jpg",
+     "astra": "Ghirofani(?) p°",
+     "fable": "Gherofani p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Noci",
+    "fable": "Noci"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Quantity split off in 34.",
+    "fable": "quantity is in box 34"
+   },
+   "htr": "Non",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "p° 2",
+    "fable": "p(ond)o 2"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "End of 33, p with raised loop just left of rule.",
+    "fable": "fragment: quantity of line 33 (Noci)"
+   },
+   "htr": "⁊",
+   "agreement": 0.545,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L34_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "Seta fardelli 1",
+    "fable": "Seta fardelli 1"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "1 beyond right end of rule."
+   },
+   "htr": "seta fordlez",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "Verzino fasci(?) 12",
+    "fable": "Verzino fasci 12"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "ueu ino faist i⁊",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "Macis(?) cholli 3",
+    "fable": "Macis cholli 3"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "3 to right of rule, visible also above 38."
+   },
+   "htr": "Mcins choll",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "Uva passa c° 36",
+    "fable": "Uva passa c(holl)o 36"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "u na passa cͦ 36",
+   "agreement": 0.828,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L38_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "Giengio verde c° 81",
+    "fable": "Giengiovo v(er)de c(holl)o 81"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.7
+   },
+   "notes": {
+    "fable": "first word compressed, could be 'Giengio'"
+   },
+   "htr": "Si angio uane cͦ si",
+   "agreement": 0.837,
+   "diffs": [
+    {
+     "astra": "Giengio",
+     "fable": "Giengiovo"
+    },
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L39_d1.jpg",
+     "astra": "Giengio",
+     "fable": "Giengiovo"
+    },
+    {
+     "file": "work/disputes/035/L39_d2.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "readings": {
+    "astra": "Spezie minute c° 39",
+    "fable": "Spezie minute c(holl)o 39"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Siciie mimite cͦ ⁊9",
+   "agreement": 0.878,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L40_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "readings": {
+    "astra": "Incenso c°(?) 5",
+    "fable": "Incenso c(holl)o 5"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Unit resembles n with a raised loop."
+   },
+   "htr": "In nanfoe5",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°(?)",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L41_d1.jpg",
+     "astra": "c°(?)",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "readings": {
+    "astra": "Albentoni(?) c° 6",
+    "fable": "Albertoni(?) c(holl)o 6"
+   },
+   "conf": {
+    "astra": 0.58,
+    "fable": 0.3
+   },
+   "notes": {
+    "astra": "Uncertain minims after Alb-, possibly Albentori.",
+    "fable": "A + l + b, then 2-3 unclear minims, then 'toni': Albertoni / Albintoni / Albentoni; commodity not identified"
+   },
+   "htr": "Tlbantoni cͤ6",
+   "agreement": 0.774,
+   "diffs": [
+    {
+     "astra": "Albentoni(?) c°",
+     "fable": "Albertoni(?) c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L42_d1.jpg",
+     "astra": "Albentoni(?) c°",
+     "fable": "Albertoni(?) c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "readings": {
+    "astra": "61",
+    "fable": "61"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Quantity belonging to 44.",
+    "fable": "fragment: quantity of line 44 (Vini botti)"
+   },
+   "htr": "6i",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 44,
+   "readings": {
+    "astra": "Vini(?) botti",
+    "fable": "Vini botti"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Quantity isolated in 43. Short high stroke above end of first word.",
+    "fable": "quantity 61 is in box 43"
+   },
+   "htr": ".uiiii bot",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 45,
+   "readings": {
+    "astra": "p(er) i Chadis(?)",
+    "fable": "p(er) Chadis"
+   },
+   "conf": {
+    "astra": 0.74,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "May read together as Ichadis.",
+    "fable": "C reduced to a small stroke before 'hadis'"
+   },
+   "htr": "ꝓ ihoias",
+   "agreement": 0.909,
+   "diffs": [
+    {
+     "astra": "i",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L45_d1.jpg",
+     "astra": "i",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "readings": {
+    "astra": "Laccha(?) c° 21",
+    "fable": "Laccha c(holl)o 21"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Larcha⁊",
+   "agreement": 0.8,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L46_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "readings": {
+    "astra": "Giengiovi di tutte sorti c° 12",
+    "fable": "Giengiovi d(i) tutte sorti c(holl)o 12"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Sicmoiomi atuste sort cͦ ri",
+   "agreement": 0.918,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L47_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "readings": {
+    "astra": "Fustani c° 9",
+    "fable": "Fustani c(holl)o 9"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Austam 9",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L48_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "readings": {
+    "astra": "Boraso(?) c° 8",
+    "fable": "Rosoa(?) c(holl)o 8"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.2
+   },
+   "notes": {
+    "astra": "Tall initial crosses tail of F above. Possibly Borso.",
+    "fable": "initial like the R of Rame (line 62) but could be B or D; then o + small r/s-like letter + o + a/e: Rosoa / Borace / Doroa. Unresolved"
+   },
+   "htr": "cRugocͦ 8",
+   "agreement": 0.583,
+   "diffs": [
+    {
+     "astra": "Boraso(?) c°",
+     "fable": "Rosoa(?) c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L49_d1.jpg",
+     "astra": "Boraso(?) c°",
+     "fable": "Rosoa(?) c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "readings": {
+    "astra": "Charti(?) balle 16",
+    "fable": "Charti(?) balle 16"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Final letter descends like i.",
+    "fable": "same word as line 27? Charti / Chorti / Chotti"
+   },
+   "htr": "Ehorrh balla ib",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 51,
+   "readings": {
+    "astra": "Giengiobo(?) verde c° 1",
+    "fable": "Giengiovo v(er)de c(holl)o 1"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {},
+   "htr": "giengouo uarte c",
+   "agreement": 0.837,
+   "diffs": [
+    {
+     "astra": "Giengiobo(?)",
+     "fable": "Giengiovo"
+    },
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L51_d1.jpg",
+     "astra": "Giengiobo(?)",
+     "fable": "Giengiovo"
+    },
+    {
+     "file": "work/disputes/035/L51_d2.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "readings": {
+    "astra": "Channella c° 5",
+    "fable": "Channella c(holl)o 5"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Ehemnolla5",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L52_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "readings": {
+    "astra": "Spezie minute c° 21",
+    "fable": "Spezie minute c(holl)o 21"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Ppeue mmite cͦri",
+   "agreement": 0.878,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L53_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "readings": {
+    "astra": "Pepe p° 12",
+    "fable": "Pepe p(ond)o 12"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Pcpe p",
+   "agreement": 0.783,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L54_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "readings": {
+    "astra": "Horpimento c° 5",
+    "fable": "Horpimento c(holl)o 5"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.8
+   },
+   "notes": {},
+   "htr": "Sorpimento cͦ s",
+   "agreement": 0.848,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L55_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "readings": {
+    "astra": "Indacho c° 11",
+    "fable": "Indacho c(holl)o 11"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Aydaicho ii",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L56_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "readings": {
+    "astra": "Noce c° 1",
+    "fable": "Noce c(holl)o 1"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.8
+   },
+   "notes": {},
+   "htr": "Noce cͦ",
+   "agreement": 0.762,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L57_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "readings": {
+    "astra": "p(er) Maiolicha(?)",
+    "fable": "p(er) Maiolicha"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Possible Maioricha."
+   },
+   "htr": "ꝑ orouolicha",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 59,
+   "readings": {
+    "astra": "Laccha(?) c° 33",
+    "fable": "Laccha c(holl)o 33"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Loimha R2",
+   "agreement": 0.783,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L59_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "readings": {
+    "astra": "Pepe",
+    "fable": "Pepe"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Quantity in 61.",
+    "fable": "quantity is in box 61"
+   },
+   "htr": "pape",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 61,
+   "readings": {
+    "astra": "p° 15",
+    "fable": "p(ond)o 15"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continuation of 60.",
+    "fable": "fragment: quantity of line 60 (Pepe)"
+   },
+   "htr": "P 15",
+   "agreement": 0.615,
+   "diffs": [
+    {
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L61_d1.jpg",
+     "astra": "p°",
+     "fable": "p(ond)o"
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "readings": {
+    "astra": "Rame lb 7000",
+    "fable": "Rame lb 7000"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'lib' with stroke"
+   },
+   "htr": "Raime bib zooo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 63,
+   "readings": {
+    "astra": "Fustani balle 4",
+    "fable": "Fustani balle 4"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "fustan balle ⁊",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 64,
+   "readings": {
+    "astra": "Spezie minute c° 1",
+    "fable": "Spezie minute c(holl)o 1"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "S peiie mrante cͦ",
+   "agreement": 0.872,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L64_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "readings": {
+    "astra": "Zafferano c° 2",
+    "fable": "Zafferano c(holl)o 2"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "Zafferano or Zaffarano"
+   },
+   "htr": "raiffarano  ⁊",
+   "agreement": 0.828,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L65_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "readings": {
+    "astra": "Gherofani c° 4",
+    "fable": "Gherofani c(holl)o 4"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "ghorofemi  ⁊",
+   "agreement": 0.839,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L66_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "readings": {
+    "astra": "Horpimento c° 3",
+    "fable": "Horpimento c(holl)o 3"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.8
+   },
+   "notes": {},
+   "htr": "sorpimanto ⁊",
+   "agreement": 0.848,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L67_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "readings": {
+    "astra": "Giengiobo(?) c° 3",
+    "fable": "Giengiovo c(holl)o 3"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.75
+   },
+   "notes": {
+    "fable": "ending unclear (Giengiovo / Giengievo)"
+   },
+   "htr": "gionosuouo ⁊",
+   "agreement": 0.774,
+   "diffs": [
+    {
+     "astra": "Giengiobo(?) c°",
+     "fable": "Giengiovo c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L68_d1.jpg",
+     "astra": "Giengiobo(?) c°",
+     "fable": "Giengiovo c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "readings": {
+    "astra": "Charicho di [del: 4(?)] ghalee q(u)atro(?) di",
+    "fable": "Charicho d(i) [del: 4] ghalee q(u)atro d(i)"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Dark cancellation after di. Lighter word following ghalee has crossed q.",
+    "fable": "heading, continues on lines 70-71; one struck-out sign after 'di', probably the numeral 4"
+   },
+   "htr": "C hanicho q̃ pssalce ꝗatro a",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 70,
+   "readings": {
+    "astra": "Vinegia venute da Baruti",
+    "fable": "Vinegia venute da Barutti"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "'dabarutti' written together"
+   },
+   "htr": "uinigia uomiita dabarnt",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 71,
+   "readings": {
+    "astra": "ad(?) dicenbre(?) 1419",
+    "fable": "ad(ì) d(i) dicenbre 1419"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Dark spot at beginning of month, possibly di dicembre.",
+    "fable": "no day number; first d of 'dicenbre' looks doubled or corrected"
+   },
+   "htr": "a& danenbre inI9",
+   "agreement": 0.889,
+   "diffs": [
+    {
+     "astra": "ad(?)",
+     "fable": "ad(ì) d(i)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L71_d1.jpg",
+     "astra": "ad(?)",
+     "fable": "ad(ì) d(i)"
+    }
+   ]
+  },
+  {
+   "n": 72,
+   "readings": {
+    "astra": "Pepe cholli 1200",
+    "fable": "Pepe cholli 1200"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Pexe holl rioo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 73,
+   "readings": {
+    "astra": "Zengiobo(?) di tutte sorte(?) c° 2170",
+    "fable": "Zenzovo(?) d(i) tutte sorte c(holl)o 2170"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Ink thickens over end of sorte.",
+    "fable": "initial Z here (not G): Zenzovo / Zengiovo"
+   },
+   "htr": "⁊ cingiobo qtutte sorde cͦ riio",
+   "agreement": 0.839,
+   "diffs": [
+    {
+     "astra": "Zengiobo(?)",
+     "fable": "Zenzovo(?)"
+    },
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L73_d1.jpg",
+     "astra": "Zengiobo(?)",
+     "fable": "Zenzovo(?)"
+    },
+    {
+     "file": "work/disputes/035/L73_d2.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 74,
+   "readings": {
+    "astra": "Spezie minute c° 469",
+    "fable": "Spezie minute c(holl)o 469"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "dxene mnmute ⁊ cͦ ⁊bꝯ",
+   "agreement": 0.884,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L74_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "readings": {
+    "astra": "Gherofani c° 23",
+    "fable": "Gherofani c(holl)o 23"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.75
+   },
+   "notes": {
+    "fable": "23, less likely 33"
+   },
+   "htr": "ahoro fami cͦ ⁊3",
+   "agreement": 0.848,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L75_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "readings": {
+    "astra": "Laccha(?) c° 102",
+    "fable": "Laccha c(holl)o 102"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Ccurh cͦ io⁊",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L76_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 77,
+   "readings": {
+    "astra": "c° 4",
+    "fable": "c(holl)o 4"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Quantity for 78.",
+    "fable": "quantity of line 78 (Chanella)"
+   },
+   "htr": "cͦq",
+   "agreement": 0.545,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L77_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "readings": {
+    "astra": "Chand(?)",
+    "fable": "Chanel(la)"
+   },
+   "conf": {
+    "astra": 0.56,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "End resembles d, perhaps Chandi. Quantity in 77.",
+    "fable": "abbreviated ending; quantity is in box 77"
+   },
+   "htr": "Chom̃&",
+   "agreement": 0.667,
+   "diffs": [
+    {
+     "astra": "Chand(?)",
+     "fable": "Chanel(la)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L78_d1.jpg",
+     "astra": "Chand(?)",
+     "fable": "Chanel(la)"
+    }
+   ]
+  },
+  {
+   "n": 79,
+   "readings": {
+    "astra": "Verzino",
+    "fable": "Verzino"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Quantity in 80.",
+    "fable": "quantity is in box 80"
+   },
+   "htr": "Ueu ino",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 80,
+   "readings": {
+    "astra": "c° 2",
+    "fable": "c(holl)o 2"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues 79.",
+    "fable": "fragment: quantity of line 79 (Verzino)"
+   },
+   "htr": "L",
+   "agreement": 0.545,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L80_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 81,
+   "readings": {
+    "astra": "Indachi c° 4",
+    "fable": "Indachi c(holl)o 4"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Ind ach cͦ",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L81_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 82,
+   "readings": {
+    "astra": "Boccharini(?) c° 223",
+    "fable": "Bochasini c(holl)o 223"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Small rising stroke amid minims. Compare 97.",
+    "fable": "number 223, the digits run together"
+   },
+   "htr": "bomhomm cͦ⁊i",
+   "agreement": 0.788,
+   "diffs": [
+    {
+     "astra": "Boccharini(?) c°",
+     "fable": "Bochasini c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L82_d1.jpg",
+     "astra": "Boccharini(?) c°",
+     "fable": "Bochasini c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 83,
+   "readings": {
+    "astra": "Seta c° 6",
+    "fable": "Seta c(holl)o 6"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Seto c6",
+   "agreement": 0.762,
+   "diffs": [
+    {
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L83_d1.jpg",
+     "astra": "c°",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "readings": {
+    "astra": "Perle o(nce)(?) 19",
+    "fable": "Perle g(ro)p(pi)(?) 19"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Unit is a horizontal three-loop sign, possibly lb.",
+    "fable": "unit sign is an oval followed by an 8-like loop; taken as the same unit as 'gp' in line 85"
+   },
+   "htr": "perleE .9",
+   "agreement": 0.741,
+   "diffs": [
+    {
+     "astra": "o(nce)(?)",
+     "fable": "g(ro)p(pi)(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L84_d1.jpg",
+     "astra": "o(nce)(?)",
+     "fable": "g(ro)p(pi)(?)"
+    }
+   ]
+  },
+  {
+   "n": 85,
+   "readings": {
+    "astra": "Duchati tornati i(n) drieto(?) [...] 13",
+    "fable": "Duchati tornati i(n)drieto(?) g(ro)p(pi) 13"
+   },
+   "conf": {
+    "astra": 0.59,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "After the barred i the lettering is tight, possibly i(n) dereto. Mark before 13 resembles a small loop joined to p with a superscript stroke.",
+    "fable": "third word: i with macron + 'dauto/danto/drieto'; unit written 'gp'"
+   },
+   "htr": "guichot toenah ĩbeito cpir",
+   "agreement": 0.885,
+   "diffs": [
+    {
+     "astra": "i(n) drieto(?) [...]",
+     "fable": "i(n)drieto(?) g(ro)p(pi)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L85_d1.jpg",
+     "astra": "i(n) drieto(?) [...]",
+     "fable": "i(n)drieto(?) g(ro)p(pi)"
+    }
+   ]
+  },
+  {
+   "n": 86,
+   "readings": {
+    "astra": "Charicho della rota(?) di Baruti di Vi",
+    "fable": "Charicho d(e)lla ratta(?) d(i) Barutti d(i) Vi"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Tight letters after double l, possibly della mota or della muta. Last word continues in 87.",
+    "fable": "heading, continues on line 87 (Vi|negia); 'ratta' could be rata / nave"
+   },
+   "htr": "Chauicho dellerata dibarnq a ui",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "rota(?)",
+     "fable": "ratta(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L86_d1.jpg",
+     "astra": "rota(?)",
+     "fable": "ratta(?)"
+    }
+   ]
+  },
+  {
+   "n": 87,
+   "readings": {
+    "astra": "negia venuta an(n)o 1419 di dicenbre(?)",
+    "fable": "negia venuta an(n)o 1419 d(i) dicembre"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Completes Vinegia from 86. Final letters against page edge."
+   },
+   "htr": "negia uenuta ano iiq ddambre",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "dicenbre(?)",
+     "fable": "dicembre"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L87_d1.jpg",
+     "astra": "dicenbre(?)",
+     "fable": "dicembre"
+    }
+   ]
+  },
+  {
+   "n": 88,
+   "readings": {
+    "astra": "Giengiovi",
+    "fable": "Giengiovi"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Quantity in 89.",
+    "fable": "quantity is in box 89"
+   },
+   "htr": "giongioni",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 89,
+   "readings": {
+    "astra": "co 2",
+    "fable": "c(holl)o 2"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "End of 88. Bar over co, possibly c(h)o(lli).",
+    "fable": "quantity of line 88; in this column the unit is c with a long top bar + o"
+   },
+   "htr": "tõ 2",
+   "agreement": 0.727,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L89_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 90,
+   "readings": {
+    "astra": "Gherofani co 21",
+    "fable": "Gherofani c(holl)o 21"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "sherofaini cõ2",
+   "agreement": 0.909,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L90_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 91,
+   "readings": {
+    "astra": "Noce mo(scade)(?) co 103",
+    "fable": "Noce mos(chade)(?) c(holl)o 103"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Loop and long stroke over mo.",
+    "fable": "second word heavily abbreviated ('mosd' with flourish)"
+   },
+   "htr": "None ed cõ io⁊",
+   "agreement": 0.905,
+   "diffs": [
+    {
+     "astra": "mo(scade)(?) co",
+     "fable": "mos(chade)(?) c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L91_d1.jpg",
+     "astra": "mo(scade)(?) co",
+     "fable": "mos(chade)(?) c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 92,
+   "readings": {
+    "astra": "Mace(?) co 13",
+    "fable": "Macie(?) c(holl)o 13"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Possibly Macie.",
+    "fable": "Macie or Mace"
+   },
+   "htr": "Maneo .⁊",
+   "agreement": 0.833,
+   "diffs": [
+    {
+     "astra": "Mace(?) co",
+     "fable": "Macie(?) c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L92_d1.jpg",
+     "astra": "Mace(?) co",
+     "fable": "Macie(?) c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 93,
+   "readings": {
+    "astra": "Channella co 27",
+    "fable": "Channella c(holl)o 27"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Ethannela õ ⁊⁊",
+   "agreement": 0.897,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L93_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 94,
+   "readings": {
+    "astra": "Indacho",
+    "fable": "Indacho"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Quantity in 95.",
+    "fable": "quantity is in box 95"
+   },
+   "htr": "gn dacho",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 95,
+   "readings": {
+    "astra": "co 18",
+    "fable": "c(holl)o 18"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "End of 94.",
+    "fable": "quantity of line 94 (Indacho)"
+   },
+   "htr": "tõ18",
+   "agreement": 0.769,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L95_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 96,
+   "readings": {
+    "astra": "Laccha(?) co 40",
+    "fable": "Laccha c(holl)o 40"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Lorha to o",
+   "agreement": 0.88,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L96_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 97,
+   "readings": {
+    "astra": "Bocchamini(?) co 13",
+    "fable": "Bochasini c(holl)o 13"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The descending stroke above h belongs to 96. Compare 82, possibly Boccharini."
+   },
+   "htr": "donsanini ",
+   "agreement": 0.848,
+   "diffs": [
+    {
+     "astra": "Bocchamini(?) co",
+     "fable": "Bochasini c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L97_d1.jpg",
+     "astra": "Bocchamini(?) co",
+     "fable": "Bochasini c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 98,
+   "readings": {
+    "astra": "Spezie minute co 109",
+    "fable": "Spezie minute c(holl)o 109"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "s perie Mmite ⁊ cõ io q",
+   "agreement": 0.93,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L98_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 99,
+   "readings": {
+    "astra": "Incenso co 5",
+    "fable": "Incenso c(holl)o 5"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "En nenso co",
+   "agreement": 0.889,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L99_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 100,
+   "readings": {
+    "astra": "Orpimento co 1",
+    "fable": "Orpimento c(holl)o 1"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Small enclosed stroke in initial O."
+   },
+   "htr": "Orpimanto ",
+   "agreement": 0.903,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L100_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 101,
+   "readings": {
+    "astra": "Verzino co 107",
+    "fable": "Verzino c(holl)o 107"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Ueuiino dio",
+   "agreement": 0.903,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L101_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "readings": {
+    "astra": "Giengiobo In nagia(?)",
+    "fable": "Giengiovo In nagoj(?)"
+   },
+   "conf": {
+    "astra": 0.59,
+    "fable": 0.35
+   },
+   "notes": {
+    "astra": "Last word has a large loop below the line, possibly vagia. Continues in 103–104.",
+    "fable": "right-hand word after 'In' unread (nagoj / vagoj / invogli?); a brace joins it and line 103 to the quantity in box 104"
+   },
+   "htr": "siengiouo In nagror",
+   "agreement": 0.889,
+   "diffs": [
+    {
+     "astra": "Giengiobo",
+     "fable": "Giengiovo"
+    },
+    {
+     "astra": "nagia(?)",
+     "fable": "nagoj(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L102_d1.jpg",
+     "astra": "Giengiobo",
+     "fable": "Giengiovo"
+    },
+    {
+     "file": "work/disputes/035/L102_d2.jpg",
+     "astra": "nagia(?)",
+     "fable": "nagoj(?)"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "readings": {
+    "astra": "verdi(?)",
+    "fable": "verdi(?)"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Indented continuation under Giengiobo in 102, quantity in 104.",
+    "fable": "written below 'Giengiovo': v + 'medi'-like letters; verdi or beledi"
+   },
+   "htr": "uinrds",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 104,
+   "readings": {
+    "astra": "co 193",
+    "fable": "c(holl)o 193"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Quantity for 102–103.",
+    "fable": "quantity for lines 102-103"
+   },
+   "htr": "So i92",
+   "agreement": 0.8,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L104_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "readings": {
+    "astra": "Allume s(acch)a(?) 663",
+    "fable": "Allume sa(ccha)(?) 663"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "S with raised a, possibly a different unit.",
+    "fable": "unit is an s/8-like sign with superscript a: sacca or cantara"
+   },
+   "htr": "Al uine s Go2",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 106,
+   "readings": {
+    "astra": "Chotoni s(acch)a(?) 260",
+    "fable": "Chotoni sa(ccha)(?) 260"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "As in 105, s with raised a.",
+    "fable": "same unit sign as line 105"
+   },
+   "htr": "Ehotoni gͣ ⁊bo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 107,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "No text, left end of horizontal divider.",
+    "fable": "no text: end of the horizontal rule at the column line"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 108,
+   "readings": {
+    "astra": "Charicho di tre ghalee dale",
+    "fable": "Charicho d(i) tre ghalee d'Ale"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Last word continues in 109.",
+    "fable": "heading, continues on line 109 (Ale|ssandra)"
+   },
+   "htr": "Chauicho qͥtie golce coile",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 109,
+   "readings": {
+    "astra": "ssendria venute an(n)o sopraditto(?)",
+    "fable": "ssandra venute an(n)o sop(r)adetto"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Completes dalessendria from 108. Possibly sopradetto."
+   },
+   "htr": "sscindia uanute año sopadito",
+   "agreement": 0.909,
+   "diffs": [
+    {
+     "astra": "ssendria",
+     "fable": "ssandra"
+    },
+    {
+     "astra": "sopraditto(?)",
+     "fable": "sop(r)adetto"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L109_d1.jpg",
+     "astra": "ssendria",
+     "fable": "ssandra"
+    },
+    {
+     "file": "work/disputes/035/L109_d2.jpg",
+     "astra": "sopraditto(?)",
+     "fable": "sop(r)adetto"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "readings": {
+    "astra": "a Vinegia",
+    "fable": "a Vinegia"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "a umec",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 111,
+   "readings": {
+    "astra": "Pepe co 420",
+    "fable": "Pepe c(holl)o 420"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "soepe cõ4 10",
+   "agreement": 0.88,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L111_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "readings": {
+    "astra": "Giengiovi di tutte sorte co 309",
+    "fable": "Giengiovi d(i) tutte sorte c(holl)o 309"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "giongioni d̵tute sorte rõ ⁊oq",
+   "agreement": 0.952,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L112_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "readings": {
+    "astra": "Channella co 107",
+    "fable": "Channella c(holl)o 107"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Eh omne llẽ o⁊",
+   "agreement": 0.903,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L113_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "readings": {
+    "astra": "Spezie minute co 12",
+    "fable": "Spezie minute c(holl)o 12"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "s perie o mute. ",
+   "agreement": 0.927,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L114_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "readings": {
+    "astra": "Borragio(?) co 6",
+    "fable": "Borragie(?) c(holl)o 6"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Two closely linked strokes before a, then a looped g.",
+    "fable": "B + o + 2-3 minims + 'agio/agie': Borragie / Bonagio (borax?)"
+   },
+   "htr": "boraigion6",
+   "agreement": 0.815,
+   "diffs": [
+    {
+     "astra": "Borragio(?) co",
+     "fable": "Borragie(?) c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L115_d1.jpg",
+     "astra": "Borragio(?) co",
+     "fable": "Borragie(?) c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "readings": {
+    "astra": "Incenso co 12",
+    "fable": "Incenso c(holl)o 12"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Inacufo .2",
+   "agreement": 0.897,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L116_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "readings": {
+    "astra": "Indachi co 18",
+    "fable": "Indachi c(holl)o 18"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "qud arꝰ  18",
+   "agreement": 0.897,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L117_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "readings": {
+    "astra": "Denti davorio(?) co 13",
+    "fable": "Denti d'avorio c(holl)o 13"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Initial of second word touches descending h from above."
+   },
+   "htr": "dont danono ",
+   "agreement": 0.927,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L118_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "readings": {
+    "astra": "Polvere di zucchero(?) co 50",
+    "fable": "Polvere d(i) zuchero c(holl)o 50"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Middle of second word compressed, possibly zuchero."
+   },
+   "htr": "poluce diiucharo c̃ so",
+   "agreement": 0.941,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L119_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "readings": {
+    "astra": "D(uchat)i(?) chontanti 7020 di bisanti(?)",
+    "fable": "D(ana)r(i)(?) chontanti 7020 d(i) bisanti"
+   },
+   "conf": {
+    "astra": 0.7,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "First group looks like two connected d forms, possibly del. 7 has a bent stem.",
+    "fable": "first word is an abbreviation (two d-like letters with a crossing stroke)"
+   },
+   "htr": "d&̾ chontomh ⁊oio abisenꝰ",
+   "agreement": 0.892,
+   "diffs": [
+    {
+     "astra": "D(uchat)i(?)",
+     "fable": "D(ana)r(i)(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L120_d1.jpg",
+     "astra": "D(uchat)i(?)",
+     "fable": "D(ana)r(i)(?)"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "readings": {
+    "astra": "+ Modone",
+    "fable": "+ Modone"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "sub-heading"
+   },
+   "htr": "⁊ Modone",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 122,
+   "readings": {
+    "astra": "Seta fard(elli)(?) 68",
+    "fable": "Seta fard(elli) 68"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Abbreviation after fard has a small loop."
+   },
+   "htr": "seta fardo 6s",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 123,
+   "readings": {
+    "astra": "Grana co 16",
+    "fable": "Grana c(holl)o 16"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Grona 16",
+   "agreement": 0.88,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L123_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "readings": {
+    "astra": "Giengiobo co 3",
+    "fable": "Giengiovo c(holl)o 3"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "3 to right of rule, visible in 123 and 126."
+   },
+   "htr": "Gie nogiolo o",
+   "agreement": 0.839,
+   "diffs": [
+    {
+     "astra": "Giengiobo co",
+     "fable": "Giengiovo c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L124_d1.jpg",
+     "astra": "Giengiobo co",
+     "fable": "Giengiovo c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "readings": {
+    "astra": "Vai(?)",
+    "fable": "Vai(?)"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "Final stroke and high accent. Quantity in 126.",
+    "fable": "fragment: fewer minims than 'Vini' in line 44; Vai or Vini. Quantity is in box 126"
+   },
+   "htr": "UOMi",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 126,
+   "readings": {
+    "astra": "co 4",
+    "fable": "c(holl)o 4"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "End of 125.",
+    "fable": "quantity of line 125"
+   },
+   "htr": " E",
+   "agreement": 0.727,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L126_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "readings": {
+    "astra": "Martore co 4",
+    "fable": "Montone(?) c(holl)o 4"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.45
+   },
+   "notes": {
+    "fable": "Montone / Mortove / Mortine"
+   },
+   "htr": "Martore  ꝯ",
+   "agreement": 0.667,
+   "diffs": [
+    {
+     "astra": "Martore co",
+     "fable": "Montone(?) c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L127_d1.jpg",
+     "astra": "Martore co",
+     "fable": "Montone(?) c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "readings": {
+    "astra": "+ Ghorfu(?) an(n)o sopradetto",
+    "fable": "+ Chorfu an(n)o sop(r)adetto"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "First letter like G in Grana.",
+    "fable": "sub-heading"
+   },
+   "htr": "⁊ ohorfu año sopradetto",
+   "agreement": 0.955,
+   "diffs": [
+    {
+     "astra": "Ghorfu(?)",
+     "fable": "Chorfu"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L128_d1.jpg",
+     "astra": "Ghorfu(?)",
+     "fable": "Chorfu"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "readings": {
+    "astra": "Seta fard(elli)(?) 59",
+    "fable": "Seta fard(elli) 59"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Same abbreviation as 122."
+   },
+   "htr": "beta fard 59",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 130,
+   "readings": {
+    "astra": "Grana co 15",
+    "fable": "Grana c(holl)o 15"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "giono t i5",
+   "agreement": 0.88,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L130_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  },
+  {
+   "n": 131,
+   "readings": {
+    "astra": "Ciera co 22",
+    "fable": "Ciera c(holl)o 22"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Second 2 runs into a long horizontal stroke."
+   },
+   "htr": "Cie na r̃ u",
+   "agreement": 0.87,
+   "diffs": [
+    {
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/035/L131_d1.jpg",
+     "astra": "co",
+     "fable": "c(holl)o"
+    }
+   ]
+  }
+ ]
+}

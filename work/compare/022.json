@@ -1,0 +1,1302 @@
+{
+ "page": "022",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 38,
+  "mean_agreement": 0.931,
+  "lines_identical": 5,
+  "n_diffs": 58
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "Le ghalee p(er) baruti si partono da vinegia adi xxv d aghosto / o in que giorni(?) che",
+    "fable": "Le ghalee p(er) baruti si partono da vinegia a dì xxv d'aghosto / o in que giorni che"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The last v of xxv is looped. Compare the last phrase of L03.",
+    "fable": "Large looped initial L followed by small e. 'baruti' (Beirut) could be 'barutti'. 'in que' written 'Jnque'. Sentence continues on line 2."
+   },
+   "htr": "Lachalce ꝓbauut sipantono dolumegia, ad xes dachosto oiyque crorni le",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "adi",
+     "fable": "a dì"
+    },
+    {
+     "astra": "d aghosto",
+     "fable": "d'aghosto"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L01_d1.jpg",
+     "astra": "adi",
+     "fable": "a dì"
+    },
+    {
+     "file": "work/disputes/022/L01_d2.jpg",
+     "astra": "d aghosto",
+     "fable": "d'aghosto"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "pocho divariano e i danari(?) vi son buoni in quel tempo // tornano di novenbre e(?) di dicenbre",
+    "fable": "pocho di dì variano e i danar(i) vi son buoni in quel tenpo // tornono di novenbre e dicenbre"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "End in lighter ink, possibly e di dicenbre. The ending of danari is compressed.",
+    "fable": "Indented continuation of line 1. 'di dì variano' is written run together ('didivariano'); verb ending -ano/-ono unclear (line 4 has 'variono'). 'danar(i)' ends in an abbreviation flourish."
+   },
+   "htr": "pocho awuenucino eibemel uisoubuoni inqueltepo / tornano dinouenbre ⁊abuoubie",
+   "agreement": 0.937,
+   "diffs": [
+    {
+     "astra": "divariano",
+     "fable": "di dì variano"
+    },
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    },
+    {
+     "astra": "tornano",
+     "fable": "tornono"
+    },
+    {
+     "astra": "di",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L02_d1.jpg",
+     "astra": "divariano",
+     "fable": "di dì variano"
+    },
+    {
+     "file": "work/disputes/022/L02_d2.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    },
+    {
+     "file": "work/disputes/022/L02_d3.jpg",
+     "astra": "tornano",
+     "fable": "tornono"
+    },
+    {
+     "file": "work/disputes/022/L02_d4.jpg",
+     "astra": "di",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "Le ghalee p(er) alessandria partono da vinegia adi 5 di settenbre / o in que giorni che",
+    "fable": "Le ghalee p(er) alessandria partono da vinegia a dì 5 di settenbre / o in que giorni che"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "Day number is a single Arabic digit read as 5 (ς-shaped). Sentence continues on lines 4-6."
+   },
+   "htr": "Lechalte poilessomnaua pantono dolomegia ad q dfistanbre e enque groun che.",
+   "agreement": 0.994,
+   "diffs": [
+    {
+     "astra": "adi",
+     "fable": "a dì"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L03_d1.jpg",
+     "astra": "adi",
+     "fable": "a dì"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "pocho divariano portano assai chontanti / e i danari vi son buoni in quel tempo /",
+    "fable": "pocho di dì variono portono assai chontanti / E i danari vi son buoni in quel tenpo /"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.75
+   },
+   "notes": {
+    "fable": "Indented continuation. 'variono' with dotted i."
+   },
+   "htr": "pocho euomiano portano assai hontant, eIbanan uisoubuoni mnopeltan po/",
+   "agreement": 0.936,
+   "diffs": [
+    {
+     "astra": "divariano portano",
+     "fable": "di dì variono portono"
+    },
+    {
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L04_d1.jpg",
+     "astra": "divariano portano",
+     "fable": "di dì variono portono"
+    },
+    {
+     "file": "work/disputes/022/L04_d2.jpg",
+     "astra": "tempo",
+     "fable": "tenpo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "tornano dagl ultimi di di novenbre / o allentrare di dicenbre / Rechano speze",
+    "fable": "tornono dagl utimi dì di novenbre / o all entrare di dicenbre / Rechono spezie-"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "speze continues in L06. The penultimate word has a large looped initial.",
+    "fable": "'utimi' sic (no l). Word broken at line end: spezie|rie."
+   },
+   "htr": "tornano dagluctuni &. a nouanbie,/o alleitiare adconbre Deistmo sparie.",
+   "agreement": 0.945,
+   "diffs": [
+    {
+     "astra": "tornano",
+     "fable": "tornono"
+    },
+    {
+     "astra": "ultimi",
+     "fable": "utimi"
+    },
+    {
+     "astra": "allentrare",
+     "fable": "all entrare"
+    },
+    {
+     "astra": "Rechano speze",
+     "fable": "Rechono spezie-"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L05_d1.jpg",
+     "astra": "tornano",
+     "fable": "tornono"
+    },
+    {
+     "file": "work/disputes/022/L05_d2.jpg",
+     "astra": "ultimi",
+     "fable": "utimi"
+    },
+    {
+     "file": "work/disputes/022/L05_d3.jpg",
+     "astra": "allentrare",
+     "fable": "all entrare"
+    },
+    {
+     "file": "work/disputes/022/L05_d4.jpg",
+     "astra": "Rechano speze",
+     "fable": "Rechono spezie-"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "ria assai e di piu ragioni merchatantie che ssi(?) traghono de paesi",
+    "fable": "rie assai e d'ogni ragioni merchatantie ch(e) ssi traghono de paesi"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "First letters continue speze from L05. Possibly ss(i) or si.",
+    "fable": "Continues 'spezie-rie' from line 5."
+   },
+   "htr": "ua assas cdipui icigioni meechatonnitie cessitraspne de pciesi",
+   "agreement": 0.928,
+   "diffs": [
+    {
+     "astra": "ria",
+     "fable": "rie"
+    },
+    {
+     "astra": "di piu",
+     "fable": "d'ogni"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L06_d1.jpg",
+     "astra": "ria",
+     "fable": "rie"
+    },
+    {
+     "file": "work/disputes/022/L06_d2.jpg",
+     "astra": "di piu",
+     "fable": "d'ogni"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "Le ghalee p(er) fiandra partono dap(r)ile i da(nari)(?) vi sono buoni / A ragionvol(?)",
+    "fable": "Le ghalee p(er) fiandra partono d'aprile — i da(nari) vi sono buoni e Ragionevol-"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "Abbreviation after daprile very compact. Last phrase appears to continue with mente on L08.",
+    "fable": "After 'aprile' a long dash, then 'J da' + abbreviation flourish read as 'i da(nari)' by analogy with lines 2 and 4. Word broken at line end: Ragionevol|mente."
+   },
+   "htr": "Cecsalir ꝑfiandra partono dapile Ida uisono buoni ⁊ Rogonr lelt",
+   "agreement": 0.959,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "—"
+    },
+    {
+     "astra": "/ A ragionvol(?)",
+     "fable": "e Ragionevol-"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L07_d1.jpg",
+     "astra": "",
+     "fable": "—"
+    },
+    {
+     "file": "work/disputes/022/L07_d2.jpg",
+     "astra": "/ A ragionvol(?)",
+     "fable": "e Ragionevol-"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "mente dovrebbono(?) essere tornate al gennaio",
+    "fable": "mente dovrebbono esser tornate al(?) gennaio"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "First word continues L07. Uncertain number of b strokes in the next word.",
+    "fable": "Continues 'Ragionevol-mente'. The short word before 'gennaio' is 'al' or 'di'."
+   },
+   "htr": "mentt dounllono essoir toenate algionnaio",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "essere",
+     "fable": "esser"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L08_d1.jpg",
+     "astra": "essere",
+     "fable": "esser"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "+ Valute di Robe si chomperorono a tunizi e venderono an(n)o 1415 nos(?)",
+    "fable": "+ Valute di Robe si chonperorono a tunizi E vend(e)rono an(n)o 1415 nov(?)"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Last small group could be nov or nos. The date appears to end in 5.",
+    "fable": "Heading introduced by a cross. Last word is 'no' + one letter (v/c) + long horizontal stroke: perhaps nov(enbre); uncertain. 'vend(e)rono' could be 'venderono' written out."
+   },
+   "htr": "⁊ ualute q Robe. sichonporarono aitimin suandeuno om̃o ĩꝗ ss noce",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "chomperorono",
+     "fable": "chonperorono"
+    },
+    {
+     "astra": "nos(?)",
+     "fable": "nov(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L09_d1.jpg",
+     "astra": "chomperorono",
+     "fable": "chonperorono"
+    },
+    {
+     "file": "work/disputes/022/L09_d2.jpg",
+     "astra": "nos(?)",
+     "fable": "nov(?)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Agnoni(?) Ragionevoli e Rinprenti(?) spaniati(?) d(o)ble 3 1/2 i(n) 4 il c(entinai)o a novero",
+    "fable": "Agnioni(?) Ragionevoli [del: e d](?) Rinzienti(?) spanniati(?) d(o)ble 3 1/2 in 4 il c° a novero"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "Unclear sequence between Ragionevoli and the price, possibly Rinpienti. The raised o follows c. Compare L11 for centinaio a novero.",
+    "fable": "Hardest line. First word: big A then 'gnioni'/'gmoni' (minims ambiguous) - lambskins (agnine/agnelline) expected. After 'Ragionevoli' two letters 'e d' appear struck through, then a word like 'Rinzienti'/'Ringienti' (rencenti = fresh?). 'spanniati'/'spomiati' uncertain. c° = cento."
+   },
+   "htr": "X gnion deasionauolz eceiapianti spaniciti doble ⁊  ĩ q Ilaͦ anolooro",
+   "agreement": 0.87,
+   "diffs": [
+    {
+     "astra": "Agnoni(?)",
+     "fable": "Agnioni(?)"
+    },
+    {
+     "astra": "",
+     "fable": "[del:"
+    },
+    {
+     "astra": "Rinprenti(?)",
+     "fable": "d](?) Rinzienti(?)"
+    },
+    {
+     "astra": "c(entinai)o",
+     "fable": "c°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L10_d1.jpg",
+     "astra": "Agnoni(?)",
+     "fable": "Agnioni(?)"
+    },
+    {
+     "file": "work/disputes/022/L10_d2.jpg",
+     "astra": "",
+     "fable": "[del:"
+    },
+    {
+     "file": "work/disputes/022/L10_d3.jpg",
+     "astra": "Rinprenti(?)",
+     "fable": "d](?) Rinzienti(?)"
+    },
+    {
+     "file": "work/disputes/022/L10_d4.jpg",
+     "astra": "c(entinai)o",
+     "fable": "c°"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Boldroni il centinaio a novero d(o)ble 4",
+    "fable": "Boldroni il cientinaio a novero d(o)ble 4"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.82
+   },
+   "notes": {},
+   "htr": "boldroni A nantinaio omouoro dible ⁊",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "centinaio",
+     "fable": "cientinaio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L11_d1.jpg",
+     "astra": "centinaio",
+     "fable": "cientinaio"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Chuoia di fondacho do(ble) 2 3/4 chantare poste in nave e di quelle di banchate(?)",
+    "fable": "Chuoia di fondacho do(ble) 2 3/4 chantare poste in nave e di quelle della chorte"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Possibly barchate. The entry continues on L13.",
+    "fable": "Entry continues on line 13."
+   },
+   "htr": "E huoia a fondocho do ⁊ ⁊ hantane: poste In naue eaquella lelachoite",
+   "agreement": 0.933,
+   "diffs": [
+    {
+     "astra": "di banchate(?)",
+     "fable": "della chorte"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L12_d1.jpg",
+     "astra": "di banchate(?)",
+     "fable": "della chorte"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "poste a nave d(o)b(le) 3 1/4 Ragionando il c(entinai)o delle chuoia rott(oli)(?) 24 i(n) 25",
+    "fable": "poste a mare(?) do(ble) 3 1/4 Ragionando il c° delle chuoia cant(ari) 24 in 25"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "Continues L12. The end of the weight abbreviation is cramped.",
+    "fable": "Indented continuation of line 12. 'a mare' could be 'a mano'/'a mane'. 'cant' + abbreviation stroke (c looks like r)."
+   },
+   "htr": "poste oane ds ⁊ q ctagionando ilcͦ. dellachubia cantꝰ ⁊ꝗ  ⁊s",
+   "agreement": 0.847,
+   "diffs": [
+    {
+     "astra": "nave",
+     "fable": "mare(?)"
+    },
+    {
+     "astra": "c(entinai)o",
+     "fable": "c°"
+    },
+    {
+     "astra": "rott(oli)(?)",
+     "fable": "cant(ari)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L13_d1.jpg",
+     "astra": "nave",
+     "fable": "mare(?)"
+    },
+    {
+     "file": "work/disputes/022/L13_d2.jpg",
+     "astra": "c(entinai)o",
+     "fable": "c°"
+    },
+    {
+     "file": "work/disputes/022/L13_d3.jpg",
+     "astra": "rott(oli)(?)",
+     "fable": "cant(ari)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "Sporte do(ble) 1 1/2 il c(entinai)o spanate(?) da dar via(?)",
+    "fable": "Sporte do(ble) 1 1/2 il c° spannate(?) dardarua(?)"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.42
+   },
+   "notes": {
+    "astra": "The last group runs together and might be a single word, dadarua.",
+    "fable": "Initial S is a circle with crossbar (same form as 'Setola', line 37), then clear 'porte'. 'spannate'/'spamate'/'sparnate' uncertain. Last word reads d-a-r-[d/v]-a-r-u-a: perhaps 'da barbaria' or a place name; not resolved."
+   },
+   "htr": "E ponte do i + Ilcͦ spamate eoiuonie",
+   "agreement": 0.854,
+   "diffs": [
+    {
+     "astra": "c(entinai)o",
+     "fable": "c°"
+    },
+    {
+     "astra": "da dar via(?)",
+     "fable": "dardarua(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L14_d1.jpg",
+     "astra": "c(entinai)o",
+     "fable": "c°"
+    },
+    {
+     "file": "work/disputes/022/L14_d2.jpg",
+     "astra": "da dar via(?)",
+     "fable": "dardarua(?)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "Ciera d(o)b(le) 13 il cantare",
+    "fable": "Ciera do(ble) 13 il cantare"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Cieua do iz dlcont aue",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "Pan(n)i fiorentini a cholorati chome si chostuma nella terra // della terza Ragione",
+    "fable": "Pan(n)i fiorentini acholorati chome si chostuma nella terra // della terza Ragione"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Price follows on L17.",
+    "fable": "Entry continues on line 17."
+   },
+   "htr": "P ani fiorantin acholorati choma sichosaima nelatorra, debatoria deosione",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "a cholorati",
+     "fable": "acholorati"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L16_d1.jpg",
+     "astra": "a cholorati",
+     "fable": "acholorati"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "ff 68 i(n) 70 la pezza / della sechonda ff 45 i(n) 48 pezza / della p(r)ima Rag(ion)e(?) ff 25 i(n) 28 pe(zza)",
+    "fable": "ff 68 in 70 la pezza / della sechonda ff 45 in 48 pezza / della prima Rag(i)o(ne) ff 25 in 28 pe(zza)"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "Continues L16. Three repeated currency signs, with the second shaft smaller. Rag has a raised o.",
+    "fable": "Indented continuation. 'ff' = florin sign (ff with stroke). Last number '28' heavily inked, possibly corrected. Final 'pe' + flourish = pe(zza)."
+   },
+   "htr": "cfros i ⁊o lapepp/ delasechonda hees i ts pig/ dellayumno closͤ fris ĩ es pe",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "Pan(n)i di se[...] belli a cholorati chome suso nel paese d(o)b(le) 2 can(n)a",
+    "fable": "Pan(n)i d(i) sex belli acholorati chome s'usa nel paese do(ble) 2 chan(n)a"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The word after di has a final loop with a long return stroke, possibly sena.",
+    "fable": "'dsex' written as one word (panni di Sex / Essex). 'chan(n)a' with overline."
+   },
+   "htr": "P am dsoꝵ bell acholoroili choma susa nelpaese dõ ⁊ coña",
+   "agreement": 0.959,
+   "diffs": [
+    {
+     "astra": "se[...]",
+     "fable": "sex"
+    },
+    {
+     "astra": "a cholorati",
+     "fable": "acholorati"
+    },
+    {
+     "astra": "suso",
+     "fable": "s'usa"
+    },
+    {
+     "astra": "can(n)a",
+     "fable": "chan(n)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L18_d1.jpg",
+     "astra": "se[...]",
+     "fable": "sex"
+    },
+    {
+     "file": "work/disputes/022/L18_d2.jpg",
+     "astra": "a cholorati",
+     "fable": "acholorati"
+    },
+    {
+     "file": "work/disputes/022/L18_d3.jpg",
+     "astra": "suso",
+     "fable": "s'usa"
+    },
+    {
+     "file": "work/disputes/022/L18_d4.jpg",
+     "astra": "can(n)a",
+     "fable": "chan(n)a"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Horo(?) filato doble 19 il ruotolo",
+    "fable": "Oro(?) filato(?) doble 14 il Ruotolo"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.62
+   },
+   "notes": {
+    "astra": "Initial joined to the P above. First vowel and ending uncertain. The 9 has a long uncrossed tail like L35.",
+    "fable": "No separate large initial: a long lead-in swash from lower left runs into 'oro', tangled with the descender flourish of P from line 18. Final vowels ambiguous (oro filato / ora filata); read as gold thread. 'doble' written out here."
+   },
+   "htr": "hora frata doble i Pr motelo",
+   "agreement": 0.951,
+   "diffs": [
+    {
+     "astra": "Horo(?)",
+     "fable": "Oro(?)"
+    },
+    {
+     "astra": "19",
+     "fable": "14"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L19_d1.jpg",
+     "astra": "Horo(?)",
+     "fable": "Oro(?)"
+    },
+    {
+     "file": "work/disputes/022/L19_d2.jpg",
+     "astra": "19",
+     "fable": "14"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "Zafferano nostrale do(ble) 3 1/2 el rotolo",
+    "fable": "Zafferano nostrale do(ble) 3 1/2 Ruotolo"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "⁊ affarano nostrale do ⁊ + de uotolo",
+   "agreement": 0.946,
+   "diffs": [
+    {
+     "astra": "el rotolo",
+     "fable": "Ruotolo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L20_d1.jpg",
+     "astra": "el rotolo",
+     "fable": "Ruotolo"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "Biancho(?) pisano do(ble) 5 cantare",
+    "fable": "Biaccha(?) pisana do(ble) 5 cantare"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The opening capital touches the Z above. The ch descends deeply.",
+    "fable": "'Biaccha' (white lead) vs 'Biancha': minims/cc ambiguous."
+   },
+   "htr": "Bicinhe pisoma do q contare",
+   "agreement": 0.915,
+   "diffs": [
+    {
+     "astra": "Biancho(?) pisano",
+     "fable": "Biaccha(?) pisana"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L21_d1.jpg",
+     "astra": "Biancho(?) pisano",
+     "fable": "Biaccha(?) pisana"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "Bochaccini(?) bianchi no(n) manghanati la pezza bra(ccia) 30 di qui larghi palmi 3 d(o)ble 3 pezza",
+    "fable": "Bochaccini bianchi no(n) manghanati la pezza bra(ccia) 30 di qua larghi(?) palmi 3 d(o)ble 3 pezza"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The minims following Boch are faint. Possibly Bochaccini or Bochassini.",
+    "fable": "'di qua larghi' written run together ('dqualarghi'); 'bra' + abbreviation = bra(ccia)."
+   },
+   "htr": "bomhomini bicnchi nõmanostinoiti ipegra bm zo aqueloincsi palini ⁊ doble ⁊ pera",
+   "agreement": 0.988,
+   "diffs": [
+    {
+     "astra": "qui",
+     "fable": "qua"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L22_d1.jpg",
+     "astra": "qui",
+     "fable": "qua"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Lino alessandrino d(o)b(le) 8 / 10 / 12 il cantare sechondo [...] so[...]e",
+    "fable": "Lino alessandrino do(ble) 8 / 10 / 12 il cantare sechondo [...]olie(?)"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.58
+   },
+   "notes": {
+    "astra": "Possibly le sorte after sechondo. The middle figure is the joined 10.",
+    "fable": "Last word unresolved: first glyph like E or ch(e) with a large lower loop, then r/s-o-l-i-e ('ch(e) vole'?, 'è sotile'?)."
+   },
+   "htr": "Cino aleffandemo do s /co, it Ilcantane sachonds daslie",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "[...] so[...]e",
+     "fable": "[...]olie(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L23_d1.jpg",
+     "astra": "[...] so[...]e",
+     "fable": "[...]olie(?)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Chasse pi\\so\\nasche(?) d(o)ble 2 luna",
+    "fable": "Chasse pi\\sa\\nasche d(o)ble 2 l'una"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Small insertion above the second word might read sto. Base letters look like pinasche.",
+    "fable": "'sa' added above the line with an insertion mark over 'pinasche' (= pisanasche/pisanesche)."
+   },
+   "htr": "Chasse. xinasche doble ⁊ luna",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "pi\\so\\nasche(?)",
+     "fable": "pi\\sa\\nasche"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L24_d1.jpg",
+     "astra": "pi\\so\\nasche(?)",
+     "fable": "pi\\sa\\nasche"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Grom(m)a di vino nostrale ghribellata(?) d(o)b(le) 3 cant(ar)e(?)",
+    "fable": "Gro(m)ma di vino nostrale o gharbellata do(ble) 3 cant(are)"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Possible gharibellata. The unit ends with a prolonged flourish.",
+    "fable": "'Groma' with overline. 'o gharbellata' could be 'e gharbellata'."
+   },
+   "htr": "giomia alomo nostrale cherballaita d̃o ⁊ coutꝰ",
+   "agreement": 0.96,
+   "diffs": [
+    {
+     "astra": "ghribellata(?)",
+     "fable": "o gharbellata"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L25_d1.jpg",
+     "astra": "ghribellata(?)",
+     "fable": "o gharbellata"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "Zolfo d(o)ble 2 chantare",
+    "fable": "Solfo d(o)ble 2 chantare"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "oefo doble ⁊ chaintare",
+   "agreement": 0.955,
+   "diffs": [
+    {
+     "astra": "Zolfo",
+     "fable": "Solfo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L26_d1.jpg",
+     "astra": "Zolfo",
+     "fable": "Solfo"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "Vetriuolo(?) d(o)b(le) 10 i(n) 12 il chantare",
+    "fable": "Vetrivolo do(ble) 10 in 12 il chantare"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Unclear sequence before final lo, possibly vetriolo.",
+    "fable": "Initial V and medial v both in the looped b-like form."
+   },
+   "htr": "uetudoelo cõ io t ii ilchantam",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Fustani melanesi di chan(n)e xij(?) pezza d(o)b(le) 2 3/4",
+    "fable": "Fustani melanesi di chan(n)a xij(?) pezza do(ble) 2 3/4 pezza"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The Roman numeral is closely joined. Final pezza after the fraction is in the gap leading into box 29.",
+    "fable": "Roman numeral after 'chan(n)a' uncertain: xij / xvj / xxj. Line ends with a filler dash (box 29)."
+   },
+   "htr": "fuscani melanesi s chom̃er xni per d̃ ⁊ ",
+   "agreement": 0.925,
+   "diffs": [
+    {
+     "astra": "chan(n)e",
+     "fable": "chan(n)a"
+    },
+    {
+     "astra": "",
+     "fable": "pezza"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L28_d1.jpg",
+     "astra": "chan(n)e",
+     "fable": "chan(n)a"
+    },
+    {
+     "file": "work/disputes/022/L28_d2.jpg",
+     "astra": "",
+     "fable": "pezza"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "pezza",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Line split with L28. The rule marks the flourish of pezza. Its letters are visible immediately to the left in the crop.",
+    "fable": "no text: fragment box containing only the line-filler dash after 'pezza' of line 28"
+   },
+   "htr": "N",
+   "agreement": 0.0,
+   "diffs": [
+    {
+     "astra": "pezza",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L29_d1.jpg",
+     "astra": "pezza",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "Ghaluzza(?) [del: d(o)ble] do(ble) 4 il chantare",
+    "fable": "Ghaluzza [del: dble] do(ble) 4 il chantare"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Last vowel of the commodity unclear. The first currency expression is heavily struck through.",
+    "fable": "A first 'dble' is struck through and rewritten."
+   },
+   "htr": "gheiluge della dõ ⁊ A chonttos",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "d(o)ble]",
+     "fable": "dble]"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L30_d1.jpg",
+     "astra": "d(o)ble]",
+     "fable": "dble]"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Charte do(ble) 10 i(n) 15 la balla sechondo chelle sono / vogliono ess(ere) di cholle",
+    "fable": "Charte do(ble) 10 in 15 la balla sechondo ch'elle sono / voglono ess(ere) di cholla"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The 5 is inked over. Description continues on L32.",
+    "fable": "'15' heavily inked. Entry continues on line 32."
+   },
+   "htr": "Chante dõ io tE laloilla, achondo hellesono, uosliono ess A cholle",
+   "agreement": 0.979,
+   "diffs": [
+    {
+     "astra": "vogliono",
+     "fable": "voglono"
+    },
+    {
+     "astra": "cholle",
+     "fable": "cholla"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L31_d1.jpg",
+     "astra": "vogliono",
+     "fable": "voglono"
+    },
+    {
+     "file": "work/disputes/022/L31_d2.jpg",
+     "astra": "cholle",
+     "fable": "cholla"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "chabbino buona fazzione(?) e chiara charta e ffassi meglio(?) che del altra",
+    "fable": "ch'abbino buona fazzione e schiara(?) charta e ffassi meglio ch(e) dell altra"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.62
+   },
+   "notes": {
+    "astra": "Continuation of L31. The word after buona has two deep loops. Possibly fazzone. The gl cluster is compressed.",
+    "fable": "Indented continuation. 'e schiara'/'ischiara'/'e chiara' uncertain; 'charta' could be 'chorta'."
+   },
+   "htr": "habbino buona foirione ichiara charta ⁊ ffassi meolio chedel altra",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "chiara",
+     "fable": "schiara(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L32_d1.jpg",
+     "astra": "chiara",
+     "fable": "schiara(?)"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Filo di ferro sottile in mazzi 22 giudetti(?) lo mazzo",
+    "fable": "Filo di ferro sottile in mazzi 22 gundetti(?) Lo mazzo"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Currency also occurs on L38. The lower loops of mazzo extend into L34.",
+    "fable": "Coin name: g + 3-4 minims + 'detti' (gundetti / guidetti / guindetti / gindetti); same word twice in line 38, no i-dot visible in any occurrence."
+   },
+   "htr": "f ilo di fano sotile iymogi ui õgundetti lomoypo",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "giudetti(?)",
+     "fable": "gundetti(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L33_d1.jpg",
+     "astra": "giudetti(?)",
+     "fable": "gundetti(?)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "No separate text. L34 contains only part of the descending zz of mazzo on L33.",
+    "fable": "no text: fragment box containing only the descender loops of 'zz' in 'mazzo' (line 33)"
+   },
+   "htr": "D",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "Rame usato do(ble) 9 i(n) 10 chantare",
+    "fable": "Rame usato do(ble) 9 in 10 chantare"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "E ame ufato c̃o q̃ i io chamitax",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "Datteri bechi(?) do(ble) 3 chant(ar)e",
+    "fable": "Ottoni(?) vecchi do(ble) 3 chant(are)"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Very tight strokes between be and final hi, possibly becchi.",
+    "fable": "Initial is a closed circle with a pendant stem and a bar to the right (not this hand's P, L or S), followed by 'attonj'/'ottonj': read as O + ttoni, but 'Lattoni' or another initial possible. 'vecchi' with b-like v."
+   },
+   "htr": "T oittoei begli do ÷ chant",
+   "agreement": 0.842,
+   "diffs": [
+    {
+     "astra": "Datteri bechi(?)",
+     "fable": "Ottoni(?) vecchi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L36_d1.jpg",
+     "astra": "Datteri bechi(?)",
+     "fable": "Ottoni(?) vecchi"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "Setole di porcho da chalzolai do(ble) 22 chant(ar)e",
+    "fable": "Setola di porcho da chalzolai do(ble) 22 chant(are)"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.78
+   },
+   "notes": {
+    "fable": "Initial S = circle with crossbar; 'chalzolai' ends 'aj' + flourish."
+   },
+   "htr": "Setole apoucho dachoiliolas do ur hoinli",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "Setole",
+     "fable": "Setola"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L37_d1.jpg",
+     "astra": "Setole",
+     "fable": "Setola"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "La dobla vale giudetti(?) 32 el fiorino doro vale giudetti(?) 26 1/2",
+    "fable": "La dobla vale gundetti(?) 32 e 'l fiorino d'oro vale gundetti(?) 26 1/2"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Possibly gudetti. The final fraction is written with single strokes above and below the bar as in L14 and L20.",
+    "fable": "Coin name as in line 33 (g + 3-4 minims + detti). '32' = ʒ-shaped 3 + 2; '1/2' written as a fraction sign with flourish, followed by a long closing stroke."
+   },
+   "htr": "aidobla uale guidolz z⁊ el fioumo doro uale guideti ⁊s",
+   "agreement": 0.958,
+   "diffs": [
+    {
+     "astra": "giudetti(?)",
+     "fable": "gundetti(?)"
+    },
+    {
+     "astra": "el",
+     "fable": "e 'l"
+    },
+    {
+     "astra": "giudetti(?)",
+     "fable": "gundetti(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/022/L38_d1.jpg",
+     "astra": "giudetti(?)",
+     "fable": "gundetti(?)"
+    },
+    {
+     "file": "work/disputes/022/L38_d2.jpg",
+     "astra": "el",
+     "fable": "e 'l"
+    },
+    {
+     "file": "work/disputes/022/L38_d3.jpg",
+     "astra": "giudetti(?)",
+     "fable": "gundetti(?)"
+    }
+   ]
+  }
+ ]
+}

@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/reader.css">
 </head>
 <body>
 <div id="nav"></div>
@@ -49,27 +50,38 @@
 
 <section class="band" style="background:var(--parch-2)">
   <div class="wrap">
-    <div class="eyebrow">How the edition was made</div>
-    <h2>A fresh diplomatic reading</h2>
-    <p class="lede">The hand is 15th-century Florentine <em>mercantesca</em> — a dense, abraded, heavily
-      abbreviated commercial cursive. Full-page scans downsample too far to read it, so each leaf was cut into
-      native-resolution horizontal bands and read closely, band by band.</p>
-    <div class="grid cols-3" style="margin-top:24px">
-      <div class="note-card"><strong>1 · Read.</strong> A fresh transcription pass over all 69 images, working
-        from zoomed bands rather than trusting any earlier reading. Place-names, commodities, numbers, units and
-        page structure are the most secure; the connective prose is the most provisional.</div>
-      <div class="note-card"><strong>2 · Translate.</strong> An English translation accompanies every leaf,
-        keeping place-names and key commodities and glossing the units (lb = pounds, on = ounces, s. = soldi,
-        d. = denari, fl. = florins).</div>
-      <div class="note-card"><strong>3 · Normalise.</strong> Behind the scenes each leaf was tagged with its
-        places (mapped to modern names), goods (by category), measures, currencies and <em>ragguagli</em>, so the
-        whole book can be filtered, cross-referenced and mapped — while the diplomatic text is preserved verbatim.</div>
-    </div>
+    <div class="eyebrow">How the edition was made (2026 re-reading)</div>
+    <h2>Two blind readers, two judges, one arbiter — and the ink decides</h2>
+    <p class="lede">The hand is 15th-century Florentine <em>mercantesca</em>: dense, cursive and heavily abbreviated.
+      A single reader, human or machine, settles too easily on a plausible word. So every line was read
+      <strong>twice, independently and blind</strong>, by two different AI model families, and every disagreement was
+      argued out against zoomed images of the ink.</p>
+    <ol class="method">
+      <li><b>Lines, not pages.</b> The full-resolution scans were segmented into baselines (<em>kraken</em>), with
+        column-aware reading order for the ledger pages. Each reader works from native-resolution crops of single lines.</li>
+      <li><b>Three independent readings.</b> <em>Claude Fable&nbsp;5.2</em> and <em>GPT-6.3 Astra</em> each transcribe every line
+        without seeing the other; a medieval handwriting-recognition model (<em>CATMuS Medieval</em>) adds a raw machine reading
+        that also tells us where each letter sits on the page.</li>
+      <li><b>Disagreements, zoomed.</b> The readings are aligned word by word; every place they differ is cut out of the image
+        at high magnification.</li>
+      <li><b>Two judges, anonymised.</b> Each model family adjudicates every disagreement independently, without knowing which
+        reading came from which model — using letterforms elsewhere on the leaf, the arithmetic of the entries (a coin list
+        must be consistent with its own carats; 50&nbsp;+&nbsp;20&nbsp;+&nbsp;10 swords make 80), and parallel passages from
+        printed merchant manuals (Pegolotti's <em>Pratica della mercatura</em>).</li>
+      <li><b>An arbiter.</b> Where the two judges still differ, a third pass (alternating model family leaf by leaf) gives the
+        final reading, or keeps the word marked doubtful.</li>
+      <li><b>Whole-book knowledge.</b> Once every leaf is settled, a concordance of the whole notebook flags rare spellings that
+        look like misreadings of frequent words, an atlas of this scribe's letterforms is compiled from securely read words,
+        and each leaf is reviewed a final time with both.</li>
+    </ol>
+    <p>On the <a href="read.html">reader</a>, every word is located on the facsimile: hover the ink to read it, see whether
+      the readers agreed, and what the others saw. The <em>Certainty</em> overlay colours the whole page by agreement.</p>
+    <div class="note-card" id="progress" style="margin-top:20px"><strong>Progress.</strong> <span class="faint">loading…</span></div>
     <div class="note-card" style="border-left-color:var(--crimson); margin-top:20px">
-      <strong>A caveat, honestly.</strong> This is a careful <em>best-effort</em> reading produced with the help
-      of an AI model (Claude, Opus&nbsp;4.8), not a definitive critical edition. Uncertain readings are marked
-      <code>[?]</code> and illegible passages <code>[…]</code>. It should be checked against the originals by a
-      trained palaeographer before being treated as authoritative.
+      <strong>A caveat, honestly.</strong> Agreement between models is evidence, not proof: they can share a misreading.
+      Doubtful words stay marked <code>(?)</code>, illegible ones <code>[...]</code>, and the method is laid open line by line
+      in the <em>Readers</em> view so a palaeographer can check it. The first edition of this site (2025, Claude Opus&nbsp;4.8,
+      read from reduced images) is superseded leaf by leaf as the re-reading completes.
     </div>
   </div>
 </section>
@@ -79,15 +91,15 @@
   <h2>Reading the transcription</h2>
   <table class="convtable" style="max-width:760px; margin-top:14px">
     <tr><th>Mark</th><th>Meaning</th></tr>
-    <tr><td><code>(word)</code></td><td>Expansion of an abbreviation — e.g. <code>p(er)</code>, <code>s(oldi)</code>, <code>d(enari)</code>.</td></tr>
-    <tr><td><code>[word]</code></td><td>Editorial reconstruction of letters lost to damage, trimming or ink-loss.</td></tr>
-    <tr><td><code>[?]</code></td><td>The preceding reading is uncertain.</td></tr>
-    <tr><td><code>[…]</code></td><td>Illegible passage (length roughly proportional to the dots).</td></tr>
-    <tr><td><code>[blank]</code></td><td>Intentionally blank space or unwritten line.</td></tr>
-    <tr><td><code>⟨ ⟩</code></td><td>Interlinear or marginal addition, placed at its approximate position.</td></tr>
-    <tr><td><code>※</code></td><td>The looping entry-initial the scribe uses to open most entries.</td></tr>
+    <tr><td><code>p(er)</code></td><td>Letters in round brackets expand an abbreviation (shown faint on the reader).</td></tr>
+    <tr><td><code>word(?)</code></td><td>Doubtful reading (a small <sup>?</sup> on the reader; wavy underline).</td></tr>
+    <tr><td><code>[...]</code></td><td>Illegible word; <code>ch[...]</code> partly legible.</td></tr>
+    <tr><td><code>\word\</code></td><td>Interlinear insertion.</td></tr>
+    <tr><td><code>[del: ...]</code></td><td>Struck through by the scribe.</td></tr>
+    <tr><td><code>+</code></td><td>Cross or paragraph mark opening a heading or entry.</td></tr>
+    <tr><td><span style="text-decoration:underline dotted #b08a17 1.5px">word</span></td><td>On the reader: the two blind readings differed here and the word was settled by adjudication.</td></tr>
   </table>
-  <p class="muted" style="margin-top:16px">Spelling is preserved exactly — <em>ony</em> = ogni, <em>Barzalona</em> = Barcelona,
+  <p class="muted" style="margin-top:16px">Spelling is preserved exactly — <em>ongni</em> = ogni, <em>Barzalona</em> = Barcelona,
     <em>Fiorenza</em> = Florence — with expansions and notes confined to the marked brackets. Weights and money are given as written:
     <code>lb</code> (libbre), <code>on/once</code> (ounces), <code>s.</code> (soldi), <code>d.</code> (denari), <code>fl./f.</code> (fiorini), <code>gr.</code> (grani/grossi).</p>
 </section>
@@ -112,8 +124,10 @@
         <p style="color:#e6d6ba">A fully static site: deep zoom via <strong>OpenSeadragon</strong> over self-hosted
           IIIF Level-0 tiles; the page-turn facsimile via <strong>StPageFlip</strong>; the map via
           <strong>Leaflet</strong>; transcription, translation and normalized data carried in JSON. No server required.</p>
-        <p style="color:#e6d6ba">Transcription, translation, data normalisation and the edition itself were produced
-          with <strong>Claude (Opus&nbsp;4.8)</strong> and should be read as a best-effort scholarly aid.</p>
+        <p style="color:#e6d6ba">Line segmentation and machine reading with <strong>kraken</strong> and the <strong>CATMuS Medieval</strong>
+          model; readings and adjudication by <strong>Claude Fable&nbsp;5.2</strong> and <strong>GPT-6.3 Astra</strong>; translation and data
+          with <strong>Claude Opus</strong>. All intermediate readings, decisions and their reasons are kept in the repository
+          (<code>work/</code>), so every word of the edition can be traced back to the evidence.</p>
       </div>
     </div>
   </div>
@@ -121,6 +135,14 @@
 
 <div id="footer"></div>
 <script src="assets/js/site.js"></script>
-<script>Site.chrome('about.html');</script>
+<script>Site.chrome('about.html');
+fetch('data/edition/index.json').then(r => r.json()).then(ix => {
+  const L = Object.values(ix.leaves), c = k => L.filter(x => x.stage === k).length;
+  const fin = c('final'), con = c('consensus') + c('adjudication'), rd = L.filter(x => x.stage.startsWith('reading')).length;
+  document.querySelector('#progress').innerHTML = `<strong>Progress.</strong> Of ${ix.text_leaves} leaves with text:
+    <b>${fin}</b> final, <b>${con}</b> settled by adjudication, <b>${rd}</b> with first readings only;
+    ${ix.words.toLocaleString()} words located on the page, ${Math.round(100 * ix.agreed / Math.max(1, ix.words))}% read identically by both readers.
+    <span class="faint">(updated ${ix.updated})</span>`;
+}).catch(() => {});</script>
 </body>
 </html>

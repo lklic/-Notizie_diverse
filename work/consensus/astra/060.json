@@ -1,0 +1,409 @@
+{
+  "page": "060",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "Anchora che lordine che vieta no(n) potersi fare sichurta [del: [...]] a forestieri no(n)",
+      "conf": 0.94,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "bieta(?)",
+            "dicta"
+          ],
+          "chosen": "vieta",
+          "why": "The upper loop leads down to a small bowl on the right, as in verra in L7. The d of lordine has its bowl on the left. A single minim and a small e precede crossed t. I read the b-shaped initial as v."
+        },
+        {
+          "options": [
+            "sichureta",
+            "sichurta"
+          ],
+          "chosen": "sichurta",
+          "why": "The short hook before t belongs to r. The same ur sequence runs straight into o in sichuro in L12."
+        }
+      ],
+      "flag": "The short cancellation before a is opaque. The two forms of no both have a nasal bar."
+    },
+    {
+      "n": 2,
+      "text": "13",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal 13 for L1. The 1 lies just left of the box."
+    },
+    {
+      "n": 3,
+      "text": "abbia luogho p(er) quella merchatantia che ssi chonducessino o traessonsi di pisa",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "merchatantia",
+            "marchatantia"
+          ],
+          "chosen": "merchatantia",
+          "why": "The open stroke after m has the tongue of e. The closed a with its own stem is visible just after h."
+        },
+        {
+          "options": [
+            "da",
+            "di"
+          ],
+          "chosen": "di",
+          "why": "The two lobes of d end in a single stroke into p. Compare di nuovo in L5 and the extra bowl in da on that line."
+        }
+      ],
+      "flag": "The pale strokes of chonducessino lead into two tall s shafts. A short tick marks the final i of traessonsi."
+    },
+    {
+      "n": 4,
+      "text": "14",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal 14 for L5."
+    },
+    {
+      "n": 5,
+      "text": "Anchora che qualunque forestiero verra di nuovo da q(u)inci innanzi ad a",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "verra",
+            "venira(?)"
+          ],
+          "chosen": "verra",
+          "why": "After the low initial v and e there are two successive forked r forms as in L7. No extra ni group intervenes."
+        },
+        {
+          "options": [
+            "nuobo",
+            "nuovo"
+          ],
+          "chosen": "nuovo",
+          "why": "Between the two o bowls is the leaning loop with a small lower bowl used for v in L7."
+        },
+        {
+          "options": [
+            "quin(?) in nanzi",
+            "quinci innanzi"
+          ],
+          "chosen": "q(u)inci innanzi",
+          "why": "After crossed q I count five short strokes for i-n-c-i, the last falling to the bar below. The large in and following nanzi recur in L13."
+        }
+      ],
+      "flag": "The last a continues as bitare in L6."
+    },
+    {
+      "n": 6,
+      "text": "bitare in pisa sia essente dogni gravezza p(er) tempo dan(n)i venti che chomi",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dogni",
+            "d'o(n)gni"
+          ],
+          "chosen": "dogni",
+          "why": "The three-lobed do is followed by a looped g, two n strokes and a falling i. The bar is also present on dogni in the hand atlas at 021:14."
+        },
+        {
+          "options": [
+            "nchomi(?)",
+            "chomi"
+          ],
+          "chosen": "chomi",
+          "why": "From the tongue of e there is just the short approach stroke of c into the looped h. There is no room for a preceding n."
+        }
+      ],
+      "flag": "The final i is ticked above the last limb of m+i. Read chomi | nci across L6–7."
+    },
+    {
+      "n": 7,
+      "text": "nci il di che verra e p(er) questa chagione non possi essere gravato ne",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "berra",
+            "verra"
+          ],
+          "chosen": "verra",
+          "why": "The upper loop leans left of the small bowl. The following e and paired r strokes repeat verra from L5."
+        },
+        {
+          "options": [
+            "grabato",
+            "gravato"
+          ],
+          "chosen": "gravato",
+          "why": "The tall loop between the two a forms is the medial v of nuovo. The stem grav- recurs with low v in gravezza in L6."
+        }
+      ],
+      "flag": "The initial four strokes, ending in a ticked i, complete chominci."
+    },
+    {
+      "n": 8,
+      "text": "in persona ne in beni ne egli ne sua famiglia sotto pena di lire .",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            ".",
+            ""
+          ],
+          "chosen": ".",
+          "why": "A distinct baseline point follows the short exit of lire. The point farther right falls in L9."
+        }
+      ],
+      "flag": "The space between the points is blank. No sum is entered."
+    },
+    {
+      "n": 9,
+      "text": ".",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Second point after lire in L8."
+    },
+    {
+      "n": 10,
+      "text": "Questo non sintenda p(er) passaggi ghabelle ordinarie",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 11,
+      "text": "15",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal 15 for L12."
+    },
+    {
+      "n": 12,
+      "text": "Anchora oltre a questo e sichuro p(er) tempo dan(n)i venti p(r)edetti da ogni",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Both readers identify predetti. The return under p leads into a written e before d, so only r is supplied. Compare L17 and the full form in L22."
+    },
+    {
+      "n": 13,
+      "text": "debito obrighagione o chontratto fatto in qualunque tempo innanzi",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "oblighazione(?)",
+            "obrighagione"
+          ],
+          "chosen": "obrighagione",
+          "why": "After ob the fork and short minim are ri, with no l ascender. A bowl and tailed h give gh. The hanging oval and hump in -agione match chagione in L17, distinct from the angular z of innanzi."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "a di xxj di dicenbre dellan(n)o mille q(u)atrocento dicianove(?) cioe mcccc° xviiij°",
+      "conf": 0.93,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "a di",
+            "adj"
+          ],
+          "chosen": "a di",
+          "why": "The curled exit of the 8-shaped d is the i of di, as in il di in L7. The two linked x forms and the following long numeral j belong to the day."
+        },
+        {
+          "options": [
+            "diciannobe(?) no[...] a[...]º p[...]º",
+            "dicenove cioe(?) a[...]° p(re)d[...]°"
+          ],
+          "chosen": "dicianove(?) cioe mcccc° xviiij°",
+          "why": "The bowl after ci appears to have a stem and two n strokes follow, favouring -an- over -ann- or -en-. After cioe, the tailed M of Manna (026:36) precedes four c strokes. The last group repeats the x of xxj, then looped v as in xvj (025:18), three short units and long j. Both rings are raised."
+        }
+      ],
+      "flag": "The day is xxj and the Roman groups repeat 1419. The uncertainty concerns the spelling of nineteen. The q is crossed, and the following -cento resembles the forms at 016:15 and 017:40. Two minims precede b in dicenbre."
+    },
+    {
+      "n": 15,
+      "text": "E in qualunq(u)e luogho p(er) qualunque chagione chon scrittura o sanza publicha",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "publica",
+            "publicha"
+          ],
+          "chosen": "publicha",
+          "why": "After the tall l and short i, a c stroke enters a high loop with a tail curling left below the line before a. This is the ch of chagione."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "16",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal 16 for L15."
+    },
+    {
+      "n": 17,
+      "text": "o privata e p(er) questa chagione non puo essere molestato sotto pena p(r)editta(?)",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "pribata",
+            "privata"
+          ],
+          "chosen": "privata",
+          "why": "After the low ri strokes the upper loop leans left of its lower bowl, the same v as in gravato. Compare upright b in publicha above."
+        },
+        {
+          "options": [
+            "preditta(?)",
+            "p(re)detta"
+          ],
+          "chosen": "p(r)editta(?)",
+          "why": "The return under p leads to written e. After d a single low exit rises directly to the shared bar of tt, favouring di. A compressed e remains possible beside the clearer e in L12."
+        }
+      ],
+      "flag": "The tiny speck beside o is much smaller than the points in L8–9. In puo the p is followed by two short joined strokes and a round o."
+    },
+    {
+      "n": 18,
+      "text": "ne in persona ne in beni",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 19,
+      "text": "17",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal 17 for L20."
+    },
+    {
+      "n": 20,
+      "text": "E questo non sintenda p(er) quello si dovesse [del: [...]] ad alchuno fiorentino o sotto",
+      "conf": 0.95,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "debesse(?)",
+            "dovesse"
+          ],
+          "chosen": "dovesse",
+          "why": "Three lobes give do as in dogni in L6. Two low strokes for v lead to e and paired long s. Compare the two high b loops of debbano in L22."
+        }
+      ],
+      "flag": "The blot before ad obscures a short descending sign. The last word continues as posto in L21."
+    },
+    {
+      "n": 21,
+      "text": "posto del chomune di firenze",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Completes sotto | posto from L20."
+    },
+    {
+      "n": 22,
+      "text": "E tutte le predette chose si debbano intendere e hosservare a buona fede",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "hosserbare(?)",
+            "hosservare"
+          ],
+          "chosen": "hosservare",
+          "why": "The open e joins a looped h with a long return below the line. After ss and er, the leaning double loop is v as in privata."
+        }
+      ],
+      "flag": "The two upright b forms of debbano are followed by a bowl and three strokes for an. The p of predette has a plain stem and a separate r."
+    },
+    {
+      "n": 23,
+      "text": "18",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal 18 for L22."
+    },
+    {
+      "n": 24,
+      "text": "Sappiendo che tutto [del: e fa[...]] e fatto solenne mente p(er) gli opportuni chonsigli",
+      "conf": 0.93,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[del: e fa[...]]",
+            "[del: eff[..]]"
+          ],
+          "chosen": "[del: e fa[...]]",
+          "why": "One tall loop and one descending shaft survive the cancellation. A low bowl follows, closely resembling the start of e fatto immediately to the right. The rest is obscured."
+        },
+        {
+          "options": [
+            "solenne mente",
+            "solennemente"
+          ],
+          "chosen": "solenne mente",
+          "why": "The e of solenne ends in a horizontal tongue. There is a clear gap before the fresh three-stroke m of mente."
+        },
+        {
+          "options": [
+            "gli",
+            "li"
+          ],
+          "chosen": "gli",
+          "why": "The automatic crop centres on opportuni. Just to its left a low oval hangs from the stroke leading to tall l and dotted i. The same gli ends chonsigli."
+        }
+      ],
+      "flag": "The barred initial is S and the next two shafts are pp. At the end, a short i after long s leads into the same hanging g as in gli."
+    },
+    {
+      "n": 25,
+      "text": "del popolo e chomune di firenze /",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "/"
+          ],
+          "chosen": "/",
+          "why": "A fine rising diagonal with a hooked head stands beyond the end of firenze, separate from both the loop of z and the horizontal exit of e."
+        }
+      ]
+    }
+  ],
+  "hand_notes": "The tall v shares the two loops of b. Its lower bowl often lies to the right, especially in vieta, nuovo, verra and privata. Low v occurs in gravezza and dovesse. A closed oval suspended on the approach to l gives gli twice in L24. The numeral m in L14 uses the majuscule M shape, a little bowl and an arch sweeping back to the left below the line. Numeral x has a looped lower return and joins directly to tall v in xviiij°.",
+  "page_note": "Six marginal article numbers, 13–18, accompany the provisions concerning Pisa. The lower part of the leaf is blank. I retain joined elisions without apostrophes, write the di ligature as di and reserve j for the final unit of a Roman numeral. Raised rings are °. I distinguish v, u and b by the word where the graph is shared. I bracket only supplied letters, using p(er), p(r)e when e is visible, q(u) for crossed q and (n) for omitted nasals. The bar on fully written dogni adds no letter. I retain the split solenne mente and use innanzi for the repeated in + nanzi. Options are in R1, R2 order."
+}

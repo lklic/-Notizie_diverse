@@ -1,0 +1,219 @@
+{
+  "page": "050",
+  "reader": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Bruggia",
+      "conf": 0.98
+    },
+    {
+      "n": 2,
+      "text": "Trasi(?) di fiandra panni dipri vervini(?) ner(?) borsella(?) / mellina(?) / verni(?) /",
+      "conf": 0.53,
+      "note": "Elenco di provenienze dei panni: diverse sequenze di minimi e nomi propri non risolti con sicurezza; iniziale letta come T di Trasi."
+    },
+    {
+      "n": 3,
+      "text": "lane solte(?) panni di iparse(?) / arconi(?) pellicceria(?) salmoutringa(?) e forte(?) dossi(?) /",
+      "conf": 0.46,
+      "note": "Riga di merci; difficili soprattutto il nome dopo panni e le ultime tre parole."
+    },
+    {
+      "n": 4,
+      "text": "Vendesi lana a saccho(?) chiodi(?) 60 torna in genova lb",
+      "conf": 0.68,
+      "note": "Unità dopo lana e parola prima di 60 incerte; dopo lb finale non si vede una cifra."
+    },
+    {
+      "n": 5,
+      "text": "Vendesi pa(n)ni a alla e lalla torna in firenze bracc(i)a 1 1/6",
+      "conf": 0.91
+    },
+    {
+      "n": 6,
+      "text": "Mettavisi(?) vino e frutte da buona chondizione",
+      "conf": 0.84,
+      "note": "Prima parola forse Mettevisi."
+    },
+    {
+      "n": 7,
+      "text": "+ Londra",
+      "conf": 0.99
+    },
+    {
+      "n": 8,
+      "text": "A londra si vende a tante s d(?) di sterlini ch(e) sono quasi chome grossi",
+      "conf": 0.77,
+      "note": "I due segni monetari dopo tante sono separati; il secondo è poco chiaro."
+    },
+    {
+      "n": 9,
+      "text": "di bruggia sono po meglio(?) 1 d(?) di bruggia alchuna chosa sechondo tempi",
+      "conf": 0.64,
+      "note": "Passaggio fra sono e di bruggia difficile; possibile abbreviazione numerica o monetaria dopo meglio."
+    },
+    {
+      "n": 10,
+      "text": "Vendesi lane a chiovi(?) ch(e) chiovi(?) 54 sono uno saccho(?) ch(e) ffanno fa(?) due panni(?)",
+      "conf": 0.63,
+      "note": "Unità della lana e chiusa poco sicure; cifra letta 54, con prima cifra simile a 5."
+    },
+    {
+      "n": 11,
+      "text": "A lb 12 dinghilterra sono in gien(ova)(?) 9 di genova",
+      "conf": 0.74,
+      "note": "Abbreviazione dopo sono in poco chiara; si conserva la possibile ripetizione del luogo."
+    },
+    {
+      "n": 12,
+      "text": "Trasi(?) di londra e dinghilterra lane fini / pelliccerie / pa(n)ni di s[...] / ir(?)",
+      "conf": 0.75,
+      "note": "Ultima parte dell’elenco incerta; il termine finale sembra continuare nel riquadro 13."
+    },
+    {
+      "n": 13,
+      "text": "landa(?) / stagni / ottoni / challedolte(?) gettame(?) e sevo",
+      "conf": 0.65,
+      "note": "Inizio probabilmente continuazione della riga 12; difficile il termine dopo ottoni."
+    },
+    {
+      "n": 14,
+      "text": "Mettavisi(?) spezierie dogni ragione / allume e bronzo(?) e ariento / cho",
+      "conf": 0.79,
+      "note": "cho continua con toni nel riquadro 15; parola fra allume e ariento incerta."
+    },
+    {
+      "n": 15,
+      "text": "toni / guado / charte(?) / e biancha(?)",
+      "conf": 0.7,
+      "note": "Inizio continuazione di cho alla riga 14; la formula finale è incerta."
+    },
+    {
+      "n": 16,
+      "text": "",
+      "conf": 0.99,
+      "note": "Nessun testo autonomo: solo la punta del tratto terminale della riga 15."
+    },
+    {
+      "n": 17,
+      "text": "+ Alessandria degitto",
+      "conf": 0.96
+    },
+    {
+      "n": 18,
+      "text": "In alessandria a piu pesi chome partitamente apresso diremo",
+      "conf": 0.93
+    },
+    {
+      "n": 19,
+      "text": "Pepe vi si vende ad un peso si chiama sporta / torna in vinegia sgharbo(?)",
+      "conf": 0.83,
+      "note": "Ultima parola spezzata fra questa riga e la 20; lettura del gruppo interno incerta."
+    },
+    {
+      "n": 20,
+      "text": "llata detta sporta lb 670 e torna in gienova sgharballata(?) lb 666 2/3",
+      "conf": 0.87,
+      "note": "llata continua la parola finale della riga 19. Frazione 2/3 con denominatore che scende verso la riga seguente."
+    },
+    {
+      "n": 21,
+      "text": "In alessandria qasi ogni spezieria grossa vi si vende al chatore(?) forfore(?)",
+      "conf": 0.84,
+      "note": "Nome della misura e suo qualificativo incerti."
+    },
+    {
+      "n": 22,
+      "text": "Torna il detto chantare in gienova lb 133 1/3 e a vinegia lb 140",
+      "conf": 0.94
+    },
+    {
+      "n": 23,
+      "text": "Torna in messina a peso sottile r(otoli) 53",
+      "conf": 0.93
+    },
+    {
+      "n": 24,
+      "text": "Torna in chostantinopoli a lb grossa lb 82 grosse e lb 100 grosse",
+      "conf": 0.94
+    },
+    {
+      "n": 25,
+      "text": "fanno lb 140 sottili // torna in napoli r(otoli) 40 ch(e) sono lb 104(?)",
+      "conf": 0.85,
+      "note": "Ultima cifra ritoccata: possibile 101 invece di 104."
+    },
+    {
+      "n": 26,
+      "text": "In alessandria si vende alchuna spezieria a r(otolo)(?) di meno ch(e) torna in",
+      "conf": 0.83,
+      "note": "Abbreviazione della misura dopo a poco chiara."
+    },
+    {
+      "n": 27,
+      "text": "gienova lb 250 / in vinegia lb 264 / in chostantinopoli lb 195 in 196",
+      "conf": 0.92,
+      "note": "Tra 195 e 196 un segno simile a in abbreviato, probabilmente indicazione di intervallo."
+    },
+    {
+      "n": 28,
+      "text": "Vendesi qasi ogni chosa ch(e) vi si mette al chantare gierui(?) salvo chose",
+      "conf": 0.88,
+      "note": "Qualificativo del chantare incerto; torna anche alla riga seguente."
+    },
+    {
+      "n": 29,
+      "text": "sottili // torna detto chantare gierui(?) in genova lb 300 // in vinegia",
+      "conf": 0.9
+    },
+    {
+      "n": 30,
+      "text": "",
+      "conf": 0.99,
+      "note": "Nessun testo autonomo: punta del tratto terminale di vinegia della riga 29. L’in visibile più sotto appartiene alla riga 31."
+    },
+    {
+      "n": 31,
+      "text": "lb 318 // in chostantinopoli lb 190 grosse // in messina canta(ri) 1 r(otoli) 15 // in",
+      "conf": 0.94
+    },
+    {
+      "n": 32,
+      "text": "napoli r(otoli) 112 ch(e) sono lb 281 // e in provenza charicha(?) 1 ch(e) sono quintari 3",
+      "conf": 0.87,
+      "note": "Nome della misura provenzale letto charicha; segno sopra 1 forse desinenza a."
+    },
+    {
+      "n": 33,
+      "text": "Il chantare laic(?) dalessandria torna in chostantinopoli a peso grosso lb",
+      "conf": 0.86,
+      "note": "Qualificativo del chantare dopo la parola stessa incerto."
+    },
+    {
+      "n": 34,
+      "text": "120 // in messina di sottile r(otoli) 74 1/2(?) // in napoli lb 165 in 170 // e in pro",
+      "conf": 0.87,
+      "note": "Frazione dopo 74 con denominatore molto breve: letta 1/2 con dubbio. pro continua alla riga 35."
+    },
+    {
+      "n": 35,
+      "text": "venza quint(ali)(?) 1 r(otoli) 47 in 48",
+      "conf": 0.84,
+      "note": "Continuazione di pro alla riga 34. Abbreviazione dopo venza compressa."
+    },
+    {
+      "n": 36,
+      "text": "In alessandria si vendono tele e chandoni(?) a n°(?) di pichi e 20(?) pichi",
+      "conf": 0.71,
+      "note": "Nome del tessuto e segni prima di di pichi e del secondo pichi incerti; possibile n° anche nel secondo caso."
+    },
+    {
+      "n": 37,
+      "text": "sono in genova bra(ccia) 24",
+      "conf": 0.96
+    }
+  ],
+  "page_note": "Una colonna, tre sezioni separate da spazio bianco: Bruggia, Londra, Alessandria degitto. Elenchi di merci e ragguagli di misure. I riquadri 16 e 30 isolano soltanto estremità di tratti terminali, senza testo autonomo. Alcune parole proseguono sulla riga successiva. Lettura indipendente dalle sole immagini del pacchetto, con ingrandimenti locali.",
+  "letterforms": "La V iniziale di Vendesi è separata e molto aperta. Le iniziali I di In e Il sono alte e attraversate da un tratto. Ch e g possono avere un lungo occhiello inferiore; i finali e le abbreviazioni di unità spesso scendono sotto la riga. I 3 hanno una coda inferiore estesa; i segni fra due valori numerici possono somigliare a in abbreviato."
+}

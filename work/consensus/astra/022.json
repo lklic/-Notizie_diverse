@@ -1,0 +1,805 @@
+{
+  "page": "022",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "Le ghalee p(er) baruti si partono da vinegia adi xxv daghosto / o in que giorni che",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "a dì",
+            "adi"
+          ],
+          "chosen": "adi",
+          "why": "The a runs straight into the looped d and pendant i, as on L03. There is no accent."
+        },
+        {
+          "options": [
+            "d'aghosto",
+            "d aghosto"
+          ],
+          "chosen": "daghosto",
+          "why": "The right arm of d leads into a without a break or apostrophe. I keep the connected form."
+        }
+      ],
+      "flag": "The two low crossed loops and the higher looped v give xxv. The ending recurs on L03."
+    },
+    {
+      "n": 2,
+      "text": "pocho divariano e i danar(i)(?) vi son buoni in quel tenpo // tornano di novenbre e di dicenbre",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "di dì variano",
+            "divariano"
+          ],
+          "chosen": "divariano",
+          "why": "One d with the bowl to the left is followed by i and a loop turning right like the v of vinegia. L04 repeats the sequence."
+        },
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "After the open e there are two short downstrokes before the long stem of p. Compare the n in novenbre."
+        },
+        {
+          "options": [
+            "tornono",
+            "tornano"
+          ],
+          "chosen": "tornano",
+          "why": "The medial oval has a right foot running into n, unlike the free round final o. The same hand repeats tornano on L05."
+        },
+        {
+          "options": [
+            "",
+            "di"
+          ],
+          "chosen": "di",
+          "why": "Two successive d loops follow the pale conjunction. Compare the opening of di dicenbre on L05."
+        }
+      ],
+      "flag": "The last strokes of danar(i) are knotted together. L04 gives the full form and L07 a shorter one."
+    },
+    {
+      "n": 3,
+      "text": "Le ghalee p(er) alessandria partono da vinegia adi 5 di settenbre / o in que giorni che",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "a dì",
+            "adi"
+          ],
+          "chosen": "adi",
+          "why": "The same unaccented group with a long final downstroke as on L01 precedes the date."
+        }
+      ],
+      "flag": "The single digit has the open head and bent lower stroke of the 5 in 1415 on L09."
+    },
+    {
+      "n": 4,
+      "text": "pocho divariano portano assai chontanti / e i danari vi son buoni in quel tenpo /",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di dì variono portono",
+            "divariano portano"
+          ],
+          "chosen": "divariano portano",
+          "why": "The second tall loop turns right for v as on L02. The tick marks i in -ria-, and both verbs show the foot of a before n."
+        },
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "The short open e is followed by two minims and the looped descender of p, as in tenpo on L02."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "tornano dagl utimi di di novenbre / o all entrare di dicenbre / Rechano speze",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "tornono",
+            "tornano"
+          ],
+          "chosen": "tornano",
+          "why": "As on L02 the medial a joins n by a low foot, while the final o closes on itself."
+        },
+        {
+          "options": [
+            "utimi",
+            "ultimi"
+          ],
+          "chosen": "utimi",
+          "why": "The single tall loop belongs to dagl. Between that l and crossed t the pen stays low, with no second l ascender."
+        },
+        {
+          "options": [
+            "all entrare",
+            "allentrare"
+          ],
+          "chosen": "all entrare",
+          "why": "Both l loops close together. The e begins afresh after a narrow gap, without an apostrophe."
+        },
+        {
+          "options": [
+            "Rechono spezie-",
+            "Rechano speze"
+          ],
+          "chosen": "Rechano speze",
+          "why": "The a after ch has a right foot. The lower z loop rises directly to the open e and its terminal rule, with no intervening i."
+        }
+      ],
+      "flag": "The last word continues as speze|ria across L05–06."
+    },
+    {
+      "n": 6,
+      "text": "ria assai e di piu ragioni merchatantie che ssi traghono de paesi",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "rie",
+            "ria"
+          ],
+          "chosen": "ria",
+          "why": "The last vowel closes with a short upright and tail like the a of alessandria, unlike the open e directly above at the end of speze."
+        },
+        {
+          "options": [
+            "d'ogni",
+            "di piu"
+          ],
+          "chosen": "di piu",
+          "why": "A d with a short joining stroke precedes a distinct p with straight descender and right bowl. The g in the next word has a lower loop."
+        }
+      ],
+      "flag": "Two parallel long s shafts are followed by a short i leading up to t."
+    },
+    {
+      "n": 7,
+      "text": "Le ghalee p(er) fiandra partono dap(r)ile i da(nari) vi sono buoni e Ragionevol",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "—",
+            ""
+          ],
+          "chosen": "",
+          "why": "The stroke extends from the final e of dap(r)ile in the same way as the trail of fiandra. It has no separate onset."
+        },
+        {
+          "options": [
+            "e Ragionevol-",
+            "/ A ragionvol(?)"
+          ],
+          "chosen": "e Ragionevol",
+          "why": "The bent sign after buoni matches the conjunction on L32. The following tall crossed initial and the low stroke before looped v compare with Ragionevoli on L10."
+        }
+      ],
+      "flag": "The group i da recurs in fuller form on L02 and L04. The long returning stroke suspends the rest here. Ragionevol continues with mente on L08."
+    },
+    {
+      "n": 8,
+      "text": "mente dovrebbono essere tornate al gionnaio(?)",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "esser",
+            "essere"
+          ],
+          "chosen": "essere",
+          "why": "After paired long s there are three low strokes for ere. The last turns out horizontally like the e of tornate."
+        }
+      ],
+      "flag": "Two b loops follow the thin connector in dovrebbono. Both readers give gennaio, but the month opens with g, a short minim and a closed oval as in giorni on L03. A closed e in giennaio is also possible."
+    },
+    {
+      "n": 9,
+      "text": "+ Valute di Robe si chonperorono a tunizi e venderono an(n)o 1415 nos(?)",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chonperorono",
+            "chomperorono"
+          ],
+          "chosen": "chonperorono",
+          "why": "Two short feet intervene between the round o and descending p. Compare the n before d in fondacho on L12."
+        },
+        {
+          "options": [
+            "nov(?)",
+            "nos(?)"
+          ],
+          "chosen": "nos(?)",
+          "why": "After no the short stem bends over at the top and trails off high. There is no clear returning v loop. The letter and any expansion remain doubtful."
+        }
+      ],
+      "flag": "A separate cross introduces the price list. The 4 has a bar and the final digit the open top of 5."
+    },
+    {
+      "n": 10,
+      "text": "Agnioni(?) Ragionevoli e Rinprenti(?) spaniati(?) doble 3 1/2 i(n) 4 il c° a novero",
+      "conf": 0.69,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Agnioni(?)",
+            "Agnoni(?)"
+          ],
+          "chosen": "Agnioni(?)",
+          "why": "After the large A and two-storey g I count three low strokes before o, much like the ni after it. The first pair could be compressed together."
+        },
+        {
+          "options": [
+            "[del: e d](?)",
+            "e"
+          ],
+          "chosen": "e",
+          "why": "The cross stroke belongs to the e sign, as on L04. The low oval to its right is the left loop of the same capital R seen in Ragionevoli. There is no independent d to delete."
+        },
+        {
+          "options": [
+            "Rinzienti(?) spanniati(?)",
+            "Rinprenti(?) spaniati(?)"
+          ],
+          "chosen": "Rinprenti(?) spaniati(?)",
+          "why": "The return encloses p with a small right bowl, unlike the pointed z of tunizi above. The next hook could be i in Rinpienti. A single n and marked i best fit spaniati."
+        },
+        {
+          "options": [
+            "c°",
+            "c(entinai)o"
+          ],
+          "chosen": "c°",
+          "why": "A short c carries a separate high round o. The following a novero and the word written out on L11 explain the sign."
+        }
+      ],
+      "flag": "The lower right loop of do is visible before ble, as in dobla on L38. Both readers put o in parentheses here and on L11, L22, L24 and L26. I retain the written loop."
+    },
+    {
+      "n": 11,
+      "text": "Boldroni il cientinaio a novero doble 4",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "cientinaio",
+            "centinaio"
+          ],
+          "chosen": "cientinaio",
+          "why": "There is an extra short downstroke between initial c and the open e, followed by two n minims before t. Compare the ie of Ciera on L15."
+        }
+      ],
+      "flag": "The first loop group ends with an open o joined to d, as in the barred form on L23. Its two following ascenders belong to b and l."
+    },
+    {
+      "n": 12,
+      "text": "Chuoia di fondacho do(ble) 2 3/4 chantare poste in nave e di quelle della chorte",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "della chorte",
+            "di banchate(?)"
+          ],
+          "chosen": "della chorte",
+          "why": "Two adjacent tall l loops follow de, as in delle below. After a the long returning h, round o and crossed t are distinct in chorte."
+        }
+      ],
+      "flag": "The comparison of two kinds of hides continues on L13."
+    },
+    {
+      "n": 13,
+      "text": "poste a nave do(ble) 3 1/4 Ragionando il c° delle chuoia cantt(ari) 24 i(n) 25",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "mare(?)",
+            "nave"
+          ],
+          "chosen": "nave",
+          "why": "The two initial minims and the angular v between a and e match nave after poste in on L12."
+        },
+        {
+          "options": [
+            "c°",
+            "c(entinai)o"
+          ],
+          "chosen": "c°",
+          "why": "The little detached circle above the exit stroke of c repeats the sign on L10."
+        },
+        {
+          "options": [
+            "cant(ari)",
+            "rott(oli)(?)"
+          ],
+          "chosen": "cantt(ari)",
+          "why": "The low c, closed a with a foot, two n minims and two crossed shafts recur on L25. The LEXICON §5.1 parallel likewise reckons the weight of a hundred hides in cantara."
+        }
+      ],
+      "flag": "I retain both t strokes. The two rates per chantare are 2 3/4 and 3 1/4, while 24 i(n) 25 gives the weight of the c°."
+    },
+    {
+      "n": 14,
+      "text": "Sporte do(ble) 1 1/2 il c° spanate(?) da barue(?)",
+      "conf": 0.71,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "c°",
+            "c(entinai)o"
+          ],
+          "chosen": "c°",
+          "why": "After il the low c and raised o are separately visible as on L13."
+        },
+        {
+          "options": [
+            "dardarua(?)",
+            "da dar via(?)"
+          ],
+          "chosen": "da barue(?)",
+          "why": "The first loop has its bowl on the left as in da, the next on the right as in baruti on L01. A low run resembling aru ends in an open e with a long trail. The division is tentative."
+        }
+      ],
+      "flag": "The low arches in spanate could also represent m or a compressed nn. The final group is especially uncertain."
+    },
+    {
+      "n": 15,
+      "text": "Ciera do(ble) 13 il cantare",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The joined do under a bar is the same suspended currency sign as on L13. The full unit has one crossed t."
+    },
+    {
+      "n": 16,
+      "text": "Pan(n)i fiorentini acholorati chome si chostuma nella terra // della terza Ragione",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "acholorati",
+            "a cholorati"
+          ],
+          "chosen": "acholorati",
+          "why": "The right foot of a runs directly into c and the long returning h. The group is written the same way on L18."
+        }
+      ],
+      "flag": "The prices for the three grades follow in descending order on L17."
+    },
+    {
+      "n": 17,
+      "text": "ff 68 i(n) 70 la pezza / della sechonda ff 45 i(n) 48 pezza / della p(r)ima Rag° ff 25 i(n) 28 pe(zza)",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The repeated currency sign has two shafts. The last 2 is thickened but the paired bowls of 8 are distinct. The small o above Rag is separate from the tail of z in terza above."
+    },
+    {
+      "n": 18,
+      "text": "Pan(n)i d(i) sex belli acholorati chome susa nel paese do(ble) 2 can(n)a",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sex",
+            "se[...]"
+          ],
+          "chosen": "sex",
+          "why": "The loop with a long lower return after se matches the x of xij on L28. The return ends clear of the b in belli."
+        },
+        {
+          "options": [
+            "acholorati",
+            "a cholorati"
+          ],
+          "chosen": "acholorati",
+          "why": "The small a is ligatured to the ch group as on L16."
+        },
+        {
+          "options": [
+            "s'usa",
+            "suso"
+          ],
+          "chosen": "susa",
+          "why": "After the second long s a little oval rises to a shoulder and trails right like the a of pezza. The parallel on L16 supports reading s’usa. I keep the connected spelling."
+        },
+        {
+          "options": [
+            "chan(n)a",
+            "can(n)a"
+          ],
+          "chosen": "can(n)a",
+          "why": "A low c leads straight to a, with a bar above the nasal. There is no tall h loop or returning descender like that in chan(n)e on L28."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Horo(?) filato doble 19 il ruotolo",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Oro(?)",
+            "Horo(?)"
+          ],
+          "chosen": "Horo(?)",
+          "why": "Below the stem of P on L18 are an upper loop, a second shoulder and a long lower return to the first o. These suggest a separate h, although the stems touch."
+        },
+        {
+          "options": [
+            "14",
+            "19"
+          ],
+          "chosen": "19",
+          "why": "The bowl ends in a long sloping tail as in 9 on L35. Each 4 on L11, L13 and L17 has a distinct crossbar."
+        }
+      ],
+      "flag": "The lower return of the initial reaches the first vowel at the vertical ruling. The next word has the crossed f, looped l and high t of filato."
+    },
+    {
+      "n": 20,
+      "text": "Zafferano nostrale do(ble) 3 1/2 Ruotolo",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Ruotolo",
+            "el rotolo"
+          ],
+          "chosen": "Ruotolo",
+          "why": "The low left loop and small upper bow are the single R of Ragione on L16. They lead into uo as in ruotolo above."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Biaccha(?) pisana do(ble) 5 cantare",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Biaccha(?) pisana",
+            "Biancho(?) pisano"
+          ],
+          "chosen": "Biaccha(?) pisana",
+          "why": "I see two short strokes between a and h. The n plus separate c of bianchi on L22 takes three. Both final ovals have the raised exit of a as in pezza. The cc is tight."
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Bochaccini(?) bianchi no(n) manghanati la pezza bra(ccia) 30 d(i) qui(?) larghi palmi 3 doble 3 pezza",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "qua",
+            "qui"
+          ],
+          "chosen": "qui(?)",
+          "why": "After qu there is a single low, open stroke into the tall l of larghi. There is little room for a closed a like the one immediately after that l. The join is ambiguous."
+        }
+      ],
+      "flag": "The ticks above the two i strokes in the first word are visible. The preceding pair of short strokes is faint. The do ligature in doble matches L10."
+    },
+    {
+      "n": 23,
+      "text": "Lino alessandrino do(ble) 8 / 10 / 12 il cantare sechondo cheglie(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[...]olie(?)",
+            "[...] so[...]e"
+          ],
+          "chosen": "cheglie(?)",
+          "why": "The first loop is ch with the low return seen in che on L32. An open e leads into the small low g, tall l and short i of meglio and vogliono, then an open e. I read ch’egli è, parallel to sechondo chelle sono on L31."
+        }
+      ],
+      "flag": "The joined 10 has the same two low strokes as on L27 and L35."
+    },
+    {
+      "n": 24,
+      "text": "Chasse pi\\sa\\nasche(?) doble 2 luna",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "pi\\sa\\nasche",
+            "pi\\so\\nasche(?)"
+          ],
+          "chosen": "pi\\sa\\nasche(?)",
+          "why": "Above the join of i and n a thin long s precedes a small oval with a projecting right shoulder, like the a in luna. A plain o is also possible."
+        }
+      ],
+      "flag": "The base line has pinasche. The two superscript letters are in lighter ink. The do of doble is joined as on L10."
+    },
+    {
+      "n": 25,
+      "text": "Grom(m)a di vino nostrale gherbellata do(ble) 3 cantt(are)",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "o gharbellata",
+            "ghribellata(?)"
+          ],
+          "chosen": "gherbellata",
+          "why": "The low first loop runs into h just as in ghalee. The return leads up to an open e, a short r and a looped b, then e and paired l. Compare gherbellare in LEXICON §2.6."
+        }
+      ],
+      "flag": "The unit has the paired shafts and hooked suspension seen after chuoia on L13."
+    },
+    {
+      "n": 26,
+      "text": "Zolfo doble 2 chantare",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Solfo",
+            "Zolfo"
+          ],
+          "chosen": "Zolfo",
+          "why": "The tall curved top crosses into a lower loop exactly as in Zafferano on L20. S in Sporte and Setole has a round body with a transverse stroke."
+        }
+      ],
+      "flag": "The do ligature before ble has two lower bowls, as on L10 and in dobla on L38."
+    },
+    {
+      "n": 27,
+      "text": "Vetrivolo do(ble) 10 i(n) 12 il chantare",
+      "conf": 0.93,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The loop between i and o resembles the v of divariano. This is the u/v variation in the readers’ Vetriuolo and Vetrivolo."
+    },
+    {
+      "n": 28,
+      "text": "Fustani melanesi di chan(n)e xij pezza do(ble) 2 3/4 pezza",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chan(n)a",
+            "chan(n)e"
+          ],
+          "chosen": "chan(n)e",
+          "why": "After the barred nasal the small open crescent has the exit of e. Compare the last e in chantare above."
+        },
+        {
+          "options": [
+            "pezza",
+            ""
+          ],
+          "chosen": "pezza",
+          "why": "The wider image shows p, e, two descending z loops and a on the same baseline just to the right of 2 3/4. The word ends before the rule of L29."
+        }
+      ],
+      "flag": "The x has a lower return leading into two minims, the second extended down for j. The second pezza lies between the numbered boxes."
+    },
+    {
+      "n": 29,
+      "text": "",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "pezza"
+          ],
+          "chosen": "",
+          "why": "The marked area covers only the horizontal tail after the a. All the letters of pezza lie to its left and belong to L28."
+        }
+      ],
+      "flag": "Fragment of L28 with no independent text."
+    },
+    {
+      "n": 30,
+      "text": "Ghaluzza [del: doble] do(ble) 4 il chantta(re)",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "[del: dble]",
+            "[del: d(o)ble]"
+          ],
+          "chosen": "[del: doble]",
+          "why": "The two lower bowls before the tall b and l match the do of doble on L26. The cancellation thickens their bases. A fresh barred do follows."
+        }
+      ],
+      "flag": "Both readers give chantare. Two upright strokes share the crossbar as in Datteri on L36. A small a follows before the long terminal hook, as on L35."
+    },
+    {
+      "n": 31,
+      "text": "Charte do(ble) 10 i(n) 15 la balla sechondo chelle sono / vogliono ess(ere) di cholle",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "voglono",
+            "vogliono"
+          ],
+          "chosen": "vogliono",
+          "why": "There is one short minim after tall l and before the first o of -ono. The same gli appears in meglio on L32."
+        },
+        {
+          "options": [
+            "cholla",
+            "cholle"
+          ],
+          "chosen": "cholle",
+          "why": "The two tall loops of ll end in an open, cupped e with a horizontal exit. Compare the closed final a of balla earlier on this line."
+        }
+      ],
+      "flag": "The second digit of 15 is heavily retraced. Its open upper stroke and lower bend match 5 on L17. The paper entry continues on L32."
+    },
+    {
+      "n": 32,
+      "text": "chabbino buona fazzione e chiara charta e ffassi meglio che del altra",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "schiara(?)",
+            "chiara"
+          ],
+          "chosen": "chiara",
+          "why": "The bent conjunction leads into a darkened c and the loop of h, as in charta alongside. There is no separate long s stem such as the two in ffassi."
+        }
+      ],
+      "flag": "A short minim follows the two lower z loops in fazzione. Del has a single tall l before the a of altra."
+    },
+    {
+      "n": 33,
+      "text": "Filo di ferro sottile in mazzi 22 giudetti(?) lo mazzo",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "gundetti(?)",
+            "giudetti(?)"
+          ],
+          "chosen": "giudetti(?)",
+          "why": "The two loops of g are followed by three low strokes before d, as twice on L38. This fits iu better than the four minims of un. No internal dot securely locates the i."
+        }
+      ],
+      "flag": "The two 2s have the same low angular shape as the pair on L37. The last zz descends into L34."
+    },
+    {
+      "n": 34,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The box contains the lower part of the paired z loops in mazzo on L33. No separate text."
+    },
+    {
+      "n": 35,
+      "text": "Rame usato do(ble) 9 i(n) 10 chantta(re)",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give chantare. As on L30, two uprights share a bar before a and a long hooked ending. The unbarred tail of 9 agrees with L19."
+    },
+    {
+      "n": 36,
+      "text": "Datteri begli do(ble) 3 chantt(are)",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Ottoni(?) vecchi",
+            "Datteri bechi(?)"
+          ],
+          "chosen": "Datteri begli",
+          "why": "The initial has the two bowls of D, followed by a, crossed tt, open e, r and long i. After be the linked upper and lower loops of g lead into a tall l and dotted i, as in the gli of meglio on L32."
+        }
+      ],
+      "flag": "The unit has two crossed shafts and a terminal suspension as on L25."
+    },
+    {
+      "n": 37,
+      "text": "Setole di porcho da chalzolai do(ble) 22 chant(are)",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Setola",
+            "Setole"
+          ],
+          "chosen": "Setole",
+          "why": "After l the pen forms an open e with the same lower lip and long exit stroke as in Rame on L35."
+        }
+      ],
+      "flag": "Here a single t precedes the hooked suspension. The two angular digits repeat 22 on L33."
+    },
+    {
+      "n": 38,
+      "text": "La dobla vale giudetti(?) 32 el fiorino doro vale giudetti(?) 26 1/2",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "gundetti(?)",
+            "giudetti(?)"
+          ],
+          "chosen": "giudetti(?)",
+          "why": "Three clear minims run from the double-looped g to d. They support iu, though ui cannot be excluded. The crossed tt agrees with L33."
+        },
+        {
+          "options": [
+            "e 'l",
+            "el"
+          ],
+          "chosen": "el",
+          "why": "The small open e runs straight into the loop of l. No separate mark divides the conjunction and article."
+        },
+        {
+          "options": [
+            "gundetti(?)",
+            "giudetti(?)"
+          ],
+          "chosen": "giudetti(?)",
+          "why": "Again the group before d has three low strokes, with no fourth stroke for un. I keep the same tentative reading for both rates and L33."
+        }
+      ],
+      "flag": "The 3 of 32 bends twice. The second rate ends in the long upper sweep of 6 and the two small strokes of a half, matching L14 and L20."
+    }
+  ],
+  "hand_notes": "A looped v has a lower bowl to the right of the stem, as in vinegia and divariano. The d of di has its lower bowl to the left. In do a second low bowl can touch the first, as in sechondo (L23, L31) and dobla (L38). A small g can have two adjoining loops, with the second below the line (begli, L36). In gli the low g leads into a tall l and a short minim, clearest in vogliono and meglio. The broad leftward loop and high bow of capital R recur in Ragionevoli and Ruotolo. Z has a lower loop with a crossing diagonal, S a round body with a lateral bar. A terminal i often drops and curls. The x may have a long return below the line (L18, L28). The 4 has a transverse bar, the 9 an uncrossed falling tail. Two short strokes separated by a horizontal bar denote 1/2.",
+  "page_note": "L01–08 give three notices of galley sailings. The cross on L09 opens a Tunis price list dated 1415, ending with two exchange rates on L38. I keep the physical line breaks, with speze|ria and Ragionevol|mente divided without added hyphens. I omit trailing pen strokes and retain the oblique separators. L29 and L34 contain only extensions from the preceding lines. I use adi and keep joined elisions without editorial apostrophes or accents. I write e for both signs of conjunction, p(er) for the crossed p, i(n) for the barred i in ranges and ff for the paired florin sign. The raised o is retained as ° in c° and Rag°. I read joined and spaced do alike, writing do(ble) under a suspension bar and doble where ble follows. I preserve the single or double crossed shafts in the weight units and put supplied endings in parentheses. Decision options are ordered R1, R2. The two cuts through the possible deletion on L10 are grouped as the conjunction and the following words. Reader tallies disregard uncertainty marks, apostrophes and line-end hyphens. Flags record additional checks of shared readings."
+}

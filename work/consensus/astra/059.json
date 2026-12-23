@@ -1,0 +1,585 @@
+{
+  "page": "059",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "29",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Upper right, within a curved stroke. The 2 has a level foot and the 9 has a closed head and falling tail."
+    },
+    {
+      "n": 2,
+      "text": "E oltre accio q(u)ella tale merchatantia sia senpre hoblighata al chomune",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "accio(?)",
+            "anno"
+          ],
+          "chosen": "accio",
+          "why": "After the bowl I count the a stem and three more strokes, the last ticked for i, then o. Compare facci on L19 and the formula oltre a ciò in the lexicon."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "di firenze p(er) la debita ghabella ed eziando mutando signiore insino allon",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ed eziando(?)",
+            "eteziamdo(?)"
+          ],
+          "chosen": "ed eziando",
+          "why": "The second graph has both loops of d. After z comes a short i, then the same bowl, three strokes and do as in mutando. No intervening i after d."
+        },
+        {
+          "options": [
+            "in sino",
+            "insino"
+          ],
+          "chosen": "insino",
+          "why": "The last stroke of the J-shaped in turns back up into long s. I keep this continuous adverb together."
+        }
+      ],
+      "flag": "The two l loops are followed by a round o and n. L4 supplies tero."
+    },
+    {
+      "n": 4,
+      "text": "tero paghamento",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Ends the clause carried over from L3."
+    },
+    {
+      "n": 5,
+      "text": "Anchora che p(er) lo zzafferano della marcha o dogni altro paese che ssi chondu",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "zzafferano",
+            "zzafferamo"
+          ],
+          "chosen": "zzafferano",
+          "why": "Two low looped z tails and two f shafts. After the last a bowl, three strokes account for its stem and n before the final o."
+        },
+        {
+          "options": [
+            "o",
+            "e"
+          ],
+          "chosen": "o",
+          "why": "The small cup before dogni turns up on the right, like o before ghabella on L17. It lacks the horizontal tongue of e."
+        }
+      ],
+      "flag": "The final chondu continues on L6."
+    },
+    {
+      "n": 6,
+      "text": "ciesse p(er) alchuna terra o luogho del chomune di firenze o in nel q(u)ale",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "resse(?)",
+            "cesse"
+          ],
+          "chosen": "ciesse",
+          "why": "Two short legs joined at the head precede a separate e and paired long s. They match ci in cioe on L25. The r of rechato on L22 has a different, forked foot."
+        },
+        {
+          "options": [
+            "o",
+            "e"
+          ],
+          "chosen": "o",
+          "why": "Immediately before the large in is the same round, open-topped o as on L5. The horizontal stroke belongs to the initial i."
+        }
+      ],
+      "flag": "In terra I see two successive hooked r forms after te, as in terreno on L8."
+    },
+    {
+      "n": 7,
+      "text": "il chomune abbia ghuarda o signioria p(er) transito p(er) ritrarlo e ma",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The r after t is compressed as in transito. The end of ritrarlo matches the arlo in ndarlo on L8. No extra minim between d and a in ghuarda."
+    },
+    {
+      "n": 8,
+      "text": "ndarlo fuori del terreno del chomune di firenze no(n) fermandosi si paghi",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "The two distinct v-shaped hooks between the e forms give terreno, as in terra on L6. The opening ndarlo completes ma on L7."
+    },
+    {
+      "n": 9,
+      "text": "p(er) balla di peso di lb dugiento cinq(u)anta al p(r)imo passaggiero ricievente",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ricedente(?)",
+            "ricievente(?)"
+          ],
+          "chosen": "ricievente",
+          "why": "After ri there are two joined legs and an open e. The high loop slopes down to a bowl on its right, like v in dovea on L16. A d would have its bowl on the left."
+        }
+      ],
+      "flag": "The barred lb precedes the weight written out, 250. Compare p(r)imo passaggiero on L19, with two g loops, an i stroke, e, hooked r and closed o."
+    },
+    {
+      "n": 10,
+      "text": "p(er) lo chomune di firenze fiorini q(u)atro doro p(er) tutto quello che paghare",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The amount recurs on L11–13 and L19–20. Here both fiorini and quello are written out."
+    },
+    {
+      "n": 11,
+      "text": "si debba e se ssi chonduciesse p(er) metterlo in firenze paghi oltre e q(u)atro fio",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "debbe",
+            "debba"
+          ],
+          "chosen": "debba",
+          "why": "The two b loops end in a bowl with a short right stem and trailing stroke, as in debba on L21 and L34. The e in de has an open lower edge."
+        },
+        {
+          "options": [
+            "chonduresse",
+            "chonducesse"
+          ],
+          "chosen": "chonduciesse",
+          "why": "After d I count two strokes for u and two more joined at the top for ci before the open e. Compare the exposed beginning of L6 and the longer ending on L20."
+        }
+      ],
+      "flag": "One long s precedes e and two follow it, giving e se ssi. I retain the open e before q(u)atro here and the distinct a on L13. The final fio continues on L12."
+    },
+    {
+      "n": 12,
+      "text": "rini q(u)ello che ordinato p(er) la ghabella delle porti di firenze e sse si chonduciesse",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chonduresse",
+            "chonducesse"
+          ],
+          "chosen": "chonduciesse",
+          "why": "Four short strokes between d and the loop of e give u plus ci. The last pair forms the same arch as on L11, followed by two descending s shafts."
+        }
+      ],
+      "flag": "In this clause the pair of s shafts precedes e, giving e sse si. Both here and on L14 the i of porti drops below the baseline."
+    },
+    {
+      "n": 13,
+      "text": "p(er) metterlo in pisa dentro paghi oltre a q(u)atro fiorini q(u)ello che ordinato",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 14,
+      "text": "p(er) la ghabella delle porti di pisa e se ssi chonduciesse p(er) metterlo in naltro luogho",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chonduresse",
+            "chonducesse"
+          ],
+          "chosen": "chonduciesse",
+          "why": "The u wave ends in two short legs before a separate e, then long ss and final e. This repeats the ci group of L6, L11 and L12."
+        }
+      ],
+      "flag": "Both readings misplace or omit a shaft. I see one long s before e and two before i, giving e se ssi as on L11."
+    },
+    {
+      "n": 15,
+      "text": "sottoposto al chomune di firenze ecietto(?) e firenze e pisa paghisi quello",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "sotto posto",
+            "sottoposto"
+          ],
+          "chosen": "sottoposto",
+          "why": "Only a narrow pen lift separates the o and the entry stroke of p. There is a much wider gap after posto before al."
+        },
+        {
+          "options": [
+            "ecetto(?) e",
+            "ecietto(?) a"
+          ],
+          "chosen": "ecietto(?) e",
+          "why": "Two joined legs between the e forms could be ci or cc. I favour ci by comparison with L20. The next small loop runs into the f bar and resembles the e before pisa."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "che disponghono gli ordini e chome in nanzi alla p(r)esente p(r)ovigione si dovea",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "glordini",
+            "gli ordini"
+          ],
+          "chosen": "gli ordini",
+          "why": "A distinct low minim rises and falls between the tall loop of l and the closed o of ordini. Compare the direct l to o join in metterlo on L13."
+        }
+      ],
+      "flag": "Both readers put the e of p(r)esente inside the expansion. Its open curve is visible between the marked p and long s. The tall letter in dovea has the right-hand bowl of v."
+    },
+    {
+      "n": 17,
+      "text": "e cche(?) ogni altro passaggio o ghabella in q(u)alunque tenpo e p(er) q(u)alunque",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "e che(?)",
+            "anche"
+          ],
+          "chosen": "e cche(?)",
+          "why": "The first letter is open e. I count two short strokes before h, as in cche on L32 and L34. A small mark above the pair could indicate i, so the doubling is less secure here."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "ordinata la q(u)ale si rischotesse o p(er) lo chomune di firenze o daltri sia rivo",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The final rivo continues on L19."
+    },
+    {
+      "n": 19,
+      "text": "chata via el p(r)imo passaggiero facci la bulletta del paghamento de q(u)atro",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e l",
+            "el"
+          ],
+          "chosen": "el",
+          "why": "The tongue of e leads directly into the l loop as in el signiore on L35. I keep the joined form."
+        }
+      ],
+      "flag": "In facci the stem of a is followed by two short strokes and a long ticked i. The four florins span L19–20."
+    },
+    {
+      "n": 20,
+      "text": "fiorini in nella q(u)ale si chontengha dove chonduciere si vuole",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chondurre",
+            "chonducere"
+          ],
+          "chosen": "chonduciere",
+          "why": "After u the same two short legs as on L6 precede a clear e, then a single hooked r and final e. Compare the paired r in porre on L34."
+        }
+      ],
+      "flag": "Short closing line of the saffron provision."
+    },
+    {
+      "n": 21,
+      "text": "Anchora che p(er) lo chomune di firenze si debba chonperare tutto il sale che sara",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The large detached A starts the provision on salt."
+    },
+    {
+      "n": 22,
+      "text": "rechato p(er) saorra dalchuno navilo che rechi merchatantia che ssi chonduchi",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "savorra",
+            "saorna(?)"
+          ],
+          "chosen": "saorra",
+          "why": "The stem of a runs straight to a separate round o. No v intervenes. Two successive forked r shapes follow, matching terra on L6 and porre on L34."
+        },
+        {
+          "options": [
+            "rechi",
+            "carchi(?)"
+          ],
+          "chosen": "rechi",
+          "why": "The first low fork, open e and tick before h repeat the start of rechato on this line. There is no a bowl. The final i is ticked."
+        }
+      ],
+      "flag": "In navilo the tall v is followed by a single low stroke, l and o. Compare the low v on L31."
+    },
+    {
+      "n": 23,
+      "text": "in pisa il q(u)ale sale sia o dieviza o diera delle parti di p(r)ovenza o di cha",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di eviza(?)",
+            "dieviza"
+          ],
+          "chosen": "dieviza",
+          "why": "The d has a short i leading straight into e, followed by tall looped v, i, a long z loop and a. I retain the join as in the next name."
+        },
+        {
+          "options": [
+            "di era",
+            "diera"
+          ],
+          "chosen": "diera",
+          "why": "The same di stroke runs into e, followed by the two-part r and final a. The continuous group recurs on L25."
+        }
+      ],
+      "flag": "The final cha continues on L24."
+    },
+    {
+      "n": 24,
+      "text": "talognia overo di levante intendendo levante q(u)anto a questo da mo",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "talogna",
+            "talognia"
+          ],
+          "chosen": "talognia",
+          "why": "Three short downstrokes follow the g loop before the final a bowl. Compare gni in signiore on L3 and ogni on L17."
+        }
+      ],
+      "flag": "The last mo continues as done on L25."
+    },
+    {
+      "n": 25,
+      "text": "done in su verso loriente p(er) questo p(r)egio cioe el sale deviza o diera",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "loriente",
+            "levante"
+          ],
+          "chosen": "loriente",
+          "why": "I see l, a round o, the fork of r, a short i and an open e before nt. Both examples of levante immediately above have a tall looped v and a following a bowl."
+        },
+        {
+          "options": [
+            "deviza",
+            "dieviza"
+          ],
+          "chosen": "deviza",
+          "why": "Here d leads straight to the open e. The separate i stroke seen before e on L23 and in the following diera is absent. The v is low."
+        },
+        {
+          "options": [
+            "di era",
+            "diera"
+          ],
+          "chosen": "diera",
+          "why": "The short i is distinct between d and e and joins them in a single group, just as on L23."
+        }
+      ],
+      "flag": "A low g loop and short i before o support p(r)egio."
+    },
+    {
+      "n": 26,
+      "text": "p(er) soldi sei lo staio di peso di libre ottanta e llo staio di q(u)ello di levante di me",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Sei soldi for a staio of ottanta libre. The final me joins desimo on L27."
+    },
+    {
+      "n": 27,
+      "text": "desimo peso p(er) soldi nove posto alle spese del venditore in pisa fra due",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Nove soldi for the Levant salt at the same weight. The last due goes with ponti on L28."
+    },
+    {
+      "n": 28,
+      "text": "ponti chon termine dun an(n)o dal di che sara chondotto infra e detti due",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The long nasal bar over ano recurs on L36. The last due again goes with ponti on the following line."
+    },
+    {
+      "n": 29,
+      "text": "ponti e a questo il detto chomune oblighato essere sintenda sanzaltro",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sanza altro",
+            "senzaltro"
+          ],
+          "chosen": "sanzaltro",
+          "why": "After long s there is a bowl and three strokes for an before the looped z. Only one a bowl occurs between z and l, giving the contracted form also seen on L36."
+        }
+      ],
+      "flag": "There are two tall loops between o and the ticked i of oblighato. The foot of the second is heavily inked. I read bl as in hoblighata on L2."
+    },
+    {
+      "n": 30,
+      "text": "patto o chontratto chon questo",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Short line ending the clause before Salvo."
+    },
+    {
+      "n": 31,
+      "text": "Salvo chel sale rechasse in sul navilo che non avesse almeno mezzo cha",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "che l",
+            "chel"
+          ],
+          "chosen": "chel",
+          "why": "The tongue of e enters the l loop without a break. The next tall shaft is long s in sale. I keep the reduced article attached as in el on L19."
+        }
+      ],
+      "flag": "Despite the ink deposit, the loop and sweeping tail of h in rechasse agree with rechato on L22. There is no separate stroke between l and o in navilo. The final cha continues on L32."
+    },
+    {
+      "n": 32,
+      "text": "richo di merchatantia che ssi chonducha dentro in pisa o cche fosse mal",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give o che. After the enlarged o I see two short downstrokes before the loop of h, against one in che earlier on this line. Compare L34. The last mal goes with netto on L33."
+    },
+    {
+      "n": 33,
+      "text": "netto o none idoneo il chomune none sia obrighato a chonperarlo piu(?) che ssi voglia",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "pur",
+            "piu"
+          ],
+          "chosen": "piu(?)",
+          "why": "Three low strokes follow the p bowl. The last two resemble the u of su on L25 and I see no separate terminal r hook. The comparison piu che fits, but the long final stroke usual in the atlas is absent."
+        },
+        {
+          "options": [
+            "voglia(?)",
+            "vogla"
+          ],
+          "chosen": "voglia",
+          "why": "Between the upright of l and the a bowl there is a separate short rise and fall, like the i of gli on L16."
+        }
+      ],
+      "flag": "The forked r in obrighato is clear here. Compare the tall second ascender of oblighato on L29."
+    },
+    {
+      "n": 34,
+      "text": "E cche inchontanente che il sale sia chondotto tra duo ponti si debba porre",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "E che",
+            "Enche(?)"
+          ],
+          "chosen": "E cche",
+          "why": "The large open E has its own bar. Two ticks lead to the loop of h, as after o on L32. Plain che later on this line has one tick and nch would require three."
+        }
+      ],
+      "flag": "The last letter of duo is a closed o, distinct from the e with a long exit in due on L27–28. Compare inchontanente on L35."
+    },
+    {
+      "n": 35,
+      "text": "a creditore el signiore di quello di quella q(u)antita la q(u)ale inchontanente",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The clearer second occurrence of inchontanente shows an open e followed by n and t."
+    },
+    {
+      "n": 36,
+      "text": "finito lan(n)o sanzaltro stanziamento o diliberazione el chamarlingho della",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "sanza altro",
+            "senzaltro"
+          ],
+          "chosen": "sanzaltro",
+          "why": "The first bowl has a stem and two more legs for n. The z loop goes straight to the single a of altro. Both the vowel and the join match L29."
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "text": "ghabella del sale di qualunq(u)e danaro sia tenuto paghare il detto credito",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The first qu is written in full. An open e with a long tongue follows the second, crossed q."
+    },
+    {
+      "n": 38,
+      "text": "e ssuo p(r)ochuratore o quello a cchui avesse detto credito choncieduto",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give a chui and chonceduto. I count the a stem and two further ticks before h, as in cche on L32. In the last word four strokes between o and e give n plus ci, as in the two pairs after d on L20."
+    }
+  ],
+  "hand_notes": "The short ci pair has a high join like n (cioe L25). At the start of L6 it is followed by a separate e. The same group follows u on L11, L12, L14 and L20. Two ticks before the loop and returning tail of h give cch on L32 and L34. Compare single ch in che later on L34. The r has a forked hook, repeated twice in terra, terreno, saorra and porre. Tall v has its lower bowl to the right in ricievente, dovea and dieviza. Compare the low form in deviza. The exit of z leads straight into the sole a in sanzaltro on L29 and L36.",
+  "page_note": "Folio 29, one column. L2–4 close an earlier provision. L5–20 concern the saffron toll, L21–38 the purchase of salt, with new clauses at L31 and L34. Left-margin numbers 8, 9 (partly visible), 10, 11 and a further clipped mark lie outside the numbered boxes. Word breaks across lines are retained. For the 32 crop decisions the options are ordered R1, R2. Additional spelling differences and shared readings needing correction are noted in the flags. Only supplied letters go in parentheses. Crossed q with a written vowel gives q(u)ella, q(u)ello, q(u)atro and qualunq(u)e, while full qu is retained. The independent per sign is p(er). Marked p followed by a written vowel gives p(r)imo, p(r)esente, p(r)egio, p(r)ovigione, p(r)ovenza and p(r)ochuratore. A nasal bar supplies (n), barred lib is lb and the di ligature is di. I retain joined el and chel, the continuous salt names dieviza, deviza and diera, and the contraction sanzaltro. Only enlarged entry initials are capitalised."
+}

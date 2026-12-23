@@ -1,0 +1,69 @@
+{
+  "page": "037",
+  "arbiter": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 3,
+      "text": "A gienova si vende ongni merchatantia a cientinaio(?) / o a chantare e a libr(e) che oncie xij",
+      "conf": 0.88,
+      "status": "uncertain",
+      "why": "A. Four low downstrokes in two pairs follow o before the loop and tongue of e, as in L18. The descender from In above meets the e and is outside this count. The correction over the start of cientinaio leaves the i doubtful (possibly centinaio)."
+    },
+    {
+      "n": 9,
+      "text": "Vendensi pan(n)i dogni ragione a pezza / salvo pan(n)i inghilesi e bianchetti di vil(?)",
+      "conf": 0.86,
+      "status": "uncertain",
+      "why": "A. The looped v has its own lower bowl, then a single minim leads into l. In valenza on L27 there are two adjacent lower bowls before the stem of a. A very compressed val remains possible. The name continues with forte on L10."
+    },
+    {
+      "n": 11,
+      "text": "e ragiona che palmi x sono chan(n)a jª di firenze meno 1/16",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "why": "A for notation. Both see the small raised a with its own bowl and trailing stroke above the long j, clear of the soldi sign from L10. HAND §4.4 uses jª."
+    },
+    {
+      "n": 18,
+      "text": "Vendensi ariento a libra e a llegha doncie 11 [del: d 14] e di rame tiene il resto [del: [...]] a o(nce)(?) 11 d 14",
+      "conf": 0.8,
+      "status": "uncertain",
+      "why": "A. The right bowl of the three-lobed do ligature is followed by four minims for n, c, i before e, matching L3. After the smeared deletion I see a low a and a separate barred o, with too few strokes for cioè. The last 4 retains its stem and right crossbar as in the cancelled 14."
+    },
+    {
+      "n": 26,
+      "text": "+ In gienova a c° e a chantare che lb 150 di gienova il chantare",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "why": "A. A low hooked c carries a detached raised ring. The pairing with chantare in L3 favours centinaio, but the sign itself also permits cento. I retain the visible c°."
+    },
+    {
+      "n": 29,
+      "text": "barzalona lb 78 / In sibilia lb 83 / In parigi lb 63 / In bruggia lb 72 / In na",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "why": "B. Before final i there is one low triangular loop with an open upper return, like the reduced g of gienova in L35. The round s at the ends of the names in L34 has two closed loops. Both full g descenders are visible in bruggia."
+    },
+    {
+      "n": 32,
+      "text": "La libra di gienova torna Inn alessandria a peso di bisanti 6[...] a(?) 3/4",
+      "conf": 0.65,
+      "status": "uncertain",
+      "why": "B. The open 6 matches L36. The next upright hangs from the left end of a long bar beside a 2-like turn. No numerator rises above the bar as in the halves on L37 and L43, so A's 1/2 is unsafe. The little oval has a low exit suggesting a, possibly part of the barred group. The separate 3/4 is clear."
+    },
+    {
+      "n": 34,
+      "text": "Sestieri tre di marsilia Ieres(?) e fregus(?) fano mina una di gienova",
+      "conf": 0.76,
+      "status": "uncertain",
+      "why": "Neither in full. With B I read Ieres. The first low stroke after I curves like the e in the -eri of Sestieri, leaving no clear n for A's in eres. After f the two turns match re in tre, with no separate i as in fire- on L11. After the descending g I count only two minims before round s, enough for u. A's firegus and B's fregius each require another stroke."
+    },
+    {
+      "n": 42,
+      "text": "Moggio uno di firenze che ssi fan(n)o staia 24 torneran(n)o(?) In gienova mine",
+      "conf": 0.86,
+      "status": "uncertain",
+      "why": "B. Compared with tornano in L27, an extra group after torn- has no clear bowl and fits er. The following bowl has three downstrokes before the final o with its high return, as in fan(n)o earlier here. This favours -an(n)o over A's -ono in tornarono. The middle vowel is less secure, possibly tornaran(n)o."
+    }
+  ]
+}

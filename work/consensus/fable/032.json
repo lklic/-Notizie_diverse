@@ -1,0 +1,1039 @@
+{
+ "page": "032",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ A chantare grosso che libre 144 e sono rove 4 di libr(e) 36 p(er) Rova",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "libre 36",
+      "libr(e) 36"
+     ],
+     "chosen": "libr(e) 36",
+     "why": "With R2: the first time the word is written out (libre + dash), the second time it stops at libr with a suspension stroke."
+    },
+    {
+     "options": [
+      "Rova(?)",
+      "Rova"
+     ],
+     "chosen": "Rova",
+     "why": "With R2: majuscule-form R (stem + bar + looped foot, as in Renzo l.26 and Remi l.32) + o + low two-minim v + a; no doubt needed."
+    }
+   ],
+   "flag": "Both readers print 'robe 4'. The consonant is the tall v/b sign (ascender + bowl), which is one and the same sign in this hand; the scribe spells the unit 'Rova' with the low v at the end of the same line, so I print 'rove'. Figures confirmed: 144, 4, 36 (4 x 36 = 144)."
+  },
+  {
+   "n": 2,
+   "text": "Pionbo di Vinegia / fferro di pisa / fero di porto ghallo / acciaio(?) di rovetta(?) / Acciaio(?) di",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Pionbo(?)",
+      "Pionbo"
+     ],
+     "chosen": "Pionbo",
+     "why": "With R2: P-i-o-n-b-o all clear (n before b, as usual)."
+    },
+    {
+     "options": [
+      "Vinegia",
+      "Romagna"
+     ],
+     "chosen": "Vinegia",
+     "why": "With R1: the initial is this hand's capital V (long wavy approach stroke ending in a bowl), not the stem-bar-looped-foot R of Rova/Renzo; then i-n (three minims), e, g, one minim, a. Identical outline to the atlas exemplars of 'vinegia'; no m, no gn."
+    },
+    {
+     "options": [
+      "fero di porto ghallo",
+      "fferro di Porto Ghallo"
+     ],
+     "chosen": "fero di porto ghallo",
+     "why": "With R1: a single f-stem (the item before has the two-stem ff), then e and only one r (two strokes) before o."
+    },
+    {
+     "options": [
+      "rovetta(?)",
+      "Monatto(?)"
+     ],
+     "chosen": "rovetta(?)",
+     "why": "With R1: after the d-ligature r (v-stroke + hook), o, low v (two minims), e, tt, final a with baseline tail. No capital M and no final o."
+    }
+   ],
+   "flag": "'acciaio' (twice): a + three minims + bowl + one stroke + bowl; 'acciaro' is not excluded. 'rovetta' is a reading of the letters, the place is not identified with certainty (Rovetta in the Bergamasque iron valleys?). The last 'Acciaio di' runs on into l.3."
+  },
+  {
+   "n": 3,
+   "text": "gharosa(?) / foglie di ferro di vinegia / tartaro grosso / zolfo in chanoni di pisa /",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ghreosa(?)",
+      "Charcosa(?)"
+     ],
+     "chosen": "gharosa(?)",
+     "why": "Neither exactly: gh written as in 'ghallo' l.2 (closed bowl + h with long tail), then a, r with hook, o, long s (crook head, left-hooked foot), a. R1 has the right gh- but inserts r-e-o where I see a-r-o; R2's Ch- has no closed g-bowl and its c is the foot of the long s."
+    },
+    {
+     "options": [
+      "vinegia",
+      "Romagna"
+     ],
+     "chosen": "vinegia",
+     "why": "With R1: low wavy v + bowl, i-n, e, g, minim, a; same word as l.2 and l.32."
+    },
+    {
+     "options": [
+      "chanoni",
+      "channoni"
+     ],
+     "chosen": "chanoni",
+     "why": "With R1: bowl of a + three strokes (a-stem + n) before o; a second n would need two more minims."
+    }
+   ],
+   "flag": "First word continues 'Acciaio di' from l.2; place name not identified (Gerosa?)."
+  },
+  {
+   "n": 4,
+   "text": "zolfo di napoli / zolfo di cicilia / Datteri / pecie(?) navale / panze palop / fichi /",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "pene(?) nodole(?)",
+      "pece navale"
+     ],
+     "chosen": "pecie(?) navale",
+     "why": "With R2 for the words (pitch for ships): second word is n-a-tall v-a-l-e, no d and no o. In the first word two minims stand between pe- and the final e, so the scribe wrote 'pecie' (c + i, his usual -cie-) rather than 'pece'; as bare ink it could also be read 'pene'."
+    },
+    {
+     "options": [
+      "palop",
+      "palop(?)"
+     ],
+     "chosen": "palop",
+     "why": "With R1: p-a-l-o-p is clearly written; the doubt is about the meaning, not the letters."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "chanape / sapone molle / saponi duri / mele / lane sucide / lane pelate",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chanape",
+      "channape"
+     ],
+     "chosen": "chanape",
+     "why": "With R1: bowl + three strokes (a-stem + one n) before the second a."
+    },
+    {
+     "options": [
+      "lane sucide(?)",
+      "lana sucida"
+     ],
+     "chosen": "lane sucide",
+     "why": "With R1: both finals are closed loops with a dash leaving at mid-height (= e, as in sapone, molle, mele on this line), not the baseline-tailed a of 'lana' in ll.6-7."
+    },
+    {
+     "options": [
+      "lane pelate",
+      "lana pelata"
+     ],
+     "chosen": "lane pelate",
+     "why": "With R1: same final e as above, on both words."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "mezzane / fferro da chorazza / lino dellorta / lino di cicilia / lana dagnielli / lana",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "mezzane",
+      "mezzana"
+     ],
+     "chosen": "mezzane",
+     "why": "With R1: final closed loop + mid-height dash = e (continues 'lane pelate | mezzane')."
+    },
+    {
+     "options": [
+      "lino di cicilia(?)",
+      "lino d'Oriha(?)"
+     ],
+     "chosen": "lino di cicilia",
+     "why": "With R1: d-ligature + four to five minims + l + i + a, the same outline as 'cicilia' in l.4 and l.8; there is no round O and no h."
+    }
+   ],
+   "flag": "Both readers print 'dagnelli'; three minims stand between g and e (this scribe always writes gn + i: spagnia, sardignia), so 'dagnielli'."
+  },
+  {
+   "n": 7,
+   "text": "pelata lungha / terra di purgho / asflore / allume di feccia / sevo di beccho /",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "purgho(?) / asflore(?)",
+      "purgho / asflore"
+     ],
+     "chosen": "purgho / asflore",
+     "why": "With R2: both words are fully legible letter by letter; no query needed."
+    },
+    {
+     "options": [
+      "allume di feccia(?)",
+      "allume di sorta(?)"
+     ],
+     "chosen": "allume di feccia",
+     "why": "With R1: the initial has the bar projecting to the left (f, not long s), then e, three minims (cci) and a; there is no t. 'Allume di feccia' is a standard article (Pegolotti)."
+    },
+    {
+     "options": [
+      "sebo",
+      "sevo"
+     ],
+     "chosen": "sevo",
+     "why": "With R2: tall v/b sign, to be decided by the word; the Tuscan word is 'sevo'."
+    },
+    {
+     "options": [
+      "beccho(?)",
+      "becho"
+     ],
+     "chosen": "beccho",
+     "why": "With R1: two ticks stand before the h (cch), as again in l.14."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "soda da sapone / soda da bicchieri / Sinopia / formaggio di cicilia / formaggio di",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bichieri(?)",
+      "bicchieri(?)"
+     ],
+     "chosen": "bicchieri",
+     "why": "With R2: b + three strokes (i, c, c) + h."
+    },
+    {
+     "options": [
+      "formaggio di cicilia(?)",
+      "formaggio d'Oriha(?)"
+     ],
+     "chosen": "formaggio di cicilia",
+     "why": "With R1: same outline as in l.4 and l.6 (minims + l + i + a); no O, no h."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Sardignia / formaggio di chastella //.",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [],
+   "flag": "Both readers print 'Sardigna'; three minims stand between g and a, so the scribe wrote 'Sardignia' (his constant gn + i)."
+  },
+  {
+   "n": 10,
+   "text": "+ A dozzine",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "A(?) dozzine",
+      "A dozzina"
+     ],
+     "chosen": "A dozzine",
+     "why": "With R1 for the ending (closed loop + long dash = e, like 'pezze' l.17); with R2 that the heavy crossed initial is a plain heading A."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Tosini di mezza lana / boldroni / della tosura di sa(n) michele / Agnielli no(n) nati / A",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Tosini(?)",
+      "Tosini"
+     ],
+     "chosen": "Tosini",
+     "why": "With R2: T-o-s-i-n-i clear."
+    },
+    {
+     "options": [
+      "Agnielli(?)",
+      "Agnelli"
+     ],
+     "chosen": "Agnielli",
+     "why": "With R1: three minims between g and e."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "gnielline resentali(?) da sa(n) michele in la / Agnielline paschigne di pasqua /",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "rasentali(?)",
+      "resentali(?)"
+     ],
+     "chosen": "resentali(?)",
+     "why": "With R2: v-stroke + hook is the r by itself, and the next letter is a closed e, not an a (cf. Castilian 'recental', suckling lamb)."
+    },
+    {
+     "options": [
+      "paschigne",
+      "paschagne"
+     ],
+     "chosen": "paschigne",
+     "why": "With R1: between h and g there is one stroke only, no a-bowl (contrast the a of 'pasqua' that follows). The minims after g would also allow 'paschignie'."
+    }
+   ],
+   "flag": "Both readers print 'gnelline' / 'Agnelline'; in both words three minims follow the g, so 'gnielline', 'Agnielline'. The first word continues the 'A' that ends l.11."
+  },
+  {
+   "n": 13,
+   "text": "Agnielline toschane nere / chavretti di pasqua / perghamene / allude / Re",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chabretti",
+      "chavoretti"
+     ],
+     "chosen": "chavretti",
+     "why": "R1's letters with the consonant read as v: the tall v/b sign (ascender + its own bowl) is followed directly by r, e, tt, i; R2's extra o is the bowl of the sign itself."
+    },
+    {
+     "options": [
+      "Re",
+      "cha"
+     ],
+     "chosen": "Re",
+     "why": "With R1: majuscule-form R (stem + bar + looped foot, as in Rova, Renzo, Remi) + e + dash; no h with its tail."
+    }
+   ],
+   "flag": "'Agnielline': three minims after g (both readers 'Agnelline'). The line ends on a word broken over the line: Re | mude."
+  },
+  {
+   "n": 14,
+   "text": "mude(?) / pelli di beccho chon pelo / chordovani choni(?) neri / chordovani rossi / chapelli",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "beccho",
+      "becho"
+     ],
+     "chosen": "beccho",
+     "why": "With R1: e + two ticks + h."
+    },
+    {
+     "options": [
+      "chonci(?)",
+      "choni(?)"
+     ],
+     "chosen": "choni(?)",
+     "why": "With R2: after ch-o exactly three downstrokes, the last being the long i. The sense is surely 'chonci' (Pegolotti: cordovani conci), but the scribe is one minim short."
+    }
+   ],
+   "flag": "'Re|mude' (l.13-14): five minims + d + e after Re; the word is not identified."
+  },
+  {
+   "n": 15,
+   "text": "da sole / chapelli parigini / chapelli di fiandra / chavretti orpellati / cholla",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chavretti(?)",
+      "chavoretti"
+     ],
+     "chosen": "chavretti",
+     "why": "With R1: same word and same letters as in l.13; no o between the tall v and r."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "di pesci / fferri di pugnali / e sproni dorati //.",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di pesi(?)",
+      "di pesci"
+     ],
+     "chosen": "di pesci",
+     "why": "With R2: long s + c + dotted i (cholla di pesci, fish glue)."
+    },
+    {
+     "options": [
+      "isproni",
+      "sproni"
+     ],
+     "chosen": "e sproni",
+     "why": "Neither: the sign before 'sproni' is the small 2-shaped tironian e, standing apart from the word; it is the same sign as before 'di vinegia' in l.38. R1 took it for an i, R2 left it out."
+    }
+   ],
+   "flag": "'pugnali' (both readers): the strokes between g and a could be counted as three (pugniali); left as read."
+  },
+  {
+   "n": 17,
+   "text": "+ A pezze",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "A pezze",
+      "A pezza"
+     ],
+     "chosen": "A pezze",
+     "why": "With R1: final closed loop + long dash = e."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "",
+   "conf": 1.0,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Fragment box: only the descenders of the zz of 'pezze' (l.17). No text."
+  },
+  {
+   "n": 19,
+   "text": "Pan(n)i di firenze / di vervi e choltrai / di lira / Mostivilieri / di p(er)pignano / di sex(?) /",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "vervi(?)",
+      "Bervi(?)"
+     ],
+     "chosen": "vervi",
+     "why": "With R1: tall v/b sign, decided by the word (Wervik, the established reading of the hand atlas)."
+    },
+    {
+     "options": [
+      "lira(?)",
+      "Liera(?)"
+     ],
+     "chosen": "lira",
+     "why": "With R1: l + three strokes (i + two-stroke r) + a; no e (panni di Lira = Lier)."
+    },
+    {
+     "options": [
+      "mostivilieri(?)",
+      "Mostivalieri"
+     ],
+     "chosen": "Mostivilieri",
+     "why": "With R1 for the vowel: there is no a-bowl between the two tall letters, only a minim (i); capital M as written."
+    },
+    {
+     "options": [
+      "di fes(?)",
+      "di Sex(?)"
+     ],
+     "chosen": "di sex(?)",
+     "why": "With R2: the initial is a long s (no bar projecting left, so not f); the last letter is the 8-shaped sign that elsewhere is round final s (pittois l.22), so 'ses' is possible, but 'panni di sex' (Essex) is the known article."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "della terra / ffustani bianchi / ffustani neri / terzanelli di genova / chotonine",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chotonne(?)",
+      "chotonine"
+     ],
+     "chosen": "chotonine",
+     "why": "With R2: five minims between choto- and the final e (n + i + n); 'chotonne' has only four. Runs on into l.21 (chotonine | damaschine bianche)."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "damaschine bianche / zetani di spagnia / veli di pisa di 4 p(er) mazzo / Martore",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "martore(?)",
+      "martore"
+     ],
+     "chosen": "Martore",
+     "why": "With R2: r-t-o-r-e clear after a capital-form M."
+    }
+   ],
+   "flag": "Both readers print 'spagna'; three minims stand between g and a: 'spagnia'."
+  },
+  {
+   "n": 22,
+   "text": "di buo(n) morte(?) / zibellini / foine / pittois(?) / ludrie(?) / vaj fini il dosso(?) / in trafini /",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di buo(n) morte",
+      "di Buomorte(?)"
+     ],
+     "chosen": "di buo(n) morte(?)",
+     "why": "With R1: a clear abbreviation bar stands over 'buo'; two words. The meaning of the qualifier is not clear to me, hence the query."
+    },
+    {
+     "options": [
+      "foine",
+      "faine"
+     ],
+     "chosen": "foine",
+     "why": "With R1: closed o-bowl + three minims (i with its dot, n) + e."
+    },
+    {
+     "options": [
+      "puttois(?)",
+      "pittoix(?)"
+     ],
+     "chosen": "pittois(?)",
+     "why": "Mixed: one minim before tt (i, with R2); the last letter is the round 8-shaped final s on the line, not x with its long lower tail (with R1). Polecat skins."
+    },
+    {
+     "options": [
+      "ludre(?)",
+      "ludrie(?)"
+     ],
+     "chosen": "ludrie(?)",
+     "why": "With R2: round d, r, then a minim and e (Catalan llúdries, otter skins). 'luderne/luberne' (Pegolotti: luberne) cannot be excluded."
+    },
+    {
+     "options": [
+      "in dosso(?)",
+      "[.]lisso(?)"
+     ],
+     "chosen": "il dosso(?)",
+     "why": "Neither exactly: J-shaped I + tall l, then the two-lobed 'do' ligature + sso. R1 has the right noun, R2 the right l."
+    },
+    {
+     "options": [
+      "in trafini(?)",
+      "In trafini(?)"
+     ],
+     "chosen": "in trafini",
+     "why": "Both read the same letters; f with its left-projecting bar, t-r-a clear; no query needed (cf. Catalan entrefins)."
+    }
+   ],
+   "flag": "'martore di buo(n) morte' runs over from l.21."
+  },
+  {
+   "n": 23,
+   "text": "panne / scheruoli / chonigli crudi(?) di 75 p(er) mazzo / Latizi / Gennetti(?) / ghatti",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "panne",
+      "panne(?)"
+     ],
+     "chosen": "panne",
+     "why": "With R1: p-a-nn-e clear."
+    },
+    {
+     "options": [
+      "scheruoli(?)",
+      "schervoli"
+     ],
+     "chosen": "scheruoli",
+     "why": "With R1 for the letters (low two-minim u/v after r, then o-l-i), with R2 that it needs no query."
+    },
+    {
+     "options": [
+      "latizi(?)",
+      "Latizi"
+     ],
+     "chosen": "Latizi",
+     "why": "With R2: capital L, a-t-i-z-i clear (lattizi)."
+    },
+    {
+     "options": [
+      "giannetti(?)",
+      "Gennetti(?)"
+     ],
+     "chosen": "Gennetti(?)",
+     "why": "With R2: the letter after G is the same closed e that stands before tt, not i + a; 'Giennetti' is possible if a minim hides in the capital."
+    }
+   ],
+   "flag": "Figures 7 and sigma-shaped 5 confirmed (75 per mazzo)."
+  },
+  {
+   "n": 24,
+   "text": "salvatichi / ed ermellini //.",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ed ermellini",
+      "e d'ermellini"
+     ],
+     "chosen": "ed ermellini",
+     "why": "With R1: written in one piece 'edermellini'; a new item of the fur list, so 'ed ermellini', not a genitive."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "+ A dallne(?) che braccia 1 3/5 di firenze e detta all[..]a",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Ad alne(?)",
+      "A dalla[..](?)"
+     ],
+     "chosen": "A dallne(?)",
+     "why": "Neither exactly: d-a-l-l, then two heavy overwritten minims and a small e with dash; it looks like 'alla' corrected to 'alne' (the Valencian alna). R1 has the right ending, R2 the right ll."
+    },
+    {
+     "options": [
+      "all[...]a(?)",
+      "all[..]a"
+     ],
+     "chosen": "all[..]a",
+     "why": "With R2: a-l-l, a blot covering two (at most three) letters, final a."
+    }
+   ],
+   "flag": "Heading of the cloth-by-the-ell section. Fraction confirmed: 3 over 5 (1 3/5 braccia = the Valencian alna, c. 0.91 m)."
+  },
+  {
+   "n": 26,
+   "text": "Pan(n)i lini di gienova / tele di nali(?) / tele di champagnia / tele di Renzo / bordati",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "gienova",
+      "Genova"
+     ],
+     "chosen": "gienova",
+     "why": "With R1: d-i-g-i-e-n-o-v-a, an i-minim stands between g and e here (in l.20 the same name is written without it)."
+    },
+    {
+     "options": [
+      "mali(?)",
+      "Nali(?)"
+     ],
+     "chosen": "nali(?)",
+     "why": "With R2: two minims before a, not three. Place not identified."
+    }
+   ],
+   "flag": "Both readers print 'champagna'; three minims stand between g and a: 'champagnia'."
+  },
+  {
+   "n": 27,
+   "text": "di monpolieri / di vignione / chostanze larghe / strette / bocrani(?) chomuni / Bri",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di vignone",
+      "di Bignone"
+     ],
+     "chosen": "di vignione",
+     "why": "With R1 for the v (tall v/b sign, decided by the word: Avignon); three minims follow the g, so -gnio-."
+    },
+    {
+     "options": [
+      "larghe",
+      "larcose(?)"
+     ],
+     "chosen": "larghe",
+     "why": "With R1: closed bowl + h with tail = gh, as in 'larghi' l.28; it pairs with 'strette'."
+    },
+    {
+     "options": [
+      "bocchani(?)",
+      "bocrani(?)"
+     ],
+     "chosen": "bocrani(?)",
+     "why": "With R2: after b-o two pointed strokes with hooks, then a-n-i; there is no h, so not 'bocchani'. 'borrani' is equally possible (buckram)."
+    },
+    {
+     "options": [
+      "bri(?)",
+      "Bri"
+     ],
+     "chosen": "Bri",
+     "why": "With R2: capital B + r + i, clear; the word is broken over the line (Bri | sanzone)."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "sanzone(?) / Romuolio(?) anpli / Niseo(?) / falsigmancho(?) / vianese larghi / verdu de",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "sanzone(?)",
+      "sangna(?)"
+     ],
+     "chosen": "sanzone(?)",
+     "why": "With R1: long s, a, n, then a descender with a large loop followed by a separate bowl on the line (z + o, as in zolfo), n and a final vowel; R2's g has no o after it. Bri|sanzone, place not identified with certainty."
+    },
+    {
+     "options": [
+      "Romiglio(?)",
+      "channovcio(?)"
+     ],
+     "chosen": "Romuolio(?)",
+     "why": "Neither: majuscule-form R (as in Rova, Renzo) + o + five minims + o + l + i + o. No ch at the start (against R2) and no descender for a g (against R1)."
+    },
+    {
+     "options": [
+      "ampli(?)",
+      "anpli"
+     ],
+     "chosen": "anpli",
+     "why": "With R2: the bowl of a is followed by three strokes before p (a-stem + n); n before p/b is this scribe's habit (Pionbo, monpolieri)."
+    },
+    {
+     "options": [
+      "Niso(?)",
+      "Niseo(?)"
+     ],
+     "chosen": "Niseo(?)",
+     "why": "With R2: a closed e-stroke stands between the long s and o."
+    },
+    {
+     "options": [
+      "falsigmancho(?)",
+      "Salsigmancho(?)"
+     ],
+     "chosen": "falsigmancho(?)",
+     "why": "With R1: the initial has the bar projecting to the left (f). The minims in the middle could also be read -gnian- (falsigniancho)."
+    },
+    {
+     "options": [
+      "viamese(?)",
+      "vianese"
+     ],
+     "chosen": "vianese",
+     "why": "With R2: a-stem + two minims (n), not three."
+    },
+    {
+     "options": [
+      "verdi",
+      "verdu"
+     ],
+     "chosen": "verdu",
+     "why": "With R2: after d two short minims with no dot and no descending final stroke (u, not i)."
+    }
+   ],
+   "flag": "A run of linen-cloth names, several unidentified; the last item is broken over the line (verdu de | lla rosa)."
+  },
+  {
+   "n": 29,
+   "text": "lla rosa / verdu chomune / e chanovacci di saona //.",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lla rosa",
+      "llarcosa(?)"
+     ],
+     "chosen": "lla rosa",
+     "why": "With R1: the tall letter is the long s (crook head, left-hooked foot), unlike the h of 'larghe'; before it a, r, o."
+    },
+    {
+     "options": [
+      "verdi chomune",
+      "verdu chomune"
+     ],
+     "chosen": "verdu chomune",
+     "why": "With R2: same word as at the end of l.28, two minims."
+    },
+    {
+     "options": [
+      "chanovacci(?)",
+      "chanovacci(?)"
+     ],
+     "chosen": "chanovacci",
+     "why": "Both read the same; the word is firm in this hand (atlas), no query needed."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "+ A centinaio di numero",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "numero",
+      "nummero"
+     ],
+     "chosen": "numero",
+     "why": "With R1: seven minims between the d-ligature and e (n 2 + u 2 + m 3), counted on the pixel rows; a double m would need ten."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Penne di struzzolo / fusti di balestro / tenieri di balestro / chuoia di bue spagnuole /",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sterzzolo(?)",
+      "struzzolo"
+     ],
+     "chosen": "struzzolo",
+     "why": "With R2: after t the v-stroke + hook is the r by itself (no e to be added), then two minims (u) and zz."
+    },
+    {
+     "options": [
+      "fusti",
+      "ffusti"
+     ],
+     "chosen": "fusti",
+     "why": "With R1: one stem only, with the bar drawn as a large triangle to the left; the two-stem ff looks different (ll.38, 40)."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "chuoia di bue barberesche / Remi di ghalea / tavole di Vinegia / aste di lancia",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "tavole di Vinegia",
+      "tavole di Romagna"
+     ],
+     "chosen": "tavole di Vinegia",
+     "why": "With R1: capital V (wavy approach stroke + bowl), i-n, e, g, minim, a, exactly as in l.2; the R of 'Remi' on this same line is a different letter."
+    },
+    {
+     "options": [
+      "aste di lancia",
+      "aste di Romana(?)"
+     ],
+     "chosen": "aste di lancia",
+     "why": "With R1: tall looped l, a, four minims (n, c, i), a; it continues 'dabete' in l.33 (lance shafts of fir)."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "dabete di 22 palmi in su / e aste ditte di 14 i(n) 15 palmi ne va 2 p(er) jª //.",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ditte",
+      "dette"
+     ],
+     "chosen": "ditte",
+     "why": "With R1: a single minim with its dot between d and tt (so again 'ditto' in l.40)."
+    },
+    {
+     "options": [
+      "ne va",
+      "ne va(?)"
+     ],
+     "chosen": "ne va",
+     "why": "With R1: n + open e + tall v + a; clear."
+    },
+    {
+     "options": [
+      "jª",
+      "1a"
+     ],
+     "chosen": "jª",
+     "why": "With R1 (notation): written as a long j with a raised a."
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "+ A chafisso che ogni chafisso debbe tornare staia 8 [del: 1/2(?)] di firenze",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "staia",
+      "stara"
+     ],
+     "chosen": "staia",
+     "why": "With R1: between the two a-bowls only two strokes (stem of a + i); an r would add a third. The Florentine measure is the staio."
+    },
+    {
+     "options": [
+      "[del: 1/2(?)]",
+      "[...]"
+     ],
+     "chosen": "[del: 1/2(?)]",
+     "why": "With R1: a small fraction struck through with a heavy cross; the numerator 1 above the bar is readable, the denominator is only a short stroke (2 is likely, not certain)."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "",
+   "conf": 1.0,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Fragment box: closing flourish of 'firenze' (l.34). No text."
+  },
+  {
+   "n": 36,
+   "text": "Grani dogni paese e fave e altri leghumi",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 37,
+   "text": "+ A pezze e barili / e giarre e chasse",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "giarre(?)",
+      "giarre"
+     ],
+     "chosen": "giarre",
+     "why": "With R2: g-i-a-rr-e clear."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "ffoglie di spade / barile di ton(n)ina / barile di biaccha di pisa e di vinegia / chasse",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Foglie",
+      "ffoglie"
+     ],
+     "chosen": "ffoglie",
+     "why": "With R2 (notation): the initial is the two-stem ff ligature, printed as written like 'fferro', 'ffustani'."
+    },
+    {
+     "options": [
+      "barili di biancha",
+      "barile di biancha"
+     ],
+     "chosen": "barile",
+     "why": "With R2: after l a closed loop + dash (e), as in 'barile di ton(n)ina' just before; no long final i."
+    }
+   ],
+   "flag": "Both readers print 'biancha' (R1 with a query). Between the a-bowl and the h I count three strokes, not four: by the atlas rule that is 'biaccha' (white lead, sold by the barrel; the atlas has 'Biaccha pisana'), and 'di pisa e di vinegia' fits it. I print 'biaccha'. The sign before 'di vinegia' is the 2-shaped tironian e."
+  },
+  {
+   "n": 39,
+   "text": "pisanesche / Basolardi di 1/2 spade e pugnali lunghi //",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pisanesche",
+      "zusamesche(?)"
+     ],
+     "chosen": "pisanesche",
+     "why": "With R1: the first letter is the p with looped descender, as in 'pisa' (l.38) and 'peso' (l.40), here with a flat top stroke that makes it look like z; then i, long s, a, n (two minims), e-sch-e. Chasse pisanesche."
+    },
+    {
+     "options": [
+      "basolardi(?)",
+      "Basolardi"
+     ],
+     "chosen": "Basolardi",
+     "why": "With R2: capital B, a-s-o-l-a-r-d-i clear (baselards)."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "ffilo da chardi a peso che l ditto peso e lb 40 //.",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Filo",
+      "ffilo"
+     ],
+     "chosen": "ffilo",
+     "why": "With R2 (notation): two-stem ff ligature, as in l.38."
+    },
+    {
+     "options": [
+      "che l ditto",
+      "ch(e) el detto(?)"
+     ],
+     "chosen": "che l ditto",
+     "why": "With R1: ch + e written out + l; then d, one minim, tt, o (ditto, like 'ditte' in l.33)."
+    }
+   ],
+   "flag": "'chardi' (both readers with a query): ch-a-r-d are clear, the final i is a short stroke under a flourish, next to a large ink blot that covers no text; the sense (wire for wool cards, sold by weight) supports it."
+  }
+ ],
+ "hand_notes": "Leaf 032, same mercantesca hand as the atlas. Confirmed here: (1) final e = closed loop with a dash leaving at mid-height or from the top (lane, sucide, pelate, mezzane, dozzine, pezze, barile), final a = bowl + tail from the baseline (lana, pelata): this decides singular/plural throughout. (2) gn is always followed by i: three minims after g in Sardignia, spagnia, champagnia, vignione, Agnielli, Agnielline, dagnielli; exceptions on this leaf: p(er)pignano and spagnuole. (3) Capital V = long wavy approach stroke ending in a bowl (Vinegia ll.2, 32); low v = wavy stroke + bowl (vinegia ll.3, 38); both are easily misread as Ro-/R, but the majuscule-form R is stem + bar + looped foot (Rova, Renzo, Remi, Re|mude, Romuolio). (4) Tall v and b are one sign, to be decided by the word (rove, sevo, vervi, vignione, chavretti, navale, ne va). (5) f has a bar projecting to the left, long s has none (feccia, falsigmancho, foine vs sex, sanzone); word-initial ff is a two-stem ligature (fferro, ffustani, fferri, ffoglie, ffilo) distinct from the single f with a triangular bar (fusti, fero). (6) cch = two ticks + h (beccho, bicchieri, biaccha: bowl + three strokes + h); gh = closed bowl + h with tail (ghallo, gharosa, larghe, larghi, lungha). (7) r = v-stroke + hook, no e to be supplied after it (struzzolo, resentali). (8) The tironian e is a small 2-shaped sign standing apart (e sproni l.16, e di vinegia l.38), not an i. (9) Round final s is an 8-shaped sign on the line (pittois, sex); x has a long lower tail. (10) p with looped descender and flat top stroke can look like z at the start of a word (pisanesche l.39). (11) n, not m, before p and b (Pionbo, monpolieri, anpli). (12) 5 is sigma-shaped, 7 is a hook (75, 15); fractions are written as small numerator over a bar (3/5, 1/2); 'one' as a unit is a long j with raised a (jª); the pound is the crossed lb monogram.",
+ "page_note": "Leaf 032: list of goods at Valencia by selling unit, eight headings marked with a cross: a chantare grosso (144 lb = 4 rove of 36), a dozzine, a pezze, by the alna (1 3/5 braccia of Florence), a centinaio di numero, a chafisso (8 staia of Florence), a pezze e barili e giarre e chasse, and wire by weight (40 lb). Boxes 18 and 35 are fragment boxes without text. Items run over the line ends (Acciaio di | gharosa, A|gnielline, Re|mude, chotonine | damaschine, Martore | di buo(n) morte, Bri|sanzone, verdu de|lla rosa, aste di lancia | dabete, chasse | pisanesche). ONE NOTATION, as close as possible to what is written, applied to the whole leaf: (a) the preposition written as the d-ligature joined to the noun is printed 'di' as a separate word, as both readers do; (b) elisions are printed joined as written, without apostrophes and without accents (dellorta, dagnielli, dabete, dogni, in la, e for 'è', che l ditto); 'ed ermellini' is divided as two words; (c) lower case throughout, a capital only where the scribe writes a majuscule letterform (entry initials P, T, G, B; Vinegia ll.2 and 32, Rova, Renzo, Remi, Re-, Romuolio, Sardignia, Sinopia, Datteri, Martore, Mostivilieri, Latizi, Gennetti, Niseo, Agnielli/Agnielline, Acciaio the second time); R2's modern capitals for place names are not followed; (d) the two-stem initial ligature is printed ff, never F; (e) u/v by sound, except the low two-minim form kept as u in 'scheruoli'; long final i printed j only in 'vaj' and in 'jª'; (f) abbreviations expanded in round brackets where a sign is written: pan(n)i (one form for both readers' Pan(n)i / Pa(n)ni), sa(n), no(n), buo(n), i(n), ton(n)ina, p(er), libr(e); the lb monogram stays 'lb'; (g) -gni- is printed wherever three minims follow g. The readers' main systematic differences were settled by the image: R2's 'Romagna'/'Romana' is 'Vinegia' (three times) and 'lancia'; R2's 'Oriha' is 'cicilia' (twice); R2's singulars lana sucida / pelata / mezzana, dozzina, pezza are plurals in -e; R1's 'isproni', 'sterzzolo', 'chabretti', 'bocchani', 'verdi', 'barili di biancha' do not hold. Unanimous readings changed against both readers, each flagged on its line: robe > rove (l.1), -gn- > -gni- (ll.6, 9, 12, 13, 21, 26), biancha > biaccha (l.38). Still open: several place and cloth names in ll.2-3 and ll.26-28, the fur terms of l.22, and the heading of l.25."
+}

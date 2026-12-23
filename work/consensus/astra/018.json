@@ -1,0 +1,872 @@
+{
+  "page": "018",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Eviza chon barzalona",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The short minim before the low loop of z recurs after the same V on lines 8–11."
+    },
+    {
+      "n": 2,
+      "text": "Sale vi vale il modino spacciato(?) e posto in nave Reale j° s 17 a o(ro)(?) . o meno al",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "spacciato(?)",
+            "spianato"
+          ],
+          "chosen": "spacciato(?)",
+          "why": "After p comes a clear a, then three close strokes before ato. I favour cci, also on line 10, though the group looks almost like m."
+        },
+        {
+          "options": [
+            "d(i)",
+            ""
+          ],
+          "chosen": "",
+          "why": "The wide left loop and crossbar belong to the initial R of Reale, repeated in Realj on line 7. There is no separate d."
+        },
+        {
+          "options": [
+            "j°",
+            "jº"
+          ],
+          "chosen": "j°",
+          "why": "The wider view shows a single descending shaft with a small raised ring, as on lines 22 and 25."
+        },
+        {
+          "options": [
+            ".",
+            ""
+          ],
+          "chosen": ".",
+          "why": "A distinct dark point sits between the hooked money sign and the oval of o meno."
+        }
+      ],
+      "flag": "The token after 17 recurs after 8 and x on lines 13–14. The loop over o could also be read as part of a d. The last al continues on line 3."
+    },
+    {
+      "n": 3,
+      "text": "chuna volta ed e p(er) peso d(i) 3 bottj e ffa quartinj 12 d(i) barzalona lo quale e",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ed",
+            ""
+          ],
+          "chosen": "ed",
+          "why": "The three joined letters read ede, as on line 40. I divide ed e, with the last e introducing the weight."
+        },
+        {
+          "options": [
+            "",
+            "de"
+          ],
+          "chosen": "",
+          "why": "This is the second half of the same alignment. The d between the two e forms has already been counted in ed."
+        },
+        {
+          "options": [
+            "a",
+            "di"
+          ],
+          "chosen": "d(i)",
+          "why": "There is a separate high loop with a low bowl before b, like the d before sale on line 8. The i is supplied."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "maggiore il q(u)arto che quella del grano // e a gienova fa detto modino mi",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "l q(u)arto(?)",
+            "alq(u)anto"
+          ],
+          "chosen": "il q(u)arto",
+          "why": "The initial scoop leading into l and the crossed q with art match il q(u)arti at the end of line 37. The stroke before t turns up like r in quartinj on line 3."
+        },
+        {
+          "options": [
+            "quella",
+            "quello"
+          ],
+          "chosen": "quella",
+          "why": "The last oval rises to a point and trails to the right as in quella on line 30. Quello on line 35 ends in a closed round o."
+        }
+      ],
+      "flag": "The increase of a quarter gives 15 grain measures for 12 of salt. Compare the 15 quartiere in the lexicon (Pegolotti p. 231). The final mi continues with ne."
+    },
+    {
+      "n": 5,
+      "text": "ne 10 1/2 i(n) 11 e cento mine d(i) gienova fan(n)o a ghaeta una vendita anchi(?)",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "tanto",
+            "cento"
+          ],
+          "chosen": "cento",
+          "why": "The first low arch has no cross-stroke. Compare the high crossed t of tanto on line 22. The only t is before the final o."
+        },
+        {
+          "options": [
+            "da",
+            "di"
+          ],
+          "chosen": "d(i)",
+          "why": "A looped d has a short exit into g, with no second oval such as the a in da porto on line 12."
+        },
+        {
+          "options": [
+            "onch(i)(?)",
+            "anchi(?)"
+          ],
+          "chosen": "anchi(?)",
+          "why": "The compact an and looped ch resemble the middle of bianche on line 22. A separate final minim is visible. The first oval could also be o."
+        }
+      ],
+      "flag": "The swept return in mine repeats the m in mi immediately above. The fraction following 10 has the same divided vertical as on line 33."
+    },
+    {
+      "n": 6,
+      "text": "chonpera sia ben minuto che ssi misura meglio e a migliore chosto po",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chonpera",
+            "chonpra"
+          ],
+          "chosen": "chonpera",
+          "why": "Between p and the low r is an open, left-curving e. The same sequence is clearer in chonpera on line 23."
+        }
+      ],
+      "flag": "Final po continues with sto."
+    },
+    {
+      "n": 7,
+      "text": "sto in nave Realj due il modino",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "d(i)",
+            ""
+          ],
+          "chosen": "",
+          "why": "The long crossing stroke runs through one capital R, as in Reale on line 2 and Rove on line 16."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Il detto modino di Viza d(i) sale torna in pisa alla misura d(i) firenze staia",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "deviza",
+            "di Viza"
+          ],
+          "chosen": "di Viza",
+          "why": "A short pointed minim follows d. A small detached dash separates it from the tall V, just as on line 10."
+        }
+      ],
+      "flag": "The large initial I stands outside the left edge of the line crop and is clear in the full scan."
+    },
+    {
+      "n": 9,
+      "text": "50 i(n) 52 d(i) sale d(i) lb 80 lo staio // e q(ue)sto modino d(i) sale de Viza viene charicho",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "40",
+            "90"
+          ],
+          "chosen": "50",
+          "why": "Open upper hook, inward bend and oblique descending tail match the 5 in 1/5 on line 38. The 4s on lines 24, 31 and 39 have closed heads and rightward bars."
+        },
+        {
+          "options": [
+            "42",
+            "92"
+          ],
+          "chosen": "52",
+          "why": "Same open 5 before a separate low 2 with a long foot. The denominator on line 38 is independently fixed by 8 divided by 2 1/2."
+        },
+        {
+          "options": [
+            "",
+            "di"
+          ],
+          "chosen": "d(i)",
+          "why": "The two upright loops of lb are preceded by a complete figure-eight d, even though the crossbar runs into it. Compare lines 30 and 33."
+        },
+        {
+          "options": [
+            "deviza",
+            "de Viza"
+          ],
+          "chosen": "de Viza",
+          "why": "The open e with a short horizontal exit follows d. There is a slight break before V, whose low loop leads into iz."
+        }
+      ],
+      "flag": "Both tens digits read 5. At 80 lb each, 50–52 staia give 4,000–4,160 lb. As a rough check only, scaling 32 cantari per 12 Genoese mine to this leaf’s 10 1/2–11 mine at 139–142 lb per cantaro gives 3,892–4,165 lb (lexicon, Pegolotti pp. 128, 224)."
+    },
+    {
+      "n": 10,
+      "text": "e spacciato(?) di Viza circha d(i) s xxx barzalo(nesi) che ssi ragionano picchola chosa meno",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "spacciato(?) deviza verso(?)",
+            "spianato di Viza circha(?)"
+          ],
+          "chosen": "spacciato(?) di Viza circha",
+          "why": "The a after p and compressed three strokes repeat line 2. The pointed minim and dash before V repeat line 8. The last group matches circha on line 30 down to the descending h."
+        }
+      ],
+      "flag": "Three x heads are joined. The last has the long return of the single x on lines 14 and 30. The two small arches before h in picchola support cc."
+    },
+    {
+      "n": 11,
+      "text": "d(i) fl due d(i) firenze / e a d(i) nolo di(?) eviza a porto pisano fl due d(i) firenze il",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "f(iorini)",
+            "fl"
+          ],
+          "chosen": "fl",
+          "why": "The crossbar of the looped f carries a second short shaft with a head of its own. I retain the two-part money sign as fl."
+        },
+        {
+          "options": [
+            "deviza",
+            "d eviza"
+          ],
+          "chosen": "di(?) eviza",
+          "why": "The enlarged group shows a low step after d, then the open e and looped v. There is one more minim than in de Viza on line 9, though it could be the lead into e."
+        },
+        {
+          "options": [
+            "f(iorini)",
+            "fl"
+          ],
+          "chosen": "fl",
+          "why": "The second stroke descends from the dark terminal of the f bar, as in the first sign and on line 14."
+        }
+      ],
+      "flag": "The end of the last x from line 10 touches the top of d here."
+    },
+    {
+      "n": 12,
+      "text": "modino e talora piu o meno sechondo i temporalj / e il nolo da porto pisano",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "d(i)",
+            "il"
+          ],
+          "chosen": "il",
+          "why": "A shallow i stroke rises into a tall l and runs into n. The round lower bowl of the d in da porto is absent."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "a pisa s 8 a o(ro)(?) chon altre spese che vi ochorre viene tra due pontj(?)",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ponti(?)",
+            "parti(?)"
+          ],
+          "chosen": "pontj(?)",
+          "why": "After p a small open bowl leads into an arch with a right downstroke, closer to on than ar. The t carries a long descending final i."
+        }
+      ],
+      "flag": "The money sign has the same hooked stroke as on line 2."
+    },
+    {
+      "n": 14,
+      "text": "posto in pisa fl q(u)atro s x a o(ro)(?) il modino",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "f(iorini)",
+            "fl"
+          ],
+          "chosen": "fl",
+          "why": "The first stroke loops on both sides of the baseline and the bar ends at a shorter, separately headed shaft. Both fl signs on line 11 show this."
+        }
+      ],
+      "flag": "The q is crossed. The single x ends below the baseline, followed by the money sign of lines 2 and 13."
+    },
+    {
+      "n": 15,
+      "text": "+ Sibilia chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 16,
+      "text": "Rove x d(i) sibilia fan(n)o in barzalona pepe e simile chose una charicha",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Rove",
+            "Robe"
+          ],
+          "chosen": "Rove",
+          "why": "The upper loop tilts over a small foot as in the v of gienova on line 4. The same unit has a low u-shaped v on lines 31 and 39."
+        }
+      ],
+      "flag": "The paired descenders and two short e strokes support pepe. In charicha I see one low r followed by the i stroke, as on line 29."
+    },
+    {
+      "n": 17,
+      "text": "Grano si vende a chafisso che 12 faneche e jª fanecha fa 12 salemi",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "j^a",
+            "jª"
+          ],
+          "chosen": "jª",
+          "why": "The small raised oval has a right-hand leg, the feminine a also seen over j before botte on line 39."
+        },
+        {
+          "options": [
+            "salami",
+            "salemi"
+          ],
+          "chosen": "salemi",
+          "why": "After l there is a small open e cupped below, distinct from the first a. Four minims including a dotted final i follow."
+        }
+      ],
+      "flag": "The letters ni on line 18 complete salemini. No other word is visible between che and 12."
+    },
+    {
+      "n": 18,
+      "text": "ni e q(ue)sto chafisso fa a barzalona quartinj sette // e in firenze torna",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 19,
+      "text": "detto chafisso staia ventidue",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The written ventidue also agrees with the Sibilia conversion in the lexicon, Pegolotti p. 201."
+    },
+    {
+      "n": 20,
+      "text": "+ Sa(n) matteo chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 21,
+      "text": "Pellame d ognj sorta a d(i) spesa insino charicho in nave s 1 d 8 dozzina e assene",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Pe llane dogni",
+            "Pellame d ogni"
+          ],
+          "chosen": "Pellame d ognj",
+          "why": "After the two tall l loops and a there are three close minims for m before terminal e. A distinct d is followed by the oval of ognj."
+        },
+        {
+          "options": [
+            "assine(?)",
+            "assene"
+          ],
+          "chosen": "assene",
+          "why": "After double long s a low open arch precedes the n. It matches the e in nere below. The i after ss on line 24 is a separate narrow stroke."
+        }
+      ],
+      "flag": "Two descending z loops are visible in dozzina. The amount is one upright after s and a double-bow 8 after d."
+    },
+    {
+      "n": 22,
+      "text": "d(i) tara j° p(er) c° e tanto le nere chome le bianche",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "j°",
+            "jº"
+          ],
+          "chosen": "j°",
+          "why": "A single long vertical carries a separate small round o, like the one after Reale."
+        },
+        {
+          "options": [
+            "c°",
+            "c(ent)o"
+          ],
+          "chosen": "c°",
+          "why": "The return of p leads to a low c with a raised circle. Only the two letters of c° are written."
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Pece(?) si chonpera a sa(n) matteo a q(u)intare grosso il q(u)ale e chome il q(u)intare grosso d(i)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Pena(?)",
+            "Pece(?)"
+          ],
+          "chosen": "Pece(?)",
+          "why": "The P matches lines 21 and 25. A single low arch between two open e forms favours c. The terminal has an inner tongue and lower return, unlike final a in lana."
+        },
+        {
+          "options": [
+            "samatteo",
+            "sa(n) matteo"
+          ],
+          "chosen": "sa(n) matteo",
+          "why": "A long curved nasal stroke is visible over sa. There is a break before the first minim of matteo, as in the heading on line 20."
+        }
+      ],
+      "flag": "Each crossed q in the weight is followed by three short strokes before t, read as in."
+    },
+    {
+      "n": 24,
+      "text": "valenza e a d(i) spesa fino charicho in nave a panischola s 2 d 8 l c°(?) e assi d(i) tara 4 p(er) c°",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "c°(?)",
+            "c(ent)o(?)"
+          ],
+          "chosen": "c°(?)",
+          "why": "The tall, slightly bent stroke is followed by a low hooked stroke with a small o above its arm. The hook is more cramped than in the percentage at right."
+        },
+        {
+          "options": [
+            "c°",
+            "c(ent)o"
+          ],
+          "chosen": "c°",
+          "why": "The low c after the returning p has a detached raised o, just as on line 22."
+        }
+      ],
+      "flag": "The place has a closed a after p and long s before ch, repeated on line 25. The 4 has a closed triangular head with a lateral bar."
+    },
+    {
+      "n": 25,
+      "text": "Pan(n)j crudj(?) a d(i) spesa insino charichi a panischola in nave s 4 p(er) pezza e d(i) nolo s j°",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "j°",
+            "jº"
+          ],
+          "chosen": "j°",
+          "why": "The narrow shaft drops under a separate raised ring. The preceding two-bow sign matches the s before 4 earlier in this line."
+        }
+      ],
+      "flag": "The last stroke of the looped d in crudj runs down into a flourish. A separate final i is difficult to isolate. The upper stroke over Pan(n)j supplies the second n."
+    },
+    {
+      "n": 26,
+      "text": "Insino a barzalona e d(i) trate e dirittj d(i) barzalona al mettere e al trarre(?)",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "altre avarie",
+            "al trarre(?)"
+          ],
+          "chosen": "al trarre(?)",
+          "why": "After al the crossed t goes directly into r and a. Two short returns and a closed final loop fit trarre in parallel with al mettere. The last descending hairline belongs to s above."
+        }
+      ],
+      "flag": "There is one tall t on either side of ra in trate. Compare the close pair of t stems in dirittj."
+    },
+    {
+      "n": 27,
+      "text": "e apparecchiarlj(?) d(i) cholorj p(er) charta(?) chosta d(i) provigone(?) .",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "a pparenchiareli(?)",
+            "appa[...]chiarli"
+          ],
+          "chosen": "apparecchiarlj(?)",
+          "why": "The two p shafts precede a, a low r and tight arches before the looped h. The ending has ia, a short r, tall l and descending j. The middle may be ench instead of ecch."
+        },
+        {
+          "options": [
+            "provigone(?)",
+            "provisione"
+          ],
+          "chosen": "provigone(?)",
+          "why": "A short i precedes a small loop below the line like the g in ragionano. It runs straight into o. I see neither a tall s nor a clear second i."
+        }
+      ],
+      "flag": "The tall l separates the two round o forms of cholorj. The low stroke between a and t in charta might be n. A point followed by blank paper ends the entry."
+    },
+    {
+      "n": 28,
+      "text": "+ Valenza chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 29,
+      "text": "La charicha d(i) valenza e 12 rove e lla rova e lb 30 e quella charicha e maggio",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "rove alla rova",
+            "robe e llaroba e"
+          ],
+          "chosen": "rove e lla rova e",
+          "why": "The two high looped letters after o resemble v in gienova, especially the open second one. A small e precedes the double l and another joins the lb bar, exactly as on line 31."
+        }
+      ],
+      "flag": "The figure after lb is 30. The open lower turn of 3 runs into the round zero. The final maggio continues with re."
+    },
+    {
+      "n": 30,
+      "text": "re che quella d(i) barzalona d(i) lb x in circha d(i) valenza",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The separate d and crossed lb precede one looped x. The group after in is the clearer example of circha."
+    },
+    {
+      "n": 31,
+      "text": "Lo q(u)intare grosso d(i) valenza e Rove 4 e lla rova e lb 36",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "alla rova",
+            "e llaroba e"
+          ],
+          "chosen": "e lla rova e",
+          "why": "There are two open e forms, one leading to ll and one against the lb sign. The high medial loop in rova alternates with the low v of Rove immediately before 4."
+        }
+      ],
+      "flag": "The open bottom turn of 3 followed by a high descending 6 gives 36, repeated on line 33."
+    },
+    {
+      "n": 32,
+      "text": "La lana si chonpera e vende a detto q(uintare) grosso e dassi d(i) tara usata lb 1 1/2 p(er) rova",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chonpera",
+            "chonpra"
+          ],
+          "chosen": "chonpera",
+          "why": "The wider view shows a separate cupped stroke after p followed by the r shoulder and a. Compare the same ending on lines 6 and 23."
+        },
+        {
+          "options": [
+            "rova",
+            "roba"
+          ],
+          "chosen": "rova",
+          "why": "The pen starts high on the right, sweeps left and returns to a small foot, like v in the second rova on line 29."
+        }
+      ],
+      "flag": "The quantity has a full 1 and a second 1 above a bar with a short stroke below. Adding this tare to 36 gives the 37 1/2 on line 33."
+    },
+    {
+      "n": 33,
+      "text": "in tutto lb 37 1/2 Rova / el q(u)intare del(?) nolo s intende q(uintare) grosso d(i) lb 36 Rova",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "la rova",
+            "Roba"
+          ],
+          "chosen": "Rova",
+          "why": "One crossed R like that of Reale is followed immediately by o. The tall, left-sweeping loop is the v of rova on line 32."
+        },
+        {
+          "options": [
+            "el",
+            "e l"
+          ],
+          "chosen": "el",
+          "why": "The little e and the tall l stand together at the start of the new clause after the slash. Compare el chafisso on line 38."
+        },
+        {
+          "options": [
+            "sintende",
+            "s intende"
+          ],
+          "chosen": "s intende",
+          "why": "The long s stands clear of the short strokes of intende. I separate the elided pronoun without adding a vowel."
+        },
+        {
+          "options": [
+            "la rova",
+            "Roba"
+          ],
+          "chosen": "Rova",
+          "why": "The crossed capital repeats the first R on this line and the R on line 41. The o follows directly, then a high open v. No separate la is visible."
+        }
+      ],
+      "flag": "Both readers give di or d(i) before nolo. I see de and an extra tall, open l before the n, touched by the descending s of grosso above. Compare nolo on lines 12 and 25. The two q abbreviations on lines 32–33 have a short raised stroke."
+    },
+    {
+      "n": 34,
+      "text": "La chan(n)a d(i) valenza",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The line ends here. The space after valenza is blank in the full scan."
+    },
+    {
+      "n": 35,
+      "text": "Lo marcho d(i) valenza e maggiore che quello d(i) barzalona 2 p(er) c°",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "c°",
+            "c(ent)o"
+          ],
+          "chosen": "c°",
+          "why": "The c is a low rising stroke extended to the right under a detached o, as on lines 22 and 24."
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "text": "Lariento vi si vende a legha d once 11 1/2",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Largiento(?)",
+            "Lariento(?)"
+          ],
+          "chosen": "Lariento",
+          "why": "The knot after a has the crossing and small foot of the R on line 33. A low stroke leads into iento without a separate g descending below the line."
+        },
+        {
+          "options": [
+            "d(i)",
+            "d"
+          ],
+          "chosen": "d",
+          "why": "The rounded d joins directly to the o of once with no intervening minim. I retain the elision."
+        }
+      ],
+      "flag": "Two separate short uprights precede the half sign, which has the same bar and divided upright as on line 37."
+    },
+    {
+      "n": 37,
+      "text": "El chafisso d(i) valenza de tornare a barzalona q(u)artinj 2 1/2 // e in firenze de tornare il q(u)arti",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "d(i)",
+            "de"
+          ],
+          "chosen": "de",
+          "why": "A short open e leads from the looped d to the t. The same de tornare formula recurs twice."
+        },
+        {
+          "options": [
+            "d(i)",
+            "de"
+          ],
+          "chosen": "de",
+          "why": "The same small shoulder is visible between d and t after firenze, as on line 38. Both clauses state a conversion."
+        }
+      ],
+      "flag": "The final il q(u)arti is picked up by no on line 38."
+    },
+    {
+      "n": 38,
+      "text": "no d(i) barzalona staia 3 1/5 / el chafisso d(i) valenza de tornare in firenze staia otto",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "d(i)",
+            "de"
+          ],
+          "chosen": "de",
+          "why": "The curved stroke between d and t is clearest here. The three instances of de govern the same infinitive."
+        }
+      ],
+      "flag": "The fraction has an open hook and slanting tail below the bar. The value 1/5 is confirmed by 2 1/2 × 3 1/5 = 8."
+    },
+    {
+      "n": 39,
+      "text": "Oglio si vende a Rove e lle R° 40 6/7 fan(n)o jª botte d(i) mina(?) / o vero Rove 40 fa",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Olio",
+            "Oglio"
+          ],
+          "chosen": "Oglio",
+          "why": "A small angular loop descends between the large O and the tall l, like the short g in meglio on line 6."
+        },
+        {
+          "options": [
+            "elli(?) l°(?)",
+            "e lle R(ove)"
+          ],
+          "chosen": "e lle R°",
+          "why": "A pale e precedes two l ascenders and a broken final e. The tall letter with a shoulder repeats the R of Rove on both sides. Its raised o is retained as R°."
+        },
+        {
+          "options": [
+            "j^a",
+            "jª"
+          ],
+          "chosen": "jª",
+          "why": "The letter raised above the single descending shaft has an oval and a right leg like the a on line 17."
+        }
+      ],
+      "flag": "Both 40s have the barred 4 of line 31. The fraction has an open 6 over a clear 7. After botte the thin upright following m favours mina, though the lexicon's botte di mena (Pegolotti pp. 125, 127) is a possible parallel."
+    },
+    {
+      "n": 40,
+      "text": "detta botte // Il piaggio e gra(n)de diritto a valenza ed e francho i cittadinj barzalonesj",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "peaggio(?)",
+            "piaggio(?)"
+          ],
+          "chosen": "piaggio",
+          "why": "There is one short upright after p before the closed a and two descending g loops. It matches i in pisano better than the open e in pezza."
+        },
+        {
+          "options": [
+            "g(e)n(er)ale(?)",
+            "gra(n)de"
+          ],
+          "chosen": "gra(n)de",
+          "why": "After g the hooked r leads to a small oval a under the nasal bar. The last loop and exit are de, like the end of vende above."
+        },
+        {
+          "options": [
+            "ch(e)",
+            "e de(?)"
+          ],
+          "chosen": "ed e",
+          "why": "An open e, a looped d with a lower bowl, and a final e with a horizontal exit give ede, the same join as on line 3. I divide ed e before francho."
+        }
+      ],
+      "flag": "The tall form before cittadinj stands for i. The j of cittadinj bends back to meet the R below."
+    },
+    {
+      "n": 41,
+      "text": "Anno d(i) spesa le lanj(?) a valenza fino chariche in nave s due barzalo(nesi) Rova",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "lane",
+            "lanj(?)"
+          ],
+          "chosen": "lanj(?)",
+          "why": "After la and the n strokes the final shaft drops and curls back like j in cittadinj immediately above. An open terminal e as in le is hard to see here."
+        },
+        {
+          "options": [
+            "charicho",
+            "chariche"
+          ],
+          "chosen": "chariche",
+          "why": "The pale final letter has an inner tongue and a separate lower arc, like e in nave. It remains open at the right."
+        },
+        {
+          "options": [
+            "la",
+            ""
+          ],
+          "chosen": "",
+          "why": "The long left loop and bar form the initial R of Rova as on line 33. The low o follows directly."
+        }
+      ],
+      "flag": "The large crossed initial is followed by four short strokes and o. The endings in le lanj and chariche are retained as seen."
+    }
+  ],
+  "hand_notes": "The 5 has an open top curving inward and a slanting tail (lines 9, 38). The 4 closes at the head and extends a bar to the right (24, 25, 31, 39). A single x ends in a long lower return (14, 16, 30). Joined x forms share their returns (10). Capital R can have a long left loop crossing the stem (2, 7, 16, 33, 41) or a short shoulder (31, 39). The high, sometimes b-like v in gienova and valenza alternates with the low u-shaped form in Rove. Final i often descends and curls back. A long pen return can link the last stroke of m to the next letter, as in mi and mine (4–5).",
+  "page_note": "Four indented headings marked + pair Eviza, Sibilia, Sa(n) matteo and Valenza with Barzalona. Word breaks follow the numbered lines, including al|chuna, mi|ne, po|sto, salemi|ni, maggio|re and q(u)arti|no. I use ° for a raised o in j°, c° and R°, and ª for raised a in jª. I retain fl, s, d and lb as money or weight signs. A descending final i is j. I use d(i) for a bare prepositional d before a consonant, separate elided d and s before vowels, and keep di or de where the vowel is visible. Crossed p is p(er), crossed q before intare is q(u)intare, and the isolated unit sign is q(uintare). I keep the recurring hooked money abbreviation as a o(ro)(?) throughout. Each decision follows the crop order within its line, with options in R1, R2 order. The two alignment differences in ede on line 3 record one word division."
+}

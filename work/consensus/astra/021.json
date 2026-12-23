@@ -1,0 +1,816 @@
+{
+  "page": "021",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "10",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Folio number in a flourish at upper right."
+    },
+    {
+      "n": 2,
+      "text": "+ Ap(re)sso faro nota di Robe che ssono buone p(er) tutta Romania e spezial",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Small stroke after p in the opening word. The last word continues in 3."
+    },
+    {
+      "n": 3,
+      "text": "mente in ghostantinopoli p(er) che patiscie(?) assai chose / p(er) Chaffa . la tana e",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Ghostantinopoli p(er)ch(é) patisca",
+            "chostantinopoli p(er) che partisine(?)"
+          ],
+          "chosen": "ghostantinopoli p(er) che patiscie(?)",
+          "why": "The small low loop before h matches gh in luoghora below. A short e follows ch after the barred p. The next p and a lead straight to t, then i, long s, a compact ci as in ghuscio (9) and what looks like an open e."
+        },
+        {
+          "options": [
+            ".",
+            ""
+          ],
+          "chosen": ".",
+          "why": "A separate point sits between the end of the a flourish and the tall l of la."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "laltre luoghora del mare maggiore",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 5,
+      "text": "Vino grande e dolcie p(er) chabbi auto fuocho non porta",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dolce",
+            "dolcie(?)"
+          ],
+          "chosen": "dolcie",
+          "why": "After l the two feet of the ci join into the open final e. Compare cioe in 16."
+        },
+        {
+          "options": [
+            "chabbi",
+            "ch(e) abbi"
+          ],
+          "chosen": "chabbi",
+          "why": "The descending h leads directly into the a and two looped b's. There is no separate e or contraction mark here."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Charte dogni Ragione fioretti miglioramenti e fini e reali",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 7,
+      "text": "Tele tovaglie e tovagliuole p(er) che sieno use no(n) porta abbino belle teste",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "todesche",
+            "tovaglie"
+          ],
+          "chosen": "tovaglie",
+          "why": "After to come a looped v, closed a, small g below the line and a tall l. The same sequence recurs just to the right."
+        },
+        {
+          "options": [
+            "todeschuole p(er)ch(é)",
+            "tovagliuole(?) p(er) che"
+          ],
+          "chosen": "tovagliuole p(er) che",
+          "why": "The repeated tovagli- continues with low u, round o and another tall l before e. A short e is visible after the h of che."
+        }
+      ],
+      "flag": "The large cross-shaped T belongs to Tele."
+    },
+    {
+      "n": 8,
+      "text": "Fustani dogni ragione todini(?) e lonbardi // e stoppa e chanevacci(?)",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "todini(?)",
+            "tedini(?)"
+          ],
+          "chosen": "todini(?)",
+          "why": "The t leads to a round bowl more like o than the hooked e in ragione. A d and tightly packed strokes ending in a long i follow."
+        },
+        {
+          "options": [
+            "schandari(?)",
+            "chanebacci(?)"
+          ],
+          "chosen": "chanevacci(?)",
+          "why": "After the conjunction I see ch with a sweeping h tail, then ane. The next loop turns back like the v of tovaglie (7) and truovano (25). The short strokes after a run together into a long exit, possibly cci."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Mandorle o in charatelli o in saccha(?) o chol ghuscio o sanza ghuscio",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "One r turn in charatelli as in 36. The short arches before h in saccha also allow sancha."
+    },
+    {
+      "n": 10,
+      "text": "Zafferano / argento / stagno / pionbo pocho",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "pionbo pocho",
+            "c[...]o rbo(?) porcho"
+          ],
+          "chosen": "pionbo pocho",
+          "why": "A broad entry loop leads into p, then i and o. Across the slight break come n and a tall b with o. In pocho the o runs directly to the ch ligature."
+        }
+      ],
+      "flag": "The Z is outside the left rule."
+    },
+    {
+      "n": 11,
+      "text": "Remi no(n) chonci(?) / e de chonci(?) da ghalea",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Pa(n)ni norchoni(?)",
+            "Remi no(n)choni(?)"
+          ],
+          "chosen": "Remi no(n) chonci(?)",
+          "why": "The crossed initial with its long left loop matches the R of Ragiona (46). It leads to emi. The bar is over no. After cho I count four crowded strokes ending in a long i, possibly n and ci."
+        },
+        {
+          "options": [
+            "dichonsi(?)",
+            "de choni(?)"
+          ],
+          "chosen": "de chonci(?)",
+          "why": "The d has the short e spur of de in 12. The next group repeats the first cho and its low arches, with no tall s. Compare the nci in choncio (37)."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Pa(n)ni fiorentini della sechonda ragione di san martino / e de chiari(?) da ff xx i(n)",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chiari(?)",
+            "ch[...]ri"
+          ],
+          "chosen": "chiari(?)",
+          "why": "The loop and tail of ch are clear. A short stroke and small open a appear before the ri ending seen in danari (17). The middle is cramped."
+        }
+      ],
+      "flag": "The price per piece continues in 13."
+    },
+    {
+      "n": 13,
+      "text": "xxij la pezza e cholorati amendue dette ragioni alla chostuma del paese e simile alla piegha",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "xxvj",
+            "xxij"
+          ],
+          "chosen": "xxij",
+          "why": "The two looped x's repeat xx in 12. Only two strokes follow, one short and one descending, giving ij. A v before j would take an extra stroke."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Pa(n)ni chatalaneschi de piu bassi // e ppanani(?) bigielli dogni Ragione",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "de",
+            "di"
+          ],
+          "chosen": "de",
+          "why": "The low hook after d has the form of e in de on 12. Compare the straighter i of di piu on 25."
+        },
+        {
+          "options": [
+            "p(er)pignani(?)",
+            "ppan(n)i(?)"
+          ],
+          "chosen": "ppanani(?)",
+          "why": "In the wider view two p stems descend under the exit of e. Both are plain. Two small a bowls alternate with minim groups before the long i. I see neither a low g loop nor the bar of Pa(n)ni at the left."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Sapone biancho p(er) tutto a grande chondizione . ma vuole essere bene stagionato",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            ".",
+            ""
+          ],
+          "chosen": ".",
+          "why": "A low detached dot follows the horizontal exit of chondizione before ma."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "cioe asciutto e chon bella pasta e simile bella forma di pezza questo e il piu",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 17,
+      "text": "delle volte danari chontanti",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 18,
+      "text": "Vuole essere 1ª balla di pa(n)ni 6 cholorati p(er) a Scio(?) / 2 paghonazzi / 1º rosso / 2",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chaso",
+            "as[...]o"
+          ],
+          "chosen": "a Scio(?)",
+          "why": "The small closed a is followed by a single looped long s, low ci arch and round o. The last three forms match Scio in 40 and the end of ghuscio in 9. The division after a is uncertain."
+        }
+      ],
+      "flag": "The last 2 belongs with cilestri in 19. The four counts 2 + 1 + 2 + 1 give the stated 6."
+    },
+    {
+      "n": 19,
+      "text": "cilestri e 1º turchino",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 20,
+      "text": "+ trasene di paesi sopradetti",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Indented heading."
+    },
+    {
+      "n": 21,
+      "text": "Ciera",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The large marginal C opens a one-word entry."
+    },
+    {
+      "n": 22,
+      "text": "Chuoi di bufoli / di chamello / e di bue dogni peso e dogni Ragione",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 23,
+      "text": "Chotoni cieneschi(?) di piu paesi vantaggiati luno dalaltro filati e sodi",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ermeschi(?)",
+            "cireschi(?)"
+          ],
+          "chosen": "cieneschi(?)",
+          "why": "The opening arch resembles ci in cienere (32). A further short hooked stroke runs horizontally to two n-like feet before clear eschi. The middle could also be er, giving ciereschi."
+        },
+        {
+          "options": [
+            "vantaggati",
+            "vantaggiati"
+          ],
+          "chosen": "vantaggiati",
+          "why": "Each g forms a small low loop. The return from the second makes a short i stroke before a, as in ggi of maggio (44)."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Chotoni turchiessi sodi e filati p(er) lo simile vantaggiati daluno paese alaltro",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "turcheschi",
+            "turchiessi(?)"
+          ],
+          "chosen": "turchiessi",
+          "why": "A short i and open e lead to two parallel long s strokes like those in assai (3). There is no descending h loop as in the eschi above."
+        },
+        {
+          "options": [
+            "vantaggati",
+            "vantaggiati"
+          ],
+          "chosen": "vantaggiati",
+          "why": "The second g returns to a short minim before the oval a. The same ggi join occurs in 23 and 29."
+        },
+        {
+          "options": [
+            "alaltro",
+            "al altro"
+          ],
+          "chosen": "alaltro",
+          "why": "The first l runs straight into the second a in one group, like dalaltro above."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Sete di piu paesi sechondo vi si trovasse fornito / e simile grane [del: [...]] ma pocho se ne truovano",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "p(er)",
+            "[del: [...]]"
+          ],
+          "chosen": "[del: [...]]",
+          "why": "The isolated sign has a heavy extra slash through its upper loop. It appears cancelled and the underlying letter is obscure."
+        },
+        {
+          "options": [
+            "truvano(?)",
+            "truovano(?)"
+          ],
+          "chosen": "truovano",
+          "why": "A small closed o intervenes between the u strokes and the large looped v. Compare truova in 30."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Chermisi di piu paesi e p(er) lo simile sechondo vi si trovasse alchuna volta bene",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dog(n)i(?)",
+            "di piu"
+          ],
+          "chosen": "di piu",
+          "why": "Despite overwriting, there is a dotted i and a deep p stem followed by the short strokes of iu. The phrase repeats di piu paesi just above."
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "text": "dovizia e alchuna manchamento",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dovizia",
+            "divizia(?)"
+          ],
+          "chosen": "dovizia",
+          "why": "A closed little o joins the lower right of d as in dogni. The next letter begins vi."
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "text": "Sevi cholati e sodi // tappeti e alchuna volta lini alessandrini",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 29,
+      "text": "Allumi minuti e di roccha si traghono dalle foglie e dalla schorpiata e vantaggiati",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "vantaggati",
+            "vantaggiati"
+          ],
+          "chosen": "vantaggiati",
+          "why": "The two g loops again lead into a short upright before a, the ggi sequence of 23 and 24."
+        }
+      ],
+      "flag": "One small low g loop precedes the much longer h tail in traghono."
+    },
+    {
+      "n": 30,
+      "text": "Alchuna volta schade che vi si truova granderrata di spezierie dogni Ragione e spezial",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "granderrata",
+            "grande [...]ata"
+          ],
+          "chosen": "granderrata",
+          "why": "Two low turned r strokes join e to ata. There is no further looped d or appreciable break after grande."
+        }
+      ],
+      "flag": "The final spezial continues in 31."
+    },
+    {
+      "n": 31,
+      "text": "mente riobarbero . e schamonea . giengiovi pepe sechondo che que merchatanti ermini",
+      "conf": 0.87,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            ".",
+            ""
+          ],
+          "chosen": ".",
+          "why": "The point after the round final o stands free in the gap before e."
+        },
+        {
+          "options": [
+            ".",
+            ""
+          ],
+          "chosen": ".",
+          "why": "A separate dot follows the a of schamonea, clear of the first g loop."
+        },
+        {
+          "options": [
+            "e uomini",
+            "ermini(?)"
+          ],
+          "chosen": "ermini",
+          "why": "The open e followed by a low r turn and tight mi closely matches ermi in Chermisi (26). The remaining strokes fit ni with a dotted i. There is no round o for uomini."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "text": "alle volte venghono // ed anchora arechano perle e pietre cioe gioe / assai cienere cioe",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e danchora",
+            "ed anchora"
+          ],
+          "chosen": "ed anchora",
+          "why": "The linked strokes read edanchora with little spacing. The d between vowels fits the conjunction ed followed by the adverb anchora."
+        },
+        {
+          "options": [
+            "cenere",
+            "cienere"
+          ],
+          "chosen": "cienere",
+          "why": "The n-shaped ci ligature before the first e matches the beginning of the nearby cioe and recurs in cienere on 38."
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "text": "soda da bichieri / alchuna volta schiave sono chare e alchuna volta vili sechondo tempi //",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "tenpi",
+            "tempi"
+          ],
+          "chosen": "tempi",
+          "why": "Three downstrokes of m can be counted from the e to the descending stem of p."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "text": "+ Andando in cipri assai di queste chose sono p(er) la / e trasene",
+      "conf": 0.94,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Indented heading. A ci arch leads into p, a turned r and long final i."
+    },
+    {
+      "n": 35,
+      "text": "Datteri / chotoni soriani fini sodi e filati polvere di cipi(?) di piu ragioni in chasse in",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "cipri(?)",
+            "cipi(?)"
+          ],
+          "chosen": "cipi(?)",
+          "why": "The ci arch is followed by p and a single final stroke. The separate r of cipri in 34 is missing. A curve meeting p runs into the z below and may represent a contraction."
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "text": "giarre e in charatelli / giengiovi belledi e michini / zucheri / chassia / cianamomo / cha",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "michini",
+            "mechini(?)"
+          ],
+          "chosen": "michini",
+          "why": "Three close m strokes lead to a single low i before ch. The open hook of e visible in belledi is absent."
+        },
+        {
+          "options": [
+            "cinamomo(?)",
+            "cianamomo(?)"
+          ],
+          "chosen": "cianamomo",
+          "why": "A small closed a follows the n-shaped ci and precedes a further n. Compare the opening cia of cianbellotti (38)."
+        }
+      ],
+      "flag": "The last cha joins nnella in 37."
+    },
+    {
+      "n": 37,
+      "text": "nnella / incienso / choiame choncio e crudo / indacho / laccha / e spezierie minute /",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "incenso",
+            "incienso(?)"
+          ],
+          "chosen": "incienso",
+          "why": "After in there is a compact ci arch like that of cienere in 32, then the short hooked e, n and long s leading into o."
+        },
+        {
+          "options": [
+            ".",
+            ""
+          ],
+          "chosen": "",
+          "why": "The thick tip lies on the fine exit stroke from the e of spezierie, like the end of grande in 45."
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "text": "cianbellotti dogni ragione / cienere / peghola / lana sucida e llavata //",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "cianbellotti",
+            "ciambellotti"
+          ],
+          "chosen": "cianbellotti",
+          "why": "After the closing leg of a there are two short downstrokes before the b ascender, as in nb of lonbardi (8)."
+        },
+        {
+          "options": [
+            "cenere",
+            "cienere"
+          ],
+          "chosen": "cienere",
+          "why": "The ci arch before the hooked e repeats the opening of cienere in 32."
+        }
+      ],
+      "flag": "The small ci join between u and d supports sucida. Two tall loops open llavata."
+    },
+    {
+      "n": 39,
+      "text": "Q",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal initial of Queste. The rest of the word starts box 40."
+    },
+    {
+      "n": 40,
+      "text": "ueste sono le chose che sono da mettere p(er) Romania // ed eni(?) Rodi e ssalonichi e Scio",
+      "conf": 0.77,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "[..]mi(?)",
+            "di[...]"
+          ],
+          "chosen": "ed eni(?)",
+          "why": "Including the preceding e, I see a looped d, a short e-like turn and three linked downstrokes ending in a dotted i. The high arches favour ni, though vi is possible. The division is conjectural."
+        },
+        {
+          "options": [
+            "Scio(?)",
+            "sio(?)"
+          ],
+          "chosen": "Scio",
+          "why": "The tall s leads into a two-foot ci arch and round o, matching the end of ghuscio (9) and the group in 18."
+        }
+      ],
+      "flag": "The initial Q is in 39. The first decision includes the common e before the disputed group. The last three strokes might also give vi, hence ed evi."
+    },
+    {
+      "n": 41,
+      "text": "che ffacendo una nave alchune di queste schale are molto agiovare / chan",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chafferando",
+            "che ffacendo"
+          ],
+          "chosen": "che ffacendo",
+          "why": "An e follows the ch tail before the crossed pair of f stems. After the pair I see a, open c, e, n and a looped d with o."
+        },
+        {
+          "options": [
+            "alchuna",
+            "alchune"
+          ],
+          "chosen": "alchune",
+          "why": "The last open hook matches the e of nave in this line. Compare the closed final a of alchuna (33)."
+        },
+        {
+          "options": [
+            "aria(?)",
+            "are(?)"
+          ],
+          "chosen": "are",
+          "why": "The low turn matches the r in arechano (32). A single open e extends into a horizontal hairline with no closing a bowl."
+        }
+      ],
+      "flag": "The last chan joins dia in 42."
+    },
+    {
+      "n": 42,
+      "text": "dia e luoghi di vinegia non tocchare p(er) mettervi",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dela morea(?)",
+            "di vinegia(?)"
+          ],
+          "chosen": "di vinegia",
+          "why": "A short stroke follows d, then a high looped v and the low ine group. The small descending g loop and dotted i before the last a are distinct."
+        }
+      ],
+      "flag": "Two close short strokes between o and h favour cc in tocchare."
+    },
+    {
+      "n": 43,
+      "text": "Il partire duna nave peromania vuole ess(er)e a mezzo febraio / o p(er) lo meno a",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "L",
+            "Il"
+          ],
+          "chosen": "Il",
+          "why": "In the wider view a tall I with hooked foot stands in the margin. A separate small l opens the box."
+        },
+        {
+          "options": [
+            "peromania",
+            "pe Romania"
+          ],
+          "chosen": "peromania",
+          "why": "One low r joins pe directly to omania. The broad crossed R of Romania (2 and 40) is absent."
+        }
+      ],
+      "flag": "The contraction stroke crosses ss before the last written e of ess(er)e."
+    },
+    {
+      "n": 44,
+      "text": "chalendi di marzo e ffia torna di qua p(er) tutto maggio / o al piu tutto gugnio(?)",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ssia",
+            "ffia(?)"
+          ],
+          "chosen": "ffia",
+          "why": "The paired long stems share a cross-stroke as in ffacendo (41). A short i and a follow."
+        },
+        {
+          "options": [
+            "gugnio(?)",
+            "giugnio(?)"
+          ],
+          "chosen": "gugnio(?)",
+          "why": "Two strokes, enough for u alone, intervene between the g loops. After the second g there appear to be three compressed strokes for ni before the open o."
+        }
+      ],
+      "flag": "The visible ending of torna is a."
+    },
+    {
+      "n": 45,
+      "text": "aspettando nel paese un mese a grande agio",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            ".",
+            ""
+          ],
+          "chosen": "",
+          "why": "The dark tip is continuous with the fine horizontal exit of grande, as after spezierie (37)."
+        }
+      ],
+      "flag": "The high loop and n with a trailing stroke give un before singular mese."
+    },
+    {
+      "n": 46,
+      "text": "Ragiona che l chintare di la ti torni in firenze / o in pisa fatto chogni chalo lb 140",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chel chantare dela",
+            "che l chintare(?) di la"
+          ],
+          "chosen": "che l chintare di la",
+          "why": "After che there is a tall l. Three short strokes between ch and t give in, with no a bowl like that in chalo. The d before la has a short i stroke."
+        },
+        {
+          "options": [
+            "dog(n)i",
+            "chogni"
+          ],
+          "chosen": "chogni",
+          "why": "The first ligature has the long descending h loop of the adjacent chalo. The d in dogni (38) keeps both loops higher. The ending is ogni."
+        }
+      ],
+      "flag": "The weight sign is stroked. The central digit of 140 has a closed angular head, descending leg and cross-stroke toward the final zero."
+    }
+  ],
+  "hand_notes": "The marginal R has a low loop and a long crossing stroke into the word (Remi 11, Ragiona 46). Large V opens Vino and Vuole. Medial v can loop high like a figure eight or run low among minims. The h in ch and gh sweeps well below the line, while g often has only a small closed loop below it. A tight ci can look like n (cioe 16 and 32, ghuscio 9, Scio 40). Final i often descends and sometimes curls back to the left. Paired f stems share a cross-stroke (41, 44), while the long s pair in assai is plain. A final e may end in a long horizontal hairline with a dark tip.",
+  "page_note": "One column on folio 10. Large initials often stand left of the rule. Crosses mark the headings in 2, 20 and 34. Box 39 supplies the Q of 40. Words run across boxes 2–3, 30–31, 36–37 and 41–42. Decision options are in R1, R2 order. An empty option or choice means no separate point. I keep the slashes and separate ink points, write the conjunction sign as e and the barred p as p(er), and supply only omitted letters in parentheses. I use Pa(n)ni or pa(n)ni for the barred form with one written n. I read dogni throughout, since the small o tucked against d and the strokes of gni are also present in the barred examples (compare both forms in 22). I keep che where its final e is visible and chabbi where ch runs into a. Raised vowels on 1 are shown as 1ª and 1º. The two 2-shaped signs in the colour tally count as numerals. I retain ff for the price in 12, lowercase Roman xx and xxij across 12–13, and lb for the stroked weight sign in 46."
+}

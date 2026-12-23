@@ -1,0 +1,98 @@
+{
+ "page": "023",
+ "reviewer": "fable-5.2",
+ "changes": [
+  {
+   "n": 10,
+   "old": "Il q(u)intare milano(?) sie x Rubbi di gienova debbe tornare in firenze lb 220 i(n) 225",
+   "new": "Il q(u)intare milano sie x Rubbi di gienova debbe tornare in firenze lb 220 i(n) 225",
+   "conf": 0.82,
+   "why": "Letterform: m (three minims) + one further plain minim + looped l + a (bowl and stem) + n + o; no other word fits. Sense now settles the place: 10 Genoese rubbi = 250 Genoese lb, about 230 Florentine lb at the leaf's own rate (150 = 138, ll.4-5), against the 220 i(n) 225 written; a Milanese quintal of 100 heavy pounds is about 225 Florentine lb. Spelling: the concordance has melano 44 times and milano only here, but the fourth stroke is a bare minim, unlike the distinct c-shaped e of melano at 045:4 and 037:28, so the i is kept as written and only the (?) is dropped."
+  },
+  {
+   "n": 11,
+   "old": "Le libr(e) 103 di lucha tornano in firenze lb 100",
+   "new": "Le libr(e) 103 di luccha tornano in firenze lb 100",
+   "conf": 0.88,
+   "why": "Letterform: four low strokes stand between the l and the looped h (u = 2, c, c); HAND 2.8: two ticks before the h = cch, lucha would need three strokes. The outline is the same as luccha at 011:24 and 042:4. Concordance: luccha 13 times, lucha only here. The arbiter's own note on this line already counts four strokes ('consistent with u plus cc')."
+  },
+  {
+   "n": 12,
+   "old": "E dieci settieri di grano darli tornano schandgliato(?) a punto staia xxiij 3/4 di fir(en)ze",
+   "new": "E dieci settieri di grano darli tornano schandigliato a punto staia xxiij 3/4 di fir(en)ze",
+   "conf": 0.85,
+   "why": "Letterform: the d is the 8-shaped ligature with an exit stroke running into the g, the same sign as in 'di grano' earlier in this line; the leaf's notation rule 6 and HAND 2.11 print that sign di (HAND cites this very word as schandigliato). Parallel: 026:60 has the same word with the same Arles setier. Arithmetic for the rest of the line: 026:60-64 gives x sestieri darli = staia 23 3/4, 'sicche hogni sestieri sie staia 2 3/8'; 10 x 2 3/8 = 23 3/4, which confirms both dieci and xxiij 3/4 against the translator's doubt."
+  },
+  {
+   "n": 15,
+   "old": "La salma di cicilia torna a gienova mine 2 1/2 di grano // e lle staia 9 a(?)",
+   "new": "La salma di cicilia torna a gienova mine 2 1/2 di grano // e lle staia 9 a",
+   "conf": 0.8,
+   "why": "Letterform: one round bowl with a stroke rising to the right and a level exit, the open alpha a (HAND 2.1); the scribe's d has its ascender curled back to the left and the di ligature is 8-shaped (as in 'di grano' on this line), neither of which is here. The phrase runs on into l.16 as 'a misura fiorentina', like 'a misura di firenze' l.31 and 'alla misura di firenze' l.27."
+  },
+  {
+   "n": 19,
+   "old": "l rughio(?) del grano di Roma fa(n)no 8 1/2 i(n) 9 staia di firenze Ragionalo staia 8 3/4",
+   "new": "l rughio del grano di Roma fa(n)no 8 1/2 i(n) 9 staia di firenze Ragionalo staia 8 3/4",
+   "conf": 0.85,
+   "why": "Letterform: forked r, two minims (u), small closed bowl joined to the looped h with tail (gh, HAND 2.8), dotted i, o. Concordance: the same word at 037:40 'Rughio uno di roma in gienova mine 1 7/8'. Arithmetic: 1 7/8 mine at 4 1/2 staia the mina (ll.15-16, 30-31) = 8 7/16 staia, which agrees with 8 1/2 i(n) 9 here; 8 3/4 is the midpoint of the range."
+  },
+  {
+   "n": 32,
+   "old": "Due tonboli di nocciuole(?) di napoli a chastello a mare fa(n)no un saccho(?) di tre staia",
+   "new": "Due tonboli di nocciuole di napoli a chastello a mare fa(n)no un saccho di tre staia",
+   "conf": 0.83,
+   "why": "Stroke counts: between the two o of nocciuole stand five minims (c, c, i, u), not the four of nociuole; in saccho the bowl of the a is followed by three strokes before the looped h (stem of a, c, c), HAND 2.8 and section 6 'saccho': sancho would need four. Both words now read letter by letter."
+  },
+  {
+   "n": 51,
+   "old": "peso // Eccietto(?) che llariento // Lariento si vende a un marcho che pesa once",
+   "new": "peso // Eccietto che llariento // Lariento si vende a un marcho che pesa once",
+   "conf": 0.8,
+   "why": "Stroke count: four short strokes between the barred E and the two crossed t (c, c, i, e); Eccetto and Ecietto have three. Concordance: eccietto 014; the scribe's cie- spelling (HAND 5: ciento, ciera, oncie)."
+  },
+  {
+   "n": 52,
+   "old": "otto e questo marcho tornerebbe in firenze circha(?) once 7 1/2",
+   "new": "otto e questo marcho tornerebbe in firenze circha once 7 1/2",
+   "conf": 0.88,
+   "why": "Letterform: the outline (c, i, forked r, tick, looped h, a with long dash) is the same as the agreed exemplar circha 012:8 (hand/ch_012_8_circha.jpg). The thin diagonal across it is the tail of 'un' from l.51 and no part of the word. Concordance: circha 24 times, the same formula with tornare at 049:36 and 024:28."
+  },
+  {
+   "n": 56,
+   "old": "a charicha di bruggia(?) sie lb q(u)atrociento di bruggia(?) debbe tornare",
+   "new": "a charicha di bruggia sie lb q(u)atrociento di bruggia debbe tornare",
+   "conf": 0.93,
+   "why": "Letterform: in both places compact b, forked r, two minims, and two bowls with loops below the line (gg, as in moggio l.54); vinegia has one (HAND section 6 'bruggia'). Concordance and arithmetic: 049:36 'Libre 400 di bruggia sono charicha una che torno in firenze circha di lb 530' and 015:6 'La charicha di bruggia e lb 400' give the same carica of 400 lb and the same 530 Florentine lb as ll.56-57. This also answers the translator's doubt."
+  }
+ ],
+ "checked": [
+  "l.2-3: heading; 'che pisa e della chomunita': ligatured p after che (HAND 2.10), pisa/pesa not decidable in the ink and kept from the sense; chomunita has one minim more than needed, the word is not in doubt (concordance neighbour chomuni is a different word).",
+  "l.4: rubbio (clear final o, singular after ogni); lb 25; the cancelled sign after 25 is a blot under a small loop, still illegible. 6 x 25 = 150 (l.5).",
+  "l.5-9 numerals: 150, 138; 8 rubbi = 200, 180 i(n) 184 (200 x 138/150 = 184); xj rubbi = 275, 250 (275 x 138/150 = 253). Shapes: sigma 5, z-shaped 2 on the line, barred 4.",
+  "l.10: x Rubbi, 220 i(n) 225 as written.",
+  "l.11: 103 and 100 as written.",
+  "l.12: dieci (d, three short strokes, long i), settieri (two crossed uprights tt, unlike the st ligature of sestieri ll.28-29: a real variant, not a misreading), xxiij (two x, two minims, long j) 3/4.",
+  "l.13: xj 1/4 = 2 1/2 mine x 4 1/2 staia (ll.15-16). cicilia unchanged.",
+  "l.14: a ditta: 8-shaped di ligature + tt + a; ditto also at 048:2-3. Unchanged.",
+  "l.15-17: mine 2 1/2, staia 9, mine due, il 1/6: as written.",
+  "l.19: 8 1/2 i(n) 9 and 8 3/4 as written; Ragionalo clear (also 036:14).",
+  "l.21: chafissi (final short i with its dot), xxiiij° (two x, three minims, long j, raised ring), tornato (crossed t before the last o, not tornano), xxj: all as the ink has them. staiuola(?) stays doubtful: st ligature, a, three minims, o, looped l, a. The sense remains open: 24 cafissi making 21 of some unit would fit a moggio of 24 staia (one cafisso = 21 staia, and 4 3/4 mine x 4 1/2 = 21 3/8), but the word written is not moggia. Line left unchanged at its low confidence.",
+  "l.23: mine 4 3/4: the figure is the barred q-shaped 4, not the sigma 5. Note that 037:45 and 048:8 give the Seville cafisso as mine 5 3/4, and 037:44 gives 4 3/4 mine = 22 staia for the moggio of Grosseto: the leaves disagree, the ink here is 4.",
+  "l.24-25: salme 7 1/2 (plural e with mid-height tongue), moggia tre, duca(ti) 4 3/4, duca(ti) 1 1/4.",
+  "l.26-27: quartini due e mezzo, staia otto e mezzo; 010:31 (31 chafisso of Valencia = 80 quartini, i.e. 2.58 each) agrees.",
+  "l.28-29: 1/5; ciento -> ciento venti (100 x 1 1/5 = 120). aghuamorta/daghuamorta as written.",
+  "l.30-31: una mina = staia iiij° 1/2 (9 staia = 2 mine, ll.15-16); meno 20 p(er) c(ent)o.",
+  "l.33-34: fardello (singular after duno), pezze xxx; adunate(?) kept: a, 8-shaped d, four low strokes under a smudge, a, t, e. ordinate would need o-r before the d and fewer strokes; the ink does not settle it.",
+  "l.35-44 table: 6, 6, 4 / 4, 3, 5 / 1, 1; verdi 6+6+5 = xvij, vermigli 4+3+4 = xj, j° biavo, j° nero; xvij+xj+j+j = xxx. All figures as written.",
+  "l.45-49: 100/104, 100 (roma), 103 i(n) 104, 100/104. fano: f, bowl, three strokes, o (too few for fermo); aghobbio as written.",
+  "l.50: lb 150 is 1, sigma 5, 0, the same shapes as 150 in l.5; not 105 and not 126. It disagrees with 048:2 (Seville quintal = lb 126 in Florence) and with Pegolotti, but the ink is 150. tornano on this line is the atlas's own -ano exemplar (hand/a-ano_023_50_tornano.jpg); not recounted here.",
+  "l.51-52: once (l.51) o + n + c + e; once (l.52) the same letters with a blot above the n, no extra minim for oncie; 7 1/2 (angular 7, cross-like half). 048:4 gives the Seville mark as oncie 8 d 2: the leaves disagree, the ink here is 7 1/2.",
+  "l.53: che chonpera kept (the page note still lists richonpera as a doubt): three short strokes lie between the two looped h, enough for e + c (the e in its two-stroke form) and too few for e + r + i + c; the doubled descender is the split nib.",
+  "l.54: 50 x 80 = 4000.",
+  "l.56-57: q(u)atrociento, cinq(u)eciento trenta (530), confirmed by 049:36.",
+  "Concordance candidates of this leaf looked at and kept: aghuamorta, chafissi, chomunita, ditta, fardello, fiorentina (final a with baseline tail, agrees with misura), moggia, Ragionalo, rubbio, salme, settieri, tino (second half of fioren|tino), tornato. Changed: milano (only the mark), lucha.",
+  "Translator's doubts: ll.3, 21, 25, 34, 50, 52 (figure) left as they are; ll.10, 12, 15, 19, 32, 51, 52 (circha), 56 settled as in the changes."
+ ],
+ "note": "Nine lines changed, none of them a numeral. Two are new readings (luccha l.11, schandigliato l.12); the other seven only drop a (?) that stroke counts or parallels on other leaves now settle (milano l.10, a l.15, rughio l.19, nocciuole and saccho l.32, Eccietto l.51, circha l.52, bruggia twice l.56). Whole-book parallels used: 026:60-64 (ten setiers of Arles = 23 3/4 staia), 037:40 (rughio of Rome), 049:36 and 015:6 (carica of Bruges, 400 lb = 530 lb of Florence), 011:24 and 042:4 (luccha), 045:4 and 037:28 (melano). Still doubtful after review: staiuola(?) and the sense of xxiiij° in l.21, adunate(?) in l.34. Three figures are clear in the ink but disagree with other leaves and are worth a note in the edition: mine 4 3/4 for the Seville cafisso (l.23; 5 3/4 at 037:45 and 048:8), lb 150 for 100 lb of Seville (l.50; 126 at 048:2), once 7 1/2 for the Seville mark (l.52; oncie 8 d 2 at 048:4). The page_note of the merged file still names richonpera(?) and Eccetto(?) although the text has che chonpera and Eccietto(?). The Milanese quintal figure in the l.10 evidence is my own reckoning from the usual modern equivalents of the two pounds, not from a source in the repository."
+}

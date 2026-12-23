@@ -1,0 +1,659 @@
+{
+ "page": "011",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ Vignione chon barzalona",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vignone",
+      "Vignione"
+     ],
+     "chosen": "Vignione",
+     "why": "after g there are three minims before -one on every occurrence on the leaf (ll.1, 3, 7, 8, 10 twice, 14): gn+i, as in bolognia; never two. Large wavy capital V + bowl, then i, g."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "5",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "5",
+      "15"
+     ],
+     "chosen": "5",
+     "why": "only the 5 is in the ink of the bracket-shaped flourish; the short upright to its left is a pale grey-brown smudge of a different colour, not a pen stroke. The folio sequence agrees: leaf 005 = 2, leaf 007 = 3, this leaf = 5."
+    }
+   ],
+   "flag": "Folio number in a flourish, not running text. If this is 5, the folio number of leaf 009 (read as '9' there) is almost certainly the looped 4 that the scribe uses on this leaf in 14 (l.6) and 84 (l.17)."
+  },
+  {
+   "n": 3,
+   "text": "Vignione a due marchi j° della villa e j° della chorte Il quintale della villa",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vignone",
+      "Vignione"
+     ],
+     "chosen": "Vignione",
+     "why": "after g there are three minims before -one on every occurrence on the leaf (ll.1, 3, 7, 8, 10 twice, 14): gn+i, as in bolognia; never two"
+    },
+    {
+     "options": [
+      "1º",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "notation: the stroke descends well below the line with a left hook (long j), unlike the short Arabic 1 of 12, 15, 17, 150; raised o above it"
+    },
+    {
+     "options": [
+      "1º",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "same sign as the first"
+    }
+   ],
+   "flag": "Unanimous 'Il quintale' is what is written (q with plain descender, u-i-n, t-a-l-e), but the sense of ll.3-4 (two marks, one greater than the other by a fraction) calls for 'il marcho'; probably a slip of the scribe. Not emended."
+  },
+  {
+   "n": 4,
+   "text": "e maggiore che quello della chorte 2/5 d una(?)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "duno(?)",
+      "d'una(?)"
+     ],
+     "chosen": "d una(?)",
+     "why": "d + four minims (u, n) + a closed bowl with the baseline tail of final a (cf. 'una' l.24, 'villa' l.3); final o on this leaf has no tail ('uno' ll.7, 17). Written without apostrophe, elision split as on the earlier leaves."
+    }
+   ],
+   "flag": "Sense expects 'd oncia' (2/5 of an ounce); no c and no abbreviation mark are written. Fraction 2 over 5 is clear."
+  },
+  {
+   "n": 5,
+   "text": "Lo ff chorrente vi vale g° 12 e llo francho a chanbio g° 15 e l ff di chamera",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ff",
+      "ff(iorino)"
+     ],
+     "chosen": "ff",
+     "why": "notation: two f, the loop on the second is its ordinary head, no separate abbreviation stroke; siglum kept as written (protocol: f/ff as written)"
+    },
+    {
+     "options": [
+      "chorente(?)",
+      "chorrente"
+     ],
+     "chosen": "chorrente",
+     "why": "after cho: two two-part r glyphs (v-stroke + hook, each looking like 've'), then e-n-t-e"
+    },
+    {
+     "options": [
+      "g(ross)o(?)",
+      "g(rossi)"
+     ],
+     "chosen": "g°",
+     "why": "one sign in ll.5-6: a sigma-shaped g with a raised o. Values (current florin 12, franc 15, chamber florin 14 1/2, and 'Il grosso s 2' in l.6) fix it as grossi, not soldi. Kept as written, g°, like r° on leaves 007-008"
+    },
+    {
+     "options": [
+      "chanbio",
+      "chambio"
+     ],
+     "chosen": "chanbio",
+     "why": "a = bowl + stem, then only two minims before b: n, as in chonperati (the scribe writes n before p/b)"
+    },
+    {
+     "options": [
+      "g(ross)o(?)",
+      "g(rossi)"
+     ],
+     "chosen": "g°",
+     "why": "same sign as before 12"
+    },
+    {
+     "options": [
+      "e l ff",
+      "el ff(iorino)"
+     ],
+     "chosen": "e l ff",
+     "why": "notation: written 'elff'; parallel to 'e llo francho', so e + article, split as elisions are on the earlier leaves; ff unexpanded"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "g° 14 1/2 Il grosso s 2",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "g(ross)o(?)",
+      "g(rossi)"
+     ],
+     "chosen": "g°",
+     "why": "same sign as in l.5; here followed by the word 'grosso' written out"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Le lb 98 di vignione sono q(u)intare uno a barzalona",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "notation: l-i-b with a stroke through the ascenders; protocol writes this sign lb"
+    },
+    {
+     "options": [
+      "di vignone",
+      "d'Avignione"
+     ],
+     "chosen": "di vignione",
+     "why": "d with returning loop (the scribe's di ligature, same form as before spesa, parigi, luccha) joined directly to the tall b-shaped v, then i-g-n-i-o-n-e. There is no a between d and v, and three minims after g"
+    },
+    {
+     "options": [
+      "q(ui)ntare",
+      "q(u)intare"
+     ],
+     "chosen": "q(u)intare",
+     "why": "q with crossed descender, then three minims (i, n) before t; same in ll.17, 28"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "La chan(n)a di vignione fa can(n)a 1 1/4 In barzalona",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di vignone",
+      "d'Avignione"
+     ],
+     "chosen": "di vignione",
+     "why": "d with returning loop (the scribe's di ligature, same form as before spesa, parigi, luccha) joined directly to the tall b-shaped v, then i-g-n-i-o-n-e. There is no a between d and v, and three minims after g"
+    }
+   ],
+   "flag": "Initial L is in the margin in paler ink. Second 'can(n)a' is written without h (c-a-n + tilde + a), as are can(n)e in ll.10, 11, 33."
+  },
+  {
+   "n": 9,
+   "text": "Lo marcho della chorte e m(arch)o(?) 1 In barzal(on)a",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "m(arch)o(?)",
+      "on(cie)(?)"
+     ],
+     "chosen": "m(arch)o(?)",
+     "why": "compact group under a long arched stroke: an angular looped body followed by a round o, i.e. m + o, not o + n (the round letter is last). A mark cannot equal one ounce, and 'oncie' is spelled out in l.30. Expanded because it stands under a contraction stroke."
+    },
+    {
+     "options": [
+      "barzalo(n)a(?)",
+      "Barzal(on)a"
+     ],
+     "chosen": "barzal(on)a",
+     "why": "after the tall l only one letter is written (bowl + stem = a); a long stroke runs from the top of z over l and ends in a hook"
+    }
+   ],
+   "flag": "The arch over the unit sign and the stroke over barzal(on)a are in the same paler ink and may have been added on revision."
+  },
+  {
+   "n": 10,
+   "text": "Vendesi a vignione tele a chorda e lla chorda e can(n)e 6 3/4 di vignione e lla chorda",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "Vignione"
+     ],
+     "chosen": "vignione",
+     "why": "after g there are three minims before -one on every occurrence on the leaf (ll.1, 3, 7, 8, 10 twice, 14): gn+i, as in bolognia; never two; initial is the ordinary tall b-shaped v, not a capital"
+    },
+    {
+     "options": [
+      "di vignone",
+      "d'Avignione"
+     ],
+     "chosen": "di vignione",
+     "why": "d with returning loop (the scribe's di ligature, same form as before spesa, parigi, luccha) joined directly to the tall b-shaped v, then i-g-n-i-o-n-e. There is no a between d and v, and three minims after g"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Si fa In barzalona can(n)e 8 che se si misurasse darebbe da 3 p(er) c(ent)o piu",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Si(?)",
+      "ei(?)"
+     ],
+     "chosen": "Si",
+     "why": "first glyph is a round bowl with a horizontal bar entering from the left: the same letter as the S of the heading 'Siena' (l.27); then one minim, then fa. Continues l.10: 'e lla chorda / Si fa In barzalona can(n)e 8'."
+    },
+    {
+     "options": [
+      "c(ent)o",
+      "c(ento)"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation, here and in ll.12, 19, 20, 26: c with raised o; the written o stays outside the brackets, as on leaf 008"
+    }
+   ],
+   "flag": "'darebbe' is blotted (bb filled with ink) but d-a-r-e-bb-e is legible; not a deletion."
+  },
+  {
+   "n": 12,
+   "text": "Anno di spesa insino vendute a barzalona circha di 5 p(er) c(ent)o",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "infino",
+      "insino"
+     ],
+     "chosen": "insino",
+     "why": "the tall letter has a looped head and a descender but no bar crossing the stem; the f of this leaf (fa l.11, fan(n)o l.17, fino l.20) always has a bar that projects to the left of the stem"
+    }
+   ],
+   "flag": "Both readers marked 'circha(?) di(?)'. circha is in paler ink but c-i-r-ch-a is complete; the sign before 5 is d with a long looped descending stroke = the written-out 'di' (same form as the end of 'grandi' l.33), not the denari sign."
+  },
+  {
+   "n": 13,
+   "text": "F",
+   "conf": 0.98,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Large initial of 'Fustani', boxed separately; line 14 begins with 'ustani'."
+  },
+  {
+   "n": 14,
+   "text": "ustani bianchi di melano chonperati In vignione an(n)o di spesa insino ven",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chomprati",
+      "chonperati"
+     ],
+     "chosen": "chonperati",
+     "why": "two minims between o and the p stem (n); after the p bowl a small c-shaped e stands before the v-shaped r (compare 'provigione' l.18, where r follows p directly). Same spelling in l.18."
+    },
+    {
+     "options": [
+      "vignone",
+      "Avignione"
+     ],
+     "chosen": "vignione",
+     "why": "after 'In' comes the tall b-shaped v directly, no a; three minims after g"
+    },
+    {
+     "options": [
+      "infino",
+      "insino"
+     ],
+     "chosen": "insino",
+     "why": "long s without crossbar, as in l.12"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "duti a barzalona chontando sichurta circha s 3 p(er) pezza",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Completes 'ven|duti'. Readers differed only in (?) marks; s-i-ch-u-r-t-a and c-i-r-ch-a are both clear."
+  },
+  {
+   "n": 16,
+   "text": "+ parigi chon barzalona",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 17,
+   "text": "Le lb 84 di parigi fan(n)o In barzalona q(u)intari uno",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "notation, as l.7"
+    },
+    {
+     "options": [
+      "fan(n)o",
+      "son(n)o"
+     ],
+     "chosen": "fan(n)o",
+     "why": "first letter has a heavy bar crossing the stem and projecting left: f; then a (bowl + stem), n, o under a tilde"
+    }
+   ],
+   "flag": "84: 8 + looped old-style 4 (same form as in 14, l.6); the 9 of 98 (l.7) has a round closed head."
+  },
+  {
+   "n": 18,
+   "text": "Pan(n)i di roano o munstreviers(?) chonperati In parigi an(n)o di spesa cholla provigione",
+   "conf": 0.66,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "reoano(?)",
+      "Roamo(?)"
+     ],
+     "chosen": "roano",
+     "why": "d, two-part r (v + hook, the hook is the 'e' of one reader), o, then bowl + three minims + o. As this scribe's a is bowl + separate stem, that is a + n (two minims) + o: roano = Rouen. 'roamo' is the same strokes divided differently."
+    },
+    {
+     "options": [
+      "a mis[...]s",
+      "o Munstreviers(?)"
+     ],
+     "chosen": "o munstreviers(?)",
+     "why": "closed o, then about seven pale minims (m-u-n), long s with t, then r-e, minims, e-r and a final 8-shaped round s. The middle minims cannot be divided with certainty; no tall l is written."
+    },
+    {
+     "options": [
+      "chomprati",
+      "chonperati"
+     ],
+     "chosen": "chonperati",
+     "why": "as l.14: n (two minims) before p, c-shaped e between p and r"
+    }
+   ],
+   "flag": "Second name is probably Montivilliers (cloth town near Rouen; 'Monstiervilliers', Catalan 'Mostreviler'); suggestion only, the form is given as read."
+  },
+  {
+   "n": 19,
+   "text": "a monpolieri da 9 p(er) c(ent)o e da monpolieri Sino venduti a barzalona da 8 p(er) c(ent)o In",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Sino",
+      "enno(?)"
+     ],
+     "chosen": "Sino",
+     "why": "initial is the barred round S of 'Si fa' (l.11) and 'Siena' (l.27), followed by three minims + o (i-n-o), not four. Same formula as 'insino venduti' in ll.12, 14 and 'fino venduti' in l.20."
+    }
+   ],
+   "flag": "9 has the closed g-like form; 9 + 8 = 17 (l.20) confirms both numerals. Minims after l in both 'monpolieri' are compressed."
+  },
+  {
+   "n": 20,
+   "text": "tutto fino venduti a barzalona da 17 p(er) c(ent)o",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "fino",
+      "sono"
+     ],
+     "chosen": "fino",
+     "why": "stem crossed by a bar that projects to the left (f); then three minims and o, no o after the first letter"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "+ Luccha chon barzalona",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 22,
+   "text": "La seta si vende a luccha a chonpera(?) che libre due di luccha fan(n)o a choppia",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chompia(?)",
+      "chonpera(?)"
+     ],
+     "chosen": "chonpera(?)",
+     "why": "ch-o, two minims (n), one p descender only, then the same e + v-shaped r + a group as in 'chonperati' (ll.14, 18); the 'choppia' at the end of the line has two p descenders and a clear i"
+    },
+    {
+     "options": [
+      "fan(n)o",
+      "son(n)o"
+     ],
+     "chosen": "fan(n)o",
+     "why": "f with bar through the stem, as l.17; a-n-o under a tilde"
+    }
+   ],
+   "flag": "Sense requires 'a choppia' (silk sold by the coppia of 2 lb, cf. Pegolotti); the ink has 'a chonpera', probably a scribal slip. Not emended."
+  },
+  {
+   "n": 23,
+   "text": "Braccio j° di luccha di seta cioe di lavori fa a barzalona palmi tre scharsetti",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "1º",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "notation, as l.3: long j with raised o"
+    }
+   ],
+   "flag": "Both readers marked 'scharsetti(?)': long s, ch, a, r, long s, small e, tt with a shared bar, descending i are all present; (?) dropped."
+  },
+  {
+   "n": 24,
+   "text": "La libra 1 1/5 di luccha fa In barzalona lb una",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "notation, as l.7"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Lavori di seta da luccha charichi a pietra santa a di spesa insino charichi cho(n)",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "infino",
+      "insino"
+     ],
+     "chosen": "insino",
+     "why": "long s without crossbar, as ll.12, 14"
+    }
+   ],
+   "flag": "'charichi' twice looks like 'choverchi' because of the two-part r; ch-a-r-i-ch-i. 'cho(n)' continues in l.26."
+  },
+  {
+   "n": 26,
+   "text": "tando senseria 3 1/2 p(er) c(ent)o",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sensaria(?)",
+      "senseria"
+     ],
+     "chosen": "senseria",
+     "why": "after the second long s a small c-shaped e, not a bowl + stem a; then r-i-a"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "+ Siena chon barzalona",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 28,
+   "text": "Lo q(u)intare della lana torna a siena netta lb 150",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "lib"
+     ],
+     "chosen": "lb",
+     "why": "notation, as l.7"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "+ Bolognia chon barzalona",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Bologna",
+      "Bolognia"
+     ],
+     "chosen": "Bolognia",
+     "why": "g followed by three minims before a (n + i), as in vignione"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "La libra di bolognia torna a barzalona oncie 10 1/2 i(n) 2/3 i(n) 4/5",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "Bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g followed by three minims before a (n + i), as in vignione; small b"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "o + four minim-like strokes (n, c, i) + e"
+    }
+   ],
+   "flag": "The denominator 3 of 2/3 is boxed separately as line 31. i with a curved stroke above = i(n), giving a range 10 1/2 to 2/3 to 4/5."
+  },
+  {
+   "n": 31,
+   "text": "3",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Denominator of 2/3 in line 30."
+  },
+  {
+   "n": 32,
+   "text": "Braccio di bolognia fa palmi 2 3/4 di barzalona",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "Bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g followed by three minims before a (n + i), as in vignione"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Taffetta di bolognia sono a barzalona grandi(?) can(n)e 6 3/4 larghi palmi 5 1/2",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "Bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "g followed by three minims before a (n + i), as in vignione"
+    },
+    {
+     "options": [
+      "grandi(?)",
+      "gio[...]"
+     ],
+     "chosen": "grandi(?)",
+     "why": "g, small v-shaped r, bowl + three minims (a, n), then d with the looped descending i-stroke of the written-out 'di'. Letters fit grandi; (?) kept because 'lunghi' would be the expected word."
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Same mercantesca hand. r is a two-part glyph (v-stroke + hook) that reads as 've'/'re' and caused chorte/chorete, roano/reoano, charichi/choverchi. a = bowl + separate stem, so bowl + 3 minims = an (roano, chanbio, grandi). v has a low wavy form (villa, vale, vendute) and a tall b-shaped form (vignione after a, di, In; provigione); capital V = wavy approach stroke + bowl. Capital S = round bowl with a horizontal bar entering from the left (Siena, Si fa, Sino); it is not e. f always has a bar crossing the stem and projecting to its left (fa, fan(n)o, fino); long s has a looped head and no bar (insino, spesa). gn is followed by i before o/a (vignione, bolognia: three minims after g). The scribe writes n before p and b (chonperati, chonpera, chanbio, monpolieri). 'di' is usually a ligature: d whose ascender loops back and comes down again, joined to the next word; the written-out form has a long looped descending stroke (di 5 l.12, grandi l.33); the same d + l gives della. q with crossed descender = q(u) (q(u)intare, q(u)intari); quintale in l.3 is written in full. Final a has a tail on the baseline, final o has none, final e has a tongue at mid-height; final i descends. Numerals: 4 is looped and can be taken for 9 (14, 84, 3/4); 9 has a round closed head (98, 9); 5 is sigma-shaped; 3 is z-shaped with a tail; 1/2 is 1 over a bar with a tick below. Unit signs: g with raised o = grossi; j with raised o = uno; c with raised o = cento; s-like sign with stroke = soldi; lib with stroke = libbre. Tilde = n (chan(n)a, can(n)e, an(n)o, fan(n)o, Pan(n)i, i(n), cho(n)).",
+ "page_note": "Folio 5. Five short sections of equivalences with Barcelona, each under a centred heading with +: Avignon (ll.1-15: marks, coins, weight, canna, linen sold by the corda, costs on linen and on Milan fustians), Paris (ll.16-20: weight, costs on Rouen cloth via Montpellier, 9 + 8 = 17 per cent), Lucca (ll.21-26: silk), Siena (ll.27-28), Bologna (ll.29-33). ONE notation is used for the notation-only disputes: (1) the Avignon name is 'vignione' everywhere, with the three minims after g, lower case except the enlarged V of ll.1 and 3; the prepositions are a / di / In, never d'A-; likewise 'bolognia'; (2) names are lower case unless a capital or enlarged initial is written (Vignione, Luccha, Siena, Bolognia in headings; parigi and barzalona always small); the capital forms of In, Il, Si, Sino are kept; (3) money and weight sigla are kept as written and not expanded: ff (fiorino), lb (the crossed 'lib', per protocol), s (soldi), and g° for the grossi sign (g + raised o), as r° on leaves 007-008; (4) 'uno' written as long j + raised o is j°, not 1º; (5) expansions keep the written letters outside the brackets: p(er) c(ent)o, q(u)intare, m(arch)o, barzal(on)a, and tildes as (n); (6) 'di' is written out wherever the d-ligature stands (it has no separate i-stroke before most words); (7) elisions are split without apostrophe (d una, e l ff, e lla, e llo); (8) no accents (e = è, a = à, Anno/an(n)o = hanno); (9) the F of 'Fustani' is given only in box 13 and the denominator 3 only in box 31. Places where the ink and the expected sense diverge are transcribed as written and flagged, not emended: 'Il quintale' (l.3, sense: marcho), 'd una' (l.4, sense: d oncia), 'a chonpera' (l.22, sense: a choppia). No work/reference/HAND.md was available; hand rules were taken from the hand notes of leaves 008-009 and from this page."
+}

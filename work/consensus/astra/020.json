@@ -1,0 +1,907 @@
+{
+  "page": "020",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Domascho chon barzalona",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Cross and indented heading."
+    },
+    {
+      "n": 2,
+      "text": "Lo q(u)intare di domascho e 100 ruotoli / e oncie 12 e loncia . e 50 dr / el ditto",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "once",
+            "oncie"
+          ],
+          "chosen": "oncie",
+          "why": "Two short strokes between n and open e match the ci group in loncia just to the right."
+        },
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": ".",
+          "why": "A discrete dark point in the gap after the tail of a, well before e."
+        },
+        {
+          "options": [
+            "dr",
+            "dra(mi)"
+          ],
+          "chosen": "dr",
+          "why": "The wider view shows d with the same hooked companion as at 20. Both strokes of the unit form one sign."
+        },
+        {
+          "options": [
+            "ditto",
+            "detto"
+          ],
+          "chosen": "ditto",
+          "why": "One narrow angular rise after d goes straight into barred tt. An e would have a small open bowl."
+        }
+      ],
+      "flag": "The 5 of 50 has the open head and descending tail of the 5 on line 3."
+    },
+    {
+      "n": 3,
+      "text": "q(u)inttar(?) torna a barzalona di chose no(n) manchino abendo(?) 5 p(er) c(ent)o Rove 17 lb 12",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "q(u)inttar(?)",
+            "q(u)intare"
+          ],
+          "chosen": "q(u)inttar(?)",
+          "why": "Two close uprights share a bar, as in ditto above. A pointed downstroke after a leaves the ending unclear. No open final e like line 2."
+        },
+        {
+          "options": [
+            "chose",
+            "spese"
+          ],
+          "chosen": "chose",
+          "why": "The small shoulder and looped descending h match manchino. The s of spese on line 16 starts with a long shaft. Compare LEXICON §5.2, p. 100."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The bar crosses the l and b loops together. The same weight sign occurs twice on line 11."
+        }
+      ],
+      "flag": "In abendo the tall loop has a right bowl, also compatible with v as in provigione on 22. Rove has a large initial and three low letters before 17."
+    },
+    {
+      "n": 4,
+      "text": "Uno cientinaio di pesi e 1/6 di ruotoli fa in barzalona oncie 9 di q(u)intare",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Sono(?) centinaio(?)",
+            "E uno cientinaio(?)"
+          ],
+          "chosen": "Uno cientinaio",
+          "why": "The opening sweep and low loop make the single u of una on line 6 and uno on 21, followed by no. The extra stroke of ci and the stem recur on 7, here with final o."
+        },
+        {
+          "options": [
+            "once",
+            "oncia(?)"
+          ],
+          "chosen": "oncie",
+          "why": "The two short ci strokes lead to open e with a horizontal exit, as on lines 2 and 5. The a of loncia closes low."
+        }
+      ],
+      "flag": "The beginning of ruotoli is overinked. The fraction has a separate 1 above a single-loop 6. One sixth of 12 × 50 gives the hundred of lines 5 and 7."
+    },
+    {
+      "n": 5,
+      "text": "Lo saggio e 24 charati e 70 saggi fan(n)o 100 pesi e saggi 6 2/3 fa oncie",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "saggio",
+            "staggio(?)"
+          ],
+          "chosen": "saggio",
+          "why": "The short return belongs to the head of long s. It has no separate crossed stem. Both later saggi show the same linked gg."
+        },
+        {
+          "options": [
+            "once",
+            "oncie(?)"
+          ],
+          "chosen": "oncie",
+          "why": "The ci has two short downstrokes before open e, as on 2 and 4, even here before una."
+        }
+      ],
+      "flag": "The joined 10 of 100 matches the start of line 8. The third figure is a separate zero. The sentence continues on line 6."
+    },
+    {
+      "n": 6,
+      "text": "una di marcho di barzalona",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "a",
+            "di"
+          ],
+          "chosen": "di",
+          "why": "The upper loop over the small lower bowl repeats the d of di marcho. Compare the low a in torna a on 3."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Lo c(ent)o di pesi non(n)e charati ma fassi 1/4 o 1/2 o 3/4 e cientinai di pesi j° sintende ciento dam[...]",
+      "conf": 0.81,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "no(n) e(?)",
+            "non(n)e"
+          ],
+          "chosen": "non(n)e",
+          "why": "There is a full n after o before the open e, with a separate wavy nasal mark above that n."
+        },
+        {
+          "options": [
+            "centinaj",
+            "cientinai"
+          ],
+          "chosen": "cientinai",
+          "why": "The initial pair of short strokes is followed by a distinct open e before nt. The final long stroke is i as on 15."
+        },
+        {
+          "options": [
+            "cento dam[...]",
+            "ciento dramj(?)"
+          ],
+          "chosen": "ciento dam[...]",
+          "why": "The ci and e repeat the start of cientinai. After d the pen goes directly to a low bowl and minims. The last hooked flourish resembles the end of dr on 2, but does not give a plain final i."
+        }
+      ],
+      "flag": "The final weight may refer to diremi, compare LEXICON §5.3 on pesi di diremi. Its exact form is unresolved."
+    },
+    {
+      "n": 8,
+      "text": "Oncie 10 1/3 di marcho di barzalona fa c(ent)o di pesi di domascho",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Once",
+            "Oncie"
+          ],
+          "chosen": "Oncie",
+          "why": "After the large O come the two pairs of short strokes and extended e of oncie on 5."
+        },
+        {
+          "options": [
+            "a",
+            "di"
+          ],
+          "chosen": "di",
+          "why": "The double loop matches di on 6. Its top rises above the vowel bodies."
+        }
+      ],
+      "flag": "The p from pesi above meets the 1. The stepped lower figure matches 3 on lines 12 and 30. Retain 10 1/3 although 70 divided by 6 2/3 on line 5 gives 10 1/2."
+    },
+    {
+      "n": 9,
+      "text": "Lo piccho fa palmi 2 4/5 di barzalona",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "e"
+          ],
+          "chosen": "",
+          "why": "The narrow left loop returns directly along the crossbar of f, just as in fa on 8. No distinct e."
+        },
+        {
+          "options": [
+            "a",
+            "di"
+          ],
+          "chosen": "di",
+          "why": "The two bowls of d at the foot of the b match di barzalona on 8."
+        }
+      ],
+      "flag": "Three short strokes between the p bowl and h favour icc. The numerator after 2 is the looped 4, the denominator the open 5."
+    },
+    {
+      "n": 10,
+      "text": "La pezza del salmastro(?) e chan(n)e 3(?) 1/2 di barzalona",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "salmastro(?)",
+            "chalmastro(?)"
+          ],
+          "chosen": "salmastro(?)",
+          "why": "After the loop of l comes a single long hooked s like that of saggio, without a separate c or the returning tail of h. The group after the second s is cramped."
+        },
+        {
+          "options": [
+            "3(?)",
+            "2"
+          ],
+          "chosen": "3(?)",
+          "why": "Flat top, inward notch and a further bent tail like 3 in box 12. The 2 above has one turn and a short foot. The middle is thickened."
+        },
+        {
+          "options": [
+            "a",
+            "di"
+          ],
+          "chosen": "di",
+          "why": "The high loop and separate lower bowl before b recur on lines 6, 8 and 9."
+        }
+      ],
+      "flag": "The paired descending z loops of pezza recur on 22. The half sign is two short strokes astride a rule."
+    },
+    {
+      "n": 11,
+      "text": "Lo ruotolo che anne(?) 5 p(er) c(ent)o di tara fa lb 4 1/2 e q(u)ando e 5 p(er) c(ent)o fa lb 4",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "anne(?)",
+            "e oncie(?)"
+          ],
+          "chosen": "anne(?)",
+          "why": "The blot occupies one e at the end of che. The next bowl joins the first n high. The two arches could also look like the ci in oncie, but anne fits the following tara rate."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The wider line shows the same pair of barred ascenders before 4 1/2 as on 3."
+        },
+        {
+          "options": [
+            "lb",
+            "lib"
+          ],
+          "chosen": "lb",
+          "why": "The l and b loops share a single stroke before the last 4."
+        }
+      ],
+      "flag": "Both rates have the open head and tail of 5. The second 4 takes its fraction from box 12."
+    },
+    {
+      "n": 12,
+      "text": "2/3",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Detached end of line 11, giving lb 4 2/3."
+    },
+    {
+      "n": 13,
+      "text": "Do(n)gni inpresa fa a domascho di tara 5 p(er) c(ent)o tretto(?) pepe e zucchero",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Dogni",
+            "Do(n)gni"
+          ],
+          "chosen": "Do(n)gni",
+          "why": "A separate flat bar spans og, well clear of the flourish of D. The g and following n are both written."
+        },
+        {
+          "options": [
+            "tratto(?)",
+            "di(?) netto"
+          ],
+          "chosen": "tretto(?)",
+          "why": "A tall crossed stroke with a low left loop differs from the two-bowled d of di tara. The next hook and open e lead to clear tt and o. The initial could also be a compendium."
+        },
+        {
+          "options": [
+            "zucchero",
+            "giengiavo(?)"
+          ],
+          "chosen": "zucchero",
+          "why": "The triangular tail matches z in preziose just below. Low strokes run to a single high returning h, then open e, r and o."
+        }
+      ],
+      "flag": "Three downstrokes before p support inpresa. The open e before tt is clearer than the opening of tretto. A form of ecetto is also possible if the low crossed loop stands for the initial vowel."
+    },
+    {
+      "n": 14,
+      "text": "Oro ariento pietre preziose no(n) paghano diritto niuno(?) a domascho dentrata e dusita",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "paghano",
+            "paghono"
+          ],
+          "chosen": "paghano",
+          "why": "After gh the bowl has a right downstroke of its own before the two of n. Compare the first a of the same word and the larger example on 17."
+        }
+      ],
+      "flag": "The readers' niuno is possible, but the tall middle loop resembles d or a looped u. There is a darkened e sign before dusita."
+    },
+    {
+      "n": 15,
+      "text": "Il q(u)intari di baruti e maggiore 1/5 che quello di domascho",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The final i of q(u)intari hooks left below the line as on 32. The 5 under the rule is the open, tailed form."
+    },
+    {
+      "n": 16,
+      "text": "+ Ghabella dentrata di domascho e daltre spese",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Second indented heading with cross."
+    },
+    {
+      "n": 17,
+      "text": "Paghano a domascho le robe dentrata 3 1/2 p(er) c(ent)o e p(er) sufella(?) del moro e del xp(ist)iano",
+      "conf": 0.92,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Paghano",
+            "Paghono"
+          ],
+          "chosen": "Paghano",
+          "why": "The return from h feeds a bowl with its own descending side. Two more minims precede final o, giving ano as in xp(ist)iano at right."
+        }
+      ],
+      "flag": "The tall s, crossed f and twin l loops recur on 31. Here the vowel after f is open and the last bowl has an a exit. The amount follows on 18."
+    },
+    {
+      "n": 18,
+      "text": "5 dr p(er) balla . e diritto del mosritto(?) e del bolatore 3/4 de dr balla / senseria",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "Even with ink pooled in the centre there is a d and a small right loop with descending stroke, as in the unit below."
+        },
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": ".",
+          "why": "The dark oblique dot lies below and beyond the pen exit of balla."
+        },
+        {
+          "options": [
+            "mosretto(?)",
+            "mostutto(?)"
+          ],
+          "chosen": "mosritto(?)",
+          "why": "After the blackened o comes long s. The following angular strokes and tight crossed tt repeat the end of diritto to the left. There is no separate crossed t immediately after s."
+        },
+        {
+          "options": [
+            "de dr(?)",
+            "di dr(amo)"
+          ],
+          "chosen": "de dr",
+          "why": "A short curved e intervenes before the tall loop of the second d. Its descending unit mark runs into the line below. Compare 29."
+        }
+      ],
+      "flag": "Compare the similar title on 28, where the final t is single. Senseria continues with the rate in box 19."
+    },
+    {
+      "n": 19,
+      "text": "dr 2 p(er) pan(n)o e sonvi(?) le spese chomuni dopelche(?) adono(?) lachomanda(?) da 8 p(er) c(ent)o",
+      "conf": 0.68,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "The long oblique return through the little right loop belongs to the unit before 2, as in the next line."
+        },
+        {
+          "options": [
+            "pan(n)o e sonvi(?)",
+            "xp(ist)iano(?) chon"
+          ],
+          "chosen": "pan(n)o e sonvi(?)",
+          "why": "After p(er) there is one looped p, a and barred no, as on 23. Then a separate e and long s with a foot. Compare the two descenders of xp below. The end of sonvi is crowded."
+        },
+        {
+          "options": [
+            "da peliche(?) a dono(?) larchomanda(?)",
+            "diopelche(?) adono(?) Carchomandari(?)"
+          ],
+          "chosen": "dopelche(?) adono(?) lachomanda(?)",
+          "why": "After d I see a low round letter, p with a sweeping stroke and elche. The next high loop may also be v. The last group begins with l, has a single short c before h and stops at the a after d. Compare 33."
+        }
+      ],
+      "flag": "The stroke across p could indicate p(er). The division of dopelche and the reading of the following words remain open. The rate ends with a two-loop 8 before p(er) c(ent)o."
+    },
+    {
+      "n": 20,
+      "text": "Pagha el xp(ist)iano a lentrata di domascho di ghabella dr 10 e la ghuarda dr 1",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "alentrata",
+            ""
+          ],
+          "chosen": "",
+          "why": "The low a is written into l. Read a lentrata with a separate preposition and retain the a shared by both readings only once."
+        },
+        {
+          "options": [
+            "",
+            "lentrata di"
+          ],
+          "chosen": "lentrata di",
+          "why": "After lentrata there is a high two-loop d ahead of the d of domascho, as in di domascho on 2."
+        },
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "Hook and falling oblique on the d match the unit after 50 on 2. Joined 10 follows."
+        },
+        {
+          "options": [
+            "dr",
+            ". dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "The dark tip is continuous with the tail of ghuarda. The usual hooked unit sign precedes a single 1."
+        }
+      ],
+      "flag": "The first two differences cover the single phrase a lentrata di."
+    },
+    {
+      "n": 21,
+      "text": "Pan(n)o uno di chatalogna a di spesa da baruti a domascho infino venduto no(n) chon",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "infino",
+            "insino"
+          ],
+          "chosen": "infino",
+          "why": "The looped shaft has a return below the line and a cross-stroke into the accented i. Compare the f of fa on 8 and long s of spesa here."
+        }
+      ],
+      "flag": "Continues as chon|tando on 22."
+    },
+    {
+      "n": 22,
+      "text": "tando provigione di chi vende dr 20 pezza",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "The pale sign has the same two loops and long descending return as on 20."
+        },
+        {
+          "options": [
+            "pezzo",
+            "pezza"
+          ],
+          "chosen": "pezza",
+          "why": "After the two long z loops the oval has a distinct right shoulder and pen exit, as in pezza on 10. The zero before it closes without a tail."
+        }
+      ],
+      "flag": "The opening completes chon on 21. A small r and round o follow p in provigione. A short minim lies between the return of h and v in chi vende."
+    },
+    {
+      "n": 23,
+      "text": "A baruti si pagha di ghabella dr 1 1/2 p(er) pan(n)o e p(er) affan(n)o de loste di baruti dr 2",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "The unit before 1 1/2 has a clear d and a returning stroke through the right loop."
+        },
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "The last sign before 2 has the same d with a hooked right side as on 32."
+        }
+      ],
+      "flag": "Paired crossed f strokes, a wavy bar on no and the long s of loste are visible. The same charge recurs on 32. The last rate takes p(er) balla on 24."
+    },
+    {
+      "n": 24,
+      "text": "p(er) balla e p(er) vetture da baruti a domascho da 25 i(n) 30 charati",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The low 2 joins the 5. The barred i separates 25 from 30, which has a stepped 3."
+    },
+    {
+      "n": 25,
+      "text": "Il gharzone del merchatante a dal chonperatore dr j° p(er) balla",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Il",
+            "E(?) lo"
+          ],
+          "chosen": "Il",
+          "why": "The full margin supplies the large I missing from the crop. Next come l and the lower loop of g as in gharzone on 27."
+        },
+        {
+          "options": [
+            "chomperatore dr",
+            "chonperatore dr(ami)"
+          ],
+          "chosen": "chonperatore dr",
+          "why": "Two short downstrokes intervene between o and the descending p, as in chonpera on 31. The compact unit has the same loop and tail as on 27."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "+ Spese dellusita delle robe di domascho",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Third heading, introducing the outgoing charges. Both pairs of l loops are visible."
+    },
+    {
+      "n": 27,
+      "text": "P(er) diritto del gharzone de dare p(er) q(uintar)i j° e p(er) pesatura dr 1 1/2 p(er) q(uintar)i p(er) leghami(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "del",
+            "di lo"
+          ],
+          "chosen": "del",
+          "why": "The e curls into l, then the low loop belongs to gh as in gharzone on 25. There is no independent o."
+        },
+        {
+          "options": [
+            "de",
+            "di"
+          ],
+          "chosen": "de",
+          "why": "A small open e is nested against the d and linked to the next d. The second group ends in a clear re."
+        },
+        {
+          "options": [
+            "q(uintar)i(?)",
+            "q(uintar)o"
+          ],
+          "chosen": "q(uintar)i",
+          "why": "The raised tick is single, unlike the little circle of j° beside it. Compare q(u)intari written out on 32."
+        },
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "The full line shows d and a small returning right loop before 1 1/2, just beyond pesatura."
+        },
+        {
+          "options": [
+            "q(uintar)i(?)",
+            "q(uintar)o"
+          ],
+          "chosen": "q(uintar)i",
+          "why": "The same crossed q again has a short slanting stroke above, without a closed o."
+        },
+        {
+          "options": [
+            "leghami(?)",
+            "l[..]ogom(?)"
+          ],
+          "chosen": "leghami(?)",
+          "why": "After looped l and a shallow hook, the low g and high returning h resemble gha directly below. The end has an a bowl and several close minims."
+        }
+      ],
+      "flag": "The charges continue slightly lower to the right of dare. The rate for the final item is at the start of 28."
+    },
+    {
+      "n": 28,
+      "text": "d 1/2 p(er) q(uintar)i p(er) diritto del musireto(?) de loghatore(?) dan(?) 1/2 dr p(er) pondo p(er) gha",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "d",
+            "d(rami)"
+          ],
+          "chosen": "d",
+          "why": "The initial d has a trailing flick but lacks the separate right loop of the unit later on this line."
+        },
+        {
+          "options": [
+            "q(uintar)i(?)",
+            "q(uintar)o"
+          ],
+          "chosen": "q(uintar)i",
+          "why": "The tick over crossed q repeats both examples on 27 and differs from the round mark in c(ent)o below."
+        },
+        {
+          "options": [
+            "musireto(?)",
+            "inmisireto(?)"
+          ],
+          "chosen": "musireto(?)",
+          "why": "The minims run straight out of l and divide most readily as m and u, though one more stroke is possible. Long s and ireto follow, with one tall t. Compare 18."
+        },
+        {
+          "options": [
+            "loghatore(?) dan(?)",
+            "lo ghatore(?) . dan(no)"
+          ],
+          "chosen": "loghatore(?) dan(?)",
+          "why": "The looped l runs straight through o into gh. The point is attached to the exit of e. The next group ends in two minims and a dash, as on 30, without a clear nasal bar."
+        },
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "Here a distinct right loop and descending stroke follow d, unlike the lone d at left."
+        }
+      ],
+      "flag": "Division after de is insecure. The terminal gha continues as bella in box 29."
+    },
+    {
+      "n": 29,
+      "text": "bella di domascho 2 p(er) c(ent)o p(er) diritto del bolatore 1/4 di dr p(er) pondo p(er) diritto",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dr",
+            "dr(amo)"
+          ],
+          "chosen": "dr",
+          "why": "Following the short i the second d has a separate hooked stroke and long oblique return, matching 20."
+        }
+      ],
+      "flag": "Completes gha|bella. The denominator of 1/4 has the same rightward bar as that of 3/4 on 18. Diritto continues with del chonsolato."
+    },
+    {
+      "n": 30,
+      "text": "del chonsolato dan(?) 6 1/3 p(er) c(ent)o di lire di barzalona p(er) senseria di quello",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "dan(?)",
+            "dan(no)"
+          ],
+          "chosen": "dan(?)",
+          "why": "As on 28, d and a are followed by two short strokes with a horizontal exit. There is no distinct overbar or final o to secure an expansion."
+        }
+      ],
+      "flag": "The open 6 precedes a ruled 1/3 with a stepped denominator. The two tall s strokes of senseria match line 18. The final o of quello is set far to the right."
+    },
+    {
+      "n": 31,
+      "text": "si chonpera pagha 3 p(er) [...]gliaro(?) p(er) sufolle(?) di more di xp(ist)iano 8 dr p(er) vettura",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chi chompra",
+            "si chonpera"
+          ],
+          "chosen": "si chonpera",
+          "why": "The first compact double curve and short i lack the long tail of ch just to the right. Two minims precede p and an open e follows it, as on 25."
+        },
+        {
+          "options": [
+            "migliaio(?)",
+            "[...]liono(?)"
+          ],
+          "chosen": "[...]gliaro(?)",
+          "why": "A small bowl and a deep narrow return occupy the place expected for initial minims. I can distinguish a low loop against tall l and a possible iaro. The ink does not secure initial mi."
+        },
+        {
+          "options": [
+            "sufolla(?)",
+            "sufelle(?)"
+          ],
+          "chosen": "sufolle(?)",
+          "why": "After the crossed f there is a small closed o, then two upright loops and an open e with a horizontal exit. Compare sufella on 17."
+        },
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "The hooked d sign after 8 has the same diagonal return as on 29."
+        }
+      ],
+      "flag": "The h in pagha is blotted. The last vowel in more opens and extends right. The charge for vettura continues on 32."
+    },
+    {
+      "n": 32,
+      "text": "di domascho a baruti da 40(?) dr p(er) q(u)intari e p(er) affano de loste di baruti dr 2",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "40(?) dr",
+            "20 dr(ami)"
+          ],
+          "chosen": "40(?) dr",
+          "why": "A faint lower stroke extends below the horizontal arm as in 4 on 11. The head is worn and could be 2 like the last digit here. The following sign has the usual hooked d."
+        },
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "Same loop and short descender before 2 as in the corresponding charge on 23."
+        }
+      ],
+      "flag": "No distinct nasal bar survives over affano here, unlike affan(n)o on 23. The two crossed f strokes and de loste recur. The unit of the last charge starts 33."
+    },
+    {
+      "n": 33,
+      "text": "p(er) chapo p(er) spese chomune fan(n)o gli achomandatori(?) 2 1/4 p(er) c(ent)o",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chapo",
+            "chorpo"
+          ],
+          "chosen": "chapo",
+          "why": "The oval after h has the right side of a leading directly into p. There is no intervening recurved r as in baruti above."
+        },
+        {
+          "options": [
+            "charcho(?) mandatori(?)",
+            "i(?) charchomandatori(?)"
+          ],
+          "chosen": "gli achomandatori(?)",
+          "why": "A faint low loop is followed by a tall loop and a short minim, possible gli. Then a and a single ch group precede omandatori. The h descends only in this second group. Compare lachomanda on 19."
+        }
+      ],
+      "flag": "The numerator is a single tick and the denominator a loop with a right arm, as on 29."
+    },
+    {
+      "n": 34,
+      "text": "Il merchatante pagha dusita di domascho al chomune del soldo dr 2 p(er) testa",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Il",
+            "El"
+          ],
+          "chosen": "Il",
+          "why": "Left of the crop a large I loops below the line into a horizontal stroke, as on 25. The following l meets the tail of h from above."
+        },
+        {
+          "options": [
+            "dusita",
+            "diusita"
+          ],
+          "chosen": "dusita",
+          "why": "From d a single low u leads into long s. There is no extra minim for i. The same form ends 14."
+        },
+        {
+          "options": [
+            "dr",
+            "dr(ami)"
+          ],
+          "chosen": "dr",
+          "why": "A compact d with a right loop and dropping stem precedes 2, as at the end of 32."
+        }
+      ],
+      "flag": "Soldo ends in two touching bowls for do with no further minims or explicit suspension."
+    },
+    {
+      "n": 35,
+      "text": "Lo 1/2 nollo che a baruti si pagha si ragiona dr 12 di barzalona . lo . dr del re(?)",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "."
+          ],
+          "chosen": ".",
+          "why": "There is a separate dark point after the tail of barzalona, matching the one on the other side of lo."
+        },
+        {
+          "options": [
+            "dr del re(?)",
+            ". dr(amo) delste(?)"
+          ],
+          "chosen": ". dr del re(?)",
+          "why": "A separate point precedes the hooked unit. After del there is a small break and a hooked capital-like stroke with a shoulder, as in Rove on 3, then e. A distinct long s is lacking."
+        }
+      ],
+      "flag": "The unit before 12 also has a descending return. A hairline crosses the l loops of nollo and ends at a speck which may be incidental."
+    }
+  ],
+  "hand_notes": "The initial u of uno and una has a long entry dipping into a low loop (4, 6, 21). Initial I can extend well into the margin (15, 25, 34). A high loop above a second bowl distinguishes the compact di from a before place names. The ci of oncie and ciento resembles n, with two close downstrokes. Long s may return in a short hook. The crossbar of f can loop far to the left, especially in fa (8, 9). A lexical final i often descends and bends left. Joined 10 resembles a shallow w. The stepped 3 has a second bend below the head. For a half the scribe uses a tick above and below a rule. The raised tick on crossed q differs from the circle over j.",
+  "page_note": "Three sections begin with crosses on 1, 16 and 26. Box 12 completes the amount on 11. The split words chon|tando and gha|bella retain their box boundaries. I use lb for the barred weight sign and dr throughout for the hooked unit sign in amounts and weights, leaving its value and number unexpanded. The shorter d at the start of 28 stands alone. I keep j° for the numeral and i for long final i in words. The tick over q is rendered q(uintar)i after 15 and 32. I use p(er), c(ent)o and xp(ist)iano consistently, and retain dan(?) on 28 and 30 without supplying an ending. Separate points and slashes are retained, including the points around lo on 35. Options are in R1, R2 order."
+}

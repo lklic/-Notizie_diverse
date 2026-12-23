@@ -1,0 +1,1044 @@
+{
+ "page": "059",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 38,
+  "mean_agreement": 0.987,
+  "lines_identical": 16,
+  "n_diffs": 32
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "29",
+    "fable": "29"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Folio number at upper right, with a curved stroke around it.",
+    "fable": "folio number, top right, enclosed in a looped bracket (fragment)"
+   },
+   "htr": "20",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "E oltre accio(?) q(u)ella tale merchatantia sia senpre hoblighata al chomune",
+    "fable": "E oltre anno q(ue)lla tale merchatantia sia senpre hoblighata al chomune"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The opening form resembles the E at 34. The short group after oltre may be acio.",
+    "fable": "page opens mid-sentence. Opening sign is a C-shape with a 2-like bar running into 'oltre': read as large E (same form as the initial of L34), could be a mere paragraph mark. 'anno' = a + 4 minims + o ('anno' or 'a uno'). 'alchomune' written joined."
+   },
+   "htr": "⁊oltie amo gella tole morchatantia sia sonpre hoblighata, alchomuna",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "accio(?)",
+     "fable": "anno"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L02_d1.jpg",
+     "astra": "accio(?)",
+     "fable": "anno"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "di firenze p(er) la debita ghabella ed eziando(?) mutando signiore in sino allon(?)",
+    "fable": "di firenze p(er) la debita ghabella eteziamdo(?) mutando signiore insino allon"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "I see eziando, without a clear i after d. The last group, possibly allin, continues with tero on 4.",
+    "fable": "'eteziamdo' (= e eziandio): after z I see i-a-3 minims-d-o, no i between d and o; 'eteziandio' not excluded. 'mutando' may be 'mutamdo' (minim count unclear). 'allon' continues on L4 ('allo ntero')."
+   },
+   "htr": "q furone ꝓRadebita ghcibella ederiando mutanlo liginore In sino cibon",
+   "agreement": 0.958,
+   "diffs": [
+    {
+     "astra": "ed eziando(?)",
+     "fable": "eteziamdo(?)"
+    },
+    {
+     "astra": "in sino",
+     "fable": "insino"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L03_d1.jpg",
+     "astra": "ed eziando(?)",
+     "fable": "eteziamdo(?)"
+    },
+    {
+     "file": "work/disputes/059/L03_d2.jpg",
+     "astra": "in sino",
+     "fable": "insino"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "tero paghamento",
+    "fable": "tero paghamento"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Continues the word at the end of 3.",
+    "fable": "short line, end of paragraph; completes 'allon|tero'"
+   },
+   "htr": "tero paghormento",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Anchora che p(er) lo zzafferano della marcha o dogni altro paese che ssi chondu",
+    "fable": "Anchora che p(er) lo zzafferamo della marcha(?) e dogni altro paese che ssi chondu"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Two descending z forms. The final verb continues on 6.",
+    "fable": "large looped initial A. 'zzafferamo' (saffron): ending looks -amo (3 minims), could be -ano. 'della' or 'dalla'. 'marcha': m-a-r-c-h-a with long h-descender, alt. 'marema/marensa' much less likely. 'chondu|cesse' split over L5/L6."
+   },
+   "htr": "Anchora che ployiafferano dollcumncircha odognialtro paese cheffichonda",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "zzafferano",
+     "fable": "zzafferamo"
+    },
+    {
+     "astra": "o",
+     "fable": "e"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L05_d1.jpg",
+     "astra": "zzafferano",
+     "fable": "zzafferamo"
+    },
+    {
+     "file": "work/disputes/059/L05_d2.jpg",
+     "astra": "o",
+     "fable": "e"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "resse(?) p(er) alchuna terra o luogho del chomune di firenze o in nel q(u)ale",
+    "fable": "cesse p(er) alchuna tera o luogho del chomune di firenze e in nel q(u)ale"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "Initial continuation of chondu on 5. The first letter could also be c.",
+    "fable": "'tera' with single r as far as I can see (alt. 'terra'). Mid-dot after 'firenze'. 'eJn nelqale' with stroke under q."
+   },
+   "htr": "cesse ꝑcilchunã teuia oluogho delchomuna ꝯcfuauie. Squ nelqoile",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "resse(?)",
+     "fable": "cesse"
+    },
+    {
+     "astra": "o",
+     "fable": "e"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L06_d1.jpg",
+     "astra": "resse(?)",
+     "fable": "cesse"
+    },
+    {
+     "file": "work/disputes/059/L06_d2.jpg",
+     "astra": "o",
+     "fable": "e"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "il chomune abbia ghuarda o signioria p(er) transito p(er) ritrarlo(?) e ma",
+    "fable": "il chomune abbia ghuarda(?) o signioria p(er) transito p(er) ritrarlo(?) e ma"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The strokes following t in ritrarlo run together. The final ma continues on 8.",
+    "fable": "'ghuarda' (= guardia): gh + 3 minims + a + r + d + a, possibly 'ghiuarda'; no i visible before final a. 'ritrarlo': first letters r-i (or r-e-i) then t-r-a-r-l-o; alt. 'ritrarelo'. 'ma|ndarlo' split over L7/L8."
+   },
+   "htr": "Ilchomune abbia chucieda osignionia ꝓ trciasito pͬ seit ecrelo emai",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "ndarlo fuori del terreno del chomune di firenze no(n) fermandosi si paghi",
+    "fable": "ndarlo fuori del tereno del chomune di firenze no(n) fermandosi si paghi"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues ma from 7. A stroke from the n group reaches the f of fermandosi.",
+    "fable": "'tereno' with single r (alt. 'terreno'). 'no' with macron. Mid-dot after 'chomune'."
+   },
+   "htr": "ndeuilo fuori delte uueno alhomune ꝯfienre nõ fermcindosi sipashi",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "p(er) balla di peso di lb dugiento cinq(u)anta al p(r)imo passaggiero ricedente(?)",
+    "fable": "p(er) balla di peso di lb dugiento cinq(u)anta al primo passaggiero(?) ricievente(?)"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.62
+   },
+   "notes": {
+    "astra": "The last word may read risedente or rinedente. The q in the weight has a horizontal stroke.",
+    "fable": "'lb' written 'lib' with cross-stroke. Numerals in words: dugiento cinquanta (250). 'passaggiero': letters between gg and final o unclear (passaggiere/passaggiero/passaggiaro). Last word: r-i-c-i-e + looped v + e/a-n-t-e, read 'ricievente'; '-vante' or 'entrante' possible."
+   },
+   "htr": "ꝓlella dipess dllib̃ aigiento nqcinta alpimo passoiggieno uneuonte",
+   "agreement": 0.979,
+   "diffs": [
+    {
+     "astra": "ricedente(?)",
+     "fable": "ricievente(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L09_d1.jpg",
+     "astra": "ricedente(?)",
+     "fable": "ricievente(?)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "p(er) lo chomune di firenze fiorini q(u)atro doro p(er) tutto quello che paghare",
+    "fable": "p(er) lo chomune di firenze fiorini q(u)atro doro p(er) tutto quello che paghare"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Final paghare is followed by si debbe on 11.",
+    "fable": "'fiorini' written out; 'qatro' with stroke under q; 'quello' written out."
+   },
+   "htr": "pRochomune q ficonre fiouini qateo doro ꝑtutto quello che pashara",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "si debbe e se ssi chonduresse p(er) metterlo in firenze paghi oltre e q(u)atro fio",
+    "fable": "si debba e sse si chonducesse p(er) metterlo in firenze paghi oltre e q(u)atro fio"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The word fio continues on 12.",
+    "fable": "'oltre e quatro': the letter before q is e-shaped here (in L13 it is clearly 'a'). 'fio|rini' split over L11/L12."
+   },
+   "htr": "lidebba E sesi chondunesse. ꝑ imettello infuc̃nie pashi oltre eqateo fio",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "debbe",
+     "fable": "debba"
+    },
+    {
+     "astra": "chonduresse",
+     "fable": "chonducesse"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L11_d1.jpg",
+     "astra": "debbe",
+     "fable": "debba"
+    },
+    {
+     "file": "work/disputes/059/L11_d2.jpg",
+     "astra": "chonduresse",
+     "fable": "chonducesse"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "rini q(u)ello che ordinato p(er) la ghabella delle porti di firenze e sse si chonduresse",
+    "fable": "rini q(ue)llo che ordinato p(er) la ghabella delle porti di firenze e sse si chonducesse"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continues fio from 11. The end of porti drops below the baseline as on 14.",
+    "fable": "'cheordinato' joined (= ch'è ordinato)."
+   },
+   "htr": "uini ꝙello cheordincito y hachabella dele poit s ficanpe essesi chonduneffe",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "chonduresse",
+     "fable": "chonducesse"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L12_d1.jpg",
+     "astra": "chonduresse",
+     "fable": "chonducesse"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "p(er) metterlo in pisa dentro paghi oltre a q(u)atro fiorini q(u)ello che ordinato",
+    "fable": "p(er) metterlo in pisa dentro paghi oltre a q(u)atro fiorini q(ue)llo che ordinato"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "'dentro' (could be 'drento': minims between d and t unclear)."
+   },
+   "htr": "ymetteulo inpis denteo paghi oltee aqcitio fioim qello cheoidinoito",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "p(er) la ghabella delle porti di pisa e se si chonduresse p(er) metterlo in naltro luogho",
+    "fable": "p(er) la ghabella delle porti di pisa e sse si chonducesse p(er) metterlo in naltro luogho"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "'Jn naltro' as written. Mid-dot after 'chonducesse'."
+   },
+   "htr": "Pachabella delle porti dpisa esessi chondunesse ꝑ mettelo In naltro lucoho",
+   "agreement": 0.988,
+   "diffs": [
+    {
+     "astra": "chonduresse",
+     "fable": "chonducesse"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L14_d1.jpg",
+     "astra": "chonduresse",
+     "fable": "chonducesse"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "sotto posto al chomune di firenze ecetto(?) e firenze e pisa paghisi quello",
+    "fable": "sottoposto al chomune di firenze ecietto(?) a firenze e pisa paghisi quello"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The word before e firenze may have two c strokes.",
+    "fable": "'ecietto' (= eccetto): e + c/n + e + tt + o, literally could be 'enetto'. Mid-dot after second 'firenze'."
+   },
+   "htr": "sottoposto alchomuine dfuenie enetto cficonie episa paghisi quello",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "sotto posto",
+     "fable": "sottoposto"
+    },
+    {
+     "astra": "ecetto(?) e",
+     "fable": "ecietto(?) a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L15_d1.jpg",
+     "astra": "sotto posto",
+     "fable": "sottoposto"
+    },
+    {
+     "file": "work/disputes/059/L15_d2.jpg",
+     "astra": "ecetto(?) e",
+     "fable": "ecietto(?) a"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "che disponghono glordini e chome in nanzi alla p(re)sente p(r)ovigione si dovea(?)",
+    "fable": "che disponghono gli ordini e chome in nanzi alla p(re)sente p(ro)vigione si dovea"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The closed v after do resembles a b. The p of p(r)ovigione has a long returning loop.",
+    "fable": "'Jn nanzi' as written; v of 'dovea' is the looped b-like form."
+   },
+   "htr": "hedisponghono sliordini echome Iy ncuig al apefante ꝓpingione lidouea",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "glordini",
+     "fable": "gli ordini"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L16_d1.jpg",
+     "astra": "glordini",
+     "fable": "gli ordini"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "e che(?) ogni altro passaggio o ghabella in q(u)alunque tenpo e p(er) q(u)alunque",
+    "fable": "anche ogni altro passaggio o ghabella in q(u)alunque tenpo e p(er) q(u)alunque"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "An extra short stroke with a dot in the first group may read i.",
+    "fable": "'tenpo' or 'tempo' (minims); mid-dot after first 'qualunque'."
+   },
+   "htr": "ecche ognialteo passciggio oshabella incalunque. tonpo eꝑ ꝓlimque",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "e che(?)",
+     "fable": "anche"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L17_d1.jpg",
+     "astra": "e che(?)",
+     "fable": "anche"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "ordinata la q(u)ale si rischotesse o p(er) lo chomune di firenze o daltri sia rivo",
+    "fable": "ordinata la q(u)ale si rischotesse o p(er) lo chomune di firenze o daltri sia rivo"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The last word continues on 19.",
+    "fable": "'rivo|chata' split over L18/L19. Mid-dots after 'rischotesse' and 'chomune'."
+   },
+   "htr": "ordinata lacple fuuischotesse oplo homima hefucnge odailtii sia uiuo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "chata via e l p(r)imo passaggiero facci(?) la bulletta del paghamento de q(u)atro",
+    "fable": "chata via el primo passaggiero(?) facci(?) la bulletta del paghamento de q(u)atro"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Continues rivo from 18. The small strokes after fa are compressed, as is the middle of bulletta.",
+    "fable": "'passaggiero' same doubtful ending as L9. 'facci' or 'faci' (f-a + 2-3 minims + j with a tick above)."
+   },
+   "htr": "chcita uiar elpumo passaggieno fani aibulletta, delpashamcinto de ꝯcites",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "e l",
+     "fable": "el"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L19_d1.jpg",
+     "astra": "e l",
+     "fable": "el"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "fiorini in nella q(u)ale si chontengha dove chondurre si vuole",
+    "fable": "fiorini in nella q(u)ale si chontengha dove chonducere si vuole"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "short line, end of paragraph."
+   },
+   "htr": "fiouini In nellaqale si hhontangha doue chondunoue si uuole",
+   "agreement": 0.983,
+   "diffs": [
+    {
+     "astra": "chondurre",
+     "fable": "chonducere"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L20_d1.jpg",
+     "astra": "chondurre",
+     "fable": "chonducere"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "Anchora che p(er) lo chomune di firenze si debba chonperare tutto il sale che sara",
+    "fable": "Anchora che p(er) lo chomune di firenze si debba chonperare tutto il sale che sara"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "large looped initial A; mid-dot after 'sale'."
+   },
+   "htr": "⁊nchoiar he ꝑlochomune h ficonie sidelba honporare tutto Ilsale. chescoia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "rechato p(er) savorra dalchuno navilo(?) che rechi merchatantia che ssi chonduchi",
+    "fable": "rechato p(er) saorna(?) dalchuno navilo che carchi(?) merchatantia che ssi chonduchi"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Possibly navilio. Compare the similar group on 31.",
+    "fable": "'saorna' (= savorna, ballast): long s-a-o-r-n-a; alt. 'laqua/saorua'. 'carchi': ch-e + c-a-r-ch-i, could be 'charchi/charichi'."
+   },
+   "htr": "rochtito ꝑsciouua dalchuno nauilo che rechi incrchoitantia chessichondicꝰ i",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "savorra",
+     "fable": "saorna(?)"
+    },
+    {
+     "astra": "rechi",
+     "fable": "carchi(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L22_d1.jpg",
+     "astra": "savorra",
+     "fable": "saorna(?)"
+    },
+    {
+     "file": "work/disputes/059/L22_d2.jpg",
+     "astra": "rechi",
+     "fable": "carchi(?)"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "in pisa il q(u)ale sale sia o di eviza(?) o di era delle parti di p(r)ovenza o di cha",
+    "fable": "in pisa il q(u)ale sale sia o dieviza o diera delle parti di p(ro)venza o di cha"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The name after di may be eviza or evyza. Compare 25. The final cha continues on 24.",
+    "fable": "'dieviza' (Ibiza): d-i-e-v-i/y-z-a, z with descender; 'diera' (Hyeres). 'cha|talognia' split over L23/L24. Mid-dot after 'quale'."
+   },
+   "htr": "iypisa degale sale sia odieuiia odieua delloptrrti dpouenra oacho",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "di eviza(?)",
+     "fable": "dieviza"
+    },
+    {
+     "astra": "di era",
+     "fable": "diera"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L23_d1.jpg",
+     "astra": "di eviza(?)",
+     "fable": "dieviza"
+    },
+    {
+     "file": "work/disputes/059/L23_d2.jpg",
+     "astra": "di era",
+     "fable": "diera"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "talogna overo di levante intendendo levante q(u)anto a questo da mo",
+    "fable": "talognia overo di levante intendendo levante q(u)anto a questo da mo"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "Continues cha from 23. The final mo continues on 25.",
+    "fable": "'talognia' or 'talogna'. 'Overo' with capital O resembling D, after a mid-dot. Last word 'da mo' + L25 'done' = 'da Modone'; minims allow 'danno/dauno'."
+   },
+   "htr": "tologina. Queuo a leuante In tandando le uante qanto equesto douns",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "talogna",
+     "fable": "talognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L24_d1.jpg",
+     "astra": "talogna",
+     "fable": "talognia"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "done in su verso loriente p(er) questo p(r)egio(?) cioe el sale deviza o di era",
+    "fable": "done in su verso levante p(er) questo p(r)egio cioe el sale dieviza o diera"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Continues mo from 24. The p has a loop under the following letter and the i is indistinct in pregio.",
+    "fable": "first glyph is d (not b). 'pregio': p with looped abbreviation flourish + egio. 'dieviza' here with u-shaped v. Mid-dot after 'sale'."
+   },
+   "htr": "done insu uerso louiente ꝑ questo ꝑegio aoe elsale deuria odiera",
+   "agreement": 0.951,
+   "diffs": [
+    {
+     "astra": "loriente",
+     "fable": "levante"
+    },
+    {
+     "astra": "deviza",
+     "fable": "dieviza"
+    },
+    {
+     "astra": "di era",
+     "fable": "diera"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L25_d1.jpg",
+     "astra": "loriente",
+     "fable": "levante"
+    },
+    {
+     "file": "work/disputes/059/L25_d2.jpg",
+     "astra": "deviza",
+     "fable": "dieviza"
+    },
+    {
+     "file": "work/disputes/059/L25_d3.jpg",
+     "astra": "di era",
+     "fable": "diera"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "p(er) soldi sei lo staio di peso di libre ottanta e llo staio di q(u)ello di levante di me",
+    "fable": "p(er) soldi sei lo staio di peso di libre ottanta e llo staio di q(ue)llo di levante di me"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The last word continues on 27.",
+    "fable": "numerals in words: sei, ottanta; 'libre' written out. Mid-dot after 'ottanta'. 'me|desimo' split over L26/L27."
+   },
+   "htr": "ꝓ sola sei lostaio dipess dlibre ottainta. ellostaur Iqello aleu̾ante ame",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "desimo peso p(er) soldi nove posto alle spese del venditore in pisa fra due",
+    "fable": "desimo peso p(er) soldi nove posto alle spese del venditore in pisa fra due"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continues me from 26."
+   },
+   "htr": "desuno peso ꝑsola noue posto allespese deluenditore In pisa fradue",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "ponti chon termine dun an(n)o dal di che sara chondotto infra e detti due",
+    "fable": "ponti chon termine dun an(n)o dal di che sara chondotto infra e detti due"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "A long bar spans ano.",
+    "fable": "'dunano' with a long macron over 'ano' (= d'un anno); could be divided 'duno an(n)o'."
+   },
+   "htr": "ponti chonteumine dunãnõ dalꝰ hefaua choncoto infrai edeth due",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "ponti e a questo il detto chomune obblighato essere sintenda sanza altro",
+    "fable": "ponti e a questo il detto chomune oblighato essere sintenda senzaltro"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.82
+   },
+   "notes": {
+    "fable": "'oblighato': the b/l are heavily inked/blotted (alt. 'obbighato', 'obrighato')."
+   },
+   "htr": "ponti eaiquesto ildecto chomune oblichato essore sintanda sempalteo",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "sanza altro",
+     "fable": "senzaltro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L29_d1.jpg",
+     "astra": "sanza altro",
+     "fable": "senzaltro"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "patto o chontratto chon questo",
+    "fable": "patto o chontratto chon questo"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "short line, end of clause."
+   },
+   "htr": "patto ochontratto chonquesto",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Salvo che l sale rechasse(?) in sul navilo(?) che non avesse almeno mezzo cha",
+    "fable": "Salvo chel sale rechasse in sul navilo che non avesse almeno mezzo cha"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Heavy ink over the middle of rechasse. The ending of navilo may be -ilio. The final cha continues on 32.",
+    "fable": "initial S is a barred sign standing out in the left margin + 'alvo'. 'rechasse' (could be 'richasse'). 'cha|richo' split over L31/L32."
+   },
+   "htr": "Baluo helsala uocfasse insuluaiulo he non auesse almmo merpo cha",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "che l",
+     "fable": "chel"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L31_d1.jpg",
+     "astra": "che l",
+     "fable": "chel"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "richo di merchatantia che ssi chonducha dentro in pisa o che fosse mal",
+    "fable": "richo di merchatantia che ssi chonducha dentro in pisa o che fosse mal"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Continues cha from 31.",
+    "fable": "mid-dot after 'pisa', then capital O."
+   },
+   "htr": "ucho dimeichatenitia hessichonducha deater In pisa. Ocche fosse mal",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "netto o none idoneo il chomune none sia obrighato(?) a chonperarlo pur che ssi voglia(?)",
+    "fable": "netto o none idoneo il chomune none sia obrighato a chonperarlo piu che ssi vogla"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The letter after b looks like r. At the right margin the final group could read vogla or vogha.",
+    "fable": "'obrighato' here clearly with r. 'vogla' (g + l + a, no i). Line ends with a slash-like flourish."
+   },
+   "htr": "netto onone Ideneo il chornine nonesia obuishato achonpenarelo pui gessibeslia",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "pur",
+     "fable": "piu"
+    },
+    {
+     "astra": "voglia(?)",
+     "fable": "vogla"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L33_d1.jpg",
+     "astra": "pur",
+     "fable": "piu"
+    },
+    {
+     "file": "work/disputes/059/L33_d2.jpg",
+     "astra": "voglia(?)",
+     "fable": "vogla"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "E che inchontanente(?) che il sale sia chondotto tra duo ponti si debba porre",
+    "fable": "Enche(?) inchontanente che il sale sia chondotto tra duo(?) ponti si debba porre"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The minims after t in inchontanente are compressed. Compare 35.",
+    "fable": "large initial: C-shape with bar (E) followed by n-ch-e; reads 'Enche', intended 'E che' or 'Anche'. 'duo' ends in a closed o (elsewhere 'due'). 'porre' with two r (alt. 'pore')."
+   },
+   "htr": "Ecche Inchontaneiite che Ilsale Iia hondotto teciduo pont sidebla poiue",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "E che",
+     "fable": "Enche(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L34_d1.jpg",
+     "astra": "E che",
+     "fable": "Enche(?)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "a creditore el signiore di quello di quella q(u)antita la q(u)ale inchontanente(?)",
+    "fable": "a creditore el signiore di quello di quella q(u)antita la q(u)ale inchontanente"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The last word could read inchontanente or inchontamente.",
+    "fable": "'acreditore' joined, c+r slightly unclear. Mid-dot after 'quello'."
+   },
+   "htr": "oicreatore elsignione aquello. aquella quntita laꝗale inchontanente",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "finito lan(n)o sanza altro stanziamento o diliberazione el chamarlingho della",
+    "fable": "finito lan(n)o senzaltro stanziamento o diliberazione el chamarlingho della"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The bar over ano resembles that on 28.",
+    "fable": "'lano' with macron."
+   },
+   "htr": "finito lomo fenialteo scomiscimanto odilibenarione elchcmrlingho della",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "sanza altro",
+     "fable": "senzaltro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/059/L36_d1.jpg",
+     "astra": "sanza altro",
+     "fable": "senzaltro"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "ghabella del sale di qualunq(u)e danaro sia tenuto paghare il detto credito",
+    "fable": "ghabella del sale di qualunq(ue) danaro sia tenuto paghare il detto credito"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "'qualunq' with stroke through q-descender; mid-dot after 'danaro'."
+   },
+   "htr": "chabella delsale aqualinge donouo sia tenuto pashaue. Illeto creato",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "e ssuo p(r)ochuratore o quello a chui avesse detto credito chonceduto",
+    "fable": "e ssuo p(ro)churatore o quello a chui avesse detto credito chonceduto"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.82
+   },
+   "notes": {
+    "fable": "'essuo' as written (e + ss + u + o); p with loop = pro. Last line of the page."
+   },
+   "htr": "essuo ꝓpchitatone oquello achui auesse detto creato chonnedato",
+   "agreement": 1.0,
+   "diffs": []
+  }
+ ]
+}

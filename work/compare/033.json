@@ -1,0 +1,1129 @@
+{
+ "page": "033",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 39,
+  "mean_agreement": 0.938,
+  "lines_identical": 12,
+  "n_diffs": 40
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Seghuita(?) il chostume delle vendite e chompere di merchatantia a valenza",
+    "fable": "+ Di agiunta(?) il chostume(?) delle vendite e chonpere di merchatantia a Valenza(?)"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The opening letters after the cross are separated and faint, possibly 'Sighuita'. The ink fades again at the end of valenza.",
+    "fable": "Heading. 2nd word hard: 'o/a' + letter with looped head and long descender + 'uinta' -> 'agiunta'? (alt. 'aquinta', 'asunta'). 'Jl chostume': after long s only minims are visible (stume / sinme). Place name looks like 'adoalmya': read as 'a Valenza' (tall looped V, z with descender loop as in 'Provenza' l.27); prices below are in 'barzalo(nesi)'."
+   },
+   "htr": "t drohuita Achoscumt. dellr uanditr ichouiront amcnsoitantia adoaliira",
+   "agreement": 0.918,
+   "diffs": [
+    {
+     "astra": "Seghuita(?)",
+     "fable": "Di agiunta(?)"
+    },
+    {
+     "astra": "chompere",
+     "fable": "chonpere"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L01_d1.jpg",
+     "astra": "Seghuita(?)",
+     "fable": "Di agiunta(?)"
+    },
+    {
+     "file": "work/disputes/033/L01_d2.jpg",
+     "astra": "chompere",
+     "fable": "chonpere"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "16",
+    "fable": "16"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "astra": "Folio number in the upper right, in lighter ink, partly encircled.",
+    "fable": "fragment: folio number in a circle, top right (later hand?)"
+   },
+   "htr": "16",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "Oro filato di chologna si vende a chasse che sono matasse due grosse le quali",
+    "fable": "Oro filato di Cholognia si vende a chasse che sono matasse due grosse le quali"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Qno filato dchologuia siucuila achasfe chesono ceitcisse dut grosse lecal",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "chologna",
+     "fable": "Cholognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L03_d1.jpg",
+     "astra": "chologna",
+     "fable": "Cholognia"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "pesono lb 4 1/2 o circha vale la chassa lb 14 di barzalo(na)(?)",
+    "fable": "pesono lb 4 1/2 o circha vale la chassa lb 14 di barzalo(nesi)"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The first digit has the same short cross-stroke as the 4 of 14. A long abbreviation stroke covers the end of barzalo.",
+    "fable": "The half is written as a bar with a short stroke above and below (looks like '1/1'); same sign = 1/2 in l.28 (d 6 -> 23 1/2). Currency word 'barzalo' with abbreviation flourish; first vowel could be read 'bonzalo'."
+   },
+   "htr": "pefomo bib̃ ⁊ i ociicha ualr Lacsassa lil iq. abomialo",
+   "agreement": 0.965,
+   "diffs": [
+    {
+     "astra": "barzalo(na)(?)",
+     "fable": "barzalo(nesi)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L04_d1.jpg",
+     "astra": "barzalo(na)(?)",
+     "fable": "barzalo(nesi)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Oro di bruggia(?) si vende a dozzine di matassine s 12 i(n) 14 la dozzina // cinqe(?)",
+    "fable": "Oro di Bruggia(?) si vende a dozzina di matassine s 12 in 14 la dozzina // e ongni(?)"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The place could read 'brugga'. After the paired slashes a detached c-like stroke precedes what looks like 'inqe', possibly 'cinque'.",
+    "fable": "'dibruggia': b + 3-4 minims + two descender letters (gg) + a; alt. 'Luccha' seems excluded by the two descenders. Last word cramped: 'ongni'/'ogni'."
+   },
+   "htr": "Oio abunggie li uande adoiuna dinatassina ber i ig ladoyma, e ange",
+   "agreement": 0.915,
+   "diffs": [
+    {
+     "astra": "dozzine",
+     "fable": "dozzina"
+    },
+    {
+     "astra": "cinqe(?)",
+     "fable": "e ongni(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L05_d1.jpg",
+     "astra": "dozzine",
+     "fable": "dozzina"
+    },
+    {
+     "file": "work/disputes/033/L05_d2.jpg",
+     "astra": "cinqe(?)",
+     "fable": "e ongni(?)"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "matasse fa uno mazzetto che pesa circha d once(?) 15 chi(?) vo(?) si vende in grosso",
+    "fable": "matassa fa uno mazzetto che pesa circha d'oncie(?) 15 che no(?) si vende in grosso"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The group before 15 looks like 'donce' or 'donne'. Immediately after 15 I see 'chivo' with uncertain division.",
+    "fable": "'circha' looks like 'mirgha' (same shape as 'o circha' l.4). 'donnie' = d'oncie (4 minims). After 15: 'ch(e)' + small e/x + 'no' or 'vo'/'poi' + 'si'; uncertain."
+   },
+   "htr": "matassie far uno moyretto chegesa nicha donna is che uisi uande. y grosso",
+   "agreement": 0.944,
+   "diffs": [
+    {
+     "astra": "matasse",
+     "fable": "matassa"
+    },
+    {
+     "astra": "d once(?)",
+     "fable": "d'oncie(?)"
+    },
+    {
+     "astra": "chi(?) vo(?)",
+     "fable": "che no(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L06_d1.jpg",
+     "astra": "matasse",
+     "fable": "matassa"
+    },
+    {
+     "file": "work/disputes/033/L06_d2.jpg",
+     "astra": "d once(?)",
+     "fable": "d'oncie(?)"
+    },
+    {
+     "file": "work/disputes/033/L06_d3.jpg",
+     "astra": "chi(?) vo(?)",
+     "fable": "che no(?)"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "al mazzo che una(?) chassetta d 9 i(n) 10 1/2 barzalo(na)(?)",
+    "fable": "el mazzo che una(?) chassetta lb 9 in 10 1/2 barzalo(nesi)"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The group after mazzo is closely joined. The sign before 9 is a loop crossed at the right. The last word has the same suspension as in 4.",
+    "fable": "'ch' + a/e + 'lona': the tall looped glyph + bowl is this scribe's initial v/u (cf. vendite, Provenza), so 'una'; could also be 'ch'è l'ona' / 'che a una'. 1/2 written as the bar-with-two-strokes sign."
+   },
+   "htr": "el maro chelona chaffetta Et q t̃ io I. berrioilo",
+   "agreement": 0.905,
+   "diffs": [
+    {
+     "astra": "al",
+     "fable": "el"
+    },
+    {
+     "astra": "d",
+     "fable": "lb"
+    },
+    {
+     "astra": "barzalo(na)(?)",
+     "fable": "barzalo(nesi)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L07_d1.jpg",
+     "astra": "al",
+     "fable": "el"
+    },
+    {
+     "file": "work/disputes/033/L07_d2.jpg",
+     "astra": "d",
+     "fable": "lb"
+    },
+    {
+     "file": "work/disputes/033/L07_d3.jpg",
+     "astra": "barzalo(na)(?)",
+     "fable": "barzalo(nesi)"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "Filo di chotone tinto in indacho(?) matassine picchole di once 2 in",
+    "fable": "Filo di chotone tinto in indacho matassine picchole d'oncie 2 in"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The minims at the start of the colour name run together, possibly 'indaco'.",
+    "fable": "'In' followed by 'nindacho'/'indacho' (minim count ambiguous)."
+   },
+   "htr": "filo ꝯhotone tuito In nindacho matassine ucchole di onne ⁊ In",
+   "agreement": 0.976,
+   "diffs": [
+    {
+     "astra": "di once",
+     "fable": "d'oncie"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L08_d1.jpg",
+     "astra": "di once",
+     "fable": "d'oncie"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "circha luna vendesi s 5 libra",
+    "fable": "circha l'una vendesi s 5 libra"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "crcha luna uandese s q̃ libra",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "F",
+    "fable": "F"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Initial of Filo, continued in box 11.",
+    "fable": "fragment: large initial F of 'Filo' belonging to line 11"
+   },
+   "htr": "4",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "ilo di chotone da veli(?) vogliono essere molto sottili e messi in su chan(n)oni",
+    "fable": "ilo di chotone da veli(?) voghliono essere molto sottili e messi in su chan(n)oni"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Continues the F in box 10. The letters after da could also read 'voli'. The final word has an overbar.",
+    "fable": "Initial F is box 10. 'da veli' looks like 'davoali' (v + o/e + a? + l + i). 'chanoni' with macron."
+   },
+   "htr": "lo dichotone da uah uosliono effare molto fottili Riurssa insu panõn",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "vogliono",
+     "fable": "voghliono"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L11_d1.jpg",
+     "astra": "vogliono",
+     "fable": "voghliono"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "di chan(n)a e once una di chotone filato p(er) chan(n)one / vendesi p(er) chorso della",
+    "fable": "di chan(n)a e oncie una(?) di chotone filato p(er) chan(n)one / vendesi p(er) chorso della"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.75
+   },
+   "notes": {
+    "fable": "'e-onne' = e oncie; 'lona'/'una' as in l.7. Stroke over 'chana' may be macron or tail of ch from line above."
+   },
+   "htr": "schomũ conne una qchotone filcito ꝑ chomone / a ueindesi ꝑ chorso della",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "once",
+     "fable": "oncie"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L12_d1.jpg",
+     "astra": "once",
+     "fable": "oncie"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "terra da s 1 i(n) s 2 barzalo(na)(?) loncia(?) sechondo la sottigliezza",
+    "fable": "terra da s 1 in s 2 barzalo(nesi) l'oncia sechondo la sottigliezza"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The unit after the abbreviation looks like 'lonca' or 'loncia'. The z loops at the end are clear.",
+    "fable": "'lonna' = l'oncia (o + 4 minims + a)."
+   },
+   "htr": "toria doẜi ⁊ẜr bonxils lonna sachondo lasottisliere",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "barzalo(na)(?)",
+     "fable": "barzalo(nesi)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L13_d1.jpg",
+     "astra": "barzalo(na)(?)",
+     "fable": "barzalo(nesi)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "+ Inpresso(?) piu leghe di ff e chome e a che leghe si lavora in piu parti",
+    "fable": "+ Apresso più leghe di ff e chome concha(?) legha si lavora in più parti"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "First word has a looping initial and two very dark long s strokes.",
+    "fable": "Second heading. Word after 'chome' unresolved: e/c + o/a + 3 minims + ch + a ('concha', 'eoncha', 'rancha'); sense perhaps 'con che' or 'ciaschuna'."
+   },
+   "htr": "⁊ pussio pui legho hich echome eaurhe leghe selemoia an pui porh",
+   "agreement": 0.897,
+   "diffs": [
+    {
+     "astra": "Inpresso(?)",
+     "fable": "Apresso"
+    },
+    {
+     "astra": "e a che leghe",
+     "fable": "concha(?) legha"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L14_d1.jpg",
+     "astra": "Inpresso(?)",
+     "fable": "Apresso"
+    },
+    {
+     "file": "work/disputes/033/L14_d2.jpg",
+     "astra": "e a che leghe",
+     "fable": "concha(?) legha"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "ff di firenze meglio d 3 e charati 24",
+    "fable": "ff di Firenze meglio d 3 e charati 24"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'ff' with loop = f(iorini). Unit sign before 3 is a doubled looped d with stroke = d(enari)."
+   },
+   "htr": "Re difime maglio duͦ ⁊ echaran ⁊q",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "",
+    "fable": "15"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "No independent text. Only the right end of the bar of 15/16 in box 17 falls here.",
+    "fable": "fragment: numerator of the fraction 15/16 at the end of line 17 (denominator 16 lies outside both boxes)"
+   },
+   "htr": "o",
+   "agreement": 0.0,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "15"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L16_d1.jpg",
+     "astra": "",
+     "fable": "15"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Duchati di vinegia e genovini(?) meglio d 1 e charati 23 15/16",
+    "fable": "Duchati di Vinegia e genovini meglio d 1 e charati 23 15/16"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Possibly 'gienovini'. Both parts of 15/16 are here, with the bar extending into box 16.",
+    "fable": "Fraction is outside box 17 (numerator = box 16). Numerator read 15 (second digit has this scribe's 5 shape), not 13."
+   },
+   "htr": "Tuchat a uinegia egumouini mrolio da, Echaroit ⁊2 1e",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "ff",
+    "fable": "ff"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Double f with a shared crossbar, beginning the line continued in box 19.",
+    "fable": "fragment: 'ff' opening line 19"
+   },
+   "htr": "5",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "di pisa / di siena / di bologna / di milano / di padua / inperiali sanza cerchiello /",
+    "fable": "di Pisa / di Siena / di Bolognia / di Melano / di Padova / inperiali sanza navichiello"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Continues ff in box 18. The list continues on the indented next line.",
+    "fable": "'ff' is box 18. Last word 'navichiello' (l.21 has 'navichello'); first letters could be read 'ranochiello'."
+   },
+   "htr": "digust/ asiana,/ abologuia/, d melano/ apadouo m pariali fama aorchiello",
+   "agreement": 0.925,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "Bolognia"
+    },
+    {
+     "astra": "milano",
+     "fable": "Melano"
+    },
+    {
+     "astra": "padua",
+     "fable": "Padova"
+    },
+    {
+     "astra": "cerchiello /",
+     "fable": "navichiello"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L19_d1.jpg",
+     "astra": "bologna",
+     "fable": "Bolognia"
+    },
+    {
+     "file": "work/disputes/033/L19_d2.jpg",
+     "astra": "milano",
+     "fable": "Melano"
+    },
+    {
+     "file": "work/disputes/033/L19_d3.jpg",
+     "astra": "padua",
+     "fable": "Padova"
+    },
+    {
+     "file": "work/disputes/033/L19_d4.jpg",
+     "astra": "cerchiello /",
+     "fable": "navichiello"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "ff papali e ungheri del giglio pari sono di charati 23 7/8",
+    "fable": "ff papali e ungheri del giglio nuovi sono di charati 23 7/8"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "'ungheri': looped tall glyph + bowl read as v/u ('vngheri'); alt. 'longheri'/'bongheri'. a/e before -ri unclear (ungari/ungheri)."
+   },
+   "htr": "fꝭ paipali e uonghoui delgislio pari sono achonrati ⁊÷ s",
+   "agreement": 0.938,
+   "diffs": [
+    {
+     "astra": "pari",
+     "fable": "nuovi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L20_d1.jpg",
+     "astra": "pari",
+     "fable": "nuovi"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "ff ungheri / duchati Romani e inperiali del cerchiello peggio d 3 sono di charati 23 3/4",
+    "fable": "ff ungheri / duchati romani e inperiali del navichello peggio d 3 sono di charati 23 3/4"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "sp uonghori / Aichati tomani eiypuriali delucrchello pescio del ⁊ sono drhoucits ⁊ ⁊ q",
+   "agreement": 0.951,
+   "diffs": [
+    {
+     "astra": "cerchiello",
+     "fable": "navichello"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L21_d1.jpg",
+     "astra": "cerchiello",
+     "fable": "navichello"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "ff di Reno e di chologna peggio s 6 a ff sono di charati 19 1/8",
+    "fable": "ff di Reno e di Cholognia peggio s 6 a ff sono di charati 19 1/8"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The denominator is heavily inked but shows two loops.",
+    "fable": "Denominator blotted, read 8."
+   },
+   "htr": "fe debemo edichologina peggio ẜ s afe sono dechorahi iqg",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "chologna",
+     "fable": "Cholognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L22_d1.jpg",
+     "astra": "chologna",
+     "fable": "Cholognia"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "ff del chonte di lubisso(?) peggio d 3 sono di charati 23 3/4",
+    "fable": "ff del chonte di Lubisse(?) peggio d 3 sono di charati 23 3/4"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The name after chonte has a high l, a looped b and a doubled long s. Possibly 'lubissa'.",
+    "fable": "Name after 'chonte di' unclear: l/v + u + b + i + ss/st + e/a ('lubisse', 'lubista', 'vubisse')."
+   },
+   "htr": "Rł delchonte alulissa peogio dy sono achenais ⁊⁊ ⁊",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "lubisso(?)",
+     "fable": "Lubisse(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L23_d1.jpg",
+     "astra": "lubisso(?)",
+     "fable": "Lubisse(?)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "ff di ghellere(?) magna bassa cioe(?) di ghanticha(?) peggio s 14 a ff di charati 13",
+    "fable": "ff di Ghellere Magnia bassa cioè di glavetircha(?) peggio s 14 a ff di charati 13"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The first name recurs in 25. The sequence between bassa and peggio looks like 'cioe dighanticha', with uncertain word division.",
+    "fable": "Name after 'cioè di' unresolved: g + l/h + a + v/u + e + t + ir/u + ch + a ('glavetircha', 'gharetucha'); maybe a form of Utrecht/Osterich. 'Magnia' could be 'Magna'."
+   },
+   "htr": "fe achellare eygignia bassa noe dasliarticha reggio sit affe dichonoitii⁊",
+   "agreement": 0.951,
+   "diffs": [
+    {
+     "astra": "magna",
+     "fable": "Magnia"
+    },
+    {
+     "astra": "ghanticha(?)",
+     "fable": "glavetircha(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L24_d1.jpg",
+     "astra": "magna",
+     "fable": "Magnia"
+    },
+    {
+     "file": "work/disputes/033/L24_d2.jpg",
+     "astra": "ghanticha(?)",
+     "fable": "glavetircha(?)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "ff di ghellere(?) nuovi peggio s 7 a ff sono di charati 18",
+    "fable": "ff di Ghellere nuovi peggio s 7 a ff sono di charati 18"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The name could begin 'oghellere'. The double l is clear in both 24 and 25."
+   },
+   "htr": "Ee dishollore nnoui peocio ẜ⁊ affꝭ sono acharcis is",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "ff pitetti(?) davignone s 2 a ff peggio sono di charati 21 7/8",
+    "fable": "ff pitetti di Vignone s 2 a ff peggio sono di charati 21 7/8"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Possibly 'petetti', as in 27.",
+    "fable": "'pitetti' (petits); 'dibignone' = di Vignone."
+   },
+   "htr": "fe gstetti doigniona ẜr dife perasio sono dchonorheri s̃",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "davignone",
+     "fable": "di Vignone"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L26_d1.jpg",
+     "astra": "davignone",
+     "fable": "di Vignone"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "ff pitetti(?) di provenza s 1 d 6 a ff peggio charati 22",
+    "fable": "ff pitetti di P(ro)venza s 1 d 6 a ff peggio charati 22"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Same coin as in 26. The two 2s at the end are joined.",
+    "fable": "p with loop = pro."
+   },
+   "htr": "Rt xitetti d̃ ꝑeucinie ẜi des och pesico choriciti ⁊i",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Franchi appie e a chavallo e chorone vecchie peggio d 6 a ff sono di charati 23 1/2",
+    "fable": "Franchi a ppiè e a chavallo e chorone vecchie peggio d 6 a ff sono di charati 23 1/2"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The fraction has a vertical stroke above and a short hooked stroke below the bar, as in 33.",
+    "fable": "Large initial F. 1/2 written as bar with stroke above and below (looks '1/1')."
+   },
+   "htr": "ffucumhi cippie cachauallo Rehorone uarhie peggio dRs ofss̃ fono dchorrois r ÷",
+   "agreement": 0.994,
+   "diffs": [
+    {
+     "astra": "appie",
+     "fable": "a ppiè"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L28_d1.jpg",
+     "astra": "appie",
+     "fable": "a ppiè"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "Motoni battuti di nuovo s 1 d 8 a ff peggio charati 21 7/8",
+    "fable": "Motoni battuti di nuovo s 1 d 8 a ff peggio charati 21 7/8"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "M otoni battuti dinuouo ẜĩ ds afss yegggio cherraiti ri s",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "ff dAraghona s 8 a ff piggio(?) luno sono di charati 17 3/8",
+    "fable": "ff di Raghona s 8 a ff peggio l'uno sono di charati 17 3/8"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The first vowel after p looks like i here. The numerator 3 is close to the tail of the preceding line's red rule."
+   },
+   "htr": "efe ddeashona ẜe afs pesco dimo sono dchonrati iz g̃",
+   "agreement": 0.952,
+   "diffs": [
+    {
+     "astra": "dAraghona",
+     "fable": "di Raghona"
+    },
+    {
+     "astra": "piggio(?)",
+     "fable": "peggio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L30_d1.jpg",
+     "astra": "dAraghona",
+     "fable": "di Raghona"
+    },
+    {
+     "file": "work/disputes/033/L30_d2.jpg",
+     "astra": "piggio(?)",
+     "fable": "peggio"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Nobili dinghilterra d 3 a ff [del: m(?)] peggio di charati 23",
+    "fable": "Nobili d'Inghilterra d 3 a ff peggio di charati 23 13/16"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "A small cancellation, perhaps the beginning of meglio, immediately precedes peggio. The fraction completing 23 is transcribed in box 32.",
+    "fable": "'peggio' has a blotted/overwritten false start ('mpeggio'). Denominator 16 is box 32."
+   },
+   "htr": "Nobili dinghiltorra da ÷ afs cpesgio dicharah ⁊⁊",
+   "agreement": 0.893,
+   "diffs": [
+    {
+     "astra": "[del: m(?)]",
+     "fable": ""
+    },
+    {
+     "astra": "",
+     "fable": "13/16"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L31_d1.jpg",
+     "astra": "[del: m(?)]",
+     "fable": ""
+    },
+    {
+     "file": "work/disputes/033/L31_d2.jpg",
+     "astra": "",
+     "fable": "13/16"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "13/16",
+    "fable": "16"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continuation of box 31. The box encloses the 16 beneath the bar. The 13 just above it is outside the numbered boxes.",
+    "fable": "fragment: denominator of the fraction 13/16 of line 31"
+   },
+   "htr": "O",
+   "agreement": 0.667,
+   "diffs": [
+    {
+     "astra": "13/16",
+     "fable": "16"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L32_d1.jpg",
+     "astra": "13/16",
+     "fable": "16"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Nobili di fiandra s 1 a ff peggio charati 23 1/2",
+    "fable": "Nobili di Fiandra s 1 a ff peggio charati 23 1/2"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The lower stroke of the half sign is nearly vertical, as in 4 and 28.",
+    "fable": "1/2 in the bar-with-two-strokes form."
+   },
+   "htr": "Nobili q̃ ficindia ẜ, affe peggio charat ⁊ ⁊+",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "Franchi dolanda s 6 d 6 a ff peggio charati 19 1/4",
+    "fable": "Franchi dalonda(?) s 6 d 6 a ff peggio charati 19 1/4"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.7
+   },
+   "notes": {
+    "fable": "'dalonda' (d-a-l-o-n-d-a): da l'onda / d'Olanda / da Londra? Denominator is the looped 4."
+   },
+   "htr": "eft ianchi dal onda ẜs des opo persigio chorroh i ꝯ /⁊",
+   "agreement": 0.957,
+   "diffs": [
+    {
+     "astra": "dolanda",
+     "fable": "dalonda(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L34_d1.jpg",
+     "astra": "dolanda",
+     "fable": "dalonda(?)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "Reali di chastiglia d 3 peggio charati 23 3/4",
+    "fable": "Reali di Chastiglia d 3 peggio charati 23 3/4"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "de coli dchastiolia da ⁊ peogio charat ⁊⁊ꝯ",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "Reali di porto ghallo d 6 a ff peggio charati 23 3/4",
+    "fable": "Reali di Portoghallo d 6 a ff peggio charati 23 3/4"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Space after porto. The numerator of the fraction is high above the bar."
+   },
+   "htr": "Le ali diporto ghallo dol s afi pragio chaucil ⁊z q",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "porto ghallo",
+     "fable": "Portoghallo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L36_d1.jpg",
+     "astra": "porto ghallo",
+     "fable": "Portoghallo"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "Dobbre di spagna s 5 a ff peggio charati 20 3/4",
+    "fable": "Dobbre di Spagnia s 5 a ff peggio charati 20 3/4"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Tobbre. Aspagnia ẜs affy peggio chprroli ⁊o q",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "spagna",
+     "fable": "Spagnia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L37_d1.jpg",
+     "astra": "spagna",
+     "fable": "Spagnia"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "Dobbre di tunizi s 6 a ff peggio charati 20",
+    "fable": "Dobbre di Tunizi s 6 a ff peggio charati 20"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "⁊ obbie htumpi s C ass peggio charat ⁊o",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "Duchati dalto luocho s 1 a ff peggio sono di charati 23 1/4",
+    "fable": "Duchati dal tolnoccho(?) s 1 a ff peggio sono di charati 23 1/4"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.6
+   },
+   "notes": {
+    "fable": "Word after 'dal' unresolved: t + o + (dot) + l/v + no + c + ch + o ('tolnoccho', 'tovnoccho'). Fraction 1/4 (looped 4 as denominator)."
+   },
+   "htr": "Tuchati daltoluocho ẜi afe peggio sono achenetiti ⁊⁊ ⁊",
+   "agreement": 0.964,
+   "diffs": [
+    {
+     "astra": "dalto luocho",
+     "fable": "dal tolnoccho(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/033/L39_d1.jpg",
+     "astra": "dalto luocho",
+     "fable": "dal tolnoccho(?)"
+    }
+   ]
+  }
+ ]
+}

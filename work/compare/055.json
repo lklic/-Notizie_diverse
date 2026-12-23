@@ -1,0 +1,1563 @@
+{
+ "page": "055",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 75,
+  "mean_agreement": 0.995,
+  "lines_identical": 53,
+  "n_diffs": 22
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "27",
+    "fable": "27"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Folio number with a curved stroke around it.",
+    "fable": "folio number, inside a penned loop (fragment)"
+   },
+   "htr": "2",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "+ Ap(r)esso(?) scriveremo i tenpi delle",
+    "fable": "+ Apresso scriverremo i tempi delle"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The p has a return stroke. The first word may be Apresso. Heading continues in 4.",
+    "fable": "heading, continues in box 4. 'scriverremo': vowels a/e ambiguous (scrivarramo/scriverremo), ending -mo not -nno; 'tempi' or 'tenpi' (minim count unclear); the i before it is a tall J-form"
+   },
+   "htr": "⁊ pesso subcurame Itanpi delle",
+   "agreement": 0.969,
+   "diffs": [
+    {
+     "astra": "tenpi",
+     "fable": "tempi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L02_d1.jpg",
+     "astra": "tenpi",
+     "fable": "tempi"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "+ Firenze",
+    "fable": "+ Firenze"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "fable": "section heading, right column"
+   },
+   "htr": "⁊ cffircinie",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "lettere del(?) chanbio",
+    "fable": "lettere del chambio"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continuation of 2. A tall loop immediately before ch suggests del, possibly di.",
+    "fable": "end of the heading begun in box 2; written 'delchambio'; a slash follows"
+   },
+   "htr": "Linttore delchombio/",
+   "agreement": 0.944,
+   "diffs": [
+    {
+     "astra": "chanbio",
+     "fable": "chambio"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L04_d1.jpg",
+     "astra": "chanbio",
+     "fable": "chambio"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Da gienova(?) a barzalona d(ì) xx vista e ssi d(i) la",
+    "fable": "Da gienova a barzalona dì xx vista e ssì di là"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Possible genova. The short ending reads dla with no separate i.",
+    "fable": "'gienova' with tall b-like v; 'di là' written as one unit 'dila'"
+   },
+   "htr": "⁊ cigionoua abcirialona s pp uista essi ala",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "Da firenze a pisa d(ì) 3 vista e ssi p(er) averso",
+    "fable": "Da firenze a pisa dì 3 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "'averso' with tall b-like v (could be taken for 'adverso'/'abverso')"
+   },
+   "htr": "Ia ficcinze apisa, q ⁊ uistoi essi ꝓaoorso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "Da g(enov)a a firenze d(ì) 8 vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a firenze dì 8 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "g with superscript a = Genova; 'averso' with low u-form v"
+   },
+   "htr": "dasͣ cofininie ꝯs uista yssi ꝓginoco",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L07_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "Da firenze a perugia d(ì) 5 vista e ssi p(er) averso",
+    "fable": "Da firenze a perugia dì 5 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "d afictinix cipoungia q̃ ÷ uistor essi yaucreso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "Da g(enov)a a pisa d(ì) 5 vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a pisa dì 5 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "dase apisa ds uistor essi por ueriso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L09_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Da firenze a Roma d(ì) x vista e ssi p(er) averso",
+    "fable": "Da firenze a roma dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "da firaner ailomna q ꝑ uista essi pabcaso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Da g(enov)a a luccha(?) d(ì) 5 vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a lucha dì 5 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The minims before h run together. Possibly lucha."
+   },
+   "htr": "Tag᷑ aluccha q̃ i uista essi ꝓauouso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L11_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Da firenze a napoli e ghaeta(?) d(ì) x",
+    "fable": "Da firenze a napoli e ghaeta(?) dì x"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "Tall pen stroke in the last place name. Continues in 14.",
+    "fable": "entry continues in box 14. The 'a' before napoli is the tall crossed variant (looks like d/+); 'ghaeta' looks like 'ghaesta' here (clear 'ghaeta' in box 63)"
+   },
+   "htr": "T a fircingr et napoli e ghoicisto si x",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "Da g(enov)a a vinegia d(ì) x vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a vinegia dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "'avinegia' with tall v"
+   },
+   "htr": "das adomegia q̃ ꝑ uista issa ꝓciuerso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L13_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "vista e ssi p(er) averso",
+    "fable": "vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Continuation of 12.",
+    "fable": "continuation of box 12"
+   },
+   "htr": "uista essi ꝓgiucurso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "Da g(enov)a [del: [...]] a melano d(ì) 5 vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a [del: ...] a melano dì 5 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Small inked-out group under the raised a, possibly just the retraced abbreviation stroke.",
+    "fable": "a short word blotted out after g(ienov)a"
+   },
+   "htr": "Tasuar amelano cs uista ossi ꝓodareso",
+   "agreement": 0.99,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L15_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "Da firenze a barzalona mesi due alla",
+    "fable": "Da firenze a barzalona mesi due alla"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Continues in 18.",
+    "fable": "continues in box 18"
+   },
+   "htr": "dasirange abarialona mesi die alla",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Da g(enov)a a Roma(?) d(ì) x vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a roma dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The initial of the place name is overwritten. Only oma is clear.",
+    "fable": "'aroma': the r is written over a smudged/cancelled letter, with a tall stroke above"
+   },
+   "htr": "das altoma di ꝑ uista essi pabceiso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L17_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "fatta e ssi p(er) averso",
+    "fable": "fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Continuation of 16.",
+    "fable": "continuation of box 16"
+   },
+   "htr": "fatta essi ꝓoibireso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Da g(enov)a a napoli e ghaeta d(ì) x vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a napoli e ghaeta dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'eghaeta' cramped"
+   },
+   "htr": "dagͣ cnapoli egstiota q̃ ꝑ uista essi ꝓauoiso",
+   "agreement": 0.991,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L19_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "Da firenze a bologna d(ì) 3 vista e ssi p(er) averso(?)",
+    "fable": "Da firenze a bologna dì 3 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The vowel after the p stroke looks open, almost like e."
+   },
+   "htr": "⁊ asmmnie abclogina d̃ ⁊ uista essi ꝓedo riso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "Da g(enov)a a palermo d(ì) x vista e da paler",
+    "fable": "Da g(ienov)a a palermo dì x vista e da paler"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Palermo is split between 21 and 23.",
+    "fable": "word split: paler|mo, continues in box 23"
+   },
+   "htr": "Tas᷑ apalcurmo a ꝑ uista edapalar",
+   "agreement": 0.988,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L21_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "Da firenze a vinegia d(ì) 5 vista e da vinegia",
+    "fable": "Da firenze a vinegia dì 5 vista e da vinegia"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Continues in 24.",
+    "fable": "continues in box 24; second 'vinegia' could be 'vinigia'"
+   },
+   "htr": "do fucuni adomegia q̃ s uista edaminegia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "mo a genova d(ì) xx vista",
+    "fable": "mo a gienova dì xx vista"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Completes paler in 21.",
+    "fable": "continuation of box 21"
+   },
+   "htr": "mo asemoua c̾ xx uista",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L23_d1.jpg",
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "a ffirenze(?) d(ì) xx fatta",
+    "fable": "a firenze dì xx fatta"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Continuation of 22. Heavy doubled or retraced f.",
+    "fable": "continuation of box 22"
+   },
+   "htr": "afficcinie q̃ xx ratta",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Da g(enov)a a bologna d(ì) x vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a bologna dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "das᷑ abclognia s̃ ꝑ uista essi ꝑauouso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L25_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "Da firenze a melano d(ì) x vista e ssi p(er) averso",
+    "fable": "Da firenze a melano dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "dafimiuie amelono d x uista ꝯssi ꝓciuerso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "Da g(enov)a a vignone d(ì) x vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a vignone dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The initial a joins v. Also possible as avignone."
+   },
+   "htr": "⁊oa auignona & ꝑ uista essi ꝓainceso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L27_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Da firenze a vignone d(ì) xxx fatta e da",
+    "fable": "Da firenze a vignone dì xxx fatta e da"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continues in 30. One a before the first v.",
+    "fable": "continues in box 30"
+   },
+   "htr": "dofieix a uigniont q̃ xxp fatta eida",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "Da g(enov)a a monpolieri(?) d(ì) x vista e da mon",
+    "fable": "Da g(ienov)a a monpolieri dì x vista e da mon"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The last letters of the name are cramped. The second occurrence continues in 31.",
+    "fable": "word split: mon|polieri, continues in box 31"
+   },
+   "htr": "gas amonpoliciri d ꝑ uista edaimon",
+   "agreement": 0.988,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L29_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "vignone a firenze d(ì) 45 fatta",
+    "fable": "vignone a firenze dì 45 fatta"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continuation of 28.",
+    "fable": "continuation of box 28; numeral 45 in Arabic figures"
+   },
+   "htr": "soignione a firangir q̃ qs fatta",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "polieri(?) a genova jº mese la(?) fatta",
+    "fable": "polieri a gienova j° mese la fatta"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "Completes mon in 29. Long j with a small raised circle. The group before fatta could be le.",
+    "fable": "continuation of box 29; the 'a' before gienova is the tall crossed variant; a dot after 'polieri'; 'j°' = uno"
+   },
+   "htr": "polie .ii. A sioneuar i mese lorfatta",
+   "agreement": 0.954,
+   "diffs": [
+    {
+     "astra": "genova jº",
+     "fable": "gienova j°"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L31_d1.jpg",
+     "astra": "genova jº",
+     "fable": "gienova j°"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "Da firenze a monpolieri(?) d(ì) 45 fatta e ssi p(er) averso",
+    "fable": "Da firenze a monpolieri dì 45 fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The m after a has an unusually long descending stroke.",
+    "fable": "tall crossed 'a' before monpolieri, whose first letters are malformed (looks like 'aozonpolieri'); 45 in Arabic figures"
+   },
+   "htr": "de caffimmre Aoyomporlumii ꝗ ets fatto ⁊ssi pauciso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Da g(enov)a a valenza d(ì) 30 vista e ssi p(er) averso",
+    "fable": "Da g(ienov)a a valenza dì 30 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "30 in Arabic figures"
+   },
+   "htr": "Iag aualania s ⁊o uista essi pauceso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L33_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "Da firenze a parigi e bruggia due",
+    "fable": "Da firenze a parigi e bruggia due"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Continues in 36.",
+    "fable": "continues in box 36; tall crossed 'a' before parigi; 'bruggia' with doubled g (or 'brugia')"
+   },
+   "htr": "Taficmix  paungi e bunggia de",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "Da g(enov)a a parigi e bruggia d(ì) x vista e",
+    "fable": "Da g(ienov)a a parigi e bruggia dì x vista e"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Continues in 37.",
+    "fable": "continues in box 37"
+   },
+   "htr": "⁊ as apanqi ebengoia d̃ x uista E",
+   "agreement": 0.988,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L35_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "mesi alla fatta e ssi p(er) averso",
+    "fable": "mesi alla fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Continuation of 34.",
+    "fable": "continuation of box 34"
+   },
+   "htr": "mesi alla fotta esse ꝑcidocaeso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "d(i) la a genova mesi due alla fatta",
+    "fable": "di là a gienova mesi due alla fatta"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continuation of 35. The first group is written dla.",
+    "fable": "continuation of box 35"
+   },
+   "htr": "ala agandea mesi dae allorfatta",
+   "agreement": 0.985,
+   "diffs": [
+    {
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L37_d1.jpg",
+     "astra": "genova",
+     "fable": "gienova"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "Da firenze a londra tre fatti(?) alla fatta e ssi p(er) averso",
+    "fable": "Da firenze a londra tre fatti(?) alla fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The first f group appears to read fatti, possibly fatta. No clear mesi before it.",
+    "fable": "the word after 'tre' reads 'fatti' though 'mesi' is expected: apparent scribal slip, not struck out"
+   },
+   "htr": "dorsicimir alondia tici fatii alafotta essi ꝓauerss",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "Da g(enov)a a londra 3 mesi fatta e ssi p(er) averso",
+    "fable": "Da g(ienov)a a londra 3 mesi fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "3 in Arabic figure"
+   },
+   "htr": "das᷑ alondia ⁊ mesi facta essi ꝓauerso",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L39_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "readings": {
+    "astra": "+ Vinegia",
+    "fable": "+ Vinegia"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "section heading, right column"
+   },
+   "htr": "⁊ uinegia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 41,
+   "readings": {
+    "astra": "Da g(enov)a a sibilia d(ì) xx vista e da sibilia",
+    "fable": "Da g(ienov)a a sibilia dì xx vista e da sibilia"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues in 42.",
+    "fable": "continues in box 42; a long stroke before 'xx' is the lead-in of the line below, not a numeral (not lxx)"
+   },
+   "htr": "das᷑ asibilia ꝯ px uista edcisibilia",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L41_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "readings": {
+    "astra": "a g(enov)a d(ì) xxx vista",
+    "fable": "a g(ienov)a dì xxx vista"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continuation of 41.",
+    "fable": "continuation of box 41"
+   },
+   "htr": "asͦ s xxx uista",
+   "agreement": 0.974,
+   "diffs": [
+    {
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L42_d1.jpg",
+     "astra": "g(enov)a",
+     "fable": "g(ienov)a"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "readings": {
+    "astra": "Da v(inegi)a a melano d(ì) x vista e ssi p(er) averso",
+    "fable": "Da v(inegi)a a melano dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "v with superscript a = Vinegia"
+   },
+   "htr": "dau amelano q ꝑ uista esi ꝓaineuso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 44,
+   "readings": {
+    "astra": "Da v(inegi)a a pisa d(ì) xx fatta e ssi p(er) averso",
+    "fable": "Da v(inegi)a a pisa dì xx fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "da u̾ apisa c̃ xx fatta ⁊ssi ꝑ auoiss",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 45,
+   "readings": {
+    "astra": "+ pisa",
+    "fable": "+ Pisa"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "fable": "section heading, left column"
+   },
+   "htr": "et pisoi",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 46,
+   "readings": {
+    "astra": "Da v(inegi)a a luccha(?) d(ì) xx fatta e ssi p(er) averso",
+    "fable": "Da v(inegi)a a lucha dì xx fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Possibly lucha as in 11."
+   },
+   "htr": "dau᷑ aluursa l̃ yx fatta ⁊ssi ꝓcilareso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 47,
+   "readings": {
+    "astra": "Da pisa a perugia d(ì) 8 vista e ssi p(er) averso",
+    "fable": "Da pisa a perugia dì 8 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "gapisa aparnigia q̃ s uista essi pabcreso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 48,
+   "readings": {
+    "astra": "Da v(inegi)a a Roma d(ì) x vista e ssi p(er) averso",
+    "fable": "Da v(inegi)a a roma dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "tall crossed 'a' before Roma"
+   },
+   "htr": "dau᷑ a Roma q̃ ꝑ uista essi paurriss",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 49,
+   "readings": {
+    "astra": "Da pisa a siena(?) d(ì) 3 vista e ssi d(i) la",
+    "fable": "Da pisa a siena dì 3 vista e ssì di là"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The strokes after s could also read ina."
+   },
+   "htr": "dapisa asuma q̃ ⁊ uista ⁊ssi ala",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 50,
+   "readings": {
+    "astra": "Da v(inegi)a a perugia d(ì) x vista e ssi p(er) averso",
+    "fable": "Da v(inegi)a a perugia dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "doruͦ apeunqia d̃ x uista essi ꝓaducreso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 51,
+   "readings": {
+    "astra": "Da v(inegi)a a bologna d(ì) 15 fatta e da bologna",
+    "fable": "Da v(inegi)a a bologna dì 15 fatta e da bologna"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continues in 53.",
+    "fable": "continues in box 53"
+   },
+   "htr": "dau᷑ abelogina q̃ sq fatta edale legnia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 52,
+   "readings": {
+    "astra": "Da pisa a bologna d(ì) 5 vista e ssi d(i) la",
+    "fable": "Da pisa a bologna dì 5 vista e ssì di là"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "a descender from the line above runs into the 5"
+   },
+   "htr": "d apisa abelognia q̃ q uisia issi ala",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 53,
+   "readings": {
+    "astra": "a vinegia d(ì) 5 vista",
+    "fable": "a vinegia dì 5 vista"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Continuation of 51.",
+    "fable": "continuation of box 51"
+   },
+   "htr": "Aomegia ch  uista",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 54,
+   "readings": {
+    "astra": "Da pisa a melano d(ì) x vista e ssi p(er) averso",
+    "fable": "Da pisa a melano dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "⁊ apisa amelano c̃ ꝑ uista yssi panoeso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 55,
+   "readings": {
+    "astra": "Da pisa a Roma d(ì) x vista e ssi p(er) averso",
+    "fable": "Da pisa a roma dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "Topisa astoma chy uistoi ⁊ssa ꝑabcreso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 56,
+   "readings": {
+    "astra": "Da v(inegi)a a parigi e bruggia mesi due a",
+    "fable": "Da v(inegi)a a parigi e bruggia mesi due a"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Alla is split between 56 and 57.",
+    "fable": "word split a|lla, continues in box 57; both 'a' are the tall crossed variant"
+   },
+   "htr": "dauo A panigi ebengoia mesi dici a",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 57,
+   "readings": {
+    "astra": "lla fatta e ssi p(er) averso",
+    "fable": "lla fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Completes a in 56. No further writing in 58.",
+    "fable": "continuation of box 56"
+   },
+   "htr": "lai fatta esss ꝑaiecriso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 58,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "No text / bleed-through to the right of 57.",
+    "fable": "no text: speck/blank paper after box 57 (fragment)"
+   },
+   "htr": "1",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 59,
+   "readings": {
+    "astra": "Da pisa a monpolieri(?) e vignone me",
+    "fable": "Da pisa a monpolieri e vignone me"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Mesi is split between 59 and 61. No distinct a before vignone.",
+    "fable": "word split me|si, continues in box 61"
+   },
+   "htr": "Tapisa amonpolicuui e uignione me",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 60,
+   "readings": {
+    "astra": "Da v(inegi)a a barzalona mesi due fatta e ssi p(er) averso",
+    "fable": "Da v(inegi)a a barzalona mesi due fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "dou᷑ aibcnalona mosi aie feuta issi ꝓaueiso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 61,
+   "readings": {
+    "astra": "si uno fatta e ssi p(er) averso",
+    "fable": "si uno fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Completes me in 59.",
+    "fable": "continuation of box 59"
+   },
+   "htr": "si uno feitto ꝯssi ꝑgineuso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 62,
+   "readings": {
+    "astra": "Da v(inegi)a a londra mesi tre fatta e ssi p(er) averso",
+    "fable": "Da v(inegi)a a londra mesi tre fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "daiu᷑ alondrs mesi tre facta issi ꝑainoeso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 63,
+   "readings": {
+    "astra": "Da pisa a napoli e ghaeta d(ì) x",
+    "fable": "Da pisa a napoli e ghaeta dì x"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The terminal stroke of x extends into 64. Entry continues in 66.",
+    "fable": "continues in box 66; tall crossed 'a' before napoli"
+   },
+   "htr": "⁊ apisa ⁊ napol e chaete ̃ .x",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 64,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Only the long terminal stroke of x in 63, no separate character.",
+    "fable": "no text: only the long tail of the x of box 63 (fragment)"
+   },
+   "htr": "ate",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 65,
+   "readings": {
+    "astra": "Da v(inegi)a ghaeta e napoli d(ì) 15 vista e ssi p(er) averso",
+    "fable": "Da v(inegi)a ghaeta e napoli dì 15 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "No separate a visible before ghaeta.",
+    "fable": "no separate 'a' visible before ghaeta (possibly fused into its looped g); 'e' is a 2-shaped Tironian sign"
+   },
+   "htr": "dau chacita ⁊ napoh d̃ is uasta issi ꝓaueeso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 66,
+   "readings": {
+    "astra": "vista e ssi p(er) averso",
+    "fable": "vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "Continuation of 63.",
+    "fable": "continuation of box 63"
+   },
+   "htr": "uista essi ꝓainerso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 67,
+   "readings": {
+    "astra": "Da v(inegi)a a vignone mesi due fatta e ssi p(er) averso",
+    "fable": "Da v(inegi)a a vignone mesi due fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The a and v are joined."
+   },
+   "htr": "dau᷑ ainguione mirsi are fatto issi ꝓcmerss",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 68,
+   "readings": {
+    "astra": "Da pisa a parigi e bruggia mesi due",
+    "fable": "Da pisa a parigi e bruggia mesi due"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Continues in 70.",
+    "fable": "continues in box 70"
+   },
+   "htr": "Tapisa apanigi e beuggia mesi die",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 69,
+   "readings": {
+    "astra": "Da v(inegi)a a monpolieri(?) mesi due fatta e ssi p(er) averso",
+    "fable": "Da v(inegi)a a monpolieri mesi due fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "tall crossed 'a' before monpolieri"
+   },
+   "htr": "uor u a monpolicrii mesi anr. ftitta issi ꝓcibruso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 70,
+   "readings": {
+    "astra": "fatta e ssi p(er) averso",
+    "fable": "a(?) fatta e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Continuation of 68.",
+    "fable": "continuation of box 68; first glyph is a bowl fused to the f: 'a fatta' or 'ffatta'"
+   },
+   "htr": "cfeitta essi ꝓciuerso",
+   "agreement": 0.952,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "a(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/055/L70_d1.jpg",
+     "astra": "",
+     "fable": "a(?)"
+    }
+   ]
+  },
+  {
+   "n": 71,
+   "readings": {
+    "astra": "+ Napoli",
+    "fable": "+ Napoli"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.95
+   },
+   "notes": {
+    "fable": "section heading, right column"
+   },
+   "htr": "⁊ Napoli",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 72,
+   "readings": {
+    "astra": "Da pisa a barzalona d(ì) xxx vista e ssi d(i) la",
+    "fable": "Da pisa a barzalona dì xxx vista e ssì di là"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "three x"
+   },
+   "htr": "Tapisa abanalona q eor uista issi dla",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 73,
+   "readings": {
+    "astra": "Da napoli a palermo d(ì) x vista e ssi p(er) averso",
+    "fable": "Da napoli a palermo dì x vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "dainapol, apalermo q̃ ꝑ uista ossi ꝑomorso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 74,
+   "readings": {
+    "astra": "Da pisa a londra mesi tre alla fatta e ssi d(i) la",
+    "fable": "Da pisa a londra mesi tre alla fatta e ssì di là"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "d oipise alondia mesi tre allorfatto ⁊ssi ala",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 75,
+   "readings": {
+    "astra": "Da napoli a Roma d(ì) 8 vista e ssi p(er) averso",
+    "fable": "Da napoli a roma dì 8 vista e ssì p(er) averso"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "danapoli aboma d s uista ossi ꝓalerso",
+   "agreement": 1.0,
+   "diffs": []
+  }
+ ]
+}

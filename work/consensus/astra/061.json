@@ -1,0 +1,703 @@
+{
+  "page": "061",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "30",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Folio number in the upper right curl. The first figure has the lower bend of 3."
+    },
+    {
+      "n": 2,
+      "text": "+ p(r)esso(?) richordo d(i) soldamento duna ghalea",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "q(ue)sto(?)",
+            "p(re)sso"
+          ],
+          "chosen": "p(r)esso(?)",
+          "why": "The long left return crosses p as in 35. A short vowel stroke follows it. The next two shafts both descend like ss in Dassi (3), quite unlike st in questo (35). The small e is less distinct than the ss."
+        }
+      ],
+      "flag": "The separate crossed stroke is close to the entry I below. Its value here is less certain. Ap(r)esso is possible."
+    },
+    {
+      "n": 3,
+      "text": "Dassi al chomito d(i) salaro ff dod(ic)i il mese no(n) si vuole passare ff 12",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The small upturn on the first d gives o. The second d runs into a very compressed ending with a long final i. The separate 1 and flat-footed 2 confirm twelve."
+    },
+    {
+      "n": 4,
+      "text": "ff 9",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Amount for 5. The 9 has a closed head and a long unbarred tail."
+    },
+    {
+      "n": 5,
+      "text": "Il sotto chomito ff nove il mese",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Amount in 4."
+    },
+    {
+      "n": 6,
+      "text": "Il uomo d(i) chonsiglio sechondo che glie da f 8 i(n) 10 il mese f 10",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Luomo(?)",
+            "Il uomo"
+          ],
+          "chosen": "Il uomo",
+          "why": "The crossed I at the left edge matches 5 and 8. The next stroke is a tall l, then two low strokes of u before the first o."
+        },
+        {
+          "options": [
+            "che glie(?)",
+            "cholui"
+          ],
+          "chosen": "che glie",
+          "why": "Between h and l are a short e and a second, low suspended bowl with a flat top like g in famiglio (10) and gli (35). After l the last stroke runs out horizontally as e. A final i would drop."
+        },
+        {
+          "options": [
+            "f",
+            "fi"
+          ],
+          "chosen": "f",
+          "why": "Before 8 the full line shows one loop and a crossbar turning straight down at the right. There is no independent i."
+        },
+        {
+          "options": [
+            "f",
+            "fi"
+          ],
+          "chosen": "f",
+          "why": "The sign before 10 repeats the hooked bar at 8. Compare the extra little head on the second shaft directly above at 9."
+        }
+      ],
+      "flag": "The range has one short minim under a wavy bar. The right column repeats its upper limit."
+    },
+    {
+      "n": 7,
+      "text": "",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No text. Part of the leader from 8 to 9."
+    },
+    {
+      "n": 8,
+      "text": "Illo scrivano ff otto il mese",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "After the marginal I there are two tall adjacent loops before the small open o. Amount in 9."
+    },
+    {
+      "n": 9,
+      "text": "f 8",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Amount for 8. One looped f with a detached speck on the right, then two stacked loops."
+    },
+    {
+      "n": 10,
+      "text": "Il sotto scrivano vuole ess(er)e buono famiglio intendente ff sei ff 6",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The low run after fa ends at a suspended g and a high l, then io. The 6 at right has an open top."
+    },
+    {
+      "n": 11,
+      "text": "ff 7",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Amount for 12."
+    },
+    {
+      "n": 12,
+      "text": "Il barbiere ff sette vuole ess(er)e intendente",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Amount in 11. The return under the two s shafts recurs in ess(er)e in 10."
+    },
+    {
+      "n": 13,
+      "text": "Il remolaro(?) ff otto il mese",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "The tall initial resembles r of remo (33). After l the bowl and two short waves resemble the end of salaro in 3, though the second wave could be i in remolaio. Amount in 14."
+    },
+    {
+      "n": 14,
+      "text": "f 8",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            "fi"
+          ],
+          "chosen": "f",
+          "why": "The bend after the single loop is the end of the bar. It has no second head like the one above in 11."
+        }
+      ],
+      "flag": "Amount for 13."
+    },
+    {
+      "n": 15,
+      "text": "Il maestro dascia ff sette il mese",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The d runs into a. Amount in 16."
+    },
+    {
+      "n": 16,
+      "text": "f 7",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            "fi"
+          ],
+          "chosen": "f",
+          "why": "The hook turns down from the shared ink of the bar as in 14. Only one shaft rises above it."
+        }
+      ],
+      "flag": "Amount for 15."
+    },
+    {
+      "n": 17,
+      "text": "Il malischalcho(?) [del: ff sette] f cinque il mese",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            "fi"
+          ],
+          "chosen": "f",
+          "why": "The supplied crop falls on il mese. Farther left, between the cancellation and cinque, one high loop has a bar ending in a low right hook like 16."
+        }
+      ],
+      "flag": "Three low strokes and a bowl precede a faint high stroke and i. The possible l is weak, but the opening differs from the round s of 20. Under the cancellation the two currency heads, tall s and paired t survive. The replacement agrees with 18."
+    },
+    {
+      "n": 18,
+      "text": "ff 5",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Corrected amount for 17. The head of 5 opens right and its tail flicks left."
+    },
+    {
+      "n": 19,
+      "text": "",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No text. Leader from 20 to 21."
+    },
+    {
+      "n": 20,
+      "text": "Il sotto sinischalcho ff q(u)atro il mese",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Round crossed s before the four low strokes and long s. Compare both occurrences in 36. A faint return runs under q and a follows immediately. Amount in 21."
+    },
+    {
+      "n": 21,
+      "text": "ff 4",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Amount for 20. The closed head has the projecting right bar of 4."
+    },
+    {
+      "n": 22,
+      "text": "Il chuocho f due e mezzo il mese",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            "fi"
+          ],
+          "chosen": "f",
+          "why": "The single loop has a hooked bar which runs up into d of due. There is no separate minim between them."
+        }
+      ],
+      "flag": "The horizontal stroke crosses the round e before mezzo. The two z loops drop below the line. Amount in 25."
+    },
+    {
+      "n": 23,
+      "text": "",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No text. Leader from 22 to 25."
+    },
+    {
+      "n": 24,
+      "text": "",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No text. A further segment of the leader from 22 to 25."
+    },
+    {
+      "n": 25,
+      "text": "f 2 1/2",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            "fi"
+          ],
+          "chosen": "f",
+          "why": "The single upright and downturned bar match 22. The signs in 21 and 28 have an additional head."
+        }
+      ],
+      "flag": "Amount for 22. Flat 2 followed by short upper and lower strokes across a fraction bar, matching due e mezzo."
+    },
+    {
+      "n": 26,
+      "text": "Il chalafato ff sette il mese",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The right column is split between 28 and 29."
+    },
+    {
+      "n": 27,
+      "text": "",
+      "conf": 1,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No text. Leader from 26 to 28–29."
+    },
+    {
+      "n": 28,
+      "text": "ff",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The two looped shafts are the currency sign for 26. The figure is in 29."
+    },
+    {
+      "n": 29,
+      "text": "7",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Figure for 26 after the sign in 28."
+    },
+    {
+      "n": 30,
+      "text": "I chonpagnioni usi e buoni ff cinque in ff sei il mese",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chompagnonj",
+            "chonpagnoni"
+          ],
+          "chosen": "chonpagnioni",
+          "why": "There are two low legs from the open o to p. After the looped g I count three before o, as in the second occurrence in 38. The last long stroke is final i."
+        },
+        {
+          "options": [
+            "ff",
+            "fi"
+          ],
+          "chosen": "ff",
+          "why": "The second downstroke starts at a small raised head on the right, like the first sign in this line. Its foot continues up to the s of sei."
+        }
+      ],
+      "flag": "The wage is a range. Both amounts are in the text."
+    },
+    {
+      "n": 31,
+      "text": "I proderi(?) e portolari(?) f cinque il mese",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "portolerj(?) f",
+            "portolatti(?) fi"
+          ],
+          "chosen": "portolari(?) f",
+          "why": "After l comes a bowl with its own right leg, then the short fork seen before final i in the first title. The dotted descending i is clear. No t bar like the one in porto. The currency sign has a single head and hooked bar."
+        }
+      ],
+      "flag": "After d in the first title there is a short open stroke, a fork and a long i. Both readers give prodieri, but an i before e is hard to separate from d. Amount in 32."
+    },
+    {
+      "n": 32,
+      "text": "f 5",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            "fi"
+          ],
+          "chosen": "f",
+          "why": "One head, with the right end of its bar curving down as in 31. The 5 beside it has the same open head as 18."
+        }
+      ],
+      "flag": "Amount for 31."
+    },
+    {
+      "n": 33,
+      "text": "I marinai da remo da ff tre in ff q(u)atro il mese",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ff",
+            "fi"
+          ],
+          "chosen": "ff",
+          "why": "After da the second shaft has a small thick head above the bar and its own foot. The same head is more open before q(u)atro."
+        }
+      ],
+      "flag": "The large crossed r in remo recurs in 35. The second amount has a crossed q followed directly by a."
+    },
+    {
+      "n": 34,
+      "text": "Ragiona che sieno in tutto tra chonpagnioni e uficiali detti d(i) sopra 60 e",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Ragiona",
+            "Ragionasi(?)"
+          ],
+          "chosen": "Ragiona",
+          "why": "After the last bowl and leg of a there is only a thinning wavy exit. There is no s shaft or falling i. Compare the end of sopra in this line."
+        },
+        {
+          "options": [
+            "chompagnonj ed oficialj(?)",
+            "chonpagnoni e ofiziali"
+          ],
+          "chosen": "chonpagnioni e uficiali",
+          "why": "Two legs precede p and three separate g from o. The 2-shaped e leads to a tall loop over a small right bowl like u in uno (42). The f is followed by three low strokes for ici. Here and in 35 the strokes stay above the line, unlike z in mezzo (22)."
+        }
+      ],
+      "flag": "The tall open 6 and the small round 0 agree with the reckoning completed in 37."
+    },
+    {
+      "n": 35,
+      "text": "marinai 166 da remo / questo diciamo p(er)che gli uficiali d(i) sopra entrano",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "[...] uficialj(?)",
+            "no(?) li ufiziali(?)"
+          ],
+          "chosen": "gli uficiali",
+          "why": "The short stroke returning from h supplies e. Then a low round g with a flat extension to l repeats the join in 6. Three low strokes between l and f allow i and u. The following ici matches 34. There is no separate negative."
+        }
+      ],
+      "flag": "The two open-topped 6s follow a straight 1. The virgule after remo is visible."
+    },
+    {
+      "n": 36,
+      "text": "tutti in questo numero / e ppiu sinischalcho e sotto sinischalcho chuocho e ghua(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "j(?)",
+            ""
+          ],
+          "chosen": "",
+          "why": "The last long downstroke completes the continuous group of three strokes for iu. A clear gap follows before s. This is the characteristic final fall of piu."
+        },
+        {
+          "options": [
+            "",
+            "e"
+          ],
+          "chosen": "",
+          "why": "Between the open o of the second sinischalcho and the first ch of chuocho there is blank paper. Compare the distinct 2-shaped e before sotto."
+        },
+        {
+          "options": [
+            "ocha(?)",
+            "bochia(?)"
+          ],
+          "chosen": "ghua(?)",
+          "why": "After the barred e a small closed bowl hangs from the link into a looped h with a long left return, as in ghalea (2). Two short strokes and an open a follow. With 37 this suggests ghuattero."
+        }
+      ],
+      "flag": "Both readers have piu. The enlargement shows two descenders at the start, the first lighter, the second with the p bowl. The last word continues in 37 without a written hyphen."
+    },
+    {
+      "n": 37,
+      "text": "ttero(?) si ch(e) in tutto sono huomini 230 sanza il padrone",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "tt[...] sench[...]",
+            "tti[...]eo(?) si ch(e)"
+          ],
+          "chosen": "ttero(?) si ch(e)",
+          "why": "Two pale uprights share a bar. The darker ink has a detached short stroke, a low ripple ending in an r-like hook and a round o. Read with ghua in 36, possibly ttiero. Then long s, a minim, the lead into looped h and a short raised dash support si ch(e)."
+        }
+      ],
+      "flag": "The sum 60 + 166 + 4 = 230 supports four additional people, with the padrone excluded. The 2 has a level foot and the 3 a lower turn."
+    },
+    {
+      "n": 38,
+      "text": "Le spese che si fano a chonpagnioni d(i)(?) chonpagnioni e marinai",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chompagnonj",
+            "chonpagnoni"
+          ],
+          "chosen": "chonpagnioni",
+          "why": "The first occurrence has two short strokes between o and the descending p. Between the returning loop of g and the next o are three distinct legs, the last lower at its exit."
+        },
+        {
+          "options": [
+            "chompagnonj",
+            "chonpagnioni"
+          ],
+          "chosen": "chonpagnioni",
+          "why": "The second group again has n before p, then three short strokes for ni between g and o, with a thin descending final i."
+        }
+      ],
+      "flag": "Both groups are written. The intervening oval has a steep rising stroke, perhaps a d or a modified a. After f the bowl has only three legs before the last o, giving fano."
+    },
+    {
+      "n": 39,
+      "text": "A marinai si da ho(n)gni(?) di oncie xxiiij°(?) d(i) bischotto e non an(n)o avere niun altra chosa",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "hogni",
+            "ho(n)gni"
+          ],
+          "chosen": "ho(n)gni(?)",
+          "why": "A short, detached overbar sits directly over o, well left of g. I provisionally expand it as nasal. The full gni is present too, so a redundant bar as in dogni in the hand atlas is possible."
+        },
+        {
+          "options": [
+            "niun altra",
+            "niun'altra"
+          ],
+          "chosen": "niun altra",
+          "why": "The high initial n, short i and tall looped u lead into n and the bowl of a. There is no raised mark at the join. I separate the words without adding punctuation."
+        }
+      ],
+      "flag": "Both readers give once and omit the raised ring. There are four strokes from o to e as in 42. The first Roman cross is heavily reworked. A second crossed form precedes three short units and a long j with a clear ring above it. The full n of non precedes the bar over ano."
+    },
+    {
+      "n": 40,
+      "text": "se none il loro salaro / e dassi loro il bischotto di 2 di in 2 di e dallo loro lo scrivano",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Each of the three isolated d signs has a trailing downstroke. The two flat-footed 2s flank the looped in."
+    },
+    {
+      "n": 41,
+      "text": "A chonpagnioni si da tre volte la settimana charne frescha e dassene",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chompagnonj",
+            "chonpagnoni"
+          ],
+          "chosen": "chonpagnioni",
+          "why": "Two strokes follow the first o before p, then three follow the full g before o. The retraced last stroke drops below the line and has a high tick. Compare 38."
+        }
+      ],
+      "flag": "The darkened final i meets the upper loop of uno in 42."
+    },
+    {
+      "n": 42,
+      "text": "oncie sei p(er) uno d(i) frescha e oncie tre d(i) salata",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give once twice. Both forms have four strokes between o and the tongued e. The second also has an oblique i tick. The tall u after p(er) meets the descender from 41, then come n and round o."
+    },
+    {
+      "n": 43,
+      "text": "Glialtri di si da formaggio o ttonina(?) / o / sardelle",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ttonna(?)",
+            "ttonnina /"
+          ],
+          "chosen": "ttonina(?) /",
+          "why": "Two crossed uprights and a round o precede what look like five low legs before the final a, enough for n-i-n. The middle joins are close. A sloping stroke separates the word from o."
+        },
+        {
+          "options": [
+            "",
+            "/"
+          ],
+          "chosen": "/",
+          "why": "A second distinct sloping stroke stands between o and the long s of sardelle. R1 also retains it in the joined group /o/."
+        }
+      ],
+      "flag": "Both readers elide the i of Gli. The 6-shaped G is followed by a tall loop and a short minim before the bowl of a. The two virgules also occur in 47."
+    },
+    {
+      "n": 44,
+      "text": "E hogni di si da loro la mattina civaie(?) chotte in ischodelle q(u)ando",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "cibaie(?)",
+            "erbaie(?)"
+          ],
+          "chosen": "civaie(?)",
+          "why": "Two low strokes can give ci before the tall loop with a small right bowl, very like medial v in scrivano (10). The a, dotted i and tongued e are distinct. The bowl also permits b, but there is little room for er."
+        }
+      ],
+      "flag": "The thin line over gni touches the descending i of Glialtri above. At the end a barred q leads directly to a."
+    },
+    {
+      "n": 45,
+      "text": "non si da charne ferscha",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ferscha",
+            "frescha"
+          ],
+          "chosen": "ferscha",
+          "why": "The open e touches the bar of f and the little r hook joins long s. In frescha in 41 the hook comes first and the open e lies next to s."
+        }
+      ],
+      "flag": "Indented continuation of 44."
+    },
+    {
+      "n": 46,
+      "text": "Dassi loro mangiare a d(i)sinare(?) e ciena(?) q(u)ando vogliono",
+      "conf": 0.85,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "d(i)sinare(?)",
+            "desinare"
+          ],
+          "chosen": "d(i)sinare(?)",
+          "why": "The round d joins the long s by a nearly straight link, with no distinct e bowl. Compare the d before salaro in 3. The next three close strokes give in."
+        },
+        {
+          "options": [
+            "",
+            "a"
+          ],
+          "chosen": "",
+          "why": "The upstroke of the 2-shaped e runs directly to the short initial strokes of the meal word. There is no bowl and stem like the separate a before d(i)sinare."
+        }
+      ],
+      "flag": "Both readers propose cena. Two low strokes before the small closed vowel suggest ci. The vowel is very round and the group also resembles nona."
+    },
+    {
+      "n": 47,
+      "text": "E sciolvere(?) / o / merenda q(u)al vogliono d(i) queste due chosa luna e dassi loro",
+      "conf": 0.91,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "E sciolvere(?)",
+            "Asciolvere(?) /"
+          ],
+          "chosen": "E sciolvere(?) /",
+          "why": "The first letter has the round crossed body and lower curve of E in 44 with an extra loop on the left. The A in 41 has two crossing arcs. After long s are two small strokes before o, then high l. The first virgule follows the terminal e."
+        },
+        {
+          "options": [
+            "",
+            "/"
+          ],
+          "chosen": "/",
+          "why": "A second oblique stroke follows o before the low m, as in 43. The difference between the two full readings here is spacing."
+        },
+        {
+          "options": [
+            "chosa",
+            "chose"
+          ],
+          "chosen": "chosa",
+          "why": "After long s the small bowl has a right leg ending low, like chosa in 39 and the final a in luna just after it. Compare the higher tongue of e in due."
+        }
+      ],
+      "flag": "The crossed q runs straight into al. The bare round d before queste lacks the falling tail of the day signs in 40. Continued in 48."
+    },
+    {
+      "n": 48,
+      "text": "la mattina il vino pretto a chi l vuole",
+      "conf": 0.96,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continuation of 47. Two short uprights share the bar in pretto. The tall l is joined to the low v of vuole."
+    }
+  ],
+  "hand_notes": "The marginal crossed I stands alone before the plurals in 30, 31 and 33. A further high loop gives Il in 5 and 6, two such loops give Illo in 8. The florin sign has two forms side by side in the wage column. In 14 and 16 the crossbar turns down at its right end. In 11 and 18 a second small loop rises above it on a separate shaft. Compare the low hanging g with a flat link to l in 6, 10 and 35 with the full lower loop before ni in chonpagnioni. In 36 the closed bowl leading to a high loop and sweeping descender resembles gh in ghalea (2). The tall loop with a small lower bowl can serve for u, v or b, as in uno, scrivano and barbiere. In 39 and 42 oncie has two pairs of short strokes after o, with an i tick on the second occurrence in 42.",
+  "page_note": "Folio 30. The heading and monthly wages occupy 2–33. The broken leaders run to a column of figures. Boxes 7, 19, 23, 24 and 27 contain only parts of these leaders. Amounts are left in their numbered boxes, including the split sign and figure in 28–29. The reckoning in 34–37 gives 60 + 166 + 4 = 230, excluding the padrone. The provisions start in 38. The two parts of the probable ghuattero in 36–37 remain on their respective lines. I use f for the single loop including the hooked-bar form, ff for two headed shafts, and supply no i in either sign. I use i for a long final vowel in words and j for the final Roman unit, retaining the raised ring as °. I print the tailed di ligature as di and supply d(i) for bare d used for di. A crossed q before a is q(u)a. I keep elisions without editorial apostrophes, write both forms of the conjunction as e and space the paired virgules as / o /. Each decision corresponds to one crop in sheet order, with R1 first and R2 second. Empty choices indicate no separate token."
+}

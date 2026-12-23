@@ -1,0 +1,684 @@
+{
+  "page": "054",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Seghue fiere de paesi",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di",
+            "de"
+          ],
+          "chosen": "de",
+          "why": "The d is followed by a separate open e with a short tongue, as in de on 3. The descending i of di is absent."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "A monpolieri sono tre fiere che vi giettono(?) grande charestia e simile avignione",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "Both readers give gittono. Between the looped g and the shared tt bar I see an i followed by another small hooked group, as on 11 and 18. The shorter spelling is clear on 6. The last i of monpolieri meets ll on 3."
+    },
+    {
+      "n": 3,
+      "text": "La fiera de lla pentichosta q(u)esta e lla migliore e dura 8 di innanzi e di 8 poi",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "della",
+            "de lla"
+          ],
+          "chosen": "de lla",
+          "why": "There is a pen break after the tongue of e. Both tall l loops belong to the group joined to pentichosta."
+        },
+        {
+          "options": [
+            "ellamghore(?)",
+            "e lla mighore(?)"
+          ],
+          "chosen": "e lla migliore",
+          "why": "The a stem is followed by four short strokes for mi. The low g loop leads up to l and a short i, just as on 8 and in meglio in HAND §2.9. The h of pentichosta returns below the line."
+        }
+      ],
+      "flag": "Both readers give inanzi. The J-shaped i is followed by an n with a long return and a second two-stroke n before a, repeated on 7. Both quantities are double-loop 8s."
+    },
+    {
+      "n": 4,
+      "text": "La fiera di nostra don(n)a di settenbre e dura 8 di",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "settenbre",
+            "settembre"
+          ],
+          "chosen": "settenbre",
+          "why": "After the two crossed t stems, the hooked e and its right stroke leave two minims before the tall b. The same en occurs in pentichosta."
+        }
+      ],
+      "flag": "The initial L sits just left of the box, aligned with the two other La entries."
+    },
+    {
+      "n": 5,
+      "text": "La fiera do(n)gni santi a di p(rim)o di novenbre",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dongni",
+            "dog(n)i(?)"
+          ],
+          "chosen": "do(n)gni",
+          "why": "The do ligature abuts g. All three strokes of ni follow g, so I take the bar to supply n before g, as in the full ongni on 13."
+        },
+        {
+          "options": [
+            "novenbre",
+            "novembre"
+          ],
+          "chosen": "novenbre",
+          "why": "The zoom catches the final flourish. In the full line the low v is followed by hooked e and two legs before the looped b, as on 4."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Queste fiere vi gittono grande charestia chomincia la charestia 15 di",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The g of grande is retraced. The strokes after cho divide as mi, n, ci before the final a, repeated on 11 and 14. The 15 runs on to 7."
+    },
+    {
+      "n": 7,
+      "text": "innanzi e dura 8 di poi",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [],
+      "flag": "Both readers give inanzi. There is a second pair of minims between the returning n and a, as on 3. This continues 6."
+    },
+    {
+      "n": 8,
+      "text": "Gittavi larghezza p(er) parigi p(er) q(u)elli vi portano li pan(n)i che vi vogliono",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "voghono",
+            "voglono(?)"
+          ],
+          "chosen": "vogliono",
+          "why": "The hanging oval joins a looped l which stops on the line, then a short minim precedes o. Compare the glio of 3 and vagliono in HAND §2.9. The h of larghezza has a lower tail."
+        }
+      ],
+      "flag": "The sentence continues on 9."
+    },
+    {
+      "n": 9,
+      "text": "Rimettere li loro danari di pan(n)i venduti",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continuation of 8. The descending i of parigi above meets the d of di."
+    },
+    {
+      "n": 10,
+      "text": "A parigi sono due fiere q(u)ella dellanditta ch(e) e p(er) san giovan(n)i di gugnio(?)",
+      "conf": 0.88,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "dellanditto(?)",
+            "dellanditta(?)"
+          ],
+          "chosen": "dellanditta",
+          "why": "After the shared tt bar the bowl has a separate right stem and a low trailing stroke, like the a of q(u)ella. Compare the plain o of tutto below."
+        }
+      ],
+      "flag": "Both readers start the month with giu. I can distinguish only two minims between the g loops, as in the u of tutto on 11. The tick near the end supports -gnio. A compressed giu remains possible here and on 11 and 18."
+    },
+    {
+      "n": 11,
+      "text": "chomincia a mezzo gugnio(?) e dura tutto il mese e giettavi(?) charestia",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "di",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "A single bowl with a tall, straight right stem runs directly into the three legs of m. There is no upper loop and return as in di on 10."
+        },
+        {
+          "options": [
+            "giugnio",
+            "giugno"
+          ],
+          "chosen": "gugnio(?)",
+          "why": "Two low strokes separate the g loops, then three strokes for ni precede o. The latter agree with R1. The first group looks like u alone in all three instances of the month."
+        }
+      ],
+      "flag": "Both give gittavi. There is a short downstroke and a further two-part movement before tt, longer than the i alone on 6 and 8. See 2 and 18. The flourish reaches 12 and the sentence resumes on 13."
+    },
+    {
+      "n": 12,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No separate text. Only the tip of the final a flourish of charestia on 11."
+    },
+    {
+      "n": 13,
+      "text": "p(er) ongni parte",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Continuation of 11. Two distinct minims stand between o and the descender of g."
+    },
+    {
+      "n": 14,
+      "text": "L altra fiera si chomincia p(er) santo andrea ch(e) e aluscita(?) di novenbre",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "L'altra",
+            "L altra"
+          ],
+          "chosen": "L altra",
+          "why": "The capital L has a long level foot ending just short of altra. There is a small gap and no apostrophe."
+        },
+        {
+          "options": [
+            "alusita",
+            "a lusita(?)"
+          ],
+          "chosen": "aluscita(?)",
+          "why": "The a runs straight up into l. After long s I see a short hooked stroke and a second minim before crossed t, like ci in chomincia. A single broad i is possible."
+        },
+        {
+          "options": [
+            "novenbre(?)",
+            "novembre"
+          ],
+          "chosen": "novenbre",
+          "why": "The high entry stroke and low bowl form v. After the following e there are two short legs before b, matching the ending on 5."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "e dura la charestia fino allo natale",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 16,
+      "text": "Q(u)este due fiere vi fan(n)o grande charestia",
+      "conf": 0.98,
+      "status": "agreed",
+      "decisions": []
+    },
+    {
+      "n": 17,
+      "text": "Sonvi due altre fiere Non fan(n)o virtu(?) que danari",
+      "conf": 0.82,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "noveta(?)",
+            "vareta(?)"
+          ],
+          "chosen": "virtu(?)",
+          "why": "The arched lead-in ends in the small bowl of v as in vi above. A minim and the forked r of danari precede crossed t. The last two legs lack the bowl of a and resemble u in tutto."
+        }
+      ],
+      "flag": "After the uncrossed q are two minims and an e with a long horizontal tongue. I retain que without supplying a further letter."
+    },
+    {
+      "n": 18,
+      "text": "A bruggia e una ffiera di marzo e giettavi(?) grande charestia / e al gugnio(?)",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "brugga",
+            "bruggia"
+          ],
+          "chosen": "bruggia",
+          "why": "After the two descending g loops a separate short hump leads into a with its own stem and trailing stroke. This is the i missing from brugga."
+        }
+      ],
+      "flag": "Two shafts share the bar of ffiera. Both readers give gittavi and giugnio. I see the longer group before tt as on 11 and only two strokes between the g loops in the month as on 10. Continues on 19."
+    },
+    {
+      "n": 19,
+      "text": "e al dicenbre p(er) spacciamento di navi //.",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "dicenbre",
+            "dicembre"
+          ],
+          "chosen": "dicenbre",
+          "why": "The hooked e has the same two following minims before b as on 4. Compare en before t in spacciamento on this line."
+        },
+        {
+          "options": [
+            "natale //",
+            "navi(?)"
+          ],
+          "chosen": "navi //.",
+          "why": "The stem of a runs into a high loop with a small lower bowl, the v of giovan(n)i. A ticked falling i and two oblique strokes with a point close the entry. There is no crossed t."
+        }
+      ],
+      "flag": "After sp and the a stem there are three short strokes, the last dotted, matching -acci- in spacciati in HAND §2.7."
+    },
+    {
+      "n": 20,
+      "text": "",
+      "conf": 0.97,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Three isolated ink traces at the outer edge of the blank area. No legible text."
+    },
+    {
+      "n": 21,
+      "text": "Pregi d(i) drappi br[...](?) d(i) firenze an(n)o 1454(?)",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Pregi",
+            "Prezi(?)"
+          ],
+          "chosen": "Pregi",
+          "why": "A small closed head sits over the looped descender before the long i. The z of firenze has an open top and a broad triangular return."
+        },
+        {
+          "options": [
+            "br[...](?)",
+            "[...]"
+          ],
+          "chosen": "br[...](?)",
+          "why": "The high crossed shaft curls into a small bowl on the line. A low fork follows, suggesting br. The stroke also resembles the R form of rasi below and I cannot expand it securely."
+        },
+        {
+          "options": [
+            "—",
+            ""
+          ],
+          "chosen": "",
+          "why": "The horizontal stroke starts in the upper turn of the final e of firenze. It is continuous with that letter, like the exit from the group after drappi."
+        },
+        {
+          "options": [
+            "1434",
+            "1454(?)"
+          ],
+          "chosen": "1454(?)",
+          "why": "The second and last figures share the same paired loops. The third begins high on the right and curves left like 5 on 23 and 24, lacking the broad upper hook of 3 in 13. Its small returning foot leaves 1434 possible."
+        }
+      ],
+      "flag": "Heading under a horizontal rule. The pen work and the paired loops of 4 differ from the figures in the rows below. The year is less secure than the prices."
+    },
+    {
+      "n": 22,
+      "text": "Zetani rasi chermisi(?) lb a d(anar)i f 13 al tenpo duno an(n)o f 14 1/2",
+      "conf": 0.89,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "The hooked e turns down on its right, then two low legs lead up to the p descender. Compare the en of pentichosta and the clearer repetition on 27."
+        }
+      ],
+      "flag": "Both prices are in this box. The 3 of 13 has a second bend and a low foot. The looped digit of 14 has a bar to the right. Two short strokes straddle the fraction bar. The h of the colour has a clear lower sweep, but the medial strokes and s are faint."
+    },
+    {
+      "n": 23,
+      "text": "Zetani rasi neri lb a d(anar)i f 5 al tenpo",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "The right stroke of e sits high. The next two descend together before the long p, repeating 22."
+        }
+      ],
+      "flag": "The open top and falling tail of 5 recur in the credit price on 24."
+    },
+    {
+      "n": 24,
+      "text": "f 5 1/2",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Credit price for 23. The two short strokes across the bar match the half on 22."
+    },
+    {
+      "n": 25,
+      "text": "Zetani rasi alessandrini lb a d(anar)i f 6 1/2 al tenpo",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "After t the open e has a short return, then two closely joined minims lead to p. This agrees with 23."
+        }
+      ],
+      "flag": "Two tall s shafts follow the one l and low e, as on 31. The i descending from neri above touches the first shaft. The cash price has a long arc over the bowl of 6 and the half sign. Credit price on 26."
+    },
+    {
+      "n": 26,
+      "text": "f 7",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            ""
+          ],
+          "chosen": "f",
+          "why": "The line image shows a florin sign just left of the angular 7 on the same row. The narrow box clips it and no other box contains it."
+        }
+      ],
+      "flag": "Credit price for 25. The horizontal stroke after 7 is a leader."
+    },
+    {
+      "n": 27,
+      "text": "Vellutato piano cremisi(?) bra a d(anar)i f 3 al tenpo",
+      "conf": 0.87,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "v(er)migli(?) bra",
+            "cremisi(?) bra(ccia)"
+          ],
+          "chosen": "cremisi(?) bra",
+          "why": "The low opening leads to an open e. The final tall unbarred s and descending i support cremisi, with no separate g bowl and l. The initial strokes are crowded. The barred unit has the same three letters as on 31."
+        },
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "A small break separates the left hook of e from its short dipping tongue. Two full legs then precede the straight p."
+        }
+      ],
+      "flag": "The cash 3 has two bends and a foot. The credit price reads f 3 1/3 in boxes 29, 28 and 30 in that order."
+    },
+    {
+      "n": 28,
+      "text": "1",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Numerator above the fraction bar in the credit price for 27. The whole figure is in 29 and the denominator in 30."
+    },
+    {
+      "n": 29,
+      "text": "f 3",
+      "conf": 0.99,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            ""
+          ],
+          "chosen": "f",
+          "why": "An unboxed florin sign stands immediately left of the stepped 3, aligned with the signs above and below. It belongs with the whole figure."
+        }
+      ],
+      "flag": "Whole part of the credit price for 27, followed by the fraction in 28 and 30."
+    },
+    {
+      "n": 30,
+      "text": "3",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Denominator of 1/3 for 27. Both bends and the foot reproduce the larger 3 in 29."
+    },
+    {
+      "n": 31,
+      "text": "Vellutato piano alessandrino bra a d(anar)i f 1 3/4 al tenpo",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bra",
+            "bra(ccia)"
+          ],
+          "chosen": "bra",
+          "why": "The bar crosses the upper b loop. The short r and terminal bowl with a right stem give the written unit bra, also clear on 40."
+        },
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "A short shoulder completes the hooked e. The two darker downstrokes before the long p match 22 and 23."
+        }
+      ],
+      "flag": "The colour has one l and two separately descending s shafts. The foot of 3 meets the fraction bar above a small crossed 4, as on 40. The credit f and 2 are split between 32 and 33."
+    },
+    {
+      "n": 32,
+      "text": "f",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Florin sign of the credit price for 31. The figure follows in 33."
+    },
+    {
+      "n": 33,
+      "text": "2",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Amount paired with 32. The 2 has one bend and a level foot. The lower 3 starts the fraction on the next row."
+    },
+    {
+      "n": 34,
+      "text": "Vellutato piano nero bra a d(anar)i f 1 1/3 al tenpo",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bra",
+            "bra(ccia)"
+          ],
+          "chosen": "bra",
+          "why": "The long bar crosses b and extends over the short r and a, as on 31. I keep the three written letters."
+        },
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "The e has a high short return followed by two lower legs. The next upright continues into the deep loop of p."
+        }
+      ],
+      "flag": "Under the faint cash fraction bar a stepped figure with a right foot matches the denominator on 30. The credit price is in 35."
+    },
+    {
+      "n": 35,
+      "text": "f 1 3/5",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f",
+            ""
+          ],
+          "chosen": "f",
+          "why": "The wider row shows the unboxed florin sign level with 1 and directly below the sign in 32."
+        },
+        {
+          "options": [
+            "3/5(?)",
+            ""
+          ],
+          "chosen": "3/5",
+          "why": "To the right of 1, the numerator has two steps and a foot like 29. The open curved top and diagonal tail below the bar match 5 on 24. Both figures fall outside the small box."
+        }
+      ],
+      "flag": "Credit price for 34. The fraction bar aligns with 1, below the leader following 2 on 33."
+    },
+    {
+      "n": 36,
+      "text": "f 2",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Credit price for 37, numbered before its left column."
+    },
+    {
+      "n": 37,
+      "text": "Zetani vellutato nero bra a d(anar)i f 1 3/4 al tenpo",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bra",
+            "bra(ccia)"
+          ],
+          "chosen": "bra",
+          "why": "The arch over b spans the low r and final a. This is the same unit sign as on 34."
+        },
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "The light right side of the open e touches two short legs before the descending p. Compare the same sequence on 31."
+        }
+      ],
+      "flag": "The numerator has the stepped head of 3 and the denominator the fork and bar of 4. Credit price on 36."
+    },
+    {
+      "n": 38,
+      "text": "Domaschino Nero bra a d(anar)i f 1 1/2 al tenpo",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bra",
+            "bra(ccia)"
+          ],
+          "chosen": "bra",
+          "why": "The long wavy stroke over b, r and the closed a marks the unit, as on 37 and 40."
+        },
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "After the two parts of e, two low strokes run up into the looped p, as on 34."
+        }
+      ],
+      "flag": "The flourish of Z above touches the initial, whose lower loop and horizontal match D on 40. The tall N differs from the low n of nero on 37. Credit price on 39."
+    },
+    {
+      "n": 39,
+      "text": "f 1 3/4",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "f 1",
+            ""
+          ],
+          "chosen": "f 1",
+          "why": "The wider view places f and a single upright on the line of the fraction bar. Both are unboxed. The hooked 3 and barred 4 match 40."
+        }
+      ],
+      "flag": "Credit price for 38. The narrow box catches only part of the stacked fraction."
+    },
+    {
+      "n": 40,
+      "text": "Domaschino allesandrino bra a d(anar)i f 1 3/4 al tenpo",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "bra",
+            "bra(ccia)"
+          ],
+          "chosen": "bra",
+          "why": "The barred looped b is followed by a low r and a distinct bowl with a right stroke. These are the clearest written letters of the unit."
+        },
+        {
+          "options": [
+            "tenpo",
+            "tempo"
+          ],
+          "chosen": "tenpo",
+          "why": "The hook of e crowds t. Its return and the two legs of n can still be separated from the deep p loop as on 38."
+        }
+      ],
+      "flag": "Here the two tall loops before e both end on the line and only one s descends after it. This reverses the distribution on 25 and 31. The lower digit in 3/4 shows the cross-stroke clearly. Credit price on 41."
+    },
+    {
+      "n": 41,
+      "text": "f 2",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Credit price for 40. The flat-footed 2 agrees with 33 and 36."
+    }
+  ],
+  "hand_notes": "In migliore (3) and vogliono (8) the small hanging g rises into a tall l ending on the line, with one more short stroke for i before o. Compare the long lower return of h in Seghue and larghezza. The opening i of innanzi loops back, the first n descends and returns, and a second n follows before a (3, 7). The fully written ongni on 13 helps place the nasal in do(n)gni on 5. The low form of v has a high approach ending in a little bowl (vi on 6 and 16), while navi on 19 has the tall form seen in giovan(n)i. In the repeated tenpo the open e has a short right stroke, as in the en of pentichosta and spacciamento. The table distinguishes a flat-footed 2, stepped 3, barred 4 and open-headed 5. A half has only a tick below the bar. The paired loops in the date are a separate form of 4.",
+  "page_note": "Fair entries occupy 1–19. A broad blank separates them from the ruled heading and nine rows of fabric prices on 21–41. The table pairs a cash price with a price at one year, stated in full on 22. Right-column fragments stay in box order. I include unboxed signs and figures once with their price on 26, 29, 35 and 39. Read 29 with 28 over 30, 32 with 33, and 36 alongside 37. The options in each decision are ordered R1, R2. There is one decision per listed dispute. Flags also record doubts about shared readings and spelling differences outside the list. I keep the written unit signs lb, f and barred bra, and render stacked fractions with a slash. I use a d(anar)i for the cash formula, di for the d-i ligature including days and d(i) for the short d in the heading. I keep visible e after crossed q as q(u)e-, expand a nasal bar after the written n in don(n)a, pan(n)i, giovan(n)i, fan(n)o and an(n)o, and use p(er) and p(rim)o. I print che before vi and ch(e) e on 10 and 14, where only one e is visible for the two words. I add no accents or apostrophes. I retain the oblique stops and omit horizontal leaders."
+}

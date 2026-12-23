@@ -1,0 +1,971 @@
+{
+ "page": "016",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ Maiolicha p(er) se medesima",
+   "conf": 0.96,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lane(?) di sina(?)",
+      "se medesima"
+     ],
+     "chosen": "se medesima",
+     "why": "After p(er): long s + e, then m-e-d-e-s-i-m-a with the round d and its looped ascender in the middle; no l or n at the start. Heading formula of the manuals (a place 'per se medesima')."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Lana si fan(n)o nelisola di maiolicha pesano a saccho a saccho e da di tara lb 4 p(er)",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Lane",
+      "Lana"
+     ],
+     "chosen": "Lana",
+     "why": "Final letter is a closed bowl with a finishing bar, the same form as 'lana assai' in l.20 where the sense requires a; the scribe's final e is an open c with a tongue (lane l.14) and his plural is 'lani' (ll.6, 13, 21)."
+    },
+    {
+     "options": [
+      "nel isola",
+      "nelisola"
+     ],
+     "chosen": "nelisola",
+     "why": "Notation: written as one group with a single l; elided forms are kept attached."
+    },
+    {
+     "options": [
+      "sancho(?)",
+      "sacho"
+     ],
+     "chosen": "saccho",
+     "why": "Bowl + three short strokes before h: the stem of a and two flagged c (cc before h as in piccholo l.15, picchole l.16). No n. Sense: weighed sack by sack."
+    },
+    {
+     "options": [
+      "sancho(?)",
+      "sacho"
+     ],
+     "chosen": "saccho",
+     "why": "Second occurrence, same strokes; the tick above is a stray mark, not an abbreviation."
+    }
+   ],
+   "flag": "'Lana si fanno ... pesano': singular noun with plural verbs, as written."
+  },
+  {
+   "n": 3,
+   "text": "q(u)intare e tosasi p(er) tutto di 25 di maggio e da q(u)intari 4500",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "25",
+      "15"
+     ],
+     "chosen": "25",
+     "why": "First digit has a hook at upper left and a foot turning right, the form of the 2s in '22' (l.21) and '12' (ll.17, 19); the 1 of '15' (l.19), '13' and '104' is a plain short stroke without hook or foot. Second digit is the sigma-shaped 5."
+    }
+   ],
+   "flag": "The day number rests on one small digit: 25 preferred, 15 not excluded. 4500 is confirmed by the sum of the three districts (1000 l.7 + 1000 l.8 + 2500 l.13)."
+  },
+  {
+   "n": 4,
+   "text": "+ ap(r)esso i luoghi della lana",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "ap(re)sso",
+      "apresso"
+     ],
+     "chosen": "ap(r)esso",
+     "why": "Notation only: p with a bar through the descender, then e, ss, o written out; only r is supplied."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Andrai / chaliva(?) / e puiggi . puggnete(?) / questi tre luoghi sono in montagnia e",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Andrai(?)",
+      "Andraci"
+     ],
+     "chosen": "Andrai",
+     "why": "After r: bowl + two legs, the second descending. This is exactly the ending of 'assai' (ll.20, 30); there is no extra flagged stroke for a c. Same form in ll.28 and 35."
+    },
+    {
+     "options": [
+      "Chaliba(?)",
+      "Chaliva(?)"
+     ],
+     "chosen": "chaliva(?)",
+     "why": "Letters are ch-a-l-i + tall looped letter + a. The tall looped form is this scribe's v after a vowel (sonvi l.6, ttivi l.29), and the place is Calvia; letter order l-i-v is as written (l.28 has chulvia)."
+    },
+    {
+     "options": [
+      "puiggi(?) puggnete(?)",
+      "Puccii(?) . Puggiato(?)"
+     ],
+     "chosen": "puiggi . puggnete(?)",
+     "why": "First word: p-u-i + the double-loop gg of 'maggio' (l.3) + long i. Second: p-u-gg, two minims (n), e, t, and a final letter with the mid-height tongue of e; cf. puspungnet l.28. The mid dot is in the ink."
+    },
+    {
+     "options": [
+      "montagna",
+      "montagnia"
+     ],
+     "chosen": "montagnia",
+     "why": "Three minims between g and a (n + i)."
+    }
+   ],
+   "flag": "Places: Andratx, Calvia, Puigpunyent."
+  },
+  {
+   "n": 6,
+   "text": "dallato alla montagnia passano a pochenza(?) e sonvi p(er)fette lani delle piu van",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "montagna",
+      "montagnia"
+     ],
+     "chosen": "montagnia",
+     "why": "Three minims between g and a, as in l.5."
+    },
+    {
+     "options": [
+      "pochenza(?)",
+      "pochisima(?)"
+     ],
+     "chosen": "pochenza(?)",
+     "why": "p-o, flagged c, h with its long under-swash, e, two minims, then z with a looped descender and a (the -nza ending of poglienza l.28, polenza l.37). No long s and too few minims for -isima."
+    },
+    {
+     "options": [
+      "lani",
+      "lane"
+     ],
+     "chosen": "lani",
+     "why": "Final letter descends below the line (long i), as in 'le lani' l.13 and 'q(u)este lani' l.21; final e never descends."
+    }
+   ],
+   "flag": "'pochenza' is probably the place Pollenca (poglienza l.28, polenza l.37): the mountain chain runs from Andratx to Pollenca. Written here with ch, not gl or l."
+  },
+  {
+   "n": 7,
+   "text": "taggiate delisila fa(?) quint(ar)i 1000 mille",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "del isola fa(nno)(?)",
+      "delisola fa"
+     ],
+     "chosen": "delisila fa(?)",
+     "why": "One group, single l. After long s there is a single minim, not the round o of 'delisola' in ll.30 and 37: the scribe wrote 'delisila' (slip for delisola). Over 'fa' stands a thin pale arc that hooks down at the right; it is lighter and thinner than his macrons (fan(n)o l.8, no(n) l.30), so I leave the word unexpanded, but fa(nno) or fa(n) cannot be excluded."
+    }
+   ],
+   "flag": "Both readers silently normalised 'delisila' to delisola. 'quint(ar)i' here has an uncrossed q followed by five minims (u written), against the crossed q + three minims of l.36; the middle zeros of 1000 are blotted but the word 'mille' follows."
+  },
+  {
+   "n": 8,
+   "text": "Aratta(?) / belvere / manacho / fan(n)o questi tre luoghi q(u)intari mille di lana",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Aratea(?)",
+      "Aratta(?)"
+     ],
+     "chosen": "Aratta(?)",
+     "why": "After the large A: tall r, a, t, a second stem crossed by the same bar (tt as in perfette l.9), a. No e-loop between the stems."
+    }
+   ],
+   "flag": "Places: Arta, Bellver (Sant Llorenc), Manacor."
+  },
+  {
+   "n": 9,
+   "text": "buone ma no(n) sono p(er)fette chome quelle di sopra",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 10,
+   "text": "Felanie(?) / stangni(?) / poreres(?) / lapomans(?) / alchaudi(?) / montori(?) / sanseolies(?) / sines /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Felanice(?)",
+      "Felanie(?)"
+     ],
+     "chosen": "Felanie(?)",
+     "why": "After 'la': three minims and one final letter with a tongue; not enough strokes for n-i-c-e. (Felanitx; 'Felanic' is an equally possible reading of the same strokes.)"
+    },
+    {
+     "options": [
+      "stangni(?)",
+      "Santagni"
+     ],
+     "chosen": "stangni(?)",
+     "why": "Long s is followed at once by a crossed t, then a, n, g, n, long i. There is no a-n before the t (Santanyi)."
+    },
+    {
+     "options": [
+      "Canpomares(?)",
+      "Lapomanes(?)"
+     ],
+     "chosen": "lapomans(?)",
+     "why": "Initial is the L of 'Lana' and 'lapolla' and is followed directly by a and p (no n, no ch). After 'pom': bowl, two strokes, round s; I cannot see an e before the s. Place not identified."
+    },
+    {
+     "options": [
+      "alcharis(?)",
+      "Alchaudi(?)"
+     ],
+     "chosen": "alchaudi(?)",
+     "why": "a-l-ch-a, two minims (u), then a letter with a hooked ascender and a descending final stroke: d + long i rather than r-i-s (no round s as in poreres, sines). Algaida."
+    },
+    {
+     "options": [
+      "montori(?)",
+      "Montoni(?)"
+     ],
+     "chosen": "montori(?)",
+     "why": "After t: o, one stroke, then the arched long i: the ending of 'migliori' (l.37). An n would need a further minim. Montuiri."
+    },
+    {
+     "options": [
+      "sanseolies(?)",
+      "Sanselies(?)"
+     ],
+     "chosen": "sanseolies(?)",
+     "why": "Between the second long s and l there are two letters, an e/c with tongue and a closed round one; 'sanselies' omits one of them. Possibly 'sanscelies' (Sencelles)."
+    }
+   ],
+   "flag": "List of places in the plain (Felanitx, Santanyi, Porreres, ?, Algaida, Montuiri, Sencelles, Sineu). Every name is doubtful in its ending."
+  },
+  {
+   "n": 11,
+   "text": "Sa(n) giovan(n)i de sineo(?) / perra / santa margherita / muro / lapolla / incha /",
+   "conf": 0.76,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di",
+      "de"
+     ],
+     "chosen": "de",
+     "why": "d with the e-loop joined to it, as in 'delisola'; 'di' is the separate 8-shaped sign elsewhere on the leaf."
+    },
+    {
+     "options": [
+      "perra(?)",
+      "Petra"
+     ],
+     "chosen": "perra",
+     "why": "p-e and two r strokes, like 'terra' in l.13; no stem crossed by a bar. (The place is Petra.)"
+    }
+   ],
+   "flag": "Places: Sant Joan de Sineu, Petra, Santa Margalida, Muro, la Pobla, Inca."
+  },
+  {
+   "n": 12,
+   "text": "Sono tutti q(u)esti luoghi in piano e chomunemente sono grosse e chariche",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "q(ue)sti",
+      "q(ue)sti"
+     ],
+     "chosen": "q(u)esti",
+     "why": "Notation only: crossed q, then e-s-t-i written out; only u is supplied."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "di terra le lani vi se ne(?) trae / fannsi da q(u)intari dumila cinq(ue)cento(?) di",
+   "conf": 0.66,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": "",
+     "why": "The mark after 'terra' is the tail of the final a, not a point."
+    },
+    {
+     "options": [
+      "lani vi se ne trae(?)",
+      "lane visimetrae(?)"
+     ],
+     "chosen": "lani vi se ne(?) trae",
+     "why": "'lani' ends in the descending long i. Then v-i, long s, e, two or three minims, e, t-r-a-e: 'vi se ne trae' gives sense (the wools drawn from there); the minim group is the doubtful part."
+    },
+    {
+     "options": [
+      "fannsi",
+      "fannosi"
+     ],
+     "chosen": "fannsi",
+     "why": "f-a, four minims, long s, i: no o is written."
+    },
+    {
+     "options": [
+      "cinq(ue)cento(?)",
+      "ma p(ar)imente(?)"
+     ],
+     "chosen": "cinq(ue)cento(?)",
+     "why": "Letters are cramped: c + minims, a bowl with crossed looped descender, then -ento. Decisive is the sum: 1000 (l.7) + 1000 (l.8) + 2500 = the 4500 quintals of l.3."
+    }
+   ],
+   "flag": "The word after 'dumila' is read by arithmetic more than by letterforms."
+  },
+  {
+   "n": 14,
+   "text": "lane ma chostumano mescholalle q(u)elle di montaglia chon q(u)elle del piano",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "mescholarle",
+      "mescholalle"
+     ],
+     "chosen": "mescholalle",
+     "why": "After 'la' two tall looped l and e; no r stroke (assimilated -rl- > -ll-)."
+    },
+    {
+     "options": [
+      "montagna",
+      "montagnia"
+     ],
+     "chosen": "montaglia",
+     "why": "After 'monta': round reduced g, tall looped l, i, a, the same g-l group as in 'ogli', 'sogliono', 'poglienza'. The scribe wrote 'montaglia' (slip for montagnia, ll.5-6)."
+    }
+   ],
+   "flag": "'montaglia' as written; both readers gave the expected word."
+  },
+  {
+   "n": 15,
+   "text": "Vendevisi a q(u)intare piccholo lb 104 di chalastone(?) che sono a peso di romana lb cento",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Vendevisi",
+      "Vendesi"
+     ],
+     "chosen": "Vendevisi",
+     "why": "After 'Vende': two minims (u = v), i, long s, i."
+    },
+    {
+     "options": [
+      "piccholo",
+      "picholo"
+     ],
+     "chosen": "piccholo",
+     "why": "Three short strokes between p and h: i and two flagged c."
+    },
+    {
+     "options": [
+      "chalapone(?)",
+      "Chalapione(?)"
+     ],
+     "chosen": "chalastone(?)",
+     "why": "After 'chala' the letter with a descender has no closed bowl: it is long s, followed by a flagged stroke (t), then o-n-e. 'Chalastone' = Catalan calasto, the beam of a balance; it pairs with 'romana' (steelyard) in the same sentence."
+    },
+    {
+     "options": [
+      "[...] romana(?)",
+      "Genova(?)"
+     ],
+     "chosen": "romana",
+     "why": "The 'dark crossed group' is the majuscule-form R of this hand (same glyph in 'ragioni' l.16, 'Ragionasi' l.33), then o-m-a-n-a: 'a peso di romana', by steelyard weight."
+    }
+   ],
+   "flag": "104 lb by balance = 100 lb by steelyard. 104 agrees with Pegolotti's cantaro of Majorca of 104 lb."
+  },
+  {
+   "n": 16,
+   "text": "Agnielline vi sono di tre ragioni mortume(?) che sono picchole e muonsi(?) dalloro",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "mortine(?)",
+      "Mortume(?)"
+     ],
+     "chosen": "mortume(?)",
+     "why": "Five minims between t and final e (u + m); 'mortine' would have three. Collective in -ume like Pegolotti's 'beccume'."
+    },
+    {
+     "options": [
+      "picchole",
+      "pichole"
+     ],
+     "chosen": "picchole",
+     "why": "Three strokes between p and h, as in piccholo l.15."
+    },
+    {
+     "options": [
+      "chompronsi(?)",
+      "conpronsi(?)"
+     ],
+     "chosen": "muonsi(?)",
+     "why": "The first sign is the barred e ('and', as in 'e sono' l.18). What follows is the majuscule M of this hand, a round stroke + n-shape with a long looped descender, identical to the M of 'mortume' in the same line and of 'Maiolicha', 'manacho'. The loop is not a p. Then two minims, o, n, long s, i. Sense: skins of lambs that die of themselves, against l.18 'morti al macello'."
+    }
+   ],
+   "flag": "Unanimous 'Agnelline': I count three minims + e after g (gnie), as in agnielli l.18. 'muonsi' (= muoionsi) is my own reading; the verb form is unusual and stays doubtful."
+  },
+  {
+   "n": 17,
+   "text": "dassi 13 p(er) 12 sogliono valere s 4 i(n) 6 la d(o)zzina",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "d(o)zzina",
+      "dozzina"
+     ],
+     "chosen": "d(o)zzina",
+     "why": "Notation only: d with its looped ascender is followed directly by zz; no o is written. Same in ll.19 and 21."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Rontali(?) sono agnielli morti al macello e sono agnielli di latte da 1/2 marzo",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Lontali(?)",
+      "Rontali(?)"
+     ],
+     "chosen": "Rontali(?)",
+     "why": "Initial has a stem crossed by a bar and a looped right-hand part, as in 'Ragionasi' l.33; the L of 'Lana' is a plain tall loop with a foot and no bar. The word itself is not identified."
+    },
+    {
+     "options": [
+      "agnelli",
+      "agnielli"
+     ],
+     "chosen": "agnielli",
+     "why": "Three minims between g and the e."
+    },
+    {
+     "options": [
+      "agnelli",
+      "agnielli"
+     ],
+     "chosen": "agnielli",
+     "why": "Second occurrence, same count."
+    }
+   ],
+   "flag": "'e sono' is written over a blot."
+  },
+  {
+   "n": 19,
+   "text": "a 1/2 maggio li pelli crude sogliono valere d(o)zzina s 15 dassi 12 p(er) 13",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "li pelli crude",
+      "Lupelli(?) runde(?)"
+     ],
+     "chosen": "li pelli crude",
+     "why": "L + one minim, then p-e-ll-i; then flagged c, r, two minims, d, e (four strokes before d, not five). Sense: the raw skins."
+    }
+   ],
+   "flag": "'12 p(er) 13' here against '13 p(er) 12' in l.17: both as written."
+  },
+  {
+   "n": 20,
+   "text": "Pastrognia(?) sono pelli dagniellotti che an(n)o 4 i(n) 6 mesi e an(n)o lana assai e",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Pastogne(?)",
+      "Pastrogna(?)"
+     ],
+     "chosen": "Pastrognia(?)",
+     "why": "P-a-s-t, an r stroke before o, g, three minims, and a final closed bowl with finishing bar (a, as in 'lana' of this line)."
+    },
+    {
+     "options": [
+      "d agnellotti",
+      "dagnellotti"
+     ],
+     "chosen": "dagniellotti",
+     "why": "Written as one group (elision kept attached); three minims between g and e, so -gnie-."
+    },
+    {
+     "options": [
+      "dan(n)o(?)",
+      "e an(n)o"
+     ],
+     "chosen": "e an(n)o",
+     "why": "First sign is the barred e, not the round d with looped ascender; then a-n-o under a macron."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "q(u)este lani si dice agnielline vale la d(o)zzina s 18 i(n) 22 di maiolicha d(o)zzina",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "q(ue)sti(?) lani",
+      "q(ue)ste lane"
+     ],
+     "chosen": "q(u)este lani",
+     "why": "First word ends in a short v-shaped e without descender; second ends in the descending long i."
+    }
+   ],
+   "flag": "Unanimous 'agnelline': three minims + e after g, so 'agnielline'."
+  },
+  {
+   "n": 22,
+   "text": "+ ogli di maiolicha",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ogli",
+      "oli"
+     ],
+     "chosen": "ogli",
+     "why": "Two round letters before the tall l: o and the reduced round g of 'sogliono' / 'voglionsi'."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "Vendevisi ogli a q(u)artino che pesa lb 9 on(c)e 2 netto e ragionasi quartini cento",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendevisi ogli",
+      "Vendesi oli"
+     ],
+     "chosen": "Vendevisi ogli",
+     "why": "'Vende' + u-i-s-i as in l.15; 'ogli' with o + reduced g as in l.22."
+    }
+   ],
+   "flag": "'on(c)e': o-n under a tilde, then a stroke and a blotted letter; the exact abbreviation is not clear, the word is."
+  },
+  {
+   "n": 24,
+   "text": "q(u)atordici una botte di maiolicha",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "q(u)atordici(?)",
+      "q(u)aranta"
+     ],
+     "chosen": "q(u)atordici",
+     "why": "After 'q(u)ator' there is a round d with ascender, i, c and the descending long i; 'quaranta' has no d. With l.23: 114 quartini to the cask."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "A sogliole / bungnoli / allaroi(?) / a selve / a valdimusa / e a spules(?) / fassi i piu va",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "allaroi(?)",
+      "Allaroni(?)"
+     ],
+     "chosen": "allaroi(?)",
+     "why": "After 'allar': o and the arched long i only; no further minims for an n. Alaro."
+    },
+    {
+     "options": [
+      "selue",
+      "Selva(?)"
+     ],
+     "chosen": "selve",
+     "why": "Final letter is the open e with tongue, not a. Consonantal u is given as v throughout."
+    },
+    {
+     "options": [
+      "valldimusa(?)",
+      "Valdimusa"
+     ],
+     "chosen": "valdimusa",
+     "why": "One tall l before the d."
+    },
+    {
+     "options": [
+      "spules(?)",
+      "Spulas(?)"
+     ],
+     "chosen": "spules(?)",
+     "why": "Between l and the round s a small open e, no bowl + stem of a."
+    }
+   ],
+   "flag": "Places: Soller, Bunyola, Alaro, Selva, Valldemossa, Esporles."
+  },
+  {
+   "n": 26,
+   "text": "ntaggiati ogli e sono i p(r)imi a spacciare(?) vale chomunalmente s 2 d 8 in s",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ogli",
+      "oli"
+     ],
+     "chosen": "ogli",
+     "why": "o + reduced g + l + i."
+    },
+    {
+     "options": [
+      "i",
+      ""
+     ],
+     "chosen": "i",
+     "why": "A separate minim stands before the p."
+    },
+    {
+     "options": [
+      "spantare(?)",
+      "spaciare"
+     ],
+     "chosen": "spacciare(?)",
+     "why": "No crossed t. After 'spa' three short strokes, the last with a dot (c-c-i), then a-r-e."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "3 1/2 el q(u)artino posto a maiolicha",
+   "conf": 0.94,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 28,
+   "text": "Andrai / chulvia(?) / puspungnet(?) / poglienza / e a chanpo vada(?) / e sono i piu cha",
+   "conf": 0.66,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Andrai(?)",
+      "Andraci"
+     ],
+     "chosen": "Andrai",
+     "why": "Same form as l.5: the ending is that of 'assai'."
+    },
+    {
+     "options": [
+      "chulvia(?)",
+      "Chalvina(?)"
+     ],
+     "chosen": "chulvia(?)",
+     "why": "After ch an open u-shape (no closed bowl), l, three minims and a: 'lvia'. 'Chalvina' needs two more minims."
+    },
+    {
+     "options": [
+      "pus pungnet(?)",
+      "Puspungnat(?)"
+     ],
+     "chosen": "puspungnet(?)",
+     "why": "Written as one word; blot over the n; the vowel before t is the small e, and the word ends in t."
+    },
+    {
+     "options": [
+      "pollenza",
+      "Poglienza(?)"
+     ],
+     "chosen": "poglienza",
+     "why": "After 'po' the round reduced g and one tall l, then i-e-n-z-a: the g-l group of 'ogli'."
+    },
+    {
+     "options": [
+      "a champo vada(?)",
+      "Chanpo(?) Bada(?)"
+     ],
+     "chosen": "a chanpo vada(?)",
+     "why": "After the 2-shaped 'e' stands the X-shaped A of this hand (as at the head of ll.5, 25, 28). 'chanpo' with bowl + three strokes (a + n, not m). The last word begins with the tall looped v of 'vale'."
+    }
+   ],
+   "flag": "Places: Andratx, Calvia, Puigpunyent, Pollenca; 'chanpo vada' not identified."
+  },
+  {
+   "n": 29,
+   "text": "ttivi dellisola e non sono ogli da mandare in levante",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dell isola",
+      "dellisola"
+     ],
+     "chosen": "dellisola",
+     "why": "Notation: one group, here with two l."
+    },
+    {
+     "options": [
+      "ogli",
+      "oli"
+     ],
+     "chosen": "ogli",
+     "why": "o + reduced g + l + i."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Altri luoghi delisola no(n) nominati sono assai buoni ogli p(er) manichare(?) e q(u)ando",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "del isola",
+      "delisola"
+     ],
+     "chosen": "delisola",
+     "why": "Notation: one group, single l."
+    },
+    {
+     "options": [
+      "ogli",
+      "oli"
+     ],
+     "chosen": "ogli",
+     "why": "o + reduced g + l + i."
+    },
+    {
+     "options": [
+      "mannchare(?)",
+      "manuchare(?)"
+     ],
+     "chosen": "manichare(?)",
+     "why": "After 'ma': n, one more minim and the flagged c before h. Same word as at the end of l.31; the minim count allows 'manuchare'."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "va bel tenpo ve na gra(n) som(m)a da manichare",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vene",
+      "vanne(?)"
+     ],
+     "chosen": "ve na",
+     "why": "v, a small closed e, two minims and a final bowl + stem (a), not the open e with tongue: 've n a' = ve n'ha, there is a great quantity of it."
+    },
+    {
+     "options": [
+      "manchare(?)",
+      "manichare"
+     ],
+     "chosen": "manichare",
+     "why": "Between a and h: n, a single minim and the flagged c."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "E voglionsi chonperare pur duna volta accio(?) sia ben chiaro",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "pur",
+      "piu"
+     ],
+     "chosen": "pur",
+     "why": "Three strokes, the last short with a hook to the right (r). Every 'piu' on the leaf (ll.25, 28, 36) ends in a long descending stroke; this word does not."
+    },
+    {
+     "options": [
+      "amo(?)",
+      "accio(?)"
+     ],
+     "chosen": "accio(?)",
+     "why": "a, three linked short strokes, o: two flagged c and i fit as well as m, and 'accio sia ben chiaro' gives the sense."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Ragionasi le spese degli ogli a trarre di maiolicha da reali 3 1/4 i(n) 3 1/2",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "degli ogli",
+      "dolio(?) oli"
+     ],
+     "chosen": "degli ogli",
+     "why": "d-e joined, reduced g, l, i; then o, reduced g, l, long i. The two round letters before each tall l are vowel + g."
+    }
+   ],
+   "flag": "'reali' with one majuscule-form R."
+  },
+  {
+   "n": 34,
+   "text": "la botte / o in giarre(?) allavenante",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "6(?) varre(?) alla be[...]onte",
+      "giarre(?) allavenante"
+     ],
+     "chosen": "giarre(?) allavenante",
+     "why": "The 6-shaped sign is joined by its head-stroke to the next letters and is a g; then i-a-rr-e. 'allavenante' (all'avenante, in proportion) with the tall looped v and e. Pegolotti has the 'giarra' for oil at Majorca."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Dandrai e delle montagnie che sono atorno si fa il migliore oricello de",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "D andrai(?)",
+      "Dandraci"
+     ],
+     "chosen": "Dandrai",
+     "why": "Ending as in ll.5 and 28 (= 'assai'); the D is kept attached."
+    },
+    {
+     "options": [
+      "delle montagne",
+      "della montagnia"
+     ],
+     "chosen": "delle montagnie",
+     "why": "The noun ends in the open e with tongue and the verb is plural (che sono); three minims after g, so -gnie."
+    }
+   ],
+   "flag": "'oricello' (orchil) is clear enough to drop the readers' (?)."
+  },
+  {
+   "n": 36,
+   "text": "lisola e sono circha di q(u)int(ar)i 200 e chomunemente vale s 5 a o(ro)(?) q(u)i(ntare)(?) / o pocho piu",
+   "conf": 0.66,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "l isola",
+      "lisola"
+     ],
+     "chosen": "lisola",
+     "why": "Notation: one group."
+    },
+    {
+     "options": [
+      "",
+      "e"
+     ],
+     "chosen": "e",
+     "why": "Two small signs before the h: the e and the flagged c."
+    },
+    {
+     "options": [
+      "a[...] q(uintare)(?)",
+      "a o(ro)(?) q(u)i(?)"
+     ],
+     "chosen": "a o(ro)(?) q(u)i(ntare)(?)",
+     "why": "a and a closed o under one long macron, then a crossed q with a raised tick before the slash. 'soldi a oro' is a Florentine reckoning; the unit is most likely the quintare."
+    }
+   ],
+   "flag": "Blot in 'chomunemente'. The price unit is the least secure reading on the leaf."
+  },
+  {
+   "n": 37,
+   "text": "Fanovisi sete migliori delisola sono da polenza e vale s 38 lb // laltre s 28 i(n) 30",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Fannovisi",
+      "Fannonsi(?)"
+     ],
+     "chosen": "Fanovisi",
+     "why": "After F: bowl + three strokes (a + n), o, three minims (v + i), long s, i. Only one n is written and there is no macron."
+    },
+    {
+     "options": [
+      "del isola",
+      "delisola"
+     ],
+     "chosen": "delisola",
+     "why": "Notation: one group, single l."
+    },
+    {
+     "options": [
+      "polenze(?)",
+      "Polenza"
+     ],
+     "chosen": "polenza",
+     "why": "Final letter is the closed bowl with finishing bar (a, as in 'lana' l.20), not the open e."
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Same mercantesca hand as the earlier leaves. Final a has two forms: bowl + stem with a baseline tail (della lana l.4) and a closed bowl with a horizontal finishing bar (lana l.20, polenza l.37); final e is an open c with a mid-height tongue (lane l.14). Final i is long and often has an arched approach stroke, so -ai looks like bowl + two legs (assai, Andrai) and -ori like o + stroke + arch (migliori, montori). gl is a round reduced g + tall l (ogli, sogliono, poglienza, and the slip montaglia). gn is regularly followed by i (montagnia, agnielli, agnielline). cc before h is two flagged strokes (piccholo, saccho). Majuscule M is a round stroke + n-shape with a long looped descender that can be taken for p (Maiolicha, manacho, mortume, muonsi). Majuscule-form R is a stem crossed by a bar (ragioni, romana, reali, Ragionasi, Rontali). Line-initial A is X-shaped; it also stands inside l.28. The conjunction e is either a barred e with a long entry stroke or a 2-shaped sign. v after a vowel is tall and b-shaped (sonvi, ttivi, vale, vada). Word-final 'piu' always ends in a long descender, which separates it from 'pur'. Crossed q stands for qu, with the following vowel written (q(u)esti, q(u)elle, q(u)intari); p with a barred descender stands for pr/per (ap(r)esso, p(r)imi). Numerals: 1 a plain short stroke, 2 with a hook at upper left and a foot or tail to the right, 3 z-shaped, 4 looped, 5 sigma-shaped; 1/2 is 1 over a bar over a tick, 1/4 is 1 over 4.",
+ "page_note": "Majorca 'per se medesima': wool (ll.1-3), the wool districts with their yields (ll.4-14), the selling weight (l.15), three kinds of lambskin (ll.16-21), then under a second heading oil (ll.22-34), orchil (ll.35-36) and silk (l.37). Lines 3, 7, 9, 11, 13, 14, 17, 19, 21, 24, 26, 27, 29, 31, 34 and 36 are continuation lines; 'van/taggiate', 'va/ntaggiati', 'cha/ttivi' and 'de/lisola' are split across lines. ONE notation is used for the notation-only disputes: (1) crossed q = q(u), with the letters that follow given as written (q(u)intare, q(u)esti, q(u)elle, q(u)artino); uncrossed q with u written stays plain (questi l.5, quint(ar)i l.7, quartini l.23); (2) elided forms stay attached as on leaf 014 (nelisola, delisola, dellisola, lisola, dagniellotti, Dandrai, duna, laltre, allavenante, dalloro), full words are separated (in piano, si dice, vi se ne trae); (3) d(o)zzina, since no o is written; ap(r)esso and p(r)imi, since the vowel is written; (4) v for consonantal u, whether u-shaped or tall and b-shaped (belvere, selve, chulvia, Vendevisi); (5) lb, s, d for the money and weight signs, fractions as 1/2 and 1/4; (6) lower case inside the line, capitals for line-initial enlarged initials and the heading; (7) the scribe's spellings are kept, including the slips delisila (l.7) and montaglia (l.14), perra for Petra (l.11) and the single n of Fanovisi (l.37). Own readings against both readers: saccho (l.2), lapomans(?) (l.10), montaglia (l.14), chalastone(?) and romana (l.15), muonsi(?) (l.16), Pastrognia(?) (l.20), spacciare(?) (l.26), manichare(?) (l.30), ve na (l.31). Unanimous readings changed: Agnelline > Agnielline (l.16), agnellotti > agniellotti (l.20), agnelline > agnielline (l.21), delisola > delisila (l.7). Internal check: the yields 1000 + 1000 + 2500 equal the 4500 quintals of l.3, which supports cinq(ue)cento in l.13. The place names are Majorcan parishes and are the least secure part of the leaf; modern identifications are given in the flags, never in the text. No work/reference/HAND.md was available."
+}

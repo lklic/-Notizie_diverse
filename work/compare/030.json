@@ -1,0 +1,1160 @@
+{
+ "page": "030",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 42,
+  "mean_agreement": 0.981,
+  "lines_identical": 16,
+  "n_diffs": 37
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Valuta di pa(n)ni di firenze dogni Ragione e lle tinture",
+    "fable": "+ Valuta di pan(n)i di firenze dogni Ragione alla tintura"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "heading; 'pani' with long overstroke; words run together in the original (dipani, difirenze, allatintura)"
+   },
+   "htr": "⁊ ualute apotun de fucige dogni dtacione ellatinture",
+   "agreement": 0.935,
+   "diffs": [
+    {
+     "astra": "e lle tinture",
+     "fable": "alla tintura"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L01_d1.jpg",
+     "astra": "e lle tinture",
+     "fable": "alla tintura"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "Panni di lana dinghilterra di biancho",
+    "fable": "Panni di lana dinghilterra di biancho"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.93
+   },
+   "notes": {
+    "fable": "sub-heading"
+   },
+   "htr": "Pemi al ana dinghilteria abiancho",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "fini da ff 51 i(n) 53 pa(n)no // la sechonda Ragione ff 44 i(n) 46 // la terza ragione ff 36 i(n) 38 p(anno)(?)",
+    "fable": "Fini da ff 51(?) i(n) 53 pan(n)o // la sechonda Ragione ff 44 i(n) 46 // la terza ragione ff 36 i(n) 38 p(anno)(?)"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The 1 of 51 is heavily inked. The last contraction is crowded against the edge.",
+    "fable": "second digit of '51' is covered by an ink blot: 51 (most likely) or 50. Final sign at the page edge is a circle crossed by a vertical stroke: probably p(anno) squeezed in, possibly p(er) or a mere end mark"
+   },
+   "htr": "Fini dast si iͣ s pano / lasachonla Rosionei Re qꝙ ĩ ps  leottga iagont fe ⁊bizs ",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "+ tintilani(?) di lana di sa(n) matteo",
+    "fable": "+ tintilani di lana di sa(n) Matteo"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The minims before the tall l in the first word are closely joined. Compare the place name in 18 and 22.",
+    "fable": "sub-heading; 'sa' with superscript stroke"
+   },
+   "htr": "⁊ tintilani alana asõ mates",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "di peluzzo ff 31 i(n) 33 pa(n)no // fini ff 27 i(n) 29 pa(n)no // di sechonda ff 23 i(n) 25 pa(n)no e",
+    "fable": "Di peluzzo ff 31 i(n) 33 pan(n)o // fini ff 27 i(n) 29 pan(n)o // di sechonda ff 23 i(n) 25 pan(n)o"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "The first description recurs in 23. A small e with a long finishing stroke leads into 6.",
+    "fable": "'peluzzo' (zz with looped descenders), same word clearly in line 23; a stray dot over the p. Line ends with a filler dash"
+   },
+   "htr": "dipeluo fezi ĩ r pano / fuii friri iq ponto / desechond Re r ĩ is paño e",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "e",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L05_d1.jpg",
+     "astra": "e",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "de terzi si fa pochi sechondo sono",
+    "fable": "de terzi si fa pochi sechondo sono"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "continuation of line 5"
+   },
+   "htr": "detorii sifa pochi sechondo sono",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "Chostano di cholore e sopradetti pa(n)ni sechondo i cholori chome diremo ap(re)sso(?)",
+    "fable": "Chostano di cholore e sopradetti pan(n)i sechondo i cholori chome diremo ap(re)sso"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The p in the last word has a long returning stroke.",
+    "fable": "large initial C; 'apsso' with mark over p"
+   },
+   "htr": "C hostano acholore esopradetti pani sachondo icholori chome diromo cipesso",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "1 azurro ff 8 di cholore / vogliendolo verde bruno chosta ff 10",
+    "fable": "+ azurro ff 8 di cholore / vogliendolo verde bruno chosta ff 10"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.86
+   },
+   "notes": {
+    "fable": "line opens with a vertical marginal tick (item mark), given here as +; 'vogliendolo' or 'voglendolo'"
+   },
+   "htr": "Iaiuuno cfes arholone /, uogliandolo uerle buuno chosta es io",
+   "agreement": 0.983,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L08_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "1 Celestro ff 4 vogliendolo verde bruno chosta ff 6 vogliendolo paghonazzo ff 9",
+    "fable": "+ Cilestro ff 4 vogliendolo verde bruno chosta ff 6 vogliendolo paghonazzo ff 9"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.86
+   },
+   "notes": {
+    "fable": "marginal tick; 'vogliendolo'/'voglendolo' twice"
+   },
+   "htr": "Cilestio fye uoglicindolo uerde banno chosta Reb uosliantolo pasfoncipo fꝭꝯ",
+   "agreement": 0.973,
+   "diffs": [
+    {
+     "astra": "1 Celestro",
+     "fable": "+ Cilestro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L09_d1.jpg",
+     "astra": "1 Celestro",
+     "fable": "+ Cilestro"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "1 Sbiadato primo ff 3 verde ff 5 paghonazzo ff 8 1/2",
+    "fable": "+ Sbiadato pieno ff 3 verde ff 5 paghonazzo ff 8 1/2"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "marginal tick"
+   },
+   "htr": "i bbicidato picno fy ⁊ uorde fps poshonaso re s ",
+   "agreement": 0.936,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "astra": "primo",
+     "fable": "pieno"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L10_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "file": "work/disputes/030/L10_d2.jpg",
+     "astra": "primo",
+     "fable": "pieno"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "1 Sbiadato al dritto(?) ff 2 1/2 verde ff 4 1/2 paghonazzo ff 8",
+    "fable": "+ Sbiadato aldiritto(?) ff 2 1/2 verde ff 4 1/2 paghonazzo ff 8"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "Possibly al diritto. The cross stroke of 4 runs into the fraction bar.",
+    "fable": "marginal tick. Second word hard: a-l-d then r + two minims + tt-o: 'aldiritto' / 'aldritto' (al diritto?), less likely 'aldrutto'; it is NOT written like 'lattato' in line 18"
+   },
+   "htr": "isbiadato alauito fer ÷ uoude fyg pashonayo fed",
+   "agreement": 0.962,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "astra": "al dritto(?)",
+     "fable": "aldiritto(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L11_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "file": "work/disputes/030/L11_d2.jpg",
+     "astra": "al dritto(?)",
+     "fable": "aldiritto(?)"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "1 turchino a due volte ff 2 verde ff 4 paghonazzo ff 7 1/2",
+    "fable": "+ turchino a due volte ff 2 verde ff 4 paghonazzo ff 7 1/2"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "marginal tick"
+   },
+   "htr": " tuuchino adue uolte fy⁊ uorde sꝑq pashonoipo fe⁊⁊",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L12_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "1 turchino riforbito(?) ff 1 1/2 verde ff 3 1/2 paghonazzo ff 6 1/2",
+    "fable": "+ turchino isforbito(?) ff 1 1/2 verde ff 3 1/2 paghonazzo ff 6 1/2"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.7
+   },
+   "notes": {
+    "fable": "marginal tick. Second word: minim + small e/s-like letter + f-o-r(e?)-b-i-t-o: 'isforbito', 'iesforbito', 'riforbito'? the f and the 'bito' ending are clear"
+   },
+   "htr": "tunchino uforbito f ÷ uerae fe ⁊i paghoncigo fes",
+   "agreement": 0.965,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "astra": "riforbito(?)",
+     "fable": "isforbito(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L13_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "file": "work/disputes/030/L13_d2.jpg",
+     "astra": "riforbito(?)",
+     "fable": "isforbito(?)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "1 scharlattino sanza verzino ff 3 / chon verzino ff 5",
+    "fable": "+ Scharlattino sanza verzino ff 3 / chon verzino ff 5"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "marginal tick"
+   },
+   "htr": "fehcull aittino seuna uaugino fy ⁊, chonuarzino Fes",
+   "agreement": 0.979,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L14_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "1 chupo da ff 8 i(n) 9",
+    "fable": "+ chupo da ff 8 i(n) 9"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.92
+   },
+   "notes": {
+    "fable": "marginal tick"
+   },
+   "htr": "upo doi fꝭ s i ꝯ",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L15_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "1 tane ff 3 e p(ro)(?) ghuado ff 2 1/2 i(n) 3",
+    "fable": "+ tane ff 3 e p(er) ghuado ff 2 1/2 i(n) 3"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "A loop from the p turns up to the next word. Possibly p(er), also in 17.",
+    "fable": "marginal tick. p with a large loop through the descender (= per; possibly pro) followed by 'ghuado' (woad), cf. 'dighuado' in lines 20-21"
+   },
+   "htr": "tone fe⁊ e ꝑshuado fi⁊ ⁊",
+   "agreement": 0.943,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "astra": "p(ro)(?)",
+     "fable": "p(er)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L16_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "file": "work/disputes/030/L16_d2.jpg",
+     "astra": "p(ro)(?)",
+     "fable": "p(er)"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "1 gharofanato(?) ff 3 e p(ro)(?) ghuado ff 4",
+    "fable": "+ gharofanato ff 3 e p(er) ghuado(?) ff 4"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The middle of the first word is faint. The same looped p occurs in 16.",
+    "fable": "marginal tick. As line 16, but an extra round letter between the looped p and 'ghuado' (p(er) o ghuado / p(er) aghuado?)"
+   },
+   "htr": "Iohonro fancito fe ⁊ e ꝓ ghuiado Rꝑ ⁊",
+   "agreement": 0.941,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "astra": "p(ro)(?)",
+     "fable": "p(er)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L17_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "file": "work/disputes/030/L17_d2.jpg",
+     "astra": "p(ro)(?)",
+     "fable": "p(er)"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "1 pa(n)no biancho lattato de fini ff 3 luno / e di lana di sa(n) matteo ff /",
+    "fable": "+ pan(n)o biancho lattato di fini ff 3 luno / e di lana di sa(n) matteo ff 1(?)"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "After the last ff there is a slanting stroke, possibly 1. No further figure is visible.",
+    "fable": "marginal tick. After the last 'ff' only a long slanted stroke: numeral 1, or a closing slash with the price left blank"
+   },
+   "htr": "Ipcino biancho latato defini che ⁊ lio,/ calloina dsa matteo fe/",
+   "agreement": 0.953,
+   "diffs": [
+    {
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "astra": "de",
+     "fable": "di"
+    },
+    {
+     "astra": "/",
+     "fable": "1(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L18_d1.jpg",
+     "astra": "1",
+     "fable": "+"
+    },
+    {
+     "file": "work/disputes/030/L18_d2.jpg",
+     "astra": "de",
+     "fable": "di"
+    },
+    {
+     "file": "work/disputes/030/L18_d3.jpg",
+     "astra": "/",
+     "fable": "1(?)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "Chome di sopra e scritto / ogni pa(n)no di erba ff 2 / e tanto piu q(u)anto",
+    "fable": "Chome di sopra e scritto / ogni pan(n)o derba ff 2 / e tanto piu q(u)anto"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.86
+   },
+   "notes": {
+    "fable": "large initial C; continues on line 20"
+   },
+   "htr": "C home asopra efruitto / ogni poino de iba fer,/ e tanto puii ꝗcnto",
+   "agreement": 0.984,
+   "diffs": [
+    {
+     "astra": "di erba",
+     "fable": "derba"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L19_d1.jpg",
+     "astra": "di erba",
+     "fable": "derba"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "chosta di ghuado che ssi fa(n)no di celestri(?) / azurri / isbiadati / e turchini / e il pa",
+    "fable": "chosta di ghuado chessi fan(n)o di cilestri / azurri / di sbiadati / e turchini / e Il pa"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The beginning of celestri is compressed. The final pa continues in 21.",
+    "fable": "'ch' + x-like e + 'ssi'; bar over 'fano'. Before 'sbiadati' a d-like letter (di, or e). Word 'pa|ghonazzo' is split over lines 20-21"
+   },
+   "htr": "chostei dchuoido chessiRano dalastii amuuri / asbiadas, eturchini/ e Al ra",
+   "agreement": 0.967,
+   "diffs": [
+    {
+     "astra": "che ssi",
+     "fable": "chessi"
+    },
+    {
+     "astra": "celestri(?)",
+     "fable": "cilestri"
+    },
+    {
+     "astra": "isbiadati",
+     "fable": "di sbiadati"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L20_d1.jpg",
+     "astra": "che ssi",
+     "fable": "chessi"
+    },
+    {
+     "file": "work/disputes/030/L20_d2.jpg",
+     "astra": "celestri(?)",
+     "fable": "cilestri"
+    },
+    {
+     "file": "work/disputes/030/L20_d3.jpg",
+     "astra": "isbiadati",
+     "fable": "di sbiadati"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "ghonazzo ff 5 1/2 e tanto piu q(u)anto chosta di ghuado",
+    "fable": "ghonazzo ff 5 1/2 E tanto piu q(u)anto chosta di ghuado"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "The opening completes paghonazzo from 20.",
+    "fable": "first word is the end of 'paghonazzo' from line 20"
+   },
+   "htr": "chonago fe q I e tanto pui ꝙunito hosta dehuords",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "+ Stametti di sa(n) matteo",
+    "fable": "+ Stametti di sa(n) matteo"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "sub-heading"
+   },
+   "htr": "⁊ Etcunaet dsa matteo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "Di peluzzo da ff 26 i(n) 28 // fini ff 22 i(n) 24 // sechondi ff 17 i(n) 19 // terzi ff 14 i(n) 15 //",
+    "fable": "Di peluzzo da ff 26 i(n) 28 // fini ff 22 i(n) 24 // sechondi ff 17 i(n) 19 // terzi ff 14 i(n) 15 //"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.86
+   },
+   "notes": {},
+   "htr": "⁊ ipeliuio dorfe rb ĩ is / fini ferr ĩ ie / sechons foci i iꝗ / targi Reiq i15",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "Chosta la tintura dello scharlattino ff 2 1/2 i(n) 3 // l azurro stametto",
+    "fable": "Chosta la tintura dello scharlattino ff 2 1/2 i(n) 3 // Lazurro stametto"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "Price of the last item starts 25.",
+    "fable": "large initial C with bar; continues on line 25"
+   },
+   "htr": "Chosta latintura deboscharlattino Rer i ⁊ // e agurro scormeeo",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "l azurro",
+     "fable": "Lazurro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L24_d1.jpg",
+     "astra": "l azurro",
+     "fable": "Lazurro"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "ff 3 // Celestrino ff 2 1/4 // sbiadato ff 1 3/4 // chupo ff 5 i(n) 6",
+    "fable": "ff 3 // Cilestrino ff 2 1/4 // sbiadato ff 1 3/4 // chupo ff 5 i(n) 6"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.82
+   },
+   "notes": {
+    "fable": "fractions: denominators are crossed 4-shapes (1/4 and 3/4), unlike the plain stroke used for 1/2; a tail of the 3 from line 24 hangs over the first fraction"
+   },
+   "htr": "Ee ⁊ Cilastuno cfer +/ sbiadato feit, chupo fes to",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "Celestrino",
+     "fable": "Cilestrino"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L25_d1.jpg",
+     "astra": "Celestrino",
+     "fable": "Cilestrino"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "+ pregi di drapperie di firenze possonsi mal dire se no(n) si vede chol ochio mal(?)",
+    "fable": "+ p(re)gi di drapperie di firenze possonsi mal dire se no(n) si vede chol occhio mal"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "The last group looks like mal with a dot above the first letter. Possibly ma al, continuing into 27.",
+    "fable": "heading/remark. 'pregi' written with looped p; 'senōsivede' with tall b-like v; 'cholocchio' in one word; last word 'mal' (= ma il) has a dot above and continues on line 27"
+   },
+   "htr": "⁊ ꝑegi adroppee a ficouxe possonsi maldue sañosibede hplochio mal",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "chonsueto(?) e pregi sono questi a tempo di mesi viij(?)",
+    "fable": "chonsueto di p(re)gi sono questi a tempo di mesi viij(?)"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The first word has tightly joined strokes after s. The last numeral could be vij.",
+    "fable": "last token: v-like letter + minims with long final tail: 'viij' or 'vij' (Roman numeral of months)"
+   },
+   "htr": "chonsucto de ꝑegi sono questi a tenpo amesi uoni",
+   "agreement": 0.969,
+   "diffs": [
+    {
+     "astra": "e",
+     "fable": "di"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L27_d1.jpg",
+     "astra": "e",
+     "fable": "di"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "Zetani di cremisi(?) avelutato e brochato doro questo no(?) si puo sapere se non si vede",
+    "fable": "Zetani di cremusi(?) avelutato e brochato doro questo no si puo sapere se non si vede"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.76
+   },
+   "notes": {
+    "astra": "The initial consonants of the color are compressed, as in 33 and 35. No clear bar over the first no.",
+    "fable": "large initial Z. 'cremusi' or 'cremisi' (5 minims before -si); 'avelutato' with tall b-shaped v (cf. 'avellutato' line 31); 'no' without visible abbreviation mark; 'se non'/'si non'"
+   },
+   "htr": "⁊ etam dcremusi aloelutato ebroihato doro quisto nosipuo sapare simonsiucle",
+   "agreement": 0.988,
+   "diffs": [
+    {
+     "astra": "cremisi(?)",
+     "fable": "cremusi(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L28_d1.jpg",
+     "astra": "cremisi(?)",
+     "fable": "cremusi(?)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "[del: chol ochio(?)] q(u)ant oro ve drento ma chomuni(?) vagliono ff 8 il braccio piu e meno secho(n)do sono",
+    "fable": "[del: cholocchio(?)] q(u)antoro ve dentro ma chomuni Ragiono ff 8 il braccio piu e meno secho(n)do sono"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.76
+   },
+   "notes": {
+    "astra": "Two loops survive above the cancellation. The faint word after ma might be a contraction of chomunemente.",
+    "fable": "first word heavily struck through (looks like 'cholochio', eye-skip from line 26); 'quantoro' = quant'oro; 'vedentro'"
+   },
+   "htr": "O chelanhio oycintoro uedentro machomuni uagliono frs ilbicamo pui Eineno sachõdo sono",
+   "agreement": 0.962,
+   "diffs": [
+    {
+     "astra": "chol ochio(?)] q(u)ant oro",
+     "fable": "cholocchio(?)] q(u)antoro"
+    },
+    {
+     "astra": "drento",
+     "fable": "dentro"
+    },
+    {
+     "astra": "vagliono",
+     "fable": "Ragiono"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L29_d1.jpg",
+     "astra": "chol ochio(?)] q(u)ant oro",
+     "fable": "cholocchio(?)] q(u)antoro"
+    },
+    {
+     "file": "work/disputes/030/L29_d2.jpg",
+     "astra": "drento",
+     "fable": "dentro"
+    },
+    {
+     "file": "work/disputes/030/L29_d3.jpg",
+     "astra": "vagliono",
+     "fable": "Ragiono"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "Zetani verde brochato doro ff 5 1/2 i(n) 6 il braccio // e zetani nero brochato doro ff 5 il braccio",
+    "fable": "Zetani verde brochato doro ff 5 1/2 i(n) 6 il braccio // e zetani nero brochato doro ff 5 il braccio"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.86
+   },
+   "notes": {
+    "fable": "ink blot on the i of the first 'Zetani'"
+   },
+   "htr": " etan uiide bromhato douo fys  ĩb ilbicimo /azetani nao brorchato doreo eftts ilbiomuo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "Zetani champo chermisi avellutato di nero e biancho ff 3 1/2 il braccio",
+    "fable": "Zetani chanpo chremusi(?) avellutato di nero e biancho ff 3 1/2 il braccio"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "'chremusi' / 'chermisi' (minims ambiguous)"
+   },
+   "htr": "⁊ etani chanpo chermuiss auellutato dinaro ebiancho fe ⁊ ⁊ ilbramo",
+   "agreement": 0.955,
+   "diffs": [
+    {
+     "astra": "champo chermisi",
+     "fable": "chanpo chremusi(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L31_d1.jpg",
+     "astra": "champo chermisi",
+     "fable": "chanpo chremusi(?)"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "Zetani nero velutato ff 2 1/5 il braccio // e vellutato nero ff 1 2/3 il braccio",
+    "fable": "Zetani nero vellutato ff 2 1/5(?) il braccio // E vellutato nero ff 1 2/3 il braccio"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.74
+   },
+   "notes": {
+    "astra": "The first denominator looks like 5, with a curved lower stroke.",
+    "fable": "first fraction: denominator is an S-shaped figure like this scribe's 5 (not his straight 1 of '1/2' nor his zig-zag 3): 1/5? possibly 1/2 or 1/3. Second fraction clearly 2 over 3"
+   },
+   "htr": "⁊ etani naro uobutato cfer  ilbianio // E uellutato noro oi ⁊̃ ibromo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Velutato di cremisi(?) piano ff 3 1/4 il braccio // e domaschino di grana ff 2 1/3 i(n) 1/2 il braccio",
+    "fable": "Velutato di cremusi(?) piano ff 3 1/4 il braccio // e domaschino di grana ff 2 1/3 i(n) 1/2 il braccio"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Only the fraction is written at the upper end of the second range. The first vowel in domaschino may be a.",
+    "fable": "large initial V in margin; 'cremusi'/'cremisi'; 1/4 with crossed 4; range written '2 1/3 ĩ 1/2'"
+   },
+   "htr": "u elutato acremusi picmo fe ⁊ qͥ ilbramo / E domaschino dgrana ⁊f ⁊ ÷ i ⁊ ilbrouns",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "cremisi(?)",
+     "fable": "cremusi(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L33_d1.jpg",
+     "astra": "cremisi(?)",
+     "fable": "cremusi(?)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "Domaschino nero e verde ff 2 1/8 il braccio // e domaschino allessandrino ff 2 1/8 il braccio",
+    "fable": "Domaschino nero e verde ff 2 1/8 il braccio // e domaschino allessandrino ff 2 1/8 il braccio"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "The same rounded first vowel occurs three times in 33–34.",
+    "fable": "both fractions have a clear 8 as denominator"
+   },
+   "htr": "⁊t omaschino noro e uorde fyr q ilbramo, E domaschino allessandrino fe ⁊ illiomõ",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "Zetani piano di cremisi(?) ff 16 libra // e zetani azurro piano ff 8 libra",
+    "fable": "Zetani piano di cremusi(?) ff 16 libra // e zetani azurro piano ff 8 libra"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.82
+   },
+   "notes": {
+    "fable": "'cremusi'/'cremisi'"
+   },
+   "htr": "⁊ etani picino qsremnsi fpis libra // Ezetani aiuero piano efꝭ s libra",
+   "agreement": 0.985,
+   "diffs": [
+    {
+     "astra": "cremisi(?)",
+     "fable": "cremusi(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L35_d1.jpg",
+     "astra": "cremisi(?)",
+     "fable": "cremusi(?)"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "Zetani nero piano ff 6 1/2 la libra //",
+    "fable": "Zetani nero piano ff 6 1/2 La libra /"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.88
+   },
+   "notes": {},
+   "htr": "⁊ etani noro piomo Re b  Lalibra",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "t",
+    "fable": "T"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Isolated initial of taffetta. The rest of the line is in 38.",
+    "fable": "fragment: crossbar/stem of the marginal initial T of 'Taffetta' (line 38), not a separate text"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "affetta di firenze nero ff 6 2/3 libra // e taffetta di grana di firenze ff 9 libra",
+    "fable": "Taffetta di firenze nero ff 6 2/3 libra // e taffetta di grana di firenze ff 9 libra"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues the t in 37.",
+    "fable": "the initial T stands in the margin (boxed separately as 37)"
+   },
+   "htr": "offetta afitanie. noro fys ⁊ libia / E taffetta dgrana difrange Re q libia,",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "affetta",
+     "fable": "Taffetta"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L38_d1.jpg",
+     "astra": "affetta",
+     "fable": "Taffetta"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "La terna(?) de richamati bianchi e libre 15 vale ff 43 i(n) 44 la pezza",
+    "fable": "La terena(?) di rechamati(?) bianchi e libre 15 vale ff 43 i(n) 44 La pezza"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.66
+   },
+   "notes": {
+    "astra": "Compare the shorter opening in 40. The letter after r looks like n.",
+    "fable": "large L in margin. 'terena' read letter by letter (t-e-r-e-n-a), unknown to me as a cloth name - could hide another word; 'di rechamati' / 'di richamati' (cf. line 40)"
+   },
+   "htr": "Caterna de uichomas bionachi e librer is uale fe ⁊ ⁊ li ⁊ ripare",
+   "agreement": 0.961,
+   "diffs": [
+    {
+     "astra": "terna(?) de richamati",
+     "fable": "terena(?) di rechamati(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L39_d1.jpg",
+     "astra": "terna(?) de richamati",
+     "fable": "terena(?) di rechamati(?)"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "readings": {
+    "astra": "Terna(?) di richamati vermigli ff 44 la pezza",
+    "fable": "terena(?) di Richamati vermigli ff 44 La pezza"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The first word repeats the group after La in 39.",
+    "fable": "initial t written as a cross in the margin; same doubtful word as line 39"
+   },
+   "htr": "⁊ orna, de Richaat ueumighi ess qꝗ aperpa",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "Terna(?)",
+     "fable": "terena(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/030/L40_d1.jpg",
+     "astra": "Terna(?)",
+     "fable": "terena(?)"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "readings": {
+    "astra": "Inperiali(?) vermigli e bianchi ff 38 i(n) 39",
+    "fable": "Inperiali vermigli e bianchi ff 38 i(n) 39"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.86
+   },
+   "notes": {
+    "astra": "Large initial to the left of the rule. The next letter could be m. The unit is in 42.",
+    "fable": "continues in box 42"
+   },
+   "htr": "⁊ peuali uenmighi l bionnchi fe ⁊s ĩ 2.",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 42,
+   "readings": {
+    "astra": "la pezza",
+    "fable": "La pezza"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "End of the line begun in 41.",
+    "fable": "end of line 41, boxed separately"
+   },
+   "htr": "Coperx",
+   "agreement": 1.0,
+   "diffs": []
+  }
+ ]
+}

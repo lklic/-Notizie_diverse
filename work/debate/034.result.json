@@ -1,0 +1,83 @@
+{
+  "page": "034",
+  "arbiter": "fable-5.2",
+  "lines": [
+    {
+      "n": 1,
+      "text": "Grossi d(i) firenze sono a lengha d oncie 11 d 12",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "why": "A. After the trefoil 'do' ligature there are five downstrokes: four even minims (feet at x≈1910, 1933, 1958, 1979 on the full image) and a fifth, longer stroke (x≈2003) from which the dash runs on. Four minims = n + c + i; the fifth with the dash is the open two-stroke e. 'once' would have only three minims before the e. Same count as the scribe's oncie exemplar (014:4)."
+    },
+    {
+      "n": 4,
+      "text": "Grossi d(i) papa a oncie 11 d 2",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "why": "A. After the o: four minims, then a longer V-shaped stroke that carries the dash (open e). o + 4 minims + e = oncie; B's 'once' leaves one minim unaccounted for."
+    },
+    {
+      "n": 5,
+      "text": "Grossi di provenza a oncie 11",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "why": "A. Clearest case: o, two separate two-minim groups (n, then c + i, looking like 'nn'), then a distinct closed e with the dash. Letter for letter the form of the oncie exemplar 014:4."
+    },
+    {
+      "n": 10,
+      "text": "Aghontani d urbino a oncie 11 d 8",
+      "conf": 0.9,
+      "status": "adjudicated",
+      "why": "A. After the o: four minims and a fifth, long V-shaped stroke running into the dash (open e), the same shape as in l.4. o + 4 minims + e = oncie."
+    },
+    {
+      "n": 11,
+      "text": "Reali d(i) barzalona a oncie 10 d 20",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "why": "A. After the o five downstrokes (feet at x≈1540, 1561, 1584, 1608, 1638); the fifth is longer and slanted, and the dash stands detached just after it. Four minims + reduced e = oncie; 'once' would need one stroke fewer."
+    },
+    {
+      "n": 17,
+      "text": "A firenze e a pisa a oncie 10 d 12",
+      "conf": 0.92,
+      "status": "adjudicated",
+      "why": "A. After the o: four minims, then a taller stroke descending below the line with the dash attached (open e). o + 4 minims + e = oncie."
+    },
+    {
+      "n": 26,
+      "text": "In ninghilterra e ffiandra once 11",
+      "conf": 0.86,
+      "status": "adjudicated",
+      "why": "B for the placement of the initial, A for the unmarked word. The J-shaped I stands at x≈560–650, its cross-stroke reaching into box 26; fragment box 27 (x 554–567) holds no ink at all, so the I can only be given here. After the I comes n with the long looped tail (the 'In' of exemplar 011:8), then five minims before the bowl of gh (feet at x≈800, 828, 858 / 894, 918): n-i-n. 'inghilterra' alone would have three. The division is not in doubt: the tailed n ends 'In', and the doubled n after 'In' is the scribe's habit. B's (?) is dropped on the count."
+    },
+    {
+      "n": 27,
+      "text": "",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "why": "B. The box is a 13-pixel strip (x 554–567, y 3010–3078) to the left of the lower loop of the I; measured on the full image it contains no ink (darkest pixel 173 against about 80 for ink). The I itself lies to the right of the strip and belongs to l.26, where it is transcribed once. A's 'I' here would put the letter in a box that does not contain it."
+    },
+    {
+      "n": 30,
+      "text": "+ q(u)ando si vende d ariento",
+      "conf": 0.8,
+      "status": "adjudicated",
+      "why": "Neither as a whole: B for the first word, A for the d. First word: crossed q, closed bowl, three minims, a short slanted stroke and a closed bowl with a high loop over it. This is stroke for stroke the scribe's q(u)ando of 020:11 ('e q(u)ando e 5 p(er) c(ent)o', HAND exemplar q-u_020_11), where the context fixes the word: the bowl + first minim is a, two minims n, the slanted stroke is the open foot of d and its loop lies over the o (the 'do' ligature of HAND 2.11). A's 'q(u)omes' reads the same strokes as o-m-e-s but gives no word, so the (?) is dropped. Before ariento: a bowl with a full ascender (top well above the t) that comes down again into the next letter, the same ductus as the d of 'vende' in this line with the loop closed. An a has no ascender, so B's 'one large a' does not account for it. What follows is the tall looped A with cross-stroke (the form HAND records on 017), then r, i, e, n, t, o. Cf. 'd ariento' 013:10. Alternative for the d: a lead-in flourish of the capital A (B), less likely because the group has two separate apexes."
+    },
+    {
+      "n": 32,
+      "text": "A vinegia e a gienova a oncie 11 d 14",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "why": "A. o, two two-minim groups (n, then c + i), then a separate closed e with the dash, exactly as in l.5. o + 4 minims + e = oncie."
+    },
+    {
+      "n": 36,
+      "text": "Vignione x p(er) c(ent)o //",
+      "conf": 0.82,
+      "status": "adjudicated",
+      "why": "B for the notation, A for the certainty. The two agree on the signs; only the writing of the last differs. It is the per-cento sign: flat-headed c with a horizontal stroke and a small raised o (here open at the top), after the p with the long looped return, identical to 010:22 and 020:19. Those leaves, and most others, give it as c(ent)o, which is also the rule of READER.md (expanded letters in round brackets); c° is kept unexpanded only where the meaning is open (035). B's (?) marks are dropped: the looped cross with the long lower return is the scribe's roman x (exemplars 012:12, 026:60), and the order x, p(er), c(ent)o is clear. The // lies just beyond the box."
+    }
+  ]
+}

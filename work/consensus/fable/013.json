@@ -1,0 +1,1171 @@
+{
+ "page": "013",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "6",
+   "conf": 0.8,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Folio number at top right inside an open curved stroke (the 'c' both readers give is that flourish, as on leaves 005, 009, 011, where only the number was kept). Not running text. Leaf 011 is folio 5, so 6 fits."
+  },
+  {
+   "n": 2,
+   "text": "+ Gienova chon barzalona",
+   "conf": 0.95,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Gienova",
+      "Granada"
+     ],
+     "chosen": "Gienova",
+     "why": "one tall looped letter only (the b-shaped v) between o and final a; 'granada' would need two looped d; g + four minim strokes (i, e, n) + o + v + a, as in the clear l.12 and l.8 forms. The content confirms Genoa: chantare of lb 150 (l.17), canna of 9 palmi (l.4), libbre/rove, marks of 9 and 9 1/2 Genoese ounces."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Le ciento chan(n)e di gienova di chanovaci(?) torna in barzalona da 153 i(n) 155 cha",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cento",
+      "ciento"
+     ],
+     "chosen": "ciento",
+     "why": "two strokes (c + i, looking like n) stand before the e, then n, t, o; 'cento' would have one. Matches the scribe's gienova, gienerale"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    },
+    {
+     "options": [
+      "chandoni(?)",
+      "chandoany(?)"
+     ],
+     "chosen": "chanovaci(?)",
+     "why": "ch, a, n, then o + tall loop + bowl, which is the same o-v group as in gienova on this line, not a d; then a (bowl + stem), one minim, long final i: chanovaci = canovacci, canvas, which is what a 10-palmi canna (l.4) is for. Whether c is single or double cannot be counted safely (chanovaci / chanovacci). R1's note already heard '-vai'"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "nne chosi da palmi 10 p(er) chan(n)a e la chan(n)a di gienova e palmi 9",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Le 100 channe di gienova sono in barzalona chan(n)e 135 e lla chan(n)a di gienova in",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "channe",
+      "chan(n)e"
+     ],
+     "chosen": "channe",
+     "why": "first occurrence is written in full, a + four minims + e, with no bar above; the bar is only on the two later ones"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "barzalona chan(n)e 1 7/20",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "135 per 100 (l.5) = 1 7/20: the two figures confirm each other."
+  },
+  {
+   "n": 7,
+   "text": "Le libre 100 di gienova tornano in barzalona r° 3 // L oncie 15 1/3 i(n) 1/2 di",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d. Spelling: four strokes between g and o here too, so gienova, not genova"
+    },
+    {
+     "options": [
+      "r°(?)",
+      "ro(?)"
+     ],
+     "chosen": "r°",
+     "why": "notation: tall R-shaped siglum with a small raised o; kept as r° as on leaves 007, 008, 019 (rove: 100 Genoese lb = 3 rove of 26 lb is right)"
+    },
+    {
+     "options": [
+      "L",
+      "E"
+     ],
+     "chosen": "L",
+     "why": "tall hooked stroke joined to the o, the same shape as the paragraph L; the scribe's e is an epsilon with a bar"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "o + four minims + e (n, c, i), not three; same count in l.15 and, with a, in l.28 (oncia)"
+    },
+    {
+     "options": [
+      "d(i)",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "notation: the preposition is printed di in all its forms, as on the earlier leaves"
+    }
+   ],
+   "flag": "First fraction: denominator is the z-shaped 3 with two bends (as the 3 before //), not the flat-based 2 of 7/20: 1/3. Second fraction is the half sign (1, bar, tick)."
+  },
+  {
+   "n": 8,
+   "text": "gienova sono in barzalona lb una",
+   "conf": 0.94,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "genova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "clearest occurrence on the leaf: g, i, e (open, looks like a), n, o, tall v, a"
+    },
+    {
+     "options": [
+      "lb",
+      "lib(re)"
+     ],
+     "chosen": "lb",
+     "why": "notation: crossed l-i-b siglum = lb, per protocol"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "La chassa dell oro filato e honcie(?) 60 d oro e in barzalona torna onc(ie) 54",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "honce(?)",
+      "channe"
+     ],
+     "chosen": "honcie(?)",
+     "why": "after the looped h come a closed o and four minims + e, exactly the 'oncie' of ll.7 and 15; channe needs a with stem and five minims. No c-tick is visible before the h, so h-oncie rather than ch(e) oncie; either way the word is ounces"
+    },
+    {
+     "options": [
+      "d 10",
+      "doro"
+     ],
+     "chosen": "d oro",
+     "why": "d (bowl + looped ascender), o, two-part r, o; no figure 1 and no 0. Elision split without apostrophe"
+    },
+    {
+     "options": [
+      "onc(e)",
+      "onc(i)e"
+     ],
+     "chosen": "onc(ie)",
+     "why": "notation: o, n, c + a descending abbreviation loop; no e is written. Expanded after the scribe's own full form oncie"
+    },
+    {
+     "options": [
+      "dell",
+      "del"
+     ],
+     "chosen": "dell",
+     "why": "two tall strokes after the d-ligature"
+    }
+   ],
+   "flag": "Check: l.10 gives 12 Genoese ounces = 10 2/3 ounces of the Barcelona mark, so 60 make 53 1/3, which the text rounds to 54. This supports 'ounces 60 of gold' against 'channe 60'."
+  },
+  {
+   "n": 10,
+   "text": "La libra jª d ariento di gienova torna in barzalona onc(ie) 10 2/3 di marchio //",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "1ª d ariento",
+      "ja dariento"
+     ],
+     "chosen": "jª d ariento",
+     "why": "notation: long j descending below the line with raised a = jª (as j° on earlier leaves); elision split (R1's division, R2's j)"
+    },
+    {
+     "options": [
+      "genova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    },
+    {
+     "options": [
+      "onc(e)",
+      "onc(i)e"
+     ],
+     "chosen": "onc(ie)",
+     "why": "notation, as l.9"
+    },
+    {
+     "options": [
+      "marchio",
+      "marcho"
+     ],
+     "chosen": "marchio",
+     "why": "after h there is a dotted minim before o: marchio; the last word of l.11 has none (marcho)"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "o vuogli lo marchio di valenza e in gienova onc(ie) 9 / a di spesa d 2 p(er) marcho",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "o vuogli",
+      "e l onc(i)e(?)"
+     ],
+     "chosen": "o vuogli",
+     "why": "o, tall v with its bowl, u (two minims), o, then bowl + h-shaped group = gli, the same ligature as in togli (l.13) and fargli (ll.36, 38). No n, no c. Sense: 'or, if you want, the mark of Valencia is 9 ounces in Genoa'"
+    },
+    {
+     "options": [
+      "marchio",
+      "marcho"
+     ],
+     "chosen": "marchio",
+     "why": "h + minim + o"
+    },
+    {
+     "options": [
+      "genova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    },
+    {
+     "options": [
+      "once",
+      "onc(i)e"
+     ],
+     "chosen": "onc(ie)",
+     "why": "notation: o, n, c + abbreviation stroke, as ll.9-10; not written out"
+    },
+    {
+     "options": [
+      "di spesa d(?)",
+      "dispesa [del: da(?)]"
+     ],
+     "chosen": "di spesa d",
+     "why": "the sign before 2 is the denari siglum, d with a looped flourish crossed by its own oblique stroke (leaf 010 has the same doubled-looking d); it is not a cancelled word. 'a di spesa' divided as on the earlier leaves"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Il chantare di gienova e qui in barzalona q(u)intare 1 1/8 che q 56 [del: ...] uno(?)",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chentare",
+      "chantare"
+     ],
+     "chosen": "chantare",
+     "why": "after h a bowl + three minims = a (bowl + stem) + n; an e would leave only two"
+    },
+    {
+     "options": [
+      "gienova",
+      "genova"
+     ],
+     "chosen": "gienova",
+     "why": "written here with the u-form of v and a clear separate i before e"
+    },
+    {
+     "options": [
+      "q",
+      "q(uintari)"
+     ],
+     "chosen": "q",
+     "why": "notation: the crossed q with a point above is kept as a bare siglum, like lb, s, d, r°; it stands for the Genoese chantare here and the Barcelona quintare in l.13, so an expansion would decide too much"
+    },
+    {
+     "options": [
+      "uno",
+      "e ro"
+     ],
+     "chosen": "uno(?)",
+     "why": "four minims + o with a serif on the first; not the v-initial 'uno' of ll.15 and 22, but an r would need its hook. Because l.13 opens with 'togli', not 'toli', 'e ro|toli' falls"
+    }
+   ],
+   "flag": "Unanimous 'quintare' printed q(u)intare: crossed q + three minims (i, n). The 8 of 1/8 is retraced. Heavy cancellation after 56. Arithmetic does not close: 56 x 1 1/8 = 63 exactly, but l.13 gives q 63 r° 3 lb 20 (= 6650 lb), which answers to about 56 5/6 chantara, or to 58 less 2 per cent. The words 'uno togli due' must carry that adjustment; I cannot say how."
+  },
+  {
+   "n": 13,
+   "text": "togli due tornano a barzalona q 63 r° 3 lb 20 tra di spesa insino cha",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "togli(?)",
+      "toli"
+     ],
+     "chosen": "togli",
+     "why": "t, o, then a bowl + h-shaped group: the same gli ligature as vuogli (l.11) and fargli (ll.36, 38). Plain l + i on this leaf (palmi, charlini, cicilia) has no bowl"
+    },
+    {
+     "options": [
+      "q",
+      "q(uintari)"
+     ],
+     "chosen": "q",
+     "why": "notation, as l.12"
+    },
+    {
+     "options": [
+      "r°",
+      "ro"
+     ],
+     "chosen": "r°",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "lb",
+      "lib(re)"
+     ],
+     "chosen": "lb",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "tra di spesa in sino",
+      "+ e a dispesa insino"
+     ],
+     "chosen": "tra di spesa insino",
+     "why": "the first sign is t (stem crossing a bar that starts far left), identical to the t of togli and tornano and to 'tra nolo' in l.22; the crosses of this leaf stand only before headings, and the clause dividers are slashes. Then two-part r, a. insino in one word (R2), as ll.19, 21, 26"
+    }
+   ],
+   "flag": "Sense is strained: one expects 'e a di spesa insino charicho in nave' as in ll.18 and 21; 'tra' is what is written. See l.12 for the arithmetic."
+  },
+  {
+   "n": 14,
+   "text": "richo in nave p(er) barzalona da x(?) p(er) c(ent)o chon provigioni",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "x(?)",
+      "2"
+     ],
+     "chosen": "x(?)",
+     "why": "two opposed arcs crossing with a loop in the middle and a tail to the right: the looped Roman x, not the flat-based 2 of 'lb 20' just above or of '62'. But the scribe writes 10 in Arabic everywhere else on the leaf, so the doubt stays"
+    },
+    {
+     "options": [
+      "c°",
+      "c(ent)o"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation: c with raised o = c(ent)o, as on the earlier leaves"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "O oncie 9 1/2 di gienova fa in barzalona marcho uno",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "O once",
+      "Oncie"
+     ],
+     "chosen": "O oncie",
+     "why": "the decorated round initial is followed by a second, small o beginning the word; both are in the ink"
+    },
+    {
+     "options": [
+      "once",
+      "oncie"
+     ],
+     "chosen": "oncie",
+     "why": "o + four minims + e, as l.7"
+    },
+    {
+     "options": [
+      "genova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    }
+   ],
+   "flag": "The initial O is repeated by the first letter of the word (O|oncie), not emended."
+  },
+  {
+   "n": 16,
+   "text": "I",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Fragment box: the large J-shaped initial of l.17 (Il)."
+  },
+  {
+   "n": 17,
+   "text": "l q(u)intare di lana di barzalona di fare a gienova q j° di lb 150 netta di tara",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "l",
+      "Jl"
+     ],
+     "chosen": "l",
+     "why": "the initial is box 16; given once"
+    },
+    {
+     "options": [
+      "de",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "the same looped d-ligature as in 'di lana' and 'di barzalona' before it; no e-tongue. The sense is 'de fare' (must make)"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    },
+    {
+     "options": [
+      "q",
+      "q(uintari)"
+     ],
+     "chosen": "q",
+     "why": "notation, as l.12"
+    },
+    {
+     "options": [
+      "1°",
+      "jo"
+     ],
+     "chosen": "j°",
+     "why": "notation: long j with raised o"
+    },
+    {
+     "options": [
+      "lb",
+      "lib(re)"
+     ],
+     "chosen": "lb",
+     "why": "notation"
+    }
+   ],
+   "flag": "Unanimous 'quintare' printed q(u)intare (crossed q + three minims). 'di fare' is written; read it as de' fare."
+  },
+  {
+   "n": 18,
+   "text": "Seta mandata da valenza a gienova a di spesa a gienova chol nolo e provigioni",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    },
+    {
+     "options": [
+      "di spesa",
+      "dispesa"
+     ],
+     "chosen": "di spesa",
+     "why": "notation: a di spesa, as on the earlier leaves"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "di chi manda insino vendute sanza sichurta 6 1/2 p(er) c(ent)o",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chi manda",
+      "ghuardia(?)"
+     ],
+     "chosen": "chi manda",
+     "why": "c-tick + h + descending i, then m (three minims), a, n, d, a; no gh, no r"
+    },
+    {
+     "options": [
+      "vendute",
+      "chondutta"
+     ],
+     "chosen": "vendute",
+     "why": "tall b-shaped v, e, n, d, u, t, e with the mid-height tongue of final e"
+    },
+    {
+     "options": [
+      "c°",
+      "c(ent)o"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Agnielline(?) an(n)o di spesa a gienova p(er) lo detto modo 10 p(er) c(ent)o",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "I gr[...]line(?)",
+      "+ g[...]ine(?)"
+     ],
+     "chosen": "Agnielline(?)",
+     "why": "after the initial: g, n (two minims), i, e, a doubled tall loop = ll, then i, n, e: gnielline. With the initial as A this is agnielline, lamb's wool, the Valencian 'anyines', parallel to 'Seta mandata da valenza' in l.18 ('per lo detto modo'). The initial is a tall stem with a cross-bar and a large loop to the lower left, unlike the X-shaped A of l.24, so the A is inferred from the word"
+    },
+    {
+     "options": [
+      "di spesa",
+      "dispesa"
+     ],
+     "chosen": "di spesa",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    },
+    {
+     "options": [
+      "c°",
+      "c(ent)o"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Oro filato a di spesa a gienova insino charicho in nave s 20 i(n) s 25 [...] la",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di spesa",
+      "dispesa"
+     ],
+     "chosen": "di spesa",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    },
+    {
+     "options": [
+      "s",
+      "s(oldi)"
+     ],
+     "chosen": "s",
+     "why": "notation: the soldi siglum stays s"
+    },
+    {
+     "options": [
+      "s",
+      "s(oldi)"
+     ],
+     "chosen": "s",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "g(?)",
+      "[...]"
+     ],
+     "chosen": "[...]",
+     "why": "a small closed o with an oblique stroke rising from it and a tail to the right; it has no descender, so not g. Possibly an abbreviation for the money of account or for 'per'; not readable"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "chassa e in barzalona tra nolo gienerale e p(er) navaggio(?) s 16 1/2 in tutto ff uno e",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "p[...]aggio",
+      "p(er) nabaggio(?)"
+     ],
+     "chosen": "p(er) navaggio(?)",
+     "why": "p with the loop through its descender = p(er); then two minims, a bowl with a short stem, the tall looped letter that is v/b in this hand, a, g, g, i, o. Letter by letter n-a-v-a-g-g-i-o. I know no such duty; the Barcelona charges one expects beside the General are periatge, leuda, ancoratge, and none of them fits the ink"
+    },
+    {
+     "options": [
+      "s",
+      "s(oldi)"
+     ],
+     "chosen": "s",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "fl",
+      "f(iorini)"
+     ],
+     "chosen": "ff",
+     "why": "notation: two long crossed strokes with a looped head, the ff of the earlier leaves"
+    }
+   ],
+   "flag": "Check: s 16 1/2 at 11 s to the florin = ff 1 1/2, which is what ll.22-23 say."
+  },
+  {
+   "n": 23,
+   "text": "mezzo di barzalonesi la chassa",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 24,
+   "text": "A ffarlo venire p(er) da monpolieri o da nizza a di spesa da gienova e spese di",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "A ffarlo",
+      "E ffarelo"
+     ],
+     "chosen": "A ffarlo",
+     "why": "the initial is the X-shaped A of the earlier leaves (Anno), not the round E with tongue of l.26. After a come the v-stroke and hook of a single r, then l: the same a-r-l group as in charlini (l.28), where there is certainly no e"
+    },
+    {
+     "options": [
+      "di spesa",
+      "dispesa"
+     ],
+     "chosen": "di spesa",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Gienova da 6 1/2 in 2/3 p(er) c(ent)o di gienova",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Gienova",
+      "granada"
+     ],
+     "chosen": "Gienova",
+     "why": "the capital G of the heading, then i, e, n, o, v, a"
+    },
+    {
+     "options": [
+      "c°",
+      "c(ent)o"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "genova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "E p(er) via di maiolicha insino in chasa da s 62 i(n) 63 p(er) ff c(ent)o di gienova",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "E p(er) via",
+      "Op(er)a(?)"
+     ],
+     "chosen": "E p(er) via",
+     "why": "round E with tongue; p with crossed descender; then the tall v, i, a. 'By way of Majorca' continues the routes of l.24"
+    },
+    {
+     "options": [
+      "s",
+      "s(oldi)"
+     ],
+     "chosen": "s",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "fl c°",
+      "c(ent)o"
+     ],
+     "chosen": "ff c(ent)o",
+     "why": "between p(er) and c° stands a small ff siglum (two crossed long strokes with a loop), the same as in l.22, not a cancelled letter: soldi 62 to 63 per hundred florins. Notation ff and c(ent)o"
+    },
+    {
+     "options": [
+      "gienova",
+      "granada"
+     ],
+     "chosen": "gienova",
+     "why": "same word as in the heading (l.2): g, i, e, n, o, tall v, a; never two d"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "+ palermo e cicilia chon barzalona",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 28,
+   "text": "L oncia di charlini e tari 30 e l tari vale 2 charlini e l charlino e 10 grani",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "onca",
+      "oncia"
+     ],
+     "chosen": "oncia",
+     "why": "o + four minims (n, c, i) + a"
+    },
+    {
+     "options": [
+      "el",
+      "e l"
+     ],
+     "chosen": "e l",
+     "why": "notation: elided article divided without apostrophe, as on the earlier leaves"
+    },
+    {
+     "options": [
+      "el",
+      "e l"
+     ],
+     "chosen": "e l",
+     "why": "notation"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "e l duchato vale 12 charlini e un o(n)cia ff(?) cinque",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "un",
+      "una(?)"
+     ],
+     "chosen": "un",
+     "why": "tall v + two minims, then the o of the next word; no a"
+    },
+    {
+     "options": [
+      "o(n)ca(?)",
+      "o(n)cia(?)"
+     ],
+     "chosen": "o(n)cia",
+     "why": "o under a bar, two minims (c, i), a"
+    },
+    {
+     "options": [
+      "f",
+      "f(iorini)(?)"
+     ],
+     "chosen": "ff(?)",
+     "why": "blotted siglum of two long strokes with a bowl at the left; taken as the ff of ll.22 and 26"
+    }
+   ],
+   "flag": "Unanimous 'el' divided e l (notation). Check: 30 tari x 2 = 60 charlini = 5 x 12, so the ounce is worth five ducats; the blotted siglum should then name ducats or florins."
+  },
+  {
+   "n": 30,
+   "text": "La chan(n)a di palermo e chan(n)e 1 1/3 di barzalona e l padno(?) di barzalona di tirare(?) ca[...]",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "de trarre",
+      "di tirare(?)"
+     ],
+     "chosen": "di tirare(?)",
+     "why": "the usual d-ligature; then t, one minim, two-part r, a, r, e: tirare. Sense again 'de tirare' (must measure)"
+    },
+    {
+     "options": [
+      "ca[...]",
+      "rag[...]"
+     ],
+     "chosen": "ca[...]",
+     "why": "a hooked first stroke and a, then a blot with a faint loop after it; no descender of a g shows under the blot. 'can(n)e' before the 12 of l.31 is what the sense asks, but it is not legible"
+    }
+   ],
+   "flag": "Unanimous 'padno' is what is written (p, a, bowl + looped ascender = d, n, o); the sense needs panno. Not emended."
+  },
+  {
+   "n": 31,
+   "text": "12 ch a di tara usata r° j° p(er) pezza",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ch a",
+      "cha"
+     ],
+     "chosen": "ch a",
+     "why": "c-tick + h, a, then the d-ligature of 'di': ch a di tara = che ha di tara; elision split"
+    },
+    {
+     "options": [
+      "r°",
+      "ro"
+     ],
+     "chosen": "r°",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "1°",
+      "jo"
+     ],
+     "chosen": "j°",
+     "why": "notation"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "Il q(u)intari a palermo [del: ...] e r° 100 e q(u)intari 1 3/5 e a barzalona una",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "[del: e(?)]",
+      "[del: ...]"
+     ],
+     "chosen": "[del: ...]",
+     "why": "two or three letters under a solid blot touching the o of palermo; nothing of them can be named"
+    },
+    {
+     "options": [
+      "e r°",
+      "ro"
+     ],
+     "chosen": "e r°",
+     "why": "the e before the siglum is written (both readers have it; the sheet splits the tokens); siglum kept as r°"
+    }
+   ],
+   "flag": "Unanimous 'quintari' printed q(u)intari twice (crossed q). r° is rotoli here and rove in l.33: same siglum."
+  },
+  {
+   "n": 33,
+   "text": "charicha di r° 12 di barzalona",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "r°",
+      "ro"
+     ],
+     "chosen": "r°",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "charricha",
+      "charicha"
+     ],
+     "chosen": "charicha",
+     "why": "a, one two-part r, i, c, h, a"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "+ Spese van(n)o in pan(n)i",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "van(n)o",
+      "vanno"
+     ],
+     "chosen": "van(n)o",
+     "why": "tall v, a, two minims, o: only one n is written. The long stroke above it runs on into the J of 'in' and is taken as the bar"
+    }
+   ],
+   "flag": "If that stroke is only the entry stroke of 'in', the word is 'vano' without abbreviation."
+  },
+  {
+   "n": 35,
+   "text": "",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "pezza"
+     ],
+     "chosen": "",
+     "why": "the box holds only the end and flourish of 'pezza', the last word of l.36; the word is given once, there"
+    }
+   ],
+   "flag": "Fragment box, no independent text."
+  },
+  {
+   "n": 36,
+   "text": "p(er) fargli misurare il forestieri gra(ni) 4 e l cittadino gra(ni) 3 p(er) pezza",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "faregli",
+      "fareoli(?)"
+     ],
+     "chosen": "fargli",
+     "why": "after a come one v-stroke and one hook, i.e. a single r, then the bowl + h-shaped gli ligature. The same strokes make 'arl' in charlini (l.28) and ffarlo (l.24); there is no separate e. gli, not oli: see vuogli, togli"
+    },
+    {
+     "options": [
+      "forestieri",
+      "chonpratori"
+     ],
+     "chosen": "forestieri",
+     "why": "J-l, then crossed f, o, r, e, long s, t, i, e, r, descending i; no ch, no p. The foreigner is set against 'l cittadino'"
+    },
+    {
+     "options": [
+      "gra(ni)",
+      "gr(an)a"
+     ],
+     "chosen": "gra(ni)",
+     "why": "g, r, a under a bar; expanded after the full 'grani' of ll.37-38"
+    },
+    {
+     "options": [
+      "gra(ni)",
+      "gr(an)a"
+     ],
+     "chosen": "gra(ni)",
+     "why": "same"
+    }
+   ],
+   "flag": "Both readers have 'fare-'; I read fargli (two-part r). 'pezza' ends in box 35."
+  },
+  {
+   "n": 37,
+   "text": "p(er) sensaria il forestieri grani 10 il cittadino gra(ni) 5",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sensaria",
+      "senseria(?)"
+     ],
+     "chosen": "sensaria",
+     "why": "after the second long s a closed bowl with stem, then r, i, a; the first vowel is a small e"
+    },
+    {
+     "options": [
+      "forestieri",
+      "chonpratori"
+     ],
+     "chosen": "forestieri",
+     "why": "as l.36"
+    },
+    {
+     "options": [
+      "gr(ani)",
+      "gr(an)a"
+     ],
+     "chosen": "gra(ni)",
+     "why": "g, r, a + a looped abbreviation stroke; one notation with l.36"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "p(er) fargli portare a chasa grani 5 balla",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "faregli",
+      "fareoli(?)"
+     ],
+     "chosen": "fargli",
+     "why": "as l.36"
+    }
+   ],
+   "flag": "Both readers have 'fare-'; see l.36."
+  },
+  {
+   "n": 39,
+   "text": "p(er) diritto di doghana 3 p(er) c(ent)o il forestieri e altri diritti no(n) v e / e chatalani fra",
+   "conf": 0.87,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "c°",
+      "c(ent)o"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "forestieri",
+      "chonpratori"
+     ],
+     "chosen": "forestieri",
+     "why": "as l.36"
+    },
+    {
+     "options": [
+      "ve",
+      "da"
+     ],
+     "chosen": "v e",
+     "why": "tall loop with its bowl to the right = v (a d has the bowl first), then e with the mid-height tongue: non v e, 'there are none'. Elision split"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "nchi di tutti e diritti",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  }
+ ],
+ "hand_notes": "Same quick mercantesca as the earlier leaves. Letterforms that decided this leaf: (1) v has a tall b-shaped form with its own bowl to the right (gienova, vuogli, vendute, via, v e, van(n)o) beside the u-form (gienoua l.12) and a low wavy initial (venire, vale, uno/usata); d has the bowl first and the ascender looping back over it (mandata, padno, d oro). This alone separates gienova from 'granada'. (2) gn/g is followed by i before e as well as before o/a: gienova, gienerale, Agnielline; likewise ciento, oncie, oncia. (3) c is a single minim, so once/oncie and cento/ciento are settled only by counting: oncie = o + four minims + e. (4) r is two strokes (v-stroke + hook) and looks like 're': charlini, ffarlo, fargli have no e. (5) 'gli' is a ligature of a bowl (g without descender) + an h-shaped l-i with a tail: vuogli, togli, fargli; plain 'li' (palmi, charlini, cicilia) has no bowl. (6) a = bowl + separate stem, so bowl + three minims = an (chantare). (7) Final e has a mid-height tongue, often drawn out; final a a tail on the baseline; final i descends. (8) Numerals: 5 sigma-shaped; 3 z-shaped with two bends and a tail; 2 flat-based; 4 a closed loop crossed by a bar (54, gra(ni) 4); 6 with a tall ascender curling right; 9 round head; half sign = 1, bar, tick; Roman x (if that is what l.14 has) is two crossing arcs with a loop. (9) Sigla: tall R + raised o = r° (rove at Barcelona, rotoli at Palermo); crossed q with a point = q (chantare/quintare); crossed q inside a word = q(u); crossed lib = lb; long-s sign = s; d with a crossed loop = d (denari); two crossed long strokes with a looped head = ff; long j + raised o/a = j°/jª; c + raised o = c(ent)o; o-n-c + descending loop = onc(ie); g-r-a under a bar = gra(ni); minim under a 2-shaped bar = i(n). (10) Initials: looped L, J-shaped I, X-shaped A (l.24), round E with tongue (l.26), S with a bar from the left (ll.18, 34), decorated O (ll.15, 21), capital G with a long top bar (ll.2, 25).",
+ "page_note": "Folio 6. Two sections under centred headings with +. I 'Gienova chon barzalona' (ll.2-26): canvas and cloth canne, libbre and rove, the case of spun gold, silver pound and marks of Barcelona and Valencia, the chantare with a worked example (ll.12-14), the wool quintal, then costs to Genoa on silk and lamb's wool from Valencia and on spun gold, with the Barcelona charges per case and the routes by Montpellier, Nice and Majorca. II 'palermo e cicilia chon barzalona' (ll.27-40): the ounce in tari, charlini and grani, the canna, cloth, the quintal against the Barcelona charicha, and under a sub-heading the costs on cloth at Palermo (measuring, brokerage, porterage, customs; Catalans free). Box 1 is the folio number, 16 the initial of l.17, 35 the tail of 'pezza' (l.36); ll.3-4, 5-6, 7-8, 12-14, 21-23, 24-25, 30-31, 32-33, 39-40 run on. The place of section I is Genoa on every occurrence (R2's 'granada' is one repeated misreading, counted once per occurrence below). ONE notation is used for the notation-only disagreements, as close to the ink as possible and in line with the earlier leaves: (1) 'gienova' everywhere, with i (four strokes between g and o); lower case except the capital G of ll.2 and 25. (2) Sigla are kept, not expanded: r°, lb, s, d, ff, j°/jª, and bare q for the crossed q that stands alone (it means the Genoese chantare in ll.12 and 17 and the Barcelona quintare in l.13). (3) Abbreviations show only the missing letters: p(er), c(ent)o for c + raised o, q(u)intare/q(u)intari for the crossed q inside the word, onc(ie) for o-n-c + loop (after the scribe's own oncie), gra(ni), chan(n)a/chan(n)e, an(n)o, pan(n)i, van(n)o, no(n), i(n), o(n)cia; words written in full have no brackets (channe l.5, oncie, grani, provigioni). (4) The preposition is 'di' for every form of the d-ligature, including ll.17 and 30 where the sense is de' (must). (5) Elisions and articles are divided without apostrophe: d oro, d ariento, dell oro, L oncie, L oncia, e l, e lla, ch a, v e; 'a di spesa' in three words; insino in one. (6) The J-shaped I is capital only at the start of an entry (Il), lower case inside the line (in, il, insino). (7) The half sign is 1/2 without (?). (8) No accents (e = è, a = à). Readings given against both readers: chanovaci(?) (l.3), honcie(?) (l.9), Agnielline(?) (l.20), p(er) navaggio(?) (l.22), fargli (ll.36, 38); unanimous notation changed in q(u)intare/q(u)intari (ll.12, 17, 32), e l duchato (l.29) and the folio number (l.1). Internal checks that hold: 135 per 100 = 1 7/20 (ll.5-6); 60 Genoese ounces at 12 = 10 2/3 give 53 1/3, text 54 (ll.9-10); s 16 1/2 = ff 1 1/2 at 11 s (ll.22-23); 30 tari = 60 charlini = 5 ducats of 12 (ll.28-29). One that does not: 56 x 1 1/8 = 63, but l.13 has q 63 r° 3 lb 20 (ll.12-13). Written as it stands and flagged, not emended: O oncie (l.15), di fare / di tirare (ll.17, 30), padno (l.30), tra di spesa (l.13). No work/reference/HAND.md was available; hand rules were taken from the hand notes of leaves 010, 011 and 019 and from this page. The dispute crops were checked against my own enlargements of work/full/013.jpg."
+}

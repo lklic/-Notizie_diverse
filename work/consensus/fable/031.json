@@ -1,0 +1,908 @@
+{
+ "page": "031",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "15",
+   "conf": 0.97,
+   "status": "agreed"
+  },
+  {
+   "n": 2,
+   "text": "+ chorso di merchatantie in valenza chome vi si vendono e a che peso",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "vi"
+     ],
+     "chosen": "vi",
+     "why": "R2. Between chome and si stand a tall v and a minim, joined to the long s + i that follows (visi); the same group recurs in Vendonvisi, l. 42."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "A chariche di 3 chantari piccholi che sono lb 360 di valenza // e in barzalona",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "A",
+      "+"
+     ],
+     "chosen": "A",
+     "why": "R1. The marginal sign is the looped capital A of this hand (same form as Anno on 024:19), not a cross; it opens the series A chariche / A libra / A once / A rove."
+    },
+    {
+     "options": [
+      "chantarj",
+      "chanteri(?)"
+     ],
+     "chosen": "chantari",
+     "why": "R1. After t the vowel is bowl + stem (a), then r with its hook and a long final i; the hook of r is what looks like an e."
+    },
+    {
+     "options": [
+      "e",
+      ""
+     ],
+     "chosen": "e",
+     "why": "R1. A small hooked e stands between the // and in, as in '// e in firenze' of l. 4."
+    },
+    {
+     "options": [
+      "piccholj",
+      "picholi"
+     ],
+     "chosen": "piccholi",
+     "why": "R1 (difference not listed on the sheet). Three strokes stand between p and h: i + two c-ticks."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "sono lb 300 // e in firenze lb 375 // e in vinegia lb 425 sottili",
+   "conf": 0.93,
+   "status": "agreed"
+  },
+  {
+   "n": 5,
+   "text": "Pepe / giengovi belledi / giengovo savuolo(?) / channella fine / giengovo michino / cha",
+   "conf": 0.62,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "savuolo(?)",
+      "sornolo(?)"
+     ],
+     "chosen": "savuolo(?)",
+     "why": "R1. Long s, then bowl + stem (a), about four minims, o-l-o; no r-hook is visible, so sornolo is unlikely. sannuolo and samuolo fit the minims equally."
+    },
+    {
+     "options": [
+      "michino",
+      "mechino(?)"
+     ],
+     "chosen": "michino",
+     "why": "R1. The vowel after m is a bare minim, not the looped or hooked e."
+    },
+    {
+     "options": [
+      "gengovi / gengovo / gengovo",
+      "gengovi(?) / gengovo(?) / gengovo(?)"
+     ],
+     "chosen": "giengovi / giengovo / giengovo",
+     "why": "Neither (unanimous reading changed). In all three words I count four strokes between the two g's (i + e + n), the gie- spelling HAND.md records for this scribe; no i follows the second g here."
+    }
+   ],
+   "flag": "Unanimous geng- changed to gieng- in three words on a stroke count; if the count is not accepted, restore gengovi / gengovo. cha continues as nella in l. 6."
+  },
+  {
+   "n": 6,
+   "text": "nella grossa / laccha matura / laccha acerba / zucchero di due chotte ciciliano(?) /",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "zuccharo",
+      "zucchero"
+     ],
+     "chosen": "zucchero",
+     "why": "R2. After h the vowel is the small closed loop this scribe uses for e after h (as in che), not bowl + stem."
+    },
+    {
+     "options": [
+      "ciciliano(?)",
+      "milano(?)"
+     ],
+     "chosen": "ciciliano(?)",
+     "why": "R1. Four short strokes, tall l, then a-n-o; the i after l is not separately visible, so the strokes also allow milano, but Sicilian sugar is the expected sense. Same word in l. 35."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "zucchero di malicha di due chotte / zucchero di malicha di tre chotte / ver",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "zucchero",
+      "zucchiro(?)"
+     ],
+     "chosen": "zucchero",
+     "why": "R1. The vowel after h is a short hooked stroke; read e with the other four writings of the word on this leaf."
+    },
+    {
+     "options": [
+      "zuccharo",
+      "zucchero"
+     ],
+     "chosen": "zucchero",
+     "why": "R2. Closed loop without a stem after h, so e and not a."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "zino cholonbino / verzino almeri / incenso toresino(?) / incenso alessandrino /",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "toresino(?)",
+      "teresino(?)"
+     ],
+     "chosen": "toresino(?)",
+     "why": "R1. The first vowel is a closed bowl (o). The second is a small closed loop, so torosino is possible, and torsino if the loop is only the hook of r."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "chassia / alume di roccha / allume rosso / alume di piuma / ghalla di roma",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "rocha",
+      "rocha"
+     ],
+     "chosen": "roccha",
+     "why": "Neither (unanimous reading changed). Two c-ticks stand before h, as in laccha and zucchero."
+    }
+   ],
+   "flag": "Unanimous rocha changed to roccha. roma continues as nia in l. 10."
+  },
+  {
+   "n": 10,
+   "text": "nia / ghalla di schiavonia / robbia groppa / robbia chomune / robbia drenbata(?) /",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "grossa",
+      "groppa"
+     ],
+     "chosen": "groppa",
+     "why": "R2. Two short descenders with hooked heads and bowls (pp), unlike the tall ss of grossa in l. 6."
+    },
+    {
+     "options": [
+      "drenbata(?)",
+      "di enbata(?)"
+     ],
+     "chosen": "drenbata(?)",
+     "why": "R1. 8-shaped d, then r with its hook, e, n, b-a-t-a in one word; no gap after d. Meaning not established; 'di renbata' is also possible."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "ghuado di 6 pan(n)i / ghuado di 8 pan(n)i / ghuado di 10 pan(n)i / chotone barbarescho /",
+   "conf": 0.93,
+   "status": "agreed"
+  },
+  {
+   "n": 12,
+   "text": "chotone alessandrino / chotone di malta / chotone sciamo(?) / chotone turchiescho /",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "soriano(?)",
+      "siriano(?)"
+     ],
+     "chosen": "sciamo(?)",
+     "why": "Neither. Long s, a two-stroke arch (c + i), a bowl with stem, three minims, o. There is no bowl straight after s (against soriano) and no r-hook (against both). Cf. Pegolotti's cotton 'dello Sciame di Soria'. sciano is equally possible."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "cera barbarescha / cera della terra / rame della g[...]ndo / rame di romania /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "della gomdo(?)",
+      "dell[...]ndo"
+     ],
+     "chosen": "della g[...]ndo",
+     "why": "Neither in full. della is complete and the next word begins with g (R1), but a second letter with a looped descender follows (g or z), which gomdo does not account for; then three or four minims and -do."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "rame in tavole / bacini da barbieri / mandorle della terra / chomino / anici /",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "anicj(?)",
+      "Anisi"
+     ],
+     "chosen": "anici",
+     "why": "R1. The letter before the final long i is the hooked minim of c, not a round s; the initial is an ordinary a."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "riso / trementina / indacho bacchaddeo / indacho sacchaf(?) / indacho di",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "sachas(?)",
+      "sarchaf(?)"
+     ],
+     "chosen": "sacchaf(?)",
+     "why": "Neither. After long s: bowl + three strokes (a + cc), h, a, then a barred letter (f) with a closing dash. No r-hook (against R2); the bar makes the last letter f, not long s (against R1)."
+    },
+    {
+     "options": [
+      "bacchaddeo",
+      "bachaddeo(?)"
+     ],
+     "chosen": "bacchaddeo",
+     "why": "R1 (difference not listed on the sheet). Bowl + three strokes before h, so a + cc; Pegolotti 'indaco baccaddeo'."
+    }
+   ],
+   "flag": "indacho di continues as gholfo in l. 16."
+  },
+  {
+   "n": 16,
+   "text": "gholfo / verderame / stagnio in lame / stagnio in verghe / arsenicho /",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "stagno",
+      "stagnio"
+     ],
+     "chosen": "stagnio",
+     "why": "R2. Three minims after g (n + i) before o."
+    },
+    {
+     "options": [
+      "stagno",
+      "stagnio"
+     ],
+     "chosen": "stagnio",
+     "why": "R2. Same count in the second word."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "risalghallo / ariento vivo / salarmoniacho / orpimento grosso / orpimento minuto /",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "salarmoniacho",
+      "sal armoniacho(?)"
+     ],
+     "chosen": "salarmoniacho",
+     "why": "R1 (notation). Written without a gap and kept as one compound, like salnitro in l. 18."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "zuccheri chandi da domascho / spigha celticha / salnitro rifatto / grana paradisa /",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dadomascho(?)",
+      "da dimascho(?)"
+     ],
+     "chosen": "da domascho",
+     "why": "R1 for the letters (da = d + bowl with stem; then d + closed o, cf. Domascho 020:1), divided as two full words by the page notation."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "mastricho(?) / vernice in grana / filo di spinal torto / filo detto storto / filo crudo /",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "mastricho",
+      "masticho"
+     ],
+     "chosen": "mastricho(?)",
+     "why": "R1. Three strokes stand between t and h, one more than masticho allows; r + i + c, or i + cc (masticcho)."
+    },
+    {
+     "options": [
+      "detto",
+      "ditto"
+     ],
+     "chosen": "detto",
+     "why": "R1 (notation). The vowel is a bare minim; printed dett- everywhere on the leaf (see page_note)."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "choparoso pisano / sugnia di porcho / regholizia / cinabro / bolio armenicho /",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Choparoso",
+      "Choperoso(?)"
+     ],
+     "chosen": "choparoso",
+     "why": "R1. The vowel after p is bowl + stem."
+    },
+    {
+     "options": [
+      "sugna",
+      "sugnia"
+     ],
+     "chosen": "sugnia",
+     "why": "R2. Three minims after g."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "fferretto / chonche di rame / fferro stagniato // e tutte le sop(r)adette mercha",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "stagnato",
+      "stagniato"
+     ],
+     "chosen": "stagniato",
+     "why": "R2. Three minims after g, as in stagnio (l. 16)."
+    },
+    {
+     "options": [
+      "sop(r)adette",
+      "sopra ditte"
+     ],
+     "chosen": "sop(r)adette",
+     "why": "R1. p with the flourish under it = p(r), one word; the vowel of -dette is a bare minim, printed e throughout."
+    },
+    {
+     "options": [
+      "fferretto(?)",
+      "ferretto"
+     ],
+     "chosen": "fferretto",
+     "why": "R1 (difference not listed on the sheet). Two shafts on a shared bar, the doubled initial ff."
+    },
+    {
+     "options": [
+      "fferro",
+      "ferro"
+     ],
+     "chosen": "fferro",
+     "why": "R1 (not listed). Same ff ligature."
+    }
+   ],
+   "flag": "mercha continues as tantie in l. 22."
+  },
+  {
+   "n": 22,
+   "text": "tantie si vendono e chonperano a charicha di 3 chantari piccholi sop(r)adetti //.",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "sop(r)adetti",
+      "sopra ditti"
+     ],
+     "chosen": "sop(r)adetti",
+     "why": "R1. As in l. 21."
+    },
+    {
+     "options": [
+      "charicha",
+      "charricha"
+     ],
+     "chosen": "charicha",
+     "why": "R1 (not listed). r with its hook, then i; not a second r."
+    },
+    {
+     "options": [
+      "piccholj",
+      "picholi"
+     ],
+     "chosen": "piccholi",
+     "why": "R1 (not listed). Three strokes before h, as in l. 3."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "+ A libra che once xij la libra e di detta libra e lla charicha",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "A",
+      "p(er)"
+     ],
+     "chosen": "A",
+     "why": "R1. X-shaped capital A with a cross-bar; no p with a barred descender. Same heading formula as A chariche (l. 3)."
+    },
+    {
+     "options": [
+      "",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "R2. Two looped d's follow one another (di detta), as in 'di detta grana' of l. 41."
+    },
+    {
+     "options": [
+      "alla",
+      "e lla"
+     ],
+     "chosen": "e lla",
+     "why": "R2. The first letter is an open hook (e), without the bowl and stem of a; the doubled l stays with its word."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "Gharofani / fusti di gharofani / noce moschade / pepe lungho / ribarbero fine / spigho",
+   "conf": 0.9,
+   "status": "agreed",
+   "flag": "spigho continues as nardi in l. 25."
+  },
+  {
+   "n": 25,
+   "text": "nardi / schamonea fine / ghalingha / armoniacho / macis / giengiovo romile(?) / borrace",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "mana",
+      "macis"
+     ],
+     "chosen": "macis",
+     "why": "R2. m-a, the hooked minim of c, i, and a final round 8-shaped s."
+    },
+    {
+     "options": [
+      "Gengiovo Ramile(?)",
+      "Gengovo(?) verde(?)"
+     ],
+     "chosen": "giengiovo romile(?)",
+     "why": "R1 for the shape, with my own spelling. An i stands after the second g (-giovo); four strokes between the g's (gien-). The qualifier has a crossed R-form initial, a closed bowl, three minims, tall l and e with a dash: no d, so not verde. ramile is as likely as romile."
+    }
+   ],
+   "flag": "gien- for both readers' gen-, as in l. 5. The ginger qualifier is unresolved. borrace continues as in pietra in l. 26."
+  },
+  {
+   "n": 26,
+   "text": "in pietra / borrace in pasta / turbitti / chardamomi / sanghue di dragho / aloe",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "pietra",
+      "preta(?)"
+     ],
+     "chosen": "pietra",
+     "why": "R1. p, a minim, e, t, r with hook, a."
+    },
+    {
+     "options": [
+      "turbittj",
+      "turbit"
+     ],
+     "chosen": "turbitti",
+     "why": "R1. Two t's and a final long i are written after turbi."
+    }
+   ],
+   "flag": "aloe continues as sechutri(?) in l. 27."
+  },
+  {
+   "n": 27,
+   "text": "sechutri(?) / aloe paticho / chanfera rifatta / chubebe dimestiche / chubebe",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "sachutrj(?)",
+      "sechutri(?)"
+     ],
+     "chosen": "sechutri(?)",
+     "why": "R2. After long s an open c-shaped vowel (e) and one tick before h; no bowl with stem. The ending -tri is not secure (aloe socotrino is meant)."
+    },
+    {
+     "options": [
+      "chanfora",
+      "chanfera"
+     ],
+     "chosen": "chanfera",
+     "why": "R2. The vowel is open at the lower right, as in the chanfera of 026 and 035 recorded in HAND.md."
+    }
+   ],
+   "flag": "chubebe continues as salvatiche in l. 28."
+  },
+  {
+   "n": 28,
+   "text": "salvatiche / tamerandi(?) / manna granata / perle da pestare / ariento so",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "tamarandj(?)",
+      "tamerandi(?)"
+     ],
+     "chosen": "tamerandi(?)",
+     "why": "R2. No bowl stands between m and r, only a hooked stroke (e). The vowel before n is not secure (tamerindi possible)."
+    }
+   ],
+   "flag": "so continues as limato in l. 29."
+  },
+  {
+   "n": 29,
+   "text": "limato / seme santo / tuzia / [del: chanterella(?)] / turassi(?) . di nero(?) / oppoponaticho / mumia /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "[del: chanterella(?)]",
+      "chanterella(?)"
+     ],
+     "chosen": "[del: chanterella(?)]",
+     "why": "R1. A continuous bar runs through -anterella and a blot covers the first letters: the word is struck out."
+    },
+    {
+     "options": [
+      "turassi(?)",
+      "tirassi(?)"
+     ],
+     "chosen": "turassi(?)",
+     "why": "R1. Two minims after t (u), then r; a point follows the word."
+    },
+    {
+     "options": [
+      "dareco(?)",
+      "di nero(?)"
+     ],
+     "chosen": "di nero(?)",
+     "why": "R2. 8-shaped d (= di), n, e, r written as v-stroke + hook, o. The hook of r is what R1 read as c."
+    }
+   ],
+   "flag": "The sheet lists turassi / di nero as one disagreement; decided in two parts. Sense of 'turassi . di nero' not established."
+  },
+  {
+   "n": 30,
+   "text": "zettovaria / sandoli rossi / sandoli bianchi / ffestuchi / porcellette(?) / zolfo vivo /",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "porcellette(?)",
+      "pornelletta(?)"
+     ],
+     "chosen": "porcellette(?)",
+     "why": "R1. The strokes after r allow c + e or n; the ending is e with a dash, as in the other plurals. pornellette gives no sense."
+    },
+    {
+     "options": [
+      "ffestuchi(?)",
+      "festuchi(?)"
+     ],
+     "chosen": "ffestuchi",
+     "why": "R1 (difference not listed on the sheet). Same ff ligature as in l. 21."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "aqua rosa / zafferano dorta / ballaghieri / zafferano merchaderi(?) / schorza di ma(n)",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "aqua",
+      "a(c)qua"
+     ],
+     "chosen": "aqua",
+     "why": "R1 (notation). a-q-u-a is written out in full; the overbar adds no letter."
+    },
+    {
+     "options": [
+      "merchaderj(?)",
+      "merchadini(?)"
+     ],
+     "chosen": "merchaderi(?)",
+     "why": "R1. After d: e, r with hook, long final i; no run of minims for -ini. Cf. Catalan safrà mercader."
+    }
+   ],
+   "flag": "Superfluous overbar on aqua. ma(n) continues as draghola in l. 32."
+  },
+  {
+   "n": 32,
+   "text": "draghola / storace chalmitata / lapi lazari / azurro fine / charpo balsimo /",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chalmitata",
+      "chalimitata(?)"
+     ],
+     "chosen": "chalmitata",
+     "why": "R1. Four minims between l and t (m + i), none to spare for a second i."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "siro(?) balsimo / legnio aloe / ghiaggiuolo / pettini davorio / taffetta di bolognia /",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ligno",
+      "legnio"
+     ],
+     "chosen": "legnio",
+     "why": "R2. Three minims after g; the first vowel is read e (hooked minim)."
+    },
+    {
+     "options": [
+      "davorio",
+      "dalborio(?)"
+     ],
+     "chosen": "davorio",
+     "why": "R1. Short a-stem and a single tall v; no separate l."
+    },
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "R2. Three minims after g."
+    }
+   ],
+   "flag": "siro or silo: both readers doubt the third letter (Pegolotti: siliobalsimo)."
+  },
+  {
+   "n": 34,
+   "text": "seta della terra / seta dalmeria / filo torto pisano / perle di 300 a saggo / cho",
+   "conf": 0.88,
+   "status": "agreed",
+   "flag": "saggo is written without i. cho continues as tone in l. 35."
+  },
+  {
+   "n": 35,
+   "text": "tone filato di barzalona tinto / toschano tinto / chotone filato ciciliano(?) / e vermiglione //.",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ciciliano(?)",
+      "milano(?)"
+     ],
+     "chosen": "ciciliano(?)",
+     "why": "R1. Same word and same strokes as in l. 6."
+    },
+    {
+     "options": [
+      "",
+      "e"
+     ],
+     "chosen": "e",
+     "why": "R2. A hook joined to the tall v, the same e as in 'e lla' of l. 23."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "+ A once",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "A",
+      "p(er)"
+     ],
+     "chosen": "A",
+     "why": "R1. Same capital A as in ll. 23 and 40."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Oro filato di genova / oro filato di vinegia / ariento silimato in detti luoghi / oro di cho",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "silimato(?)",
+      "filamato(?)"
+     ],
+     "chosen": "silimato",
+     "why": "R1. Long s without a bar and with the left-turned foot of s (the two filato of this line have a barred f); minims, not a bowl, after l. Pegolotti: argento silimato."
+    }
+   ],
+   "flag": "genova: three or four strokes between g and o, so gienova is possible. cho continues as lognia in l. 38."
+  },
+  {
+   "n": 38,
+   "text": "lognia / oro di bruggia / oro di bolognia / oro di luccha / anbra / chotone filato da veli",
+   "conf": 0.72,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "logna",
+      "lognia"
+     ],
+     "chosen": "lognia",
+     "why": "R2. n + i with a tick over the i, then a."
+    },
+    {
+     "options": [
+      "anbra",
+      "a(m)bra"
+     ],
+     "chosen": "anbra",
+     "why": "R1. a, two minims (n), b-r-a are all written; the bar above adds no letter."
+    },
+    {
+     "options": [
+      "da velj",
+      "de[...]li"
+     ],
+     "chosen": "da veli",
+     "why": "R1. d, bowl + stem (a), v in the short two-minim form, e, looped l and long final i. Moderate confidence."
+    },
+    {
+     "options": [
+      "bologna",
+      "bologna"
+     ],
+     "chosen": "bolognia",
+     "why": "Neither (unanimous reading changed). Three minims between g and a, as in bolognia of l. 33 and lognia in this line."
+    }
+   ],
+   "flag": "Unanimous bologna changed to bolognia. Blot before di luccha. Superfluous overbar on anbra. The cotton entry continues in l. 39."
+  },
+  {
+   "n": 39,
+   "text": "sottile . / chomune / di piu grossetto //.",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      ".",
+      ""
+     ],
+     "chosen": ".",
+     "why": "R1. A clear point follows sottile, before the stroke."
+    },
+    {
+     "options": [
+      "e",
+      "di"
+     ],
+     "chosen": "di",
+     "why": "R2. The letter before piu is the 8-shaped d (= di), not the e-hook."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "+ A rove che libre xxx",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "A",
+      "p(er)"
+     ],
+     "chosen": "A",
+     "why": "R1. Same capital A as in ll. 23 and 36."
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Grana della terra / polvere di detta grana / grana barbarescha / polvere di detta grana / olio //.",
+   "conf": 0.92,
+   "status": "agreed"
+  },
+  {
+   "n": 42,
+   "text": "+ Vendonvisi a grosse che xij dozzine p(er) grossa . opera di terra di maiolicha",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendonvisi(?)",
+      "Vendonsi"
+     ],
+     "chosen": "Vendonvisi",
+     "why": "R1. After Vendon: tall v, a minim, long s, i, the same 'visi' group as in l. 2."
+    },
+    {
+     "options": [
+      "malicha",
+      "maiolicha"
+     ],
+     "chosen": "maiolicha",
+     "why": "R2. After m: bowl + stem (a), a minim (i), a second bowl (o), then l-i-c-h-a; the malicha of l. 7 has one bowl only."
+    }
+   ],
+   "flag": "The faint looped mark in the margin is given as +."
+  }
+ ],
+ "hand_notes": "Same mercantesca hand as the preceding leaves. Confirmed on this leaf: a = bowl + stem, o = bowl only (choparoso, da domascho, chantari); e after h is a small closed loop (zucchero, che); r = v-stroke + hook, which readers take for e or c (chantari, nero, charicha); cch = three strokes before h counting the i (piccholi, bacchaddeo, roccha, luccha); -gni- with three minims after g in every case (stagnio, stagniato, sugnia, legnio, lognia, bolognia); gie- with four strokes between the g's in the ginger words (giengovo, giengiovo); 8-shaped d alone = di (di due, di malicha, di piu, di nero); doubled initial ff as two shafts on one bar (fferro, fferretto, ffestuchi); pp = two short descenders with hooked heads (groppa) against tall ss (grossa); long s has no bar and a left-turned foot, f is barred (silimato / filato); final round 8-shaped s (macis); capital A in two forms, looped (l. 3) and X-shaped with cross-bar (ll. 23, 36, 40), neither is p(er); p with flourish beneath = p(r) in sop(r)adette; overbars that add no letter on aqua and anbra; n before b and p (cholonbino, chonperano, anbra); v usually tall and b-like, but short two-minim form in da veli; majuscule-form R, S, L, A inside a line are ordinary letters (robbia, rame, siro, lapi lazari, azurro).",
+ "page_note": "Folio 15: 'chorso di merchatantie in valenza', goods sold in Valencia arranged by unit of sale. Heading l. 2. 'A chariche di 3 chantari piccholi' ll. 3-4, with the equivalences 360 lb of Valencia = 300 in Barcelona = 375 in Florence = 425 sottili in Venice; list ll. 5-21, closing clause ll. 21-22. 'A libra che once xij' l. 23, list ll. 24-35. 'A once' l. 36, list ll. 37-39. 'A rove che libre xxx' l. 40, list l. 41. 'Vendonvisi a grosse' l. 42. Items are separated by / and each section closes with //. Words run on across line ends: cha|nella 5-6, ver|zino 7-8, roma|nia 9-10, indacho di|gholfo 15-16, mercha|tantie 21-22, spigho|nardi 24-25, borrace|in pietra 25-26, aloe|sechutri 26-27, chubebe|salvatiche 27-28, so|limato 28-29, ma(n)|draghola 31-32, cho|tone 34-35, cho|lognia 37-38, and the cotton entry of 38 continues in 39. ONE notation, as on leaf 030: round brackets only for letters not written (pan(n)i, sop(r)adette, p(er), ma(n)); signs that add no letter are not expanded (aqua, anbra); final long j is printed i, but roman numerals stay as written (xij); the 8-shaped d is printed di; capitals only for the enlarged initials that open a section (A, Pepe, Gharofani, Oro, Grana, Vendonvisi), every item inside a list in lower case whatever the letter form; full words written together are divided (di merchatantie, vi si vendono, a che, da domascho, in pietra, a saggo, da veli), elisions stay joined without apostrophe (dorta, davorio, dalmeria), compounds stay one word (salarmoniacho, sop(r)adette), a doubled initial stays with its word (e lla, fferro); the seven identical dett-/ditt- forms are all printed dett- (the vowel is a bare minim, ditt- is possible); '//.' where a point follows the closing strokes (ll. 22, 35, 39, 41). In every decision the options are R1 first, R2 second. The sheet lists 59 disagreements; they are settled in 60 decisions (l. 29 split in two): R1 36, R2 21, neither 3 (sciamo l. 12, g[...]ndo l. 13, sacchaf l. 15). Six further reader differences not listed on the sheet are decided for R1 (piccholi ll. 3, 22; fferretto, fferro l. 21; charicha l. 22; ffestuchi l. 30) and one for R1 on bacchaddeo l. 15. Unanimous readings changed and flagged: geng- to gieng- (ll. 5, 25), rocha to roccha (l. 9), bologna to bolognia (l. 38). Still doubtful: savuolo, ciciliano (ll. 6, 35), toresino, drenbata, sciamo, g[...]ndo, sacchaf, mastricho, romile, sechutri, tamerandi, the struck chanterella, turassi . di nero, porcellette, merchaderi, siro."
+}

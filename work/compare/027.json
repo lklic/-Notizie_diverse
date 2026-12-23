@@ -1,0 +1,1720 @@
+{
+ "page": "027",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 67,
+  "mean_agreement": 0.931,
+  "lines_identical": 27,
+  "n_diffs": 47
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Valute di pan(n)i a mo(n)polieri a ff piccholi(?)",
+    "fable": "+ Valuta di pan(n)i a mo(n)polieri a ff picholi(?)"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The middle of the final word is blotted. The same form occurs in 8.",
+    "fable": "Heading. Last word partly under an ink blot: p-i-c-h-o-l-i ('picholi') or 'pinzoli'; same word recurs in line 8. 'ff' with cross-stroke = coin unit (fiorini/franchi)."
+   },
+   "htr": "⁊ aluti cepãm amopolirui asp pinꝑoli",
+   "agreement": 0.976,
+   "diffs": [
+    {
+     "astra": "Valute",
+     "fable": "Valuta"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L01_d1.jpg",
+     "astra": "Valute",
+     "fable": "Valuta"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "e fansi q(u)atro fiere lan(n)o cioe",
+    "fable": "e fannsi q(u)atro fiere lan(n)o cioe"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "Continuation of heading, indented. 'lanno' has a superfluous-looking macron."
+   },
+   "htr": "efouusi ꝗutro fiore. lomño coc",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "No text. The box catches the top of the vertical rule between the columns.",
+    "fable": "fragment: no text, only the pen bracket/rule that closes lines 1-2 and starts the column divider"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "+ mezza q(u)aresima e lla p(r)ima fiera",
+    "fable": "A mezza q(u)aresima alla p(r)ima fiera"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "Large initial A (same form as in lines 32, 43, 50). 'q(u)aresima' could be 'q(u)arisima'."
+   },
+   "htr": "e mi ga ꝯgitesima e lapina fiora",
+   "agreement": 0.923,
+   "diffs": [
+    {
+     "astra": "+",
+     "fable": "A"
+    },
+    {
+     "astra": "e lla",
+     "fable": "alla"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L04_d1.jpg",
+     "astra": "+",
+     "fable": "A"
+    },
+    {
+     "file": "work/disputes/027/L04_d2.jpg",
+     "astra": "e lla",
+     "fable": "alla"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "p(er) la pentichosta la sechonda",
+    "fable": "p(er) la pentichosta la sechonda"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "'pentichosta' or 'pentechosta'"
+   },
+   "htr": "ꝑ lcipintichosta Lasarhonda",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "p(er) santa chiara a di 12 daghosto la terza",
+    "fable": "p(er) santa chiara a di 12 daghosto la terza"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "ꝓ santa chiaira ahir dorshosto latoza",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "p(er) ognisanti a di p(rim)o di novembre la q(u)arta",
+    "fable": "p(er) ognisanti a di p(rim)o di novenbre la q(u)arta"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "'q(u)arta' compressed; v of 'novenbre' is the tall B-shaped form"
+   },
+   "htr": "ꝑ ogniscint ad ꝑꝰ andecmbir uiopirta",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "novembre",
+     "fable": "novenbre"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L07_d1.jpg",
+     "astra": "novembre",
+     "fable": "novenbre"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "palmelle di tolosa a ff piccholi(?) ff 12",
+    "fable": "Palmelle d(i) tolosa a ff picholi(?) ff 12"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The two short strokes before the descending h are close together.",
+    "fable": "'picholi' as in line 1 (alt. 'pinzoli')"
+   },
+   "htr": "p al melli ꝯtolosa cafe pinholi si⁊",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "biavi(?) di charchassona ff 13",
+    "fable": "biavi di charchascona(?) ff 13"
+   },
+   "conf": {
+    "astra": 0.83,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Last minims of the first word could also read -ni. Compare 10.",
+    "fable": "First word b-i-a-v-j ('biavi', blue cloths) — alt. 'bianj'. Place = Carcassonne; ending read s-c-o-n-a, possibly 'charchasciona'. 3 written in the z-like form."
+   },
+   "htr": "Bicim dechouchascana feir",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "charchassona",
+     "fable": "charchascona(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L09_d1.jpg",
+     "astra": "charchassona",
+     "fable": "charchascona(?)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "biavi(?) di san filice(?) ff 9",
+    "fable": "biavi d(i) sanfilice ff 9"
+   },
+   "conf": {
+    "astra": 0.76,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "The sign before an looks like a closed double loop. The vowels after f are compressed.",
+    "fable": "'sanfilice' ending slightly unclear (filice/filipe)"
+   },
+   "htr": "Bicini ddanfiline s ꝯ",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "san filice(?)",
+     "fable": "sanfilice"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L10_d1.jpg",
+     "astra": "san filice(?)",
+     "fable": "sanfilice"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "palmelle celeste(?) di lagrassa ff 15 i(n) 16",
+    "fable": "palmelle clestre(?) della grassa ff 15 i(n) 16"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Possibly celesti. A barred i separates the two figures, as in 14, 17, 30, 31 and 54.",
+    "fable": "Second word c-l-e-st-r-e (= cilestre, sky-blue); alt. 'chiare'. Price range '15 in 16'."
+   },
+   "htr": "P almele ailistu albgrassia Ee is 71b",
+   "agreement": 0.919,
+   "diffs": [
+    {
+     "astra": "celeste(?) di lagrassa",
+     "fable": "clestre(?) della grassa"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L11_d1.jpg",
+     "astra": "celeste(?) di lagrassa",
+     "fable": "clestre(?) della grassa"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "palmelle schure e mischi di lagrassa ff 18",
+    "fable": "palmelle schure e mischi della grassa ff 18"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "palmelle schirie ꝯmischi allagrossa ẜs is",
+   "agreement": 0.949,
+   "diffs": [
+    {
+     "astra": "di lagrassa",
+     "fable": "della grassa"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L12_d1.jpg",
+     "astra": "di lagrassa",
+     "fable": "della grassa"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "palmelle mezzane daletto ff 20",
+    "fable": "palmelle mezzane daletto ff 20"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "'mezzane' with the round capital-like m; alt. considered 'azzurine' but zz clear"
+   },
+   "htr": "p al melli mx gant dalotto poro",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "palmelle di monte olibo(?) ff 13 i(n) 15",
+    "fable": "palmelle di monte ulivo ff 13 i(n) 15"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "An extra lead-in stroke before the o. Compare 17 and 57.",
+    "fable": "'ulivo' written with initial hooked v and B-shaped v: could be read 'volivo'"
+   },
+   "htr": "ꝑ almolle amonte ulibo Fei⁊lis",
+   "agreement": 0.939,
+   "diffs": [
+    {
+     "astra": "olibo(?)",
+     "fable": "ulivo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L14_d1.jpg",
+     "astra": "olibo(?)",
+     "fable": "ulivo"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "palmelle di palma",
+    "fable": "palmelle d(i) palmia(?)"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "Price in 16 on the same line.",
+    "fable": "place: 'palmia' (Pamiers?) or 'palma' — minim count ambiguous. Price is in box 16."
+   },
+   "htr": "palmelli dpalima",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "palma",
+     "fable": "palmia(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L15_d1.jpg",
+     "astra": "palma",
+     "fable": "palmia(?)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "ff 10 1/2",
+    "fable": "ff 10 1/2"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Price for 15.",
+    "fable": "price belonging to line 15. The 1 of '10' is the curved c-like form (cf. '14' in line 17); not '20' (cf. line 13)."
+   },
+   "htr": "fi io",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "mischi di monte ulibo(?) ff 12 i(n) 14",
+    "fable": "mischi di monte ulivo ff 12 i(n) 14"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The initial of ulibo could be o or v. Compare 14 and 57."
+   },
+   "htr": "on ischi amonte uliloo fe ir i it",
+   "agreement": 0.969,
+   "diffs": [
+    {
+     "astra": "ulibo(?)",
+     "fable": "ulivo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L17_d1.jpg",
+     "astra": "ulibo(?)",
+     "fable": "ulivo"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "mischi di bises(?)",
+    "fable": "mischi d(i) bises(?)"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The two tall loops look like long s. Price in 19 on the same line.",
+    "fable": "place (Béziers?): b-i-s-e-s, possibly 'bisers'/'beses'. Price in box 19."
+   },
+   "htr": "m ischi abises",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "ff 15 1/2",
+    "fable": "ff 15 1/2"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Price for 18.",
+    "fable": "price belonging to line 18"
+   },
+   "htr": "feis+",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "bigi di bises(?) ff 10 1/2",
+    "fable": "bigi d(i) bises(?) ff 10 1/2"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Compare 18 and 63."
+   },
+   "htr": "Uicni abises ce io",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "bigi dargncho(?) ff 10 1/2",
+    "fable": "bigi davignocho(?) ff 10 1/2"
+   },
+   "conf": {
+    "astra": 0.65,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "The group after d could also read aug-. The last loop looks like ch followed by o. Compare 64.",
+    "fable": "place name hard: d-a-v-i-g-n-o + h/z-like letter + o: 'davignocho' / 'davignozo' / 'davignone'. Cf. line 64 'davignanto(?)' (Avignonet?)."
+   },
+   "htr": "sigi douignisho Re io",
+   "agreement": 0.909,
+   "diffs": [
+    {
+     "astra": "dargncho(?)",
+     "fable": "davignocho(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L21_d1.jpg",
+     "astra": "dargncho(?)",
+     "fable": "davignocho(?)"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "bigi di chiaramonte ff 8",
+    "fable": "bigi di chiaramonte ff 8"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "bigi dchiaramonte fẜ",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "bianchi di gignancho(?) ff 8 1/4",
+    "fable": "bianchi di gignacho(?) ff 8 1/4"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The first two descending loops run together. Compare 62.",
+    "fable": "place (Gignac?): 'gignacho'/'gigniaccho'. Fraction denominator is the looped 4 → 1/4."
+   },
+   "htr": "Sicinchi disigniancho f dꝗ",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "gignancho(?)",
+     "fable": "gignacho(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L23_d1.jpg",
+     "astra": "gignancho(?)",
+     "fable": "gignacho(?)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "palmelle e mischi di labarda(?) ff 10 1/2",
+    "fable": "palmelle e mischi della boceda(?) ff 10 1/2"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Possibly laberda, as in 58.",
+    "fable": "place: 'della' + B/v-shaped letter + o/e + c/r + e + d + a: 'boceda', 'beceda', 'voreda' (Labécède?). Cf. line 58."
+   },
+   "htr": "palmellr ⁊ mischi dellabouda Eteio ⁊",
+   "agreement": 0.873,
+   "diffs": [
+    {
+     "astra": "di labarda(?)",
+     "fable": "della boceda(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L24_d1.jpg",
+     "astra": "di labarda(?)",
+     "fable": "della boceda(?)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "palmelle e mischi di villapinta ff 10 1/2",
+    "fable": "palmelle e mischi d(i) villapinta ff 10 1/2"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "'villapinta' with B-shaped v"
+   },
+   "htr": "palmilla ꝯmischi doilapinta feio",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "mischi di chastello nuobo(?) ff 12",
+    "fable": "mischi di chastello nuovo ff 12"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The penultimate letter looks like b, as in 59. Possibly nuovo."
+   },
+   "htr": "mischi dechastello nurbo chir",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "nuobo(?)",
+     "fable": "nuovo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L26_d1.jpg",
+     "astra": "nuobo(?)",
+     "fable": "nuovo"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "biabi(?) di monreale(?) ff 10 1/2",
+    "fable": "biavi d(i) monreale ff 10 1/2"
+   },
+   "conf": {
+    "astra": 0.69,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Possibly biavi. The strokes after mo are poorly separated, also possible moureale.",
+    "fable": "first word 'biavi' with tall v and flourished final j; alt. 'biadi'/'bialj'"
+   },
+   "htr": "uicilo dimouueale fe io",
+   "agreement": 0.96,
+   "diffs": [
+    {
+     "astra": "biabi(?)",
+     "fable": "biavi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L27_d1.jpg",
+     "astra": "biabi(?)",
+     "fable": "biavi"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "biabi(?) durfors(?)",
+    "fable": "biavi d(i)nforo(?)"
+   },
+   "conf": {
+    "astra": 0.66,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "The last sign is a closed double loop. Price in 29 on the same line.",
+    "fable": "place unresolved: d + 3 minims + f + o + r + crossed o/e: 'dinforo', 'd(i) monforte', 'd(i) niforo'. Price in box 29."
+   },
+   "htr": "bicibi dnfors",
+   "agreement": 0.692,
+   "diffs": [
+    {
+     "astra": "biabi(?) durfors(?)",
+     "fable": "biavi d(i)nforo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L28_d1.jpg",
+     "astra": "biabi(?) durfors(?)",
+     "fable": "biavi d(i)nforo(?)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "ff 12",
+    "fable": "ff 12"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Price for 28.",
+    "fable": "price belonging to line 28"
+   },
+   "htr": " fp12",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "bianchi di figgiano(?) ff 12 i(n) 15",
+    "fable": "bianchi d(i) siggiano(?) ff 12 i(n) 15"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The two descending loops after fi are clear, the following vowel less so.",
+    "fable": "place: s-i-gg-i-a-n-o (Sigean?); the two g's are q-like"
+   },
+   "htr": "Dicmcpi dfiggianoꝑpir IIs",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "figgiano(?)",
+     "fable": "siggiano(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L30_d1.jpg",
+     "astra": "figgiano(?)",
+     "fable": "siggiano(?)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "bianchi di narbona ff 10 i(n) 13",
+    "fable": "bianchi d(i) nerbona ff 10 i(n) 13"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "d icinchi di ne ubona spco cir",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "narbona",
+     "fable": "nerbona"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L31_d1.jpg",
+     "astra": "narbona",
+     "fable": "nerbona"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "+ no(ta) di spesa i detti pan(n)i fino charichi",
+    "fable": "A(n)no dispesa tutti pan(n)i fino charichi"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Continues on 33.",
+    "fable": "'A no' with macron = A(n)no (hanno)"
+   },
+   "htr": "End̃ dẜgresa edrtti pañi cfino hauichi",
+   "agreement": 0.842,
+   "diffs": [
+    {
+     "astra": "+ no(ta) di spesa i detti",
+     "fable": "A(n)no dispesa tutti"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L32_d1.jpg",
+     "astra": "+ no(ta) di spesa i detti",
+     "fable": "A(n)no dispesa tutti"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "in nave ad aghuamorta(?) [del: [...]] 9 p(er) c(ent)o",
+    "fable": "In nave o da(?) aghuamorta [del: ...] 9 p(er) c(ent)o"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The cancellation obscures the earlier amount. The replacement 9 and percentage sign continue beyond the right edge of the box on this baseline.",
+    "fable": "'o da' could be 'a da'. A struck-through passage follows 'aghuamorta' (illegible, perhaps a first attempt at the rate); '9 p(er) c(ent)o' stands just right of the box."
+   },
+   "htr": "dn naue ada ghuaimorta gla pa",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "ad",
+     "fable": "o da(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L33_d1.jpg",
+     "astra": "ad",
+     "fable": "o da(?)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "a q(u)intare",
+    "fable": "a q(ui)ntare"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Short centred heading.",
+    "fable": "centred sub-heading; q with abbreviation stroke: 'q(ui)ntare' (per quintal)"
+   },
+   "htr": "a quitare",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "verdetto(?)",
+    "fable": "verdetto"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The letters between the large initial and d are crowded. Price in 36 on the same line.",
+    "fable": "price in box 36"
+   },
+   "htr": "u cnedristo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "ff 17",
+    "fable": "ff 17"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Price for 35.",
+    "fable": "price belonging to line 35; 7 in modern-looking form"
+   },
+   "htr": " Ft17",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "pece(?) ff 1 1/4",
+    "fable": "pece(?) ff 1 1/4"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Very short connected strokes after the p.",
+    "fable": "commodity word: p + 3-4 short strokes + final e: 'pece' / 'pecie' / 'pane' / 'pene'"
+   },
+   "htr": "Pane E3",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "a centinaio(?)",
+    "fable": "di continovo(?)"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "The first letter is heavily retouched. Compare the end of 42.",
+    "fable": "centred sub-heading, first letter blotted; cf. line 42 'a continovo(?)'. Alt. 'di contanti oro'."
+   },
+   "htr": "siriantin curo",
+   "agreement": 0.609,
+   "diffs": [
+    {
+     "astra": "a centinaio(?)",
+     "fable": "di continovo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L38_d1.jpg",
+     "astra": "a centinaio(?)",
+     "fable": "di continovo(?)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "+ grane(?) di narbona e di mo(n)",
+    "fable": "+ grana d(i) nerbona comu(n)o(?)"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "The first word could read grine. The last name continues in 40.",
+    "fable": "Cross with looped foot at start. Last word: 'co' + 4 minims + o with macron: 'comu(n)o' / 'co(n) vino' / 'co(n) uno'. Bracketed with line 40 to one price."
+   },
+   "htr": "E guine ant ubona cd imo",
+   "agreement": 0.731,
+   "diffs": [
+    {
+     "astra": "grane(?)",
+     "fable": "grana"
+    },
+    {
+     "astra": "narbona e di mo(n)",
+     "fable": "nerbona comu(n)o(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L39_d1.jpg",
+     "astra": "grane(?)",
+     "fable": "grana"
+    },
+    {
+     "file": "work/disputes/027/L39_d2.jpg",
+     "astra": "narbona e di mo(n)",
+     "fable": "nerbona comu(n)o(?)"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "readings": {
+    "astra": "polieri e del paese ff 16",
+    "fable": "polvere(?) del paese ff 16"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "Continuation of mo(n) in 39.",
+    "fable": "first word: p (looped descender) + o + l + minims + flourish: 'polvere' (abbreviated?) — alt. 'zolivj', 'e olivi'"
+   },
+   "htr": "Niolion Edelpuest6",
+   "agreement": 0.913,
+   "diffs": [
+    {
+     "astra": "polieri e",
+     "fable": "polvere(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L40_d1.jpg",
+     "astra": "polieri e",
+     "fable": "polvere(?)"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "readings": {
+    "astra": "13",
+    "fable": "13"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Folio number with a curved flourish. The 1 is just left of the box.",
+    "fable": "fragment: folio number in upper right corner, enclosed by a pen loop"
+   },
+   "htr": "2",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 42,
+   "readings": {
+    "astra": "Inn arli(?) a centinaio",
+    "fable": "In narch(?) a continovo(?)"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.35
+   },
+   "notes": {
+    "astra": "The extra n before arli could also belong to the name. The last i drops well below the line.",
+    "fable": "sub-heading of right column. Second word n + a/o + r/v + c + h (h with long descender): 'narch', 'norch', 'march', 'navich' — unresolved. Last word as in line 38 (alt. 'a contanti oro')."
+   },
+   "htr": "g noch anmmanao",
+   "agreement": 0.718,
+   "diffs": [
+    {
+     "astra": "arli(?)",
+     "fable": "narch(?)"
+    },
+    {
+     "astra": "centinaio",
+     "fable": "continovo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L42_d1.jpg",
+     "astra": "arli(?)",
+     "fable": "narch(?)"
+    },
+    {
+     "file": "work/disputes/027/L42_d2.jpg",
+     "astra": "centinaio",
+     "fable": "continovo(?)"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "readings": {
+    "astra": "+ grane(?) grandi e mezzane alla",
+    "fable": "A grana grand(e) e mezzana alla"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Same compressed first word as 39, possibly grine. Continues in 44.",
+    "fable": "'grana' could be 'grane'; 'grand' ends in an abbreviating tail"
+   },
+   "htr": "Eguine grandi emrpone alla,",
+   "agreement": 0.852,
+   "diffs": [
+    {
+     "astra": "+ grane(?) grandi",
+     "fable": "A grana grand(e)"
+    },
+    {
+     "astra": "mezzane",
+     "fable": "mezzana"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L43_d1.jpg",
+     "astra": "+ grane(?) grandi",
+     "fable": "A grana grand(e)"
+    },
+    {
+     "file": "work/disputes/027/L43_d2.jpg",
+     "astra": "mezzane",
+     "fable": "mezzana"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "readings": {
+    "astra": "chaduta dellan(n)o del macello(?) ff 14",
+    "fable": "chondita(?) dellan(n)o del(?) mon[..]llo(?) ff 14"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "The joining strokes before -ello could also give marcello. Continuation of 43.",
+    "fable": "first word ch-o-n/u-d/l-i-t-a: 'chondita', 'chonduta', 'cholleta'. Last word after 'd-l': minims + o + minims + descending stroke + llo: 'monpello', 'novello', 'morvello'. Price 14 (curved 1 + looped 4), bracketed with line 43."
+   },
+   "htr": "chauditoi delaño delinaneblo t iq",
+   "agreement": 0.833,
+   "diffs": [
+    {
+     "astra": "chaduta",
+     "fable": "chondita(?)"
+    },
+    {
+     "astra": "macello(?)",
+     "fable": "mon[..]llo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L44_d1.jpg",
+     "astra": "chaduta",
+     "fable": "chondita(?)"
+    },
+    {
+     "file": "work/disputes/027/L44_d2.jpg",
+     "astra": "macello(?)",
+     "fable": "mon[..]llo(?)"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "readings": {
+    "astra": "lane",
+    "fable": "Come(?)"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.45
+   },
+   "notes": {
+    "astra": "One line divided between 45–48. The price is in 48.",
+    "fable": "commodity/word with large C: 'Come', 'Carne', 'Cane' (hardly 'Cera'). Price in box 48."
+   },
+   "htr": "Cane",
+   "agreement": 0.25,
+   "diffs": [
+    {
+     "astra": "lane",
+     "fable": "Come(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L45_d1.jpg",
+     "astra": "lane",
+     "fable": "Come(?)"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "No text. Part of the horizontal line joining 45 and 48.",
+    "fable": "fragment: only the horizontal filler rule between line 45 and its price"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 47,
+   "readings": {
+    "astra": "",
+    "fable": ""
+   },
+   "conf": {
+    "astra": 1,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "No text. Part of the horizontal line joining 45 and 48.",
+    "fable": "fragment: only the horizontal filler rule between line 45 and its price"
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 48,
+   "readings": {
+    "astra": "ff 2 1/4",
+    "fable": "ff 2 1/4"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Price for 45, with the intervening rule in 46–47.",
+    "fable": "price belonging to line 45"
+   },
+   "htr": "E ꝗ",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 49,
+   "readings": {
+    "astra": "boldroni di tutta lana ff 1 1/2 dozzina",
+    "fable": "Boldroni d(i) tutta lana ff 1 1/2 dozzina"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "boldrom dtuta lamna, Eti⁊ logina",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 50,
+   "readings": {
+    "astra": "+ voltoni(?) ff 4",
+    "fable": "Aboltoni(?) ff 4"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "The looped initial resembles the V of Valute. The last two minims are joined.",
+    "fable": "Large initial A joined to 'boltoni': 'A boltoni' / 'Aboltoni'"
+   },
+   "htr": "EUUoton  4",
+   "agreement": 0.8,
+   "diffs": [
+    {
+     "astra": "+ voltoni(?)",
+     "fable": "Aboltoni(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L50_d1.jpg",
+     "astra": "+ voltoni(?)",
+     "fable": "Aboltoni(?)"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "readings": {
+    "astra": "+ Valute di pan(n)i di linchuadocho(?)",
+    "fable": "+ Valuta di pan(n)i d(i) linghuadocho(?)"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Possibly linghuadocho. There is a dark correction near the last syllable.",
+    "fable": "Heading of second list. 'linghuadocho' has a blot over the -oc-."
+   },
+   "htr": "⁊ ualute dxtu aliuahnadlechs",
+   "agreement": 0.938,
+   "diffs": [
+    {
+     "astra": "Valute",
+     "fable": "Valuta"
+    },
+    {
+     "astra": "linchuadocho(?)",
+     "fable": "linghuadocho(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L51_d1.jpg",
+     "astra": "Valute",
+     "fable": "Valuta"
+    },
+    {
+     "file": "work/disputes/027/L51_d2.jpg",
+     "astra": "linchuadocho(?)",
+     "fable": "linghuadocho(?)"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "readings": {
+    "astra": "In pisa e pocho divarieran(n)o(?)",
+    "fable": "In pisa e pocho(?) d(i) barcinona(?)"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.4
+   },
+   "notes": {
+    "astra": "The group following di could also begin with b. Continues in 53.",
+    "fable": "'e pocho' could be 'e porto'; last word with macron: b-a-r-c-i-n-o-n-a ('barcinona') or 'baratando'"
+   },
+   "htr": "d pusa ⁊ giocho dbariorand",
+   "agreement": 0.836,
+   "diffs": [
+    {
+     "astra": "divarieran(n)o(?)",
+     "fable": "d(i) barcinona(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L52_d1.jpg",
+     "astra": "divarieran(n)o(?)",
+     "fable": "d(i) barcinona(?)"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "readings": {
+    "astra": "a q(u)este vendite e secho(n)do i tempi",
+    "fable": "a q(u)este(?) vendite(?) e sp[..]cho(?) di tempo"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.35
+   },
+   "notes": {
+    "fable": "first word q with abbreviation + st: 'q(u)este' / 'grosse'; second begins with capital-like V: 'Vendite' / 'Vmilte'; then 'e' + s + minims + ch/ç + o with a blot above: 'spacho' (spaccio) / 'spaço' / 'spesso'"
+   },
+   "htr": "oncesir uemaetr ⁊ stucgo do sitemgꝰ",
+   "agreement": 0.882,
+   "diffs": [
+    {
+     "astra": "secho(n)do i tempi",
+     "fable": "sp[..]cho(?) di tempo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L53_d1.jpg",
+     "astra": "secho(n)do i tempi",
+     "fable": "sp[..]cho(?) di tempo"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "readings": {
+    "astra": "pan(n)i di lagrassa ff 15 i(n) 16",
+    "fable": "pan(n)i della grassa ff 15 i(n) 16"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "Pom̃i dellaiegrassa is i16",
+   "agreement": 0.923,
+   "diffs": [
+    {
+     "astra": "di lagrassa",
+     "fable": "della grassa"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L54_d1.jpg",
+     "astra": "di lagrassa",
+     "fable": "della grassa"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "readings": {
+    "astra": "pan(n)i di charchassona azu",
+    "fable": "pan(n)i di charchascona azur(ri)(?)"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.65
+   },
+   "notes": {
+    "astra": "The colour word continues in 56. The high stroke at right is over the currency sign below.",
+    "fable": "last word 'azur' + abbreviation loop; bracket stroke joins this line to line 56 and its price"
+   },
+   "htr": "pani acherichasciona aru/",
+   "agreement": 0.939,
+   "diffs": [
+    {
+     "astra": "charchassona azu",
+     "fable": "charchascona azur(ri)(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L55_d1.jpg",
+     "astra": "charchassona azu",
+     "fable": "charchascona azur(ri)(?)"
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "readings": {
+    "astra": "rri e celesti ff 14",
+    "fable": "neri(?) e cilestri(?) ff 14"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "Continues azu from 55.",
+    "fable": "indented continuation of line 55. First word n-e-r-j (alt. 'verdi'); second c-i-l-e-st-r-j (alt. 'chiari')."
+   },
+   "htr": "uei ce nlestii fe la",
+   "agreement": 0.865,
+   "diffs": [
+    {
+     "astra": "rri",
+     "fable": "neri(?)"
+    },
+    {
+     "astra": "celesti",
+     "fable": "cilestri(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L56_d1.jpg",
+     "astra": "rri",
+     "fable": "neri(?)"
+    },
+    {
+     "file": "work/disputes/027/L56_d2.jpg",
+     "astra": "celesti",
+     "fable": "cilestri(?)"
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "readings": {
+    "astra": "palmelle di mo(n)te ulibo(?) e mischi ff 13",
+    "fable": "palmelle d(i) monte ulivo e mischi ff 13"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Compare 14 and 17."
+   },
+   "htr": "palmelle amõtr ulio ymisshi Reiz",
+   "agreement": 0.972,
+   "diffs": [
+    {
+     "astra": "ulibo(?)",
+     "fable": "ulivo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L57_d1.jpg",
+     "astra": "ulibo(?)",
+     "fable": "ulivo"
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "readings": {
+    "astra": "pan(n)i mischi di laberda(?) ff 11",
+    "fable": "pan(n)i mischi della beceda(?) ff 11"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.55
+   },
+   "notes": {
+    "astra": "The middle vowel is more open than in 24.",
+    "fable": "place as in line 24; here b-e-c/r-e/i-d-a ('beceda' / 'berida')"
+   },
+   "htr": "pani mischi dellaberda F ii",
+   "agreement": 0.868,
+   "diffs": [
+    {
+     "astra": "di laberda(?)",
+     "fable": "della beceda(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L58_d1.jpg",
+     "astra": "di laberda(?)",
+     "fable": "della beceda(?)"
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "readings": {
+    "astra": "pan(n)i mischi di chastelnuobo(?) ff 12",
+    "fable": "pan(n)i mischi di chastelnuovo ff 12"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The penultimate letter has a closed lower loop like b.",
+    "fable": "'chastelnuovo' written as one word (possibly 'chastellnuovo')"
+   },
+   "htr": "Pt̃mmi mischi achaisir lanobo R i⁊",
+   "agreement": 0.969,
+   "diffs": [
+    {
+     "astra": "chastelnuobo(?)",
+     "fable": "chastelnuovo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L59_d1.jpg",
+     "astra": "chastelnuobo(?)",
+     "fable": "chastelnuovo"
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "readings": {
+    "astra": "pan(n)i azurri e celesti di tolosa ff 12",
+    "fable": "pan(n)i azurri(?) e clestri(?) d(i) tolosa ff 12"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.6
+   },
+   "notes": {
+    "fable": "'azurri' a-z-u-r-?-j (azurij/azurini); 'clestri' = cilestri (alt. 'chiari')"
+   },
+   "htr": "põ apueni ⁊cilist etolosa fpir",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "celesti",
+     "fable": "clestri(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L60_d1.jpg",
+     "astra": "celesti",
+     "fable": "clestri(?)"
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "readings": {
+    "astra": "palmelle di tolosa ff 13",
+    "fable": "palmelle d(i) tolosa ff 13"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.85
+   },
+   "notes": {},
+   "htr": "pal malle dtolosa ceiz",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 62,
+   "readings": {
+    "astra": "pan(n)i bianchi di gignancho(?) ff 9 1/4",
+    "fable": "pan(n)i bianchi d(i) gignacho(?) ff 9 1/4"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Compare 23. The two g loops are separated by a short dotted stroke."
+   },
+   "htr": "Pam licinchi deignamho de ꝯ q̃",
+   "agreement": 0.984,
+   "diffs": [
+    {
+     "astra": "gignancho(?)",
+     "fable": "gignacho(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L62_d1.jpg",
+     "astra": "gignancho(?)",
+     "fable": "gignacho(?)"
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "readings": {
+    "astra": "pan(n)i bigi di bises(?) ff 11",
+    "fable": "pan(n)i bigi d(i) bises(?) ff 11"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Compare 18 and 20."
+   },
+   "htr": "pani bigi abiscis eu",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 64,
+   "readings": {
+    "astra": "pan(n)i bigio(?) dargiento(?) ff 10",
+    "fable": "pan(n)i bigio(?) davignanto(?) ff 10"
+   },
+   "conf": {
+    "astra": 0.7,
+    "fable": 0.5
+   },
+   "notes": {
+    "astra": "The first word after pan(n)i ends in a round stroke. The name may begin daug- as in 21, but here the ending looks like -nto.",
+    "fable": "'bigio' has an extra letter vs 'bigi' elsewhere; place d-a-v-i-g-n-?-n-t-o (Avignonet?), cf. line 21"
+   },
+   "htr": "pom bigro doirgianto cfy io",
+   "agreement": 0.863,
+   "diffs": [
+    {
+     "astra": "dargiento(?)",
+     "fable": "davignanto(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/027/L64_d1.jpg",
+     "astra": "dargiento(?)",
+     "fable": "davignanto(?)"
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "readings": {
+    "astra": "pan(n)i bigi di chiaramonte ff 8 1/4",
+    "fable": "pan(n)i bigi d(i) chiaramonte ff 8 1/4"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.8
+   },
+   "notes": {},
+   "htr": "pͥtini bigi achicrrcimonte chꝭ s. q",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 66,
+   "readings": {
+    "astra": "pan(n)i mischi di villapinta ff 9 1/2",
+    "fable": "pan(n)i mischi d(i) villapinta ff 9 1/2"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.8
+   },
+   "notes": {},
+   "htr": "pami azishi duillapinta Re ꝯ",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 67,
+   "readings": {
+    "astra": "pan(n)i mischi e azurri daletto ff 18",
+    "fable": "pan(n)i mischi e azurri(?) daletto ff 18"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.7
+   },
+   "notes": {},
+   "htr": "pomi missi zonen dalaee fe 1s",
+   "agreement": 1.0,
+   "diffs": []
+  }
+ ]
+}

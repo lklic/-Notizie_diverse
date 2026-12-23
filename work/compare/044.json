@@ -1,0 +1,1103 @@
+{
+ "page": "044",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 36,
+  "mean_agreement": 0.979,
+  "lines_identical": 11,
+  "n_diffs": 43
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Messina di cicilia",
+    "fable": "+ Messina di cicilia"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "Section heading. 'di cicilia' written as one unit (dicicilia); the c-i groups are minim-like."
+   },
+   "htr": "⁊ Messina Aucilia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "In messina a due chantari a chantare sottile si vende ogni merchatantia /",
+    "fable": "In messina a due chantari a chantare sottile si vende ogni merchatantia /"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "Large looped initial I (J-form) followed by n."
+   },
+   "htr": "In messma adue chantaii a chontare sottile si uande ogni manchatantia,",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "salvo che grascia(?) e l detto chantare e tuttuno cho laltro di cicilia",
+    "fable": "salvo ch(e) grascia el detto chantare e tuttuno cholaltro di cicilia"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The letters between the long s and final a of grascia are compressed, as in 4.",
+    "fable": "'grascia': the -sci- group is compressed (looks like 'grasna'). 'e' before tuttuno is the 7-shaped Tironian sign. 'tuttuno', 'cholaltro' written joined."
+   },
+   "htr": "faluo chegrasna, elditto chantare ⁊ tuttumo cholaltro d̃ aialia",
+   "agreement": 0.985,
+   "diffs": [
+    {
+     "astra": "e l",
+     "fable": "el"
+    },
+    {
+     "astra": "cho laltro",
+     "fable": "cholaltro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L03_d1.jpg",
+     "astra": "e l",
+     "fable": "el"
+    },
+    {
+     "file": "work/disputes/044/L03_d2.jpg",
+     "astra": "cho laltro",
+     "fable": "cholaltro"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "Vendensi ogni grascia(?) a chantare grosso ch(e) e maggiore chello sottile c° 10",
+    "fable": "E vendevisi ogni grascia a chantare grosso ch(e) maggiore ch(e) llo sottile p(er) c(ent)o 10"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Small raised circle before 10, probably a percentage sign.",
+    "fable": "Before the 10 a small sign with superscript o, read as the 'per cento' abbreviation (p c°); 'chello' could also be read as ch(e) + 'llo'/'lo'."
+   },
+   "htr": "U andeuisi ogui grasca achomtare grosso chemaggiore hallosottile xͦ io",
+   "agreement": 0.887,
+   "diffs": [
+    {
+     "astra": "Vendensi",
+     "fable": "E vendevisi"
+    },
+    {
+     "astra": "e",
+     "fable": ""
+    },
+    {
+     "astra": "chello",
+     "fable": "ch(e) llo"
+    },
+    {
+     "astra": "c°",
+     "fable": "p(er) c(ent)o"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L04_d1.jpg",
+     "astra": "Vendensi",
+     "fable": "E vendevisi"
+    },
+    {
+     "file": "work/disputes/044/L04_d2.jpg",
+     "astra": "e",
+     "fable": ""
+    },
+    {
+     "file": "work/disputes/044/L04_d3.jpg",
+     "astra": "chello",
+     "fable": "ch(e) llo"
+    },
+    {
+     "file": "work/disputes/044/L04_d4.jpg",
+     "astra": "c°",
+     "fable": "p(er) c(ent)o"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "Lo marcho dell ariento di messina torna a barletta e p(er) tutto quel paese once 8 // tor",
+    "fable": "Lo marcho dellariento di messina torna a barletta e p(er) tutto quel paese once 8 // tor"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The last word continues in 6.",
+    "fable": "Word 'torna' split over lines 5-6 (tor|na). 'dellariento' written joined."
+   },
+   "htr": "Lomarcho dellauanto amessina toena abouilatta aꝑtutto quelpaese. ouna s / toe",
+   "agreement": 0.994,
+   "diffs": [
+    {
+     "astra": "dell ariento",
+     "fable": "dellariento"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L05_d1.jpg",
+     "astra": "dell ariento",
+     "fable": "dellariento"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "na in firenze once 7 d 12 / torna in gienova(?) once 8 d 1",
+    "fable": "na in firenze once 7 d 12 / torna in gienova once 8 d 1(?)"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "The opening na completes tor in 5. Genova also possible.",
+    "fable": "Continues 'tor|na'. Denari sign is a d + looped d with flourish. Final numeral after the second 'd' is a single tall vertical stroke: read 1, but it is taller than the other 1s and could be a closing virgule (then no denari figure). 'gienova' has the tall b-like v."
+   },
+   "htr": "na Iy ficinge onne ⁊ dae ir / torna Igionooa onne s del",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "+ Cicilia",
+    "fable": "+ Cicilia"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "fable": "Section heading; large flat C."
+   },
+   "htr": "⁊ Ciulia",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "Trasi di cicilia formento assai e altre biade trasene(?) formaggi",
+    "fable": "Trasi di cicilia formento assai e altre biade trasene formaggi(?)"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The initial cross-shaped letter appears to be T. Possibly trasine before formaggi.",
+    "fable": "Large T initial with long left stroke. Last word: forma + g + a round bowl + long final j; read 'formaggi' with the second g reduced, literal alternative 'formagoi'."
+   },
+   "htr": "rasi aualia formonto affai ealtra biude trasane fomaga,",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "charne insalata e tonina(?)",
+    "fable": "charne(?) insalata e tonnina"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "Unclear number of minims in the last word. Compare 11.",
+    "fable": "First word looks literally like 'chovene'/'chorne'; the scribe's a is o-like with a tick (cf. 'Da malta'), so read 'charne' (salted meat). 'e' is the looped et-sign."
+   },
+   "htr": "chorene qn sailaita ce tomuna",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "Da malta si trae chotoni",
+    "fable": "Da malta si trae chotoni"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.88
+   },
+   "notes": {
+    "fable": "'si trae' joined (sitrae), round sigma-like s."
+   },
+   "htr": "Cormalta ditioie chofoni",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Da palermo si trae zucchero(?) grano e ton(n)ina",
+    "fable": "Da palermo si trae zuchero grano e ton(n)ina"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The c before ch is compressed. A horizontal stroke spans the middle of the last word.",
+    "fable": "Macron over 'tonina'. 'zuchero' could be 'zucchero' (minims before ch ambiguous)."
+   },
+   "htr": "Tapaleumo ditiaa. iurchoro grano ce tonina",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "Mettesi in tutta cicilia pan(n)i no troppo fini / fustani / amai(?) / merce(?) di",
+    "fable": "Mettesi in tutta cicilia pan(n)i no troppo fini / fustani / armi / merceria(?) di"
+   },
+   "conf": {
+    "astra": 0.74,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "After fustani the first item looks like amai or arnai. The next may be mercie. The isolated di goes with melano in 13.",
+    "fable": "Arc/macron over 'pani'. 'no troppo' written joined 'notroppo' with no visible macron on 'no'. The word before final 'di' starts with the tailed initial m and is cramped: 'merceria' or 'mercerie' (mercerie di Melano). Sentence continues on line 13."
+   },
+   "htr": "a ettesi Iitutta nalia pani noteoppo fini, fustani / amci, mreuna q",
+   "agreement": 0.961,
+   "diffs": [
+    {
+     "astra": "amai(?)",
+     "fable": "armi"
+    },
+    {
+     "astra": "merce(?)",
+     "fable": "merceria(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L12_d1.jpg",
+     "astra": "amai(?)",
+     "fable": "armi"
+    },
+    {
+     "file": "work/disputes/044/L12_d2.jpg",
+     "astra": "merce(?)",
+     "fable": "merceria(?)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "melano / armadure / spezierie(?) no(n) molte //",
+    "fable": "melano / armadure / speziarie(?) no(n) molte //"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.8
+   },
+   "notes": {
+    "fable": "'speziarie' or 'spezierie' (vowel after zi is a round o-like letter). Macron over 'no'."
+   },
+   "htr": "melono / aumadure, ꝓpe gioie nõ moltey.",
+   "agreement": 0.971,
+   "diffs": [
+    {
+     "astra": "spezierie(?)",
+     "fable": "speziarie(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L13_d1.jpg",
+     "astra": "spezierie(?)",
+     "fable": "speziarie(?)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "+ Bologna",
+    "fable": "+ Bolognia"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.92
+   },
+   "notes": {
+    "fable": "Section heading; tall B. 'gn' + three minims = -gnia."
+   },
+   "htr": "⁊ bolognia",
+   "agreement": 0.947,
+   "diffs": [
+    {
+     "astra": "Bologna",
+     "fable": "Bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L14_d1.jpg",
+     "astra": "Bologna",
+     "fable": "Bolognia"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "A bologna chorrono duchati di vinegia / ff di firenze / di melano / sanesi /",
+    "fable": "A bolognia chorrono duchati di vinegia / ff di firenze / di melano / sanesi /"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "Large X-like initial A. The slash after 'firenze' is crossed by the end-stroke of the z and looks like a '+'. 'vinegia' with tall b-like v."
+   },
+   "htr": "bologuia choerono aichati aumegia, s a fucouge , Amelano, fanes",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L15_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "di bologna e di questi si fa(n)no i paghamenti",
+    "fable": "di bolognia e di questi si fan(n)o i paghamenti"
+   },
+   "conf": {
+    "astra": 0.93,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The final o of fano has a stroke over it.",
+    "fable": "Continuation of the coin list. First glyph is the looped d (= di) as in 'di vinegia', not 'e'. Macron over 'fano'."
+   },
+   "htr": "abolognia e diquesq di fand grashamanti",
+   "agreement": 0.989,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L16_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "p(er) melano si chanbia ff chontro a ff di s 32 inperiali luno",
+    "fable": "P(er) melano si chambia ff chontro a ff di s 32 inperiali luno"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.82
+   },
+   "notes": {
+    "fable": "Looped d + soldi sign before 32: read 'di s', could be 'd(a) s' (cf. line 34 where 'da' is written out). 32 with z-shaped 3 and 2."
+   },
+   "htr": "I melono sichombia fe chontro acfs dẜze ipouoil limo",
+   "agreement": 0.983,
+   "diffs": [
+    {
+     "astra": "chanbia",
+     "fable": "chambia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L17_d1.jpg",
+     "astra": "chanbia",
+     "fable": "chambia"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "e da melano a bologna si chanbia il simile",
+    "fable": "E da melano a bolognia si chambia el simile"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.9
+   },
+   "notes": {},
+   "htr": "⁊ damelaõ abolognia dichanbia alsimule",
+   "agreement": 0.941,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "astra": "chanbia il",
+     "fable": "chambia el"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L18_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "file": "work/disputes/044/L18_d2.jpg",
+     "astra": "chanbia il",
+     "fable": "chambia el"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "p(er) vignone si chanbia ff chontro a ff di chamera / e chosi da vignone a bologna /",
+    "fable": "P(er) vignione si chambia ff chontro a ff di chamera / e chosi da vignione a bolognia /"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {},
+   "htr": "ꝑ uignione. sichanbia s hontto oicf d hemara, Echosi dodignione abelogna-",
+   "agreement": 0.968,
+   "diffs": [
+    {
+     "astra": "vignone",
+     "fable": "vignione"
+    },
+    {
+     "astra": "chanbia",
+     "fable": "chambia"
+    },
+    {
+     "astra": "vignone",
+     "fable": "vignione"
+    },
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L19_d1.jpg",
+     "astra": "vignone",
+     "fable": "vignione"
+    },
+    {
+     "file": "work/disputes/044/L19_d2.jpg",
+     "astra": "chanbia",
+     "fable": "chambia"
+    },
+    {
+     "file": "work/disputes/044/L19_d3.jpg",
+     "astra": "vignone",
+     "fable": "vignione"
+    },
+    {
+     "file": "work/disputes/044/L19_d4.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "p(er) parigi si chanbia ff chontro a franchi / e da parigi a bologna p(er) lo simile",
+    "fable": "P(er) parigi si chambia ff chontro a franchi / E da parigi a bolognia p(er) lo simile"
+   },
+   "conf": {
+    "astra": 0.97,
+    "fable": 0.88
+   },
+   "notes": {},
+   "htr": "ꝑ paugi sichembia R hontro a frainchi, Edcipariqi abolonia plosimile",
+   "agreement": 0.981,
+   "diffs": [
+    {
+     "astra": "chanbia",
+     "fable": "chambia"
+    },
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L20_d1.jpg",
+     "astra": "chanbia",
+     "fable": "chambia"
+    },
+    {
+     "file": "work/disputes/044/L20_d2.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "p(er)",
+    "fable": "P(er)"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Detached initial abbreviation of the line continued in box 22.",
+    "fable": "Fragment: the marginal P(er) sign with left loop that opens line 22 ('P(er) bruggia ...')."
+   },
+   "htr": "",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "bruggia si chanbia ff chontro a tanti grossi che vale grossi 36 i(n)(?) 40",
+    "fable": "bruggia si chambia ff chontro di tanti grossi ch(e) 1°(?) vale grossi 36 i(n) 40"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The initial p(er) is in box 21. The sign between 36 and 40 resembles the one in 34. The amount continues with e uno in 23.",
+    "fable": "Initial P(er) of this entry is box 21. 'chontro' is blotted. Before 'tanti' the looped d (= di), possibly 'a'. Between ch(e) and 'vale' a small i-like stroke with a superscript 2/o-like mark: read '1°' (uno), could be only part of the che-abbreviation. 36 i(n) 40: i with stroke."
+   },
+   "htr": "bengoia sichembia he chontro Atointi grossi cheuoile grosu zo le do",
+   "agreement": 0.94,
+   "diffs": [
+    {
+     "astra": "chanbia",
+     "fable": "chambia"
+    },
+    {
+     "astra": "a",
+     "fable": "di"
+    },
+    {
+     "astra": "",
+     "fable": "1°(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L22_d1.jpg",
+     "astra": "chanbia",
+     "fable": "chambia"
+    },
+    {
+     "file": "work/disputes/044/L22_d2.jpg",
+     "astra": "a",
+     "fable": "di"
+    },
+    {
+     "file": "work/disputes/044/L22_d3.jpg",
+     "astra": "",
+     "fable": "1°(?)"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "e uno sechondo temporali / e da bruggia a bologna grossi chontro a ff",
+    "fable": "luno(?) sechondo tenporali / e da bruggia di bolognia grossi chontro a ff"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.72
+   },
+   "notes": {
+    "fable": "First letter is a C-shaped letter with ink-filled loop and long foot: 'l' (luno, continuing '36 in 40 l'uno') or 'e' (e uno). 'tenporali' or 'temporali' (minim count unclear). Before 'bolognia' the looped d-glyph (di) although sense expects 'a'."
+   },
+   "htr": "Cuno siachonds tanpoiali / e dabinggia abologna grosste chontro a cfe",
+   "agreement": 0.93,
+   "diffs": [
+    {
+     "astra": "e uno",
+     "fable": "luno(?)"
+    },
+    {
+     "astra": "temporali",
+     "fable": "tenporali"
+    },
+    {
+     "astra": "a bologna",
+     "fable": "di bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L23_d1.jpg",
+     "astra": "e uno",
+     "fable": "luno(?)"
+    },
+    {
+     "file": "work/disputes/044/L23_d2.jpg",
+     "astra": "temporali",
+     "fable": "tenporali"
+    },
+    {
+     "file": "work/disputes/044/L23_d3.jpg",
+     "astra": "a bologna",
+     "fable": "di bolognia"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "I(n)(?) bologna si vende a centinaro(?)",
+    "fable": "I(n) bolognia si vende a cientinaro(?)"
+   },
+   "conf": {
+    "astra": 0.72,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Looped initial like I. The last word has a gap after ce and a stroke descending from temporali in 23 across the t.",
+    "fable": "Initial is a cross-like J with left loop (like the I of line 2) but no n is written; could be read as a '+' mark. Last word cramped, letters a-c-i-e-n-t-i-n-a-r-o ('a centinaio'); alternative segmentation 'ariento in oro' considered and rejected."
+   },
+   "htr": "⁊ bolognia e i uande ane nfinorro",
+   "agreement": 0.969,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "astra": "centinaro(?)",
+     "fable": "cientinaro(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L24_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "file": "work/disputes/044/L24_d2.jpg",
+     "astra": "centinaro(?)",
+     "fable": "cientinaro(?)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Braccia(?) 36 di bologna tornano in vinegia brac(cia)(?) 35",
+    "fable": "Braccia 36 di bolognia tornano in vinegia bracc(ia) 35"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Both forms of the measure have tightly joined strokes. The second ends with a descending stroke.",
+    "fable": "Large B with flourish; first 'braccia' has an unclear minim count (bracia/braccia). Second is abbreviated 'bracc' + superscript sign."
+   },
+   "htr": "urama ⁊o dbolognia tornano ininegia broce ⁊",
+   "agreement": 0.99,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L25_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "La chorba di bologna torna in firenze staia 3 1/2(?)",
+    "fable": "La chorba di bolognia torna in firenze staia 3 1/2(?)"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "A single short upright appears on each side of the fraction bar, visually 1 over 1. The value 1/2 is tentative.",
+    "fable": "Fraction is written as a short stroke above and a short stroke below a long bar (literally '1/1', i.e. the mezzo sign); denominator is not a clear 2, 3 or 4."
+   },
+   "htr": "Lachouba q̃bolognia torna In ficanze scana ⁊ c",
+   "agreement": 0.99,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L26_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "Lo marcho dell ariento di bologna torna in firenze once 8 d 11 // e",
+    "fable": "Lo marcho dellariento di bolognia torna in firenze once 8 d 11 // e"
+   },
+   "conf": {
+    "astra": 0.95,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "After the double slash a c-like 'e' with long stroke (possibly 'el'), running on into line 28."
+   },
+   "htr": "Lomarcho dellauianto abologiia torna infirange onne s dol n e",
+   "agreement": 0.984,
+   "diffs": [
+    {
+     "astra": "dell ariento",
+     "fable": "dellariento"
+    },
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L27_d1.jpg",
+     "astra": "dell ariento",
+     "fable": "dellariento"
+    },
+    {
+     "file": "work/disputes/044/L27_d2.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "detto marcho di bologna torna in vinegia once 8 d 3",
+    "fable": "detto marcho di bolognia torna in vinegia once 8 d 2(?)"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.68
+   },
+   "notes": {
+    "fable": "After 'd' (written d + small o) a large flourished 2-shaped sign with long horizontal tail: read as the numeral 2, but it may be only the terminal flourish of the denari abbreviation."
+   },
+   "htr": "ditto maucho abologuia torna I omegia iontr s de i",
+   "agreement": 0.97,
+   "diffs": [
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "astra": "3",
+     "fable": "2(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L28_d1.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    },
+    {
+     "file": "work/disputes/044/L28_d2.jpg",
+     "astra": "3",
+     "fable": "2(?)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "+ Melano",
+    "fable": "+ Melano"
+   },
+   "conf": {
+    "astra": 0.99,
+    "fable": 0.92
+   },
+   "notes": {
+    "fable": "Section heading."
+   },
+   "htr": "+ Melomo",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "A melano sono monete di piu ragioni fatte p(er) li signori statovi(?) e cias",
+    "fable": "A melano sono monete di piu ragioni fatte p(er) li signiori patoni(?) e cias"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.68
+   },
+   "notes": {
+    "astra": "The last word continues in 31. The letters after stat are tightly joined.",
+    "fable": "Word after 'signiori' reads letter by letter p-a-t-o-n-j; sense suggests 'passati' (or 'patroni'), but no long ss is visible. 'cias|chuna' split over lines 30-31."
+   },
+   "htr": "A Mrrelomo dono moncte arun togioni fatte ylisignioni statomi Enas",
+   "agreement": 0.957,
+   "diffs": [
+    {
+     "astra": "signori statovi(?)",
+     "fable": "signiori patoni(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L30_d1.jpg",
+     "astra": "signori statovi(?)",
+     "fable": "signiori patoni(?)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "chuna allo suo pregio e ragionasi li paghamenti di chanbi e merchatantie",
+    "fable": "chuna allo suo pregio e ragionasi li paghamenti di chambi e merchatantie"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The opening chuna completes cias in 30.",
+    "fable": "Continues 'cias|chuna'."
+   },
+   "htr": "chuma allosuo piegio deasionasi lipochamant dechorbi Eracachortountie.",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "chanbi",
+     "fable": "chambi"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L31_d1.jpg",
+     "astra": "chanbi",
+     "fable": "chambi"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "ff di s 32 inperiali",
+    "fable": "ff di s 32 inperiali"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.85
+   },
+   "notes": {
+    "fable": "Short run-on line; looped d + soldi sign as in line 17."
+   },
+   "htr": "Pp ds z2 Eyporialz",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "Chorronvi ff di gienova(?) di firenze di melano di bologna di vinegia sa",
+    "fable": "E chorronvi ff di gienova di firenze di melano di bolognia di vinegia sa"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The large open C leads directly into h. The last word continues in 34.",
+    "fable": "Large E initial with horizontal bar. 'sa|nesi' split over lines 33-34."
+   },
+   "htr": "Chomronloi cfe dgiendoa dfuonie ꝯmelono abolognia auineoia sa",
+   "agreement": 0.978,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "E"
+    },
+    {
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L33_d1.jpg",
+     "astra": "",
+     "fable": "E"
+    },
+    {
+     "file": "work/disputes/044/L33_d2.jpg",
+     "astra": "bologna",
+     "fable": "bolognia"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "nesi pisani papali vagliono da s 32 i(n)(?) 38 dinperiali(?) sechondo tenpi",
+    "fable": "nesi pisani papali vagliono da s 32 i(n) 38 inperiali sechondo tenpi"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.83
+   },
+   "notes": {
+    "astra": "The opening completes sa in 33. A wavy stroke over a short vertical separates the two figures. The following word may read dimperiali.",
+    "fable": "Here 'da' is written out before the soldi sign. 'tenpi' or 'tempi'."
+   },
+   "htr": "nefi pisamni papali uasliono dope ⁊ zs anperial sachonds toupoi",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "dinperiali(?)",
+     "fable": "inperiali"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L34_d1.jpg",
+     "astra": "dinperiali(?)",
+     "fable": "inperiali"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "p(er) ogni parte si chanbia ff di s 32 luno chontro alla moneta si ffa(n)no li",
+    "fable": "P(er) ogni parte si chambia ff di s 32 luno chontro alla(?) moneta si ffan(n)o li"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.75
+   },
+   "notes": {
+    "astra": "There appear to be two f strokes after si and a sweep over the final o.",
+    "fable": "Written 'all' + a small raised hook/dots + 'amoneta': read 'alla moneta'; possibly 'all(tr)a moneta'. 'siffano' with double f and macron."
+   },
+   "htr": "ꝑogni parte si chombia fe dẜ zr limo chontro all amoneta sifomd li",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "chanbia",
+     "fable": "chambia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L35_d1.jpg",
+     "astra": "chanbia",
+     "fable": "chambia"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "paghamenti in ne(?) luogho dove si chanbia",
+    "fable": "paghamenti in ne luogho dove si chambia"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The short group before luogho looks like ne, possibly nel with the l shared.",
+    "fable": "'inne luogho' written joined."
+   },
+   "htr": "pashamant dneluogho doue sichombia",
+   "agreement": 0.974,
+   "diffs": [
+    {
+     "astra": "chanbia",
+     "fable": "chambia"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/044/L36_d1.jpg",
+     "astra": "chanbia",
+     "fable": "chambia"
+    }
+   ]
+  }
+ ]
+}

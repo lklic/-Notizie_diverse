@@ -1,0 +1,918 @@
+{
+ "page": "037",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "18",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Later folio number, circled; a fragment box, not part of the text."
+  },
+  {
+   "n": 2,
+   "text": "+ Apresso scriveremo a che ssi pagha e a che misure si vendono le merchatantie in gienova",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Apresso",
+      "I(n) q(ue)sto"
+     ],
+     "chosen": "Apresso",
+     "why": "X-shaped capital A, p with looped descender, then two tall long s and o (-sso); no q and no abbreviation mark"
+    },
+    {
+     "options": [
+      "con",
+      "e a"
+     ],
+     "chosen": "e a",
+     "why": "first letter is the e with its tongue, then a, as in 'e a libr' on l.3; the scribe spells chon, not con"
+    },
+    {
+     "options": [
+      "le",
+      "la"
+     ],
+     "chosen": "le",
+     "why": "no closed bowl after the l; the noun ends in -ie with the dash of e and the verb is plural"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "A gienova si vende ongni merchatantia a cientinaio(?) / o a chantare e a libr(e) che oncie xij",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "A",
+      "I(n)"
+     ],
+     "chosen": "A",
+     "why": "same X-shaped A as on l.2; the J-shaped I has a different build"
+    },
+    {
+     "options": [
+      "ce(n)tinaio(?)",
+      "cientinaio(?)"
+     ],
+     "chosen": "cientinaio(?)",
+     "why": "a blot covers the letters between c and 'ntinaio'; the n is written out, so no n is supplied; a small stroke above the blot may be a correction"
+    },
+    {
+     "options": [
+      "oncie(?)",
+      "once(?)"
+     ],
+     "chosen": "oncie",
+     "why": "o + four minims + e (n, c, i), as HAND.md describes for oncie"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Vendensi a tante lb e tanti s di s xxv il f",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendesi",
+      "Vendensi"
+     ],
+     "chosen": "Vendensi",
+     "why": "three minims stand between d and the long s, the same e+n group as after the V; the form recurs on ll.4, 5, 6, 8, 9 and 18"
+    },
+    {
+     "options": [
+      "",
+      "a"
+     ],
+     "chosen": "",
+     "why": "nothing stands between e and tanti"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "the ß-shaped soldi sign with no bar to the left, the same sign as after 'di'"
+    },
+    {
+     "options": [
+      "il f",
+      "v(?) j fl"
+     ],
+     "chosen": "il f",
+     "why": "xx + tall v make xxv with no further sign; then J-shaped i, looped l and one florin sign whose bar ends in a flourish (a thin diagonal across it may be a second shaft: ff possible)"
+    }
+   ],
+   "flag": "Sense: 25 soldi to the florin, the Genoese reckoning."
+  },
+  {
+   "n": 5,
+   "text": "Vendensi olio a barile che lle barili 7 1/2 fan(n)o una botte napoletana",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendesi",
+      "Vendensi"
+     ],
+     "chosen": "Vendensi",
+     "why": "three minims stand between d and the long s, the same e+n group as after the V; the form recurs on ll.4, 5, 6, 8, 9 and 18"
+    },
+    {
+     "options": [
+      "che lli(?)",
+      "chelle"
+     ],
+     "chosen": "che lle",
+     "why": "last letter has the dash of e and no descender; written joined, divided like 'che ssi'"
+    },
+    {
+     "options": [
+      "barrile(?) / barrili(?)",
+      "barile / barili"
+     ],
+     "chosen": "barile / barili",
+     "why": "bowl + stem of a, then a single v-shaped r before i and l"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Vendensi vino a mezzeruole che mezzeruole 5 sono botte una napoletana e",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendesi",
+      "Vendensi"
+     ],
+     "chosen": "Vendensi",
+     "why": "three minims stand between d and the long s, the same e+n group as after the V; the form recurs on ll.4, 5, 6, 8, 9 and 18"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "due barili sono una mezzeruola che sono pinte cento",
+   "conf": 0.92,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "barrili(?)",
+      "barili"
+     ],
+     "chosen": "barili",
+     "why": "one r, as on l.5"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Vendensi grano a mine che sono lb 260 i(n) 280 di gienova la mina sechondo che glie",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Vendesi",
+      "Vendensi"
+     ],
+     "chosen": "Vendensi",
+     "why": "three minims stand between d and the long s, the same e+n group as after the V; the form recurs on ll.4, 5, 6, 8, 9 and 18"
+    },
+    {
+     "options": [
+      "glie",
+      "olie(?)"
+     ],
+     "chosen": "glie",
+     "why": "low closed oval before the tall l is the reduced g of gl (HAND.md); glie = gli è"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Vendensi pan(n)i dogni ragione a pezza / salvo pan(n)i inghilesi e bianchetti di vil(?)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Vendesi",
+      "Vendensi"
+     ],
+     "chosen": "Vendensi",
+     "why": "three minims stand between d and the long s, the same e+n group as after the V; the form recurs on ll.4, 5, 6, 8, 9 and 18"
+    },
+    {
+     "options": [
+      "val(?)",
+      "Voil(?)"
+     ],
+     "chosen": "vil(?)",
+     "why": "tall b-like v with its bowl on the right, one minim, then l; no bowl of a and no o; the word runs on as 'forte' on l.10 (Vilforte, Vilvoorde cloth)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "forte che ssi vendono a chan(n)e a tanti s di gienova la chan(n)a questo a chonsuetto(?)",
+   "conf": 0.78,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cha(n)ne",
+      "chan(n)a"
+     ],
+     "chosen": "chan(n)e",
+     "why": "the first instance ends in e, with the tongue running into the bar; the second ends in a"
+    },
+    {
+     "options": [
+      "f",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "ß-shaped soldi sign, not the barred florin sign"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "e ragiona che palmi x sono chan(n)a jª di firenze meno 1/16",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "j",
+      "j^a"
+     ],
+     "chosen": "jª",
+     "why": "a small raised a with a tail stands above the j"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "+ Chanovacci e tele si vendono a chan(n)e di palmi x e di ciaschuna merchatantia",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di",
+      ""
+     ],
+     "chosen": "di",
+     "why": "a clear d-ligature follows the e"
+    }
+   ],
+   "flag": "A blot covers the a of ciaschuna."
+  },
+  {
+   "n": 13,
+   "text": "che ssi mette a gienova e ssi vende no(n) faciendo altro patto chi chonpera si pagha",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 14,
+   "text": "d 6 p(er) lb al venditore e llui la pagha agli chonsoli della riva una volta sella",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "a gli",
+      "agli"
+     ],
+     "chosen": "agli",
+     "why": "written joined, in paler ink"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "si pagha a chonsoli p(er) quello che p(r)ima la mette dentro se ssi rivende dipoi cento",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "p(r)ima",
+      "p(ri)ma"
+     ],
+     "chosen": "p(r)ima",
+     "why": "p with flourish and the vowel written, so only the r is supplied (HAND.md)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "volte chi chonpera pagha al venditore ma gli chonsoli no(n) gli an(n)o(?) se no(n) una volta /",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ma gli",
+      "e agli(?)"
+     ],
+     "chosen": "ma gli",
+     "why": "capital-form M (bowl, arch, tail curling left), then a and gli"
+    },
+    {
+     "options": [
+      "gli an(n)o(?)",
+      "l'han(n)o"
+     ],
+     "chosen": "gli an(n)o(?)",
+     "why": "after no(n) a compressed low bowl, a tall loop without the left-curling tail of h, a minim, then a-n-o under a bar; 'lli an(n)o' also possible"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "+ Chi mette dentro alchuna chosa e la vogli trarre fuori pagha detta riva",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "trarre",
+      "trarrea(?)"
+     ],
+     "chosen": "trarre",
+     "why": "t, r, a, two v-shaped r, closed e with a long dash; no further a"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Vendensi ariento a libra e a llegha doncie 11 [del: d 14] e di rame tiene il resto [del: [...]] a o(nce)(?) 11 d 14",
+   "conf": 0.66,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Vendesi",
+      "Vendensi"
+     ],
+     "chosen": "Vendensi",
+     "why": "three minims stand between d and the long s, the same e+n group as after the V; the form recurs on ll.4, 5, 6, 8, 9 and 18"
+    },
+    {
+     "options": [
+      "legha",
+      "llegha"
+     ],
+     "chosen": "llegha",
+     "why": "two l loops after the a"
+    },
+    {
+     "options": [
+      "d once",
+      "d'once(?)"
+     ],
+     "chosen": "doncie",
+     "why": "do-ligature + four minims + e, written joined; same word as oncie on l.3"
+    },
+    {
+     "options": [
+      "a o(nce)",
+      "cioè(?)"
+     ],
+     "chosen": "a o(nce)(?)",
+     "why": "a wide two-lobed a, then o under a hooked overline; too few letters for cioè"
+    }
+   ],
+   "flag": "Ink spatter under doncie; the deleted word after resto is smeared beyond reading; the last figure is smudged at the page edge (14, the 4 keeps its bar)."
+  },
+  {
+   "n": 19,
+   "text": "+ Chan(n)a una di palmi x di gienova torna in barzalona chan(n)e 1 3/5",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "2/5",
+      "3/5"
+     ],
+     "chosen": "3/5",
+     "why": "the numerator has two bends and a tail, the form of 3; 10 palmi against the 12-palmi canna of l.20 at 1 9/10 also give about 1 3/5"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "+ Channe una di saona a palmi xij torna in barzalona chan(n)e 1 9/10",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 21,
+   "text": "Da gienova si trae spezie che venghono di levante e simile mercie(?) lonbarde fustani",
+   "conf": 0.76,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Da",
+      "Di"
+     ],
+     "chosen": "Da",
+     "why": "bowl and stem of a between the D and the g"
+    },
+    {
+     "options": [
+      "merce(?)",
+      "mercie(?)"
+     ],
+     "chosen": "mercie(?)",
+     "why": "m, e, r, then two minims and e"
+    }
+   ],
+   "flag": "A blot covers the ch of che."
+  },
+  {
+   "n": 22,
+   "text": "e hogni merchatantia se ne trae e vi si mette chome schale(?) di toschana di lonbardia e tutto ponente",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "hogni",
+      "d'ogni"
+     ],
+     "chosen": "hogni",
+     "why": "full-size e joined to an h with its tail; no d loop"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "La zeccha di gienova risponde p(er) libra a ff 7 2/5 doro",
+   "conf": 0.86,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "zeccha(?)",
+      "zecha(?)"
+     ],
+     "chosen": "zeccha",
+     "why": "two ticks before the h (cch)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "Da gienova si trae ariento e oro filato / e zendadi / tela lina / ferro d(e)l terreno /",
+   "conf": 0.84,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Da",
+      "Di"
+     ],
+     "chosen": "Da",
+     "why": "as on l.21"
+    },
+    {
+     "options": [
+      "del terreno",
+      "di ltaverano(?)"
+     ],
+     "chosen": "d(e)l terreno",
+     "why": "t, e, the same double v-shaped rr as in ferro just before, e with mid-height tongue, n, o; d runs straight into l with no e written"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "fila di chanape / trasene molte chastagnie e nocelle p(er) la riviera(?) p(er) ma(n)dare i(n) levante",
+   "conf": 0.68,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chanape",
+      "chomarze(?)"
+     ],
+     "chosen": "chanape",
+     "why": "ch, a, n, a, p with descender, e"
+    },
+    {
+     "options": [
+      "chastagnie",
+      "chastangnie"
+     ],
+     "chosen": "chastagnie",
+     "why": "only a before the g, then three minims and e"
+    },
+    {
+     "options": [
+      "far(?) vivere(?)",
+      "sardigna(?)"
+     ],
+     "chosen": "la riviera(?)",
+     "why": "after p(er): tall looped l, a, then r, i, tall v, i, e, r, a; no descender of g and no barred f"
+    },
+    {
+     "options": [
+      "ma(n)dare",
+      "ma(n)darne(?)"
+     ],
+     "chosen": "ma(n)dare",
+     "why": "bar over ma, then d, a, r, e; not enough strokes for -rne"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "+ In gienova a c° e a chantare che lb 150 di gienova il chantare",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "c(ent)o(?)",
+      "c(entinai)o"
+     ],
+     "chosen": "c°",
+     "why": "low hooked c with a raised o; the sign is left as written because either expansion is a guess"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "Libre 100 di gienova tornano in valenza lb 106 / in pisa lb 96 / in bolognia lb 88 /",
+   "conf": 0.92,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "bologna",
+      "bolognia"
+     ],
+     "chosen": "bolognia",
+     "why": "three minims after the g (gn is always followed by i in this hand)"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "in firenze lb 92 / in melano lb 94 / in vignione lb 80 / in monpolieri lb 80 / in",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "vignone",
+      "vignione"
+     ],
+     "chosen": "vignione",
+     "why": "g + three minims + o + n + e; both readers dropped the i"
+    }
+   ],
+   "flag": "Unanimous reading 'vignone' corrected to 'vignione'. The final 'in' goes with barzalona on l.29."
+  },
+  {
+   "n": 29,
+   "text": "barzalona lb 78 / in sibilia lb 83 / in parisi lb 63 / in bruggia lb 72 / in na",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "parigi",
+      "parisi"
+     ],
+     "chosen": "parisi",
+     "why": "the letter before the final i is the 8-shaped round s standing on the line (as in eres, firegus); the g of bruggia has a loop below the line"
+    },
+    {
+     "options": [
+      "bruggia",
+      "brugia"
+     ],
+     "chosen": "bruggia",
+     "why": "two g loops"
+    }
+   ],
+   "flag": "Unanimous reading 'parigi' changed to 'parisi'; worth a second look. 'na' runs on as napoli on l.30."
+  },
+  {
+   "n": 30,
+   "text": "poli lb 94 / in roma lb 90 / e in chaffa lb 99",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 31,
+   "text": "La libra dellariento di gienova torna inn alessandria pesi 103 1/3 di miglioresi",
+   "conf": 0.86,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "Inn",
+      "in"
+     ],
+     "chosen": "inn",
+     "why": "J + n with a long tail, then a second n joined to alessandria"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "La libra di gienova torna inn alessandria a peso di bisanti 6 1/2(?) a 3/4",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Inn",
+      "in"
+     ],
+     "chosen": "inn",
+     "why": "as on l.31"
+    },
+    {
+     "options": [
+      "b(?) 120(?)",
+      "67(?) [...]"
+     ],
+     "chosen": "6 1/2(?) a",
+     "why": "a 6, then an upright with a long bar running right over a small z-shaped 2, then a, then 3/4; the upright stands at the left end of the bar, unlike the 7 of this hand (ll.5, 23, 29) and unlike the centred i(n) sign of l.36; R2 gave this as the alternative reading"
+    }
+   ],
+   "flag": "The half is not the usual cross-shaped sign. 6 1/2 to 6 3/4 bisanti fits an ounce better than a pound (Pegolotti: 6 pesi 16 carati di bisanti = 1 oncia di Firenze), so either the figure or 'libra' may be a slip. Blot on alessandria."
+  },
+  {
+   "n": 33,
+   "text": "Sestieri 2 1/4 daghuamorta fan(n)o mina una di gienova",
+   "conf": 0.88,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 34,
+   "text": "Sestieri tre di marsilia in eres(?) e firegus(?) fano mina una di gienova",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Ieres(?)",
+      "in eres(?)"
+     ],
+     "chosen": "in eres(?)",
+     "why": "two minims stand between the J-shaped i and the e, as in the usual 'in'; Hyères is meant"
+    },
+    {
+     "options": [
+      "fregius(?)",
+      "firegus(?)"
+     ],
+     "chosen": "firegus(?)",
+     "why": "a minim between f and r, and only two minims between g and the final 8-shaped s"
+    },
+    {
+     "options": [
+      "fano",
+      "fan(n)o"
+     ],
+     "chosen": "fano",
+     "why": "no bar is visible above the word; the final o is blotted"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Sestieri due darli fan(n)o una mina di gienova",
+   "conf": 0.85,
+   "status": "agreed",
+   "decisions": [
+    {
+     "options": [
+      "fanno",
+      "fan(n)o"
+     ],
+     "chosen": "fan(n)o",
+     "why": "bowl and stem of a, one n, then o whose up-curl serves as the bar"
+    }
+   ],
+   "flag": "A brown stain crosses darli."
+  },
+  {
+   "n": 36,
+   "text": "Staia cento al pisano fan(n)o mine 62 i(n) 63 di gienova",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Stara(?)",
+      "Staia"
+     ],
+     "chosen": "Staia",
+     "why": "between the two bowls stand the stem of a and one further stroke; an r would add its hook (clearest on ll.42-44)"
+    },
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "a minim and the hooked e stand between g and n"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Salma una generale dicilia(?) sono mine 2 1/2 in gienova",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di cilia(?)",
+      "dicilia(?)"
+     ],
+     "chosen": "dicilia(?)",
+     "why": "written as one group: d-loop, three short strokes, tall l, i, a; no descender, so not pulia; Cicilia with one syllable dropped"
+    }
+   ],
+   "flag": "Both readers have 'generale'; the minims between g and r may allow 'gienerale'."
+  },
+  {
+   "n": 38,
+   "text": "Salma una grossa dicilia(?) sono mine tre di gienova",
+   "conf": 0.74,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "di cilia(?)",
+      "dicilia(?)"
+     ],
+     "chosen": "dicilia(?)",
+     "why": "same group as on l.37"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Salma una danchona sono mine 1 4/7 in gienova",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 40,
+   "text": "Rughio(?) uno di roma in gienova mine 1 7/8",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": []
+  },
+  {
+   "n": 41,
+   "text": "Moggio uno di marcha di chorneto in gienova sie mine 3 7/8",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "marcha",
+      "maricha(?)"
+     ],
+     "chosen": "marcha",
+     "why": "after ma: the two strokes of r, one hooked minim (c), then h with its tail; no spare minim for an i"
+    },
+    {
+     "options": [
+      "sie mine",
+      "sia mina"
+     ],
+     "chosen": "sie mine",
+     "why": "both words end in the mid-height dash of e, not the baseline exit of a"
+    }
+   ],
+   "flag": "Corneto lies in the Maremma, not the Marche, but the h with its tail is clear, so 'marema' is not written."
+  },
+  {
+   "n": 42,
+   "text": "Moggio uno di firenze che ssi fan(n)o staia 24 tornarono(?) in gienova mine",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "stara(?)",
+      "staia"
+     ],
+     "chosen": "staia",
+     "why": "bowl, two strokes (stem of a and i), bowl and stem; no hook of r"
+    },
+    {
+     "options": [
+      "tornano",
+      "tornarono(?)"
+     ],
+     "chosen": "tornarono(?)",
+     "why": "too many letters for tornano: t, o, r, n, a, r, o, n, o; the final o has the same up-curl as fan(n)o on l.35, so a future 'tornaran(n)o' cannot be excluded"
+    }
+   ],
+   "flag": "The amount (5 1/3) stands at the left of row 43."
+  },
+  {
+   "n": 43,
+   "text": "5 1/3 E hogni staia 4 1/2 i(n) 2/3 fan(n)o una mina di gienova",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "hogni",
+      "chogni"
+     ],
+     "chosen": "hogni",
+     "why": "the E is followed directly by h with its looped ascender and tail, as in 'e hogni' on l.22; no hooked c"
+    },
+    {
+     "options": [
+      "stara(?)",
+      "staia"
+     ],
+     "chosen": "staia",
+     "why": "as on l.42"
+    },
+    {
+     "options": [
+      "genova",
+      "gienova"
+     ],
+     "chosen": "gienova",
+     "why": "minim and e between g and n, as on l.36"
+    }
+   ],
+   "flag": "'5 1/3' completes l.42 (mine 5 1/3); it stands just left of this row. 24 staia to 5 1/3 mine agrees with 4 1/2 staia to the mina."
+  },
+  {
+   "n": 44,
+   "text": "Moggio uno di grosseto sie in gienova mine 4 3/4 E in firenze staia 22",
+   "conf": 0.86,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "stara(?)",
+      "staia"
+     ],
+     "chosen": "staia",
+     "why": "as on l.42"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "text": "+ Chafisso uno di sibilia sono mine 5 3/4 in gienova",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "mine",
+      "mina"
+     ],
+     "chosen": "mine",
+     "why": "ends in the dash of e"
+    }
+   ]
+  }
+ ],
+ "hand_notes": "One mercantesca hand throughout, brown ink, with blots on ll.3, 5, 12, 18, 21, 32 and 34 and brown stains on ll.5 and 35. Vendensi is spelt with n every time. The capital A is X-shaped (ll.2, 3) and distinct from the J-shaped i. The tall v looks like b (riva, vil, levante). Final e has a tongue or dash at mid-height, final a leaves from the baseline. gn is always followed by i (bolognia, vignione, chastagnie). The round final s is 8-shaped and stands on the line (eres, firegus, parisi). The 7 hangs its stem from the right end of the bar; the range sign i(n) is a short centred T (260 i(n) 280, 62 i(n) 63, 4 1/2 i(n) 2/3). 1/2 is the cross-shaped sign, except perhaps on l.32. The soldi sign is ß-shaped; the florin sign has a barred shaft. Final -no often carries an up-curl that serves as the nasal bar (fan(n)o).",
+ "page_note": "Folio 18, one column, 45 boxes; box 1 is the later folio number. Chapter on Genoa: units of sale, the riva duty, cloth lengths, exports, 100 Genoese pounds in other places, grain measures against the Genoese mina. Vilforte is split across ll.9-10, ll.28-30 run on, and the '5 1/3' at the left of l.43 completes l.42. One notation is used throughout, as close to the ink as possible: (1) elisions are joined without apostrophe (dogni, doro, doncie, dellariento, daghuamorta, darli, danchona); (2) lower case inside the line (in, roma, e), capitals only for enlarged entry initials (including the E of ll.43-44); (3) the nasal bar is resolved on the written letter: chan(n)a, chan(n)e, pan(n)i, fan(n)o, an(n)o, no(n), ma(n)dare, i(n); (4) the hundred sign stays c°, unexpanded; (5) jª for j with raised a; (6) p(r)ima, only the r supplied; (7) che is written out where the e is written, libr(e) where the word ends in a hook; doubled initials are kept and divided (che ssi, e llui, che lle, e a llegha); (8) di for the d-ligature, d(e)l where d runs into l; (9) o(nce) for o under a hook; (10) agli, glie, sie and dicilia stay joined as written. Two unanimous readings were changed: vignione (l.28) and parisi (l.29)."
+}

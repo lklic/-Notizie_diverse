@@ -1,0 +1,1816 @@
+{
+ "page": "007",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "c 3(?)",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "3(?)",
+      "c 3(?)"
+     ],
+     "chosen": "c 3(?)",
+     "why": "a large c-shaped looped stroke precedes/encloses the 3-like numeral (carta mark)"
+    }
+   ],
+   "flag": "Folio mark at top right, not running text; numeral uncertain."
+  },
+  {
+   "n": 2,
+   "text": "Chastiglione / buonona(?) / villa reale / nubole(?) / xicni(?) / almenara(?) / bellaghuarda(?) /",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "buorona(?)",
+      "buoriana(?)"
+     ],
+     "chosen": "buonona(?)",
+     "why": "letter by letter b-u-o-n-o-n-a: two n's of two minims each, no r-form (neither the tall 2-r nor the mid-word r) and no i"
+    },
+    {
+     "options": [
+      "nechole(?)",
+      "nubole(?)"
+     ],
+     "chosen": "nubole(?)",
+     "why": "n + two minims (u) + tall looped b/v + ole; no h-loop with descender, so not -ch-"
+    },
+    {
+     "options": [
+      "veci(?)",
+      "xicxi(?)"
+     ],
+     "chosen": "xicni(?)",
+     "why": "x/r-like first stroke + ic + three minims, the last descending as final i; R1 omits the minims, R2's second x is not written"
+    }
+   ],
+   "flag": "Places of the Plana: 2nd presumably Borriana, 4th Nules/Nubles, 5th perhaps Xilxes; forms transcribed as written."
+  },
+  {
+   "n": 3,
+   "text": "morvedre(?) / la valle d uio(?) / artana / sono chattive lane e grosse e tinose(?) / ton",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "morvedre(?)",
+      "morvedro"
+     ],
+     "chosen": "morvedre(?)",
+     "why": "final letter is small with a tongue (e-form) rather than a closed o; kept doubtful"
+    },
+    {
+     "options": [
+      "d uio(?)",
+      "duxo"
+     ],
+     "chosen": "d uio(?)",
+     "why": "d + three minims with an oblique stroke over the third + o; no x-form"
+    },
+    {
+     "options": [
+      "tinose(?)",
+      "timose(?)"
+     ],
+     "chosen": "tinose(?)",
+     "why": "t + three minims + ose = i+n (tignose); cf. funghose L25"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "delle a di 5 d aprile(?) an(n)o di porto poste a mare d 12 sancho sinon(n)e(?) gra(n)de richiesta nella tona(?)",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ad",
+      "a s"
+     ],
+     "chosen": "a di",
+     "why": "a + d with the descending i-stroke (a dì 5); not the ß soldi sign"
+    },
+    {
+     "options": [
+      "d aprile(?)",
+      "dozzile(?)"
+     ],
+     "chosen": "d aprile(?)",
+     "why": "D + a + one letter with long looping descender (p) + r/i + le; only one descender, so not zz"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "sancho(?)",
+      "sacho(?)"
+     ],
+     "chosen": "sancho",
+     "why": "same number of strokes between o and the h-loop as in 'francho' L7: s-a-n-ch-o"
+    },
+    {
+     "options": [
+      "si mo[...]",
+      "sinon(n)e(?)"
+     ],
+     "chosen": "sinon(n)e(?)",
+     "why": "si + non with bar + e; the barred group is n-o-n, not mo"
+    },
+    {
+     "options": [
+      "richispa(?)",
+      "richiesta"
+     ],
+     "chosen": "richiesta",
+     "why": "st ligature (tall s + t) looks like sp; the e before it is present"
+    },
+    {
+     "options": [
+      "tina",
+      "tona(?)"
+     ],
+     "chosen": "tona(?)",
+     "why": "vowel is a closed o, not a single minim"
+    }
+   ],
+   "flag": "Continues 'ton' from L3 (ton|delle). 'sancho' is what the ink reads here and in L12-14, probably for sacho/saccho (sack); in L13-14 it is deleted and replaced by r°."
+  },
+  {
+   "n": 5,
+   "text": "Orivola / lachantara(?) / chartagenia / nola / murza / e tutte quelle circhusta(n)ze",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "larchantaria(?)",
+      "lachantaria(?)"
+     ],
+     "chosen": "lachantara(?)",
+     "why": "no r before ch; ending is r + a as in 'chonpera' L6, no i between"
+    },
+    {
+     "options": [
+      "chartagena",
+      "chartagenia(?)"
+     ],
+     "chosen": "chartagenia",
+     "why": "a minim stands between n and a, as in 'genia' L8"
+    },
+    {
+     "options": [
+      "murza",
+      "murxa"
+     ],
+     "chosen": "murza",
+     "why": "same looped-descender z as in valenza"
+    },
+    {
+     "options": [
+      "tutte quelle richista(n)za(?)",
+      "tutta quella circhusta(n)za(?)"
+     ],
+     "chosen": "tutte quelle circhusta(n)ze",
+     "why": "endings are the e-form (R1); the noun begins c-i-r-ch-u-st (R2), same word as L43"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "sono assai buone lani di pelo ma chorte e bianchastrine(?) e chi(?) chonpera",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "bianchastrine(?)",
+      "bianchastrina(?)"
+     ],
+     "chosen": "bianchastrine(?)",
+     "why": "final e-form with tongue, agreeing with chorte"
+    },
+    {
+     "options": [
+      "chi ne",
+      "ch(e) si"
+     ],
+     "chosen": "chi(?)",
+     "why": "only ch + a short stroke before chonpera; neither 'ne' nor 'si' is written"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "si vuole torre a rova di valenza e francho di passaggi e poste a charta",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "reame(?)",
+      "rrova(?)"
+     ],
+     "chosen": "rova",
+     "why": "a + mid-word r + o + v + a; single r, no m; the rova (arroba) of Valencia"
+    }
+   ],
+   "flag": "'charta' continues as 'genia' on L8 (chartagenia)."
+  },
+  {
+   "n": 8,
+   "text": "genia / quella d(e)l rengnio di murza q(ue)lla duella(?) non pagha diritto di",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "gena",
+      "genia"
+     ],
+     "chosen": "genia",
+     "why": "minim between n and a"
+    },
+    {
+     "options": [
+      "di",
+      "del"
+     ],
+     "chosen": "d(e)l",
+     "why": "two ascenders (d + l) with no vowel between: abbreviated del"
+    },
+    {
+     "options": [
+      "murza",
+      "murxa"
+     ],
+     "chosen": "murza",
+     "why": "looped-descender z as in valenza"
+    },
+    {
+     "options": [
+      "opella(?) di quella(?)",
+      "q(ue)lla duella(?)"
+     ],
+     "chosen": "q(ue)lla duella(?)",
+     "why": "q with abbreviation stroke + lla, then d-u-e-ll-a as one group; no 'o' and no second 'quella'"
+    },
+    {
+     "options": [
+      "diritto",
+      "dritto"
+     ],
+     "chosen": "diritto",
+     "why": "d with the i-stroke (di ligature) before r"
+    }
+   ],
+   "flag": "'duella' perhaps for 'di Villena'; word division uncertain."
+  },
+  {
+   "n": 9,
+   "text": "chastella ma van(n)o a noli(?) poi a valenza p(er) mare e an(n)o di spesa s 4 p(er) rova",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "an[...] abano(?)",
+      "ma van(n)o"
+     ],
+     "chosen": "ma van(n)o",
+     "why": "m-a + looped b-form v + a-n-o with bar (written 'mabano')"
+    },
+    {
+     "options": [
+      "a moli(?)",
+      "anch(e)(?)"
+     ],
+     "chosen": "a noli(?)",
+     "why": "a + 2 minims + o + l + descending final i (same final i as 'poi'); no h-loop"
+    },
+    {
+     "options": [
+      "co(m)o",
+      "an(n)o"
+     ],
+     "chosen": "e an(n)o",
+     "why": "a small e stands before a-n-o with bar"
+    },
+    {
+     "options": [
+      "lb",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "ß-like sign = soldi (s by convention), same sign as L9 's 4'; not lb"
+    },
+    {
+     "options": [
+      "rova",
+      "rrova(?)"
+     ],
+     "chosen": "rova",
+     "why": "single tall R"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "+ termini di Ruovelo(?) e r° di termini",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Ruovelo(?)",
+      "tieruolo(?)"
+     ],
+     "chosen": "Ruovelo(?)",
+     "why": "after 'di' the letters are tall R-u-o-v-e-l-o; no t and no ie"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    }
+   ],
+   "flag": "Centred heading. Teruolo (Teruel) is presumably meant, but that is not what is written."
+  },
+  {
+   "n": 11,
+   "text": "La vantosa(?) r° 300 buone ma ttenghono lappole a di porto fino a valenza",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "La vontosa(?)",
+      "Laventosa(?)"
+     ],
+     "chosen": "La vantosa(?)",
+     "why": "after v a loop with stem (a) + n, then tosa; the vowel has a stem so not o, and is closed so not e"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "ma ttenghono",
+      "ma tenghono"
+     ],
+     "chosen": "ma ttenghono",
+     "why": "two t-shafts after 'ma'"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "d 14 sancho e r° di teruolo",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "sancho(?)",
+      "sacho(?)"
+     ],
+     "chosen": "sancho",
+     "why": "stroke count as in 'francho' L7"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    }
+   ],
+   "flag": "Continuation of L11; a bracket stroke and a small 'o' stand at the line end. 'sancho' probably for saccho."
+  },
+  {
+   "n": 13,
+   "text": "Santo aghostino r° 200 buone a di porto a valenza d 14 [del: sancho] r°",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "[del: sancho(?)]",
+      "[del: sacho]"
+     ],
+     "chosen": "[del: sancho]",
+     "why": "same word as L4 and L12, struck through"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "El toro r° 200 buone di r° di tiabuolo(?) a di porto a valenza d 14 [del: sancho] r°",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "El toro",
+      "Eltoro"
+     ],
+     "chosen": "El toro",
+     "why": "clear gap after the l"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "teruolo(?)",
+      "tieruolo"
+     ],
+     "chosen": "tiabuolo(?)",
+     "why": "t-i-a + a tall looped b-like letter + uolo; no r-form"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "[del: sancho(?)]",
+      "[del: sacho]"
+     ],
+     "chosen": "[del: sancho]",
+     "why": "as L13"
+    }
+   ],
+   "flag": "'tiabuolo' must stand for Teruolo; the tall letter is the scribe's b/v form."
+  },
+  {
+   "n": 15,
+   "text": "Mazzanera(?) r° 1000 buone e di r°(?) t(e)r(uol)o(?) a di porto a valenza d 14 r°",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Mazzanera(?)",
+      "Manzanera"
+     ],
+     "chosen": "Mazzanera(?)",
+     "why": "two descender loops = zz; no separate n before them"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "diritti(?)",
+      "d(i) r° t(e)r(uol)o(?)"
+     ],
+     "chosen": "di r°(?) t(e)r(uol)o(?)",
+     "why": "the cramped group ends with the same long-stroke sign as t(e)r(uol)o in L16-17"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Archos r° 150 chomune r° di t(e)r(uol)o a di porto a valenza d 16 r°",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ro(ve) d(ett)e(?)",
+      "r° d(i) t(e)r(uol)o"
+     ],
+     "chosen": "r° di t(e)r(uol)o",
+     "why": "'tr' + o with long descending stroke after 'di': abbreviation of teruolo (written out L12, L24, L36), not d(ett)e"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "16",
+      "14"
+     ],
+     "chosen": "16",
+     "why": "second digit is a closed 6 with rising stem, unlike the open 4 of L13-15"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Torigias(?) r° 150 chomune r° di t(e)r(uol)o a di porto a valenza d 16 r°",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ro(ve) d(ett)e(?)",
+      "r° d(i) t(e)r(uol)o"
+     ],
+     "chosen": "r° di t(e)r(uol)o",
+     "why": "'tr' + o with long descending stroke after 'di': abbreviation of teruolo (written out L12, L24, L36), not d(ett)e"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Chamerona(?) r° 300 buone r° di t(e)r(uol)o a di p(ort)o a v(alenz)a d 18 r° // chastielfabbro(?) r° 250 chattive a di p(ort)o a v(alenz)a d 18 r°",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Chamerona(?)",
+      "Chamarena"
+     ],
+     "chosen": "Chamerona(?)",
+     "why": "e-form after m, closed o after r"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ro(ve) d(ett)e(?)",
+      "r° d(i) t(e)r(uol)o"
+     ],
+     "chosen": "r° di t(e)r(uol)o",
+     "why": "'tr' + o with long descending stroke after 'di': abbreviation of teruolo (written out L12, L24, L36), not d(ett)e"
+    },
+    {
+     "options": [
+      "ad",
+      "a d(i)"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto; the i is written, so no brackets"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "v(alen)za",
+      "v(alenz)a"
+     ],
+     "chosen": "v(alenz)a",
+     "why": "only v and superscript a are written"
+    },
+    {
+     "options": [
+      "/",
+      "//"
+     ],
+     "chosen": "//",
+     "why": "double oblique stroke between the two entries"
+    },
+    {
+     "options": [
+      "chastiel fabbio(?)",
+      "chastielfabbro(?)"
+     ],
+     "chosen": "chastielfabbro(?)",
+     "why": "written as one word; after bb a short r + o, no i-stroke"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "Sabone(?) r° 1000 chomunali a di p(ort)o a v(alenz)a d 14 r° // Lapolla di valdivra(?) 800 r° buone",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Sarione(?)",
+      "Sabone(?)"
+     ],
+     "chosen": "Sabone(?)",
+     "why": "S-a + tall looped b-like letter + one; no r-form, no i"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ad",
+      "a d(i)"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto; the i is written, so no brackets"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "la polla",
+      "Lapobla(?)"
+     ],
+     "chosen": "Lapolla",
+     "why": "one word with large L; two l's (plain ascenders without bowl), not b"
+    },
+    {
+     "options": [
+      "valdivra(?)",
+      "valvera(?)"
+     ],
+     "chosen": "valdivra(?)",
+     "why": "a d with i-stroke stands between l and v"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    }
+   ],
+   "flag": "'Sabone' perhaps Sarrión; 'Lapolla di valdivra' = La Puebla de Valverde? Second entry continues on L20."
+  },
+  {
+   "n": 20,
+   "text": "Il venditore e(?) chattivo a di porto a valenza d 15 r°",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "(nothing)",
+      "m(?)"
+     ],
+     "chosen": "e(?)",
+     "why": "two-three small strokes before chattivo: most likely e (= è), cf. 'e chattivo venditore' L21"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Lo formigho ghusano(?) | r° 400 buone lane e chattivo venditore a di spesa di",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Lo formigho ghusano(?)",
+      "Leformiche di ghiusano"
+     ],
+     "chosen": "Lo formigho ghusano(?)",
+     "why": "closed o in Lo; g-body before h in formigho; no 'di' and no i before -usano"
+    },
+    {
+     "options": [
+      "(no brace)",
+      "|"
+     ],
+     "chosen": "|",
+     "why": "a vertical brace joins L21-22 and is kept as |"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    }
+   ],
+   "flag": "Brace groups the two Formiche (de Yuso / de Suso?); the text right of the brace continues on L22."
+  },
+  {
+   "n": 22,
+   "text": "Lo formigho di sopra | porto a valenza d 15 r° chonperando dallui chon buona pena(?)",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Lo formigho",
+      "Leformiche"
+     ],
+     "chosen": "Lo formigho",
+     "why": "as L21"
+    },
+    {
+     "options": [
+      "(no brace)",
+      "|"
+     ],
+     "chosen": "|",
+     "why": "brace as in L21"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "chomperando da llui(?)",
+      "chonperando dallui(?)"
+     ],
+     "chosen": "chonperando dallui",
+     "why": "two minims (n) before p, as in chonpera L6; dallui written joined"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "Rubielos(?) r° 1500 no(n) molta buona lana",
+   "conf": 0.85,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "Mora a chattive lane r° di teruolo a di porto a valenza d 14 r°",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve) …",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule; the small gap is recorded in the flag, not in the text"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ],
+   "flag": "A small gap follows the first r°; no quantity was written."
+  },
+  {
+   "n": 25,
+   "text": "Linas(?) r° 500 chattive grosse e funghose(?) a di porto a panischola s 2 r° e a chastiglione d 18 r°",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Linas(?)",
+      "Linars(?)"
+     ],
+     "chosen": "Linas(?)",
+     "why": "no r-form between a and the final s"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "funghose",
+      "tinghose(?)"
+     ],
+     "chosen": "funghose(?)",
+     "why": "tall first letter with heavy top = f; four minims = un"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "lb",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "ß-like sign = soldi (s by convention), same sign as L9 's 4'; not lb"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Porto di mo(n)chalbona(?) r° 400 chattivissime a r° e r° di valenza a di porto a chastiglione d 15 r°",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "Moschueruola r° 200 tra buone e triste r° di t(e)r(uol)o di porto a panischola d 20 r°",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Moschuerola(?)",
+      "Moschueruola"
+     ],
+     "chosen": "Moschueruola",
+     "why": "two minims (u) between r and o"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ro(ve) d(ett)e(?)",
+      "r° d(i) t(e)r(uol)o"
+     ],
+     "chosen": "r° di t(e)r(uol)o",
+     "why": "'tr' + o with long descending stroke after 'di': abbreviation of teruolo (written out L12, L24, L36), not d(ett)e"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Chatalavolia(?) r° 500 chattive r° di valenza a di porto poste a mare d 18 i(n) 20 r°",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Chatalavolia(?)",
+      "Chatalanolia(?)"
+     ],
+     "chosen": "Chatalavolia(?)",
+     "why": "pointed v-shaped letter, not two round minims"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Mirabello a poche lane e chattive r° di valenza a di porto a mare d",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ],
+   "flag": "No amount written after the final d."
+  },
+  {
+   "n": 30,
+   "text": "Furtaneri(?) r° 1200 assai chomune lani r° di valenza a di porto a panischola d 20 i(n) 22 r°",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Tronnona(?) / bordona(?) / villaluencha(?) r° 1000 di piu p(er)sone chattivissime lane e r°",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "villaluencha(?)",
+      "villaluengha(?)"
+     ],
+     "chosen": "villaluencha(?)",
+     "why": "no round g-body before the h, unlike aghostino/formigho"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "di valenza a di porto fino a panischola d 18 r°",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Edalvars(?) r° 500 buone r° di valenza a di porto a panischola d 18 r°",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Exalvari(?)",
+      "Edalbiars(?)"
+     ],
+     "chosen": "Edalvars(?)",
+     "why": "X-like E (as L14) + blotted d + al + v + a + r + final s; no tall b, no clear i; very doubtful"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "Mirametto(?) / villaroggia r° 400 chattive e piene(?) di terra r° di v(alenz)a a di p(ort)o a panischola d 18 r°",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Mirametto(?)",
+      "Miranbetto(?)"
+     ],
+     "chosen": "Mirametto(?)",
+     "why": "no tall b-form; only minims between a and e"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "ad",
+      "a d(i)"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto; the i is written, so no brackets"
+    },
+    {
+     "options": [
+      "s",
+      "d"
+     ],
+     "chosen": "d",
+     "why": "sign is d with a crossed looped flourish = denari; clearly distinct from the ß-like soldi sign of L9/L25/L36/L42/L45"
+    }
+   ],
+   "flag": "'Miravetto' (Miravete) is possible if the minims are read u/v."
+  },
+  {
+   "n": 35,
+   "text": "Champos / formichos(?) / asiarch(?) / amischiata(?) da r° 1000 buone a di porto fino a panis",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Champos",
+      "Chanpos"
+     ],
+     "chosen": "Champos",
+     "why": "three minims before p"
+    },
+    {
+     "options": [
+      "fonnichof(?)",
+      "formichos(?)"
+     ],
+     "chosen": "formichos(?)",
+     "why": "mid-word r + m; final letter is s"
+    },
+    {
+     "options": [
+      "asivarich(?)",
+      "asuarch(?)"
+     ],
+     "chosen": "asiarch(?)",
+     "why": "a + long s + one minim + a + r + ch: same name as 'siarcha' L36"
+    },
+    {
+     "options": [
+      "a mischiata(?)",
+      "amischiata(?)"
+     ],
+     "chosen": "amischiata(?)",
+     "why": "written as one word"
+    },
+    {
+     "options": [
+      "da",
+      "dov(?)"
+     ],
+     "chosen": "da",
+     "why": "round D + a; the tall stroke after it is the R of r°"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "ad",
+      "a di"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto"
+    }
+   ],
+   "flag": "'panis' continues as 'chola' on L36."
+  },
+  {
+   "n": 36,
+   "text": "chola s 2 r° // e r° di teruolo e tutte sono della valle di siarcha(?)",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "ß-like sign = soldi (s by convention), same sign as L9 's 4'; not lb"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "siarcha(?)",
+      "suarcha(?)"
+     ],
+     "chosen": "siarcha(?)",
+     "why": "one minim after the long s"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Chalmars(?) r° 300 buone / sarach(?) r° 150 buone / montaghuto r° 300 buone / aquilara(?)",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Chalmes(?)",
+      "Chalmues(?)"
+     ],
+     "chosen": "Chalmars(?)",
+     "why": "after l: m + a + r + 8-shaped final s"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "serans(?)",
+      "sarais(?)"
+     ],
+     "chosen": "sarach(?)",
+     "why": "long s + a + r + a/o + a looped stroke with tail like final ch; very doubtful (alt. saroch/saranch)"
+    },
+    {
+     "options": [
+      "montaghuto",
+      "monteaghuto"
+     ],
+     "chosen": "montaghuto",
+     "why": "no e between t and a"
+    },
+    {
+     "options": [
+      "aquilara(?)",
+      "aquilaria(?)"
+     ],
+     "chosen": "aquilara(?)",
+     "why": "r + a directly, no i"
+    }
+   ],
+   "flag": "The entry 'aquilara' continues on L38."
+  },
+  {
+   "n": 38,
+   "text": "r° 250 buone / alpobo r° 500 chomunali / ebnes(?) r° 400 buone / alinpozzoli(?) r° 700 chomu",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "al pobo",
+      "alpobo"
+     ],
+     "chosen": "alpobo",
+     "why": "written without gap"
+    },
+    {
+     "options": [
+      "abros(?)",
+      "elnes(?)"
+     ],
+     "chosen": "ebnes(?)",
+     "why": "e + tall looped b + two minims + e + s (alt. ebues)"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "alimpozzoli(?)",
+      "alinpozzoli(?)"
+     ],
+     "chosen": "alinpozzoli(?)",
+     "why": "two minims before p"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "nali / fabalurrio(?) r° 700 bonissime / qualva(?) r° 800 buone / sarola(?) r° 300 buone /",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "gualva(?)",
+      "qualva(?)"
+     ],
+     "chosen": "qualva(?)",
+     "why": "straight descender of q, not the looped g"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    }
+   ],
+   "flag": "'fabalurrio': the strokes after -lu- could be n + i (stroke over the last minim), i.e. 'fabalunio'."
+  },
+  {
+   "n": 40,
+   "text": "vilalda(?) r° 200 buone / gudira(?) r° 400 chomunali / valdalinars(?) r° 500 chomunali",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Vil alda(?)",
+      "vilalda(?)"
+     ],
+     "chosen": "vilalda(?)",
+     "why": "one name; the gap is only a thin spot in the ink"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buone",
+     "why": "final letter is the e-form (small body + long tongue from mid-height), not the full-bowl a of 'buona lana' L23; plural with lane/rove"
+    },
+    {
+     "options": [
+      "gudira(?)",
+      "andrina(?)"
+     ],
+     "chosen": "gudira(?)",
+     "why": "g with lower loop + u + d; (alt. gudina)"
+    },
+    {
+     "options": [
+      "valdelines(?)",
+      "valdalinars(?)"
+     ],
+     "chosen": "valdalinars(?)",
+     "why": "a after d; ending a + r + s"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Sono tutti li sopradetti 13 luoghi del chanpo di monte aghuto nel termine di teruolo",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 42,
+   "text": "e rova di teruolo chosta di porto fino a panischola s 2 i(n) 3 r° e in tutte dette",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "rove",
+      "rova"
+     ],
+     "chosen": "rova",
+     "why": "final letter has the bowl of a with a long tail; singular with 'chosta', cf. rova L9"
+    },
+    {
+     "options": [
+      "penischola",
+      "panischola"
+     ],
+     "chosen": "panischola",
+     "why": "first vowel is the o+stem a, as in panischola L25-34"
+    },
+    {
+     "options": [
+      "lb",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "ß-like sign = soldi (s by convention), same sign as L9 's 4'; not lb"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "tutte dette",
+      "tutta detta"
+     ],
+     "chosen": "tutte dette",
+     "why": "e-forms with tongue; agrees with circhustanze L43"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "text": "circhustanze sono buone lane e buone p(er)sone da ffare cholloro",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "richistanze(?)",
+      "circhustanza"
+     ],
+     "chosen": "circhustanze",
+     "why": "c-i-r-ch-u-st (R2 stem), plural ending e-form (R1), with 'tutte dette' L42"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "text": "Cundreolla(?) r° 400 tiene un pocho di terra p(er) altro e buona e r° di taruolo(?) a di",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Cindriella(?)",
+      "Cundreolla(?)"
+     ],
+     "chosen": "Cundreolla(?)",
+     "why": "after large D: r + e + closed o + lla; no i before ll; minims before D ambiguous (un/in/um)"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    },
+    {
+     "options": [
+      "taruolo(?)",
+      "teruolo"
+     ],
+     "chosen": "taruolo(?)",
+     "why": "vowel after t is round and closed, unlike the e of teruolo L42"
+    },
+    {
+     "options": [
+      "ad",
+      "a d(i)"
+     ],
+     "chosen": "a di",
+     "why": "the d carries the descending looped i-stroke (di ligature, as in 'di valenza'): 'a di porto' = à di porto; here the d ends in a long horizontal stroke to the line end"
+    }
+   ],
+   "flag": "Initial is a C-like circled stroke with a small minim inside; Cedrillas presumably meant. Continues on L45."
+  },
+  {
+   "n": 45,
+   "text": "porto fino a valenza s 2 r°",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lb",
+      "s"
+     ],
+     "chosen": "s",
+     "why": "ß-like sign = soldi (s by convention), same sign as L9 's 4'; not lb"
+    },
+    {
+     "options": [
+      "ro(ve)/ro(va)",
+      "r°"
+     ],
+     "chosen": "r°",
+     "why": "notation: the sign is a 2-shaped r with superscript o; kept as written (r°), not expanded - page-wide rule"
+    }
+   ]
+  }
+ ],
+ "hand_notes": "Mercantesca. r has two forms: tall 2-shaped R (word-initial and in the unit sign r° = rova, written out in L9 and L42) and a mid-word 'v + curl' form that looks like 've' (porto, mare). v and b share one tall looped b-like letter (valenza, vuole, van(n)o look like 'balenza', 'buole', 'bano'); medial u/v also as two minims. Mid-word a = o + stem and often looks like o. Final e = small c-body with a long horizontal tongue from mid-height; final a = full bowl with stem and tail on the baseline (buone vs buona). Final i = descending wavy stroke (lani, poi, noli, termini, chomunali). ch = looped h with descending tail, the c merged into it; gh has a round g-body with lower loop before the h. z has a looped descender (valenza, murza); zz = two loops. 'di' = d with a descending looped i-stroke (the i is written, not abbreviated); also round D + minim. Money: d with crossed looped flourish = denari (d); ß-like sign = soldi (s). Tironian 7-like sign and large E = e; i with bar = i(n); no with bar = no(n); 'tr' + o with long descending stroke = t(e)r(uol)o; p + superscript o = p(ort)o; v + superscript a = v(alenz)a. Initials: X-like E (El toro, L33), cross-like T (Torigias, Tronnona), round M with descender (Mazzanera, Mora, Moschueruola, Mirabello), large looped L, paragraph-like open C before Ch-. st ligature can look like sp. 'sancho' has the same n as 'francho'.",
+ "page_note": "List of wool-producing places of the kingdom of Valencia and Murcia (L2-9) and of the 'termini' of Teruel (L10-45): rove, quality, weight standard and carriage cost per rova. ONE notation is used for the recurring notation disputes: (1) the unit sign is kept as r° (not expanded to rova/rove; 'rova' only where written out, L9, L42); (2) the flourished d is d (denari) and the ß-like sign is s (soldi) - two different signs, never lb: carriage runs d 12-22 per rova and s 2 (= 24 d), 's 2 i(n) 3', for the longer hauls, so the reading is internally consistent; (3) 'a di porto' (= à di porto, 'has as carriage cost'; plural 'an(n)o di porto' L4) with 'di' written in full wherever the d carries its i-stroke, never 'ad' and never d(i); abbreviated form 'a di p(ort)o a v(alenz)a'; (4) i(n) where written i with bar, 'in' where written out (L42); t(e)r(uol)o for the abbreviation; (5) buone, not buona, wherever the final letter is the e-form (all cases except 'molta buona lana' L23, 'buona pena' L22, 'e buona' L44); (6) the brace joining L21-22 is |; entries on one line are separated by / or // as written; (7) place names are transcribed as written, the tall b/v letter given as v in known words and as b in names of unknown form. Many place names stay doubtful and carry (?). L1 is the folio mark. No HAND.md was available."
+}

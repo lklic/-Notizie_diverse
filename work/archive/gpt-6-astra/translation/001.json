@@ -1,0 +1,38 @@
+{"page":"001",
+ "topic":"Title leaf: 'Notizie diverse' collected by Stoldo Frescobaldi",
+ "section":"front-matter",
+ "layout_note":"Six lines in a single later (18th-century) italic archival hand at the top of the cover/title leaf: a finding number with note (l.1), a shelf mark 'Libro H(?): 22. Spogliato' (l.2) and a four-line title (ll.3–6); no 15th-century text. The rest of the leaf is blank, with water stains, sewing holes and a binding slip crossing lines 3–5.",
+ "interpretive_note":"This is not Stoldo's own writing but a title added centuries later by an archivist or librarian who catalogued the family papers. It gives the notebook its name: 'Various notes collected by Stoldo Frescobaldi for the practice of trade', concerning goods, weights, measures, values and the conversions (ragguagli) from one trading centre to another. That describes exactly what a Florentine pratica di mercatura was: a working reference for converting weights, measures and money between markets, and for knowing the goods traded in each. The shelf mark 'Libro H(?): 22' and the word 'Spogliato' ('abstracted') suggest the book belonged to an organised family or institutional archive, and that someone had gone through it and made an index or summary of its contents. The number in line 1, written 'for convenience in finding this book', is a finding or inventory number, not the date of the notebook, which belongs to c. 1417–1429.",
+ "lines":[
+  {"n":1,"en":"1409(?) for(?) convenience in finding this Book"},
+  {"n":2,"en":"Book H(?): 22. Abstracted [i.e. its contents have been extracted/indexed]"},
+  {"n":3,"en":"Various notes collected by Stoldo Frescobaldi"},
+  {"n":4,"en":"for(?) the practice of Trade, concerning goods,"},
+  {"n":5,"en":"weights, measures, value, and Conversions from(?) one Market-place"},
+  {"n":6,"en":"to the Other"}
+ ],
+ "glossary":[
+  {"form":"Libro","lemma":"libro","en":"book; here an archival volume, numbered within a series","kind":"term"},
+  {"form":"Spogliato","lemma":"spogliare","en":"'stripped', i.e. abstracted: its contents have been excerpted or indexed (a spoglio made)","kind":"term"},
+  {"form":"Mercatura","lemma":"mercatura","en":"trade, commerce; the merchant's profession","kind":"term"},
+  {"form":"generi","lemma":"genere","en":"kinds of goods, commodities","kind":"term"},
+  {"form":"pesi","lemma":"peso","en":"weights (systems of weight)","kind":"unit"},
+  {"form":"misure","lemma":"misura","en":"measures (of length, volume)","kind":"unit"},
+  {"form":"valore","lemma":"valore","en":"value, price (of goods and coins)","kind":"term"},
+  {"form":"Ragguagli","lemma":"ragguaglio","en":"equivalences, conversions of weights, measures or money between markets","kind":"term"},
+  {"form":"Piazza","lemma":"piazza","en":"market-place, trading centre (a commercial city)","kind":"term"}
+ ],
+ "entities":{
+  "places":[],
+  "commodities":[],
+  "measures":[],
+  "currencies":[],
+  "conversions":[],
+  "dates":[],
+  "quality_terms":[]},
+ "reading_doubts":[
+  {"n":1,"word":"1409(?)","comment":"On the overview the figure seems to show a stroke between the open 0 and the long-tailed 9 that could be a further 1 (i.e. a five-figure number such as 14019, or 1419) rather than a joining stroke; as a shelf/finding number it need not be a year, so neither 1409 nor 1419 should be read as a date."},
+  {"n":2,"word":"H(?)","comment":"The alternative N(?) (an abbreviation of Numero followed by a colon, 'N.: 22') would suit 'Libro N.: 22' equally well; the page_note itself quotes 'Libro N: 22', while the line text keeps H(?)."},
+  {"n":4,"word":"p(er)(?)","comment":"The page_note says the looped per-sign is settled as p(er) without doubt in both occurrences, but lines 1 and 4 still carry (?); 'per' fits the sense in both places."},
+  {"n":5,"word":"da(?)","comment":"d'una is equally possible under the blot; the sense ('from one market to the other') is the same either way. The Harvard catalogue title reads 'da una Piazza all'altra'."}
+ ]}

@@ -1,0 +1,40 @@
+{"page":"001",
+ "topic":"Title leaf: 'Notizie diverse' of Stoldo Frescobaldi, with shelf note",
+ "section":"front-matter",
+ "layout_note":"Six lines in a later archival italic hand (not Stoldo's mercantesca), placed at the top of the leaf: a two-line shelf/inventory note (lines 1-2) followed by a four-line descriptive title (lines 3-6) ending in a long flourish. The rest of the leaf is blank, with stains, sewing holes and two binding slips.",
+ "interpretive_note":"This is the cover or first leaf of the notebook, written not by Stoldo but by a later archivist or owner (the catalogue dates the title to the early 16th century; the letterforms and punctuation may be later still). The first two lines are a finding note: an inventory number written 'for convenience in finding this book again', and the label 'Book No. 22', marked 'spogliato', i.e. its contents had been abstracted or indexed. The title that follows describes the whole notebook: miscellaneous notes gathered by Stoldo Frescobaldi for the practice of trade, on kinds of goods, weights, measures, values, and the conversions ('ragguagli') from one market-place to another. That is exactly the programme of a Florentine 'pratica di mercatura', the handbook a merchant kept so that he could translate prices, weights and coin from one trading city into another. Note that the ink reads 'raccolte da Stoldo Frescobaldi per l'Esercizio', not 'raccolte nell'esercizio' as the library catalogue title has it.",
+ "lines":[
+  {"n":1,"en":"1409(?) For convenience in finding this Book again"},
+  {"n":2,"en":"Book No. 22. Abstracted [i.e. its contents excerpted/indexed]"},
+  {"n":3,"en":"Various notes collected by Stoldo Frescobaldi"},
+  {"n":4,"en":"for the Practice of Trade, concerning kinds of goods,"},
+  {"n":5,"en":"weights, measures, value, and Conversions from(?) one Market-place"},
+  {"n":6,"en":"to the Other"}
+ ],
+ "glossary":[
+  {"form":"Libro","lemma":"libro","en":"book, (account- or note-)book; here the archival unit 'Book No. 22'","kind":"term"},
+  {"form":"N:","lemma":"numero","en":"number (abbreviation 'No.')","kind":"term"},
+  {"form":"Spogliato","lemma":"spogliare","en":"abstracted, indexed (archival: its contents excerpted into a 'spoglio')","kind":"term"},
+  {"form":"Notizie","lemma":"notizia","en":"notes, items of information","kind":"term"},
+  {"form":"Esercizio","lemma":"esercizio","en":"practice, exercise (of a trade or profession)","kind":"term"},
+  {"form":"Mercatura","lemma":"mercatura","en":"trade, commerce; the merchant's craft (cf. 'pratica di mercatura', merchant handbook)","kind":"term"},
+  {"form":"generi","lemma":"genere","en":"kinds of goods, wares, merchandise","kind":"term"},
+  {"form":"pesi","lemma":"peso","en":"weights (systems of weight used in each market)","kind":"term"},
+  {"form":"misure","lemma":"misura","en":"measures (of length, volume, etc.)","kind":"term"},
+  {"form":"valore","lemma":"valore","en":"value, price (incl. value of coins)","kind":"term"},
+  {"form":"Ragguagli","lemma":"ragguaglio","en":"conversions, equivalences (of weights, measures and money between places)","kind":"term"},
+  {"form":"Piazza","lemma":"piazza","en":"market-place, trading centre (a city considered as a market)","kind":"term"}
+ ],
+ "entities":{
+  "places":[],
+  "commodities":[],
+  "measures":[],
+  "currencies":[],
+  "conversions":[],
+  "dates":[],
+  "quality_terms":[]},
+ "reading_doubts":[
+  {"n":1,"word":"1409(?)","comment":"Not a correction, a caution: with the hooked underline and 'per Comodo di Ritrovare questo Libro' the figure reads as an archival/inventory number rather than a year (1409 would precede Stoldo's notebook, c.1417-1429). The third sign remains open (1409, less likely 14019). Not entered as a date."},
+  {"n":5,"word":"da(?)","comment":"Blotted letter after d; 'da una' and \"d'una\" give the same sense ('from one market-place to the other'). The translation follows 'da'."},
+  {"n":2,"word":"Spogliato","comment":"Reading secure; sense taken in the archival meaning 'abstracted/indexed' (an inventory 'spoglio' was made of it), not 'stripped'."}
+ ]}

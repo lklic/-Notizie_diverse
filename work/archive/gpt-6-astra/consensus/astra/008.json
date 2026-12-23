@@ -1,0 +1,1274 @@
+{
+  "page": "008",
+  "adjudicator": "gpt-6-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "Ascherico(?) / alchastellanio(?) r° 300 assai buone e r° di teruolo a di porto a valenza s 2 r°",
+      "conf": 0.66,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+ E[...]rio",
+            "Ascherico(?)"
+          ],
+          "chosen": "Ascherico(?)",
+          "why": "L'iniziale incrociata coincide con A di Alfabra; il gruppo successivo resta poco distinto."
+        },
+        {
+          "options": [
+            "alchastellano(?)",
+            "alchastellanio(?)"
+          ],
+          "chosen": "alchastellanio(?)",
+          "why": "Dopo la doppia asta di ll seguono a, n e un breve tratto prima di o; non sciolgo il toponimo."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "La finale presenta l'occhiello basso aperto e il tratto orizzontale di e."
+        },
+        {
+          "options": [
+            "e",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "Occhiello chiuso con uscita a destra, come le altre a davanti a di porto."
+        },
+        {
+          "options": [
+            "ad",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "Il grande occhiello successivo appartiene alla v di valenza, non a una d."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Visado(?) r° 800 buone r° d(i) terel(?) / prima va a tteruono(?) e ppoi a valenza a di porto",
+      "conf": 0.62,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+ Visiedo(?)",
+            "Voesado(?)"
+          ],
+          "chosen": "Visado(?)",
+          "why": "Il riccio iniziale è V; seguono i, s alta, a e d con occhiello. Non distinguo ie né oe."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "La terminazione ripete quella di buone alla riga 1."
+        },
+        {
+          "options": [
+            "teruel",
+            "teres(?) ."
+          ],
+          "chosen": "terel(?)",
+          "why": "Dopo d legata si distinguono t, e, r e un'asta finale lunga; il segmento non consente una lettura sicura."
+        },
+        {
+          "options": [
+            "tteruolo",
+            "tteruono(?)"
+          ],
+          "chosen": "tteruono(?)",
+          "why": "Il penultimo gruppo è basso e arcuato; manca la chiara asta ad occhiello della l di teruolo alla riga 6."
+        },
+        {
+          "options": [
+            "e",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "L'occhiello prima di di porto è chiuso, come alla riga 1."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "fino a valenza s 2 1/2 r°",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ad",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "La forma alta seguente è la v a occhiello di valenza; nessuna d distinta."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Chamante(?) r° 400 / argimto(?) r° 300 / volare(?) dovesanto(?) r° 250 / parali(?) r° 600 / pe",
+      "conf": 0.63,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+",
+            ""
+          ],
+          "chosen": "",
+          "why": "Il segno circolare è la C iniziale di Chamante, uguale a quella di Choncha."
+        },
+        {
+          "options": [
+            "argimto(?)",
+            "argiento"
+          ],
+          "chosen": "argimto(?)",
+          "why": "Fra g e t il gruppo è formato da aste brevi, senza e chiaramente separabile; mantengo il dubbio."
+        },
+        {
+          "options": [
+            "volare(?) dargimto(?)",
+            "volarco(?) dovesanto(?)"
+          ],
+          "chosen": "volare(?) dovesanto(?)",
+          "why": "La prima parola non mostra una c autonoma; nella seconda si vedono d, o e un gruppo ve/sa, non argi."
+        },
+        {
+          "options": [
+            "parali(?)",
+            "paralis(?)"
+          ],
+          "chosen": "parali(?)",
+          "why": "Dopo l ad occhiello resta un solo tratto discendente, compatibile con i finale; s non distinta."
+        },
+        {
+          "options": [
+            "pe",
+            "po"
+          ],
+          "chosen": "pe",
+          "why": "La seconda lettera ha un piccolo occhiello aperto con uscita orizzontale."
+        }
+      ],
+      "flag": "La sillaba finale pe prosegue all'inizio della riga 5; non normalizzo il nome composto."
+    },
+    {
+      "n": 5,
+      "text": "chalischos(?) r° 250 / chagniabalida r° 200 / tutte buone lani e r° di teruolo e",
+      "conf": 0.74,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "galischos(?)",
+            "chalischos(?)"
+          ],
+          "chosen": "chalischos(?)",
+          "why": "L'attacco presenta il gruppo ch con ansa alta e discesa, non una semplice g."
+        },
+        {
+          "options": [
+            "chagriabalida(?)",
+            "chagniabalida"
+          ],
+          "chosen": "chagniabalida",
+          "why": "Dopo g si vedono due aste di n e i distinta; la prima consonante è ripassata."
+        },
+        {
+          "options": [
+            "lani",
+            "lane"
+          ],
+          "chosen": "lani",
+          "why": "Dopo lan resta un unico tratto che scende sotto il rigo, senza occhiello di e."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "prima va a teruolo e ppoi va a valenza e a di porto e di spesa s 3 r°",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "Fra e e d compare un occhiello basso completo, distinto da entrambi."
+        }
+      ],
+      "flag": "Confermata anche la doppia p di ppoi, non inclusa fra i ritagli di divergenza."
+    },
+    {
+      "n": 7,
+      "text": "Alfabra e in tutto i rio(?) della fabra fa da r° 1500 chattive lane e pprima",
+      "conf": 0.73,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+",
+            ""
+          ],
+          "chosen": "",
+          "why": "Il segno incrociato è la A di Alfabra, non una croce aggiunta."
+        },
+        {
+          "options": [
+            "i",
+            "in"
+          ],
+          "chosen": "i",
+          "why": "Prima di rio si vede una sola asta lunga; non separo una n ulteriore."
+        },
+        {
+          "options": [
+            "dellafabra",
+            "della fabra(?)"
+          ],
+          "chosen": "della fabra",
+          "why": "Le lettere sono della-fabra; la divisione delle parole è editoriale."
+        },
+        {
+          "options": [
+            "sottile lana",
+            "chattive lane"
+          ],
+          "chosen": "chattive lane",
+          "why": "L'attacco ch e le due t sono visibili; manca la sequenza s-o di sottile. Le finali hanno occhiello di e."
+        },
+        {
+          "options": [
+            "prime(?)",
+            "p(er) prima"
+          ],
+          "chosen": "pprima",
+          "why": "Si vedono due p contigue prima di rima, senza segno autonomo per per; la finale è a."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "di terra r° di termino a di porto a valenza s 2 1/2 r°",
+      "conf": 0.89,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "terra(?)",
+            "terera(?)"
+          ],
+          "chosen": "terra",
+          "why": "Dopo t-e seguono due r basse e a; non c'è una e intermedia."
+        },
+        {
+          "options": [
+            "e",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "La vocale prima di di porto ha occhiello chiuso."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Chado ditto(?) r° 250 buone r° d(i) termino a di spesa fino a valenza s 2 r°",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+ Chado ditto(?)",
+            "Chabo detto(?)"
+          ],
+          "chosen": "Chado ditto(?)",
+          "why": "La C circolare è parte del nome; la consonante interna ha occhiello obliquo di d, e ditto inizia con d-i."
+        },
+        {
+          "options": [
+            "buone",
+            "buona"
+          ],
+          "chosen": "buone",
+          "why": "La finale ripete buone delle righe 1 e 2."
+        },
+        {
+          "options": [
+            "e",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "Prima della d si distingue una a chiusa, non la e aperta della congiunzione."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "celfa r° 400 / vilara(?) e lomo(n)do(?) r° 400 / santa vilaura(?) r° 300 / tora lonchuchora(?)",
+      "conf": 0.61,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "vilara(?)",
+            "vilarca(?)"
+          ],
+          "chosen": "vilara(?)",
+          "why": "Dopo vila il tratto è una r bassa seguita da a; nessuna c distinta."
+        },
+        {
+          "options": [
+            "lo(n)co(?)",
+            "lomo(n)do(?)"
+          ],
+          "chosen": "lomo(n)do(?)",
+          "why": "Sono visibili l, o, più minimi con titulus e un gruppo finale alto; il numero dei minimi supera lo(n)co."
+        },
+        {
+          "options": [
+            "vilania(?)",
+            "vilaura(?)"
+          ],
+          "chosen": "vilaura(?)",
+          "why": "Fra vila e la a finale si vedono un arco basso e r; non una chiara sequenza n-i."
+        },
+        {
+          "options": [
+            "conchusona(?)",
+            "lacharchora(?)"
+          ],
+          "chosen": "lonchuchora(?)",
+          "why": "Il primo segno è alto e aperto; seguono gruppi a occhiello e aste discendenti. Nessuna delle due proposte è interamente sicura."
+        }
+      ],
+      "flag": "Graffa marginale comune alle righe 10–11; la quantità della voce finale è all'inizio della riga 11."
+    },
+    {
+      "n": 11,
+      "text": "r° 350 / villafrancha r° 350 / buengrova(?) r° 100 / chommunali lane ed evi(?) il 1/5",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "buengrova(?)",
+            "buongiorca(?)"
+          ],
+          "chosen": "buengrova(?)",
+          "why": "Dopo buen si distinguono g con occhiello inferiore, r, o e v; manca la c della proposta alternativa."
+        },
+        {
+          "options": [
+            "",
+            "[del:"
+          ],
+          "chosen": "",
+          "why": "L'inchiostro copre l'attacco ch della parola seguente; non è isolabile una precedente lettera cancellata."
+        },
+        {
+          "options": [
+            "e àvi(?) [...]",
+            "ed evi(?) il"
+          ],
+          "chosen": "ed evi(?) il",
+          "why": "Si riconoscono e-d e il gruppo vi, poi i-l prima della frazione; la vocale interna resta incerta."
+        }
+      ],
+      "flag": "Attacco di chommunali fortemente ripassato. La frazione 1/5 si lega a nera della riga 12."
+    },
+    {
+      "n": 12,
+      "text": "nera e r° di termino a di spesa fino a valenza s 2 1/2 r°",
+      "conf": 0.91,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "e",
+            "a"
+          ],
+          "chosen": "a",
+          "why": "Occhiello chiuso prima di di spesa, come alla riga 9."
+        },
+        {
+          "options": [
+            "",
+            "[del: .]"
+          ],
+          "chosen": "",
+          "why": "La macchia è sulla a necessaria prima di valenza; non si vede una seconda a che giustifichi una cancellatura separata."
+        }
+      ],
+      "flag": "La a dopo fino è ripassata; non trascrivo una lettera cancellata autonoma."
+    },
+    {
+      "n": 13,
+      "text": "Lana della serra delbarazzi(?) sono tutte buone migliori che q(ue)lle della termina",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "siera del barazzi(?)",
+            "serra dalbarazzi"
+          ],
+          "chosen": "serra delbarazzi(?)",
+          "why": "Dopo s si distinguono e e due r; il nome seguente ha e dopo d e termina con due z discendenti e i."
+        },
+        {
+          "options": [
+            "della termina(?)",
+            "del termine"
+          ],
+          "chosen": "della termina",
+          "why": "Prima di t sono visibili doppia l e a; la vocale finale ha la forma chiusa di a."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "e di teruolo ed è la rova maggiore once 9 p(er) r° [...] d 6 p(er) r° più di spesa",
+      "conf": 0.75,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "",
+            "e"
+          ],
+          "chosen": "e",
+          "why": "All'inizio precede d un segno tironiano distinto."
+        },
+        {
+          "options": [
+            "a(n)no(?)",
+            "mo(n)ta(n)o"
+          ],
+          "chosen": "[...]",
+          "why": "Il gruppo abbreviato ha un titulus, ma le aste inferiori non permettono di confermare né anno né montano."
+        },
+        {
+          "options": [
+            "6",
+            "26"
+          ],
+          "chosen": "6",
+          "why": "Il riccio simile a 2 appartiene alla sigla d: ricorre anche davanti al 14 della riga 27. La sola cifra seguente è 6."
+        }
+      ],
+      "flag": "Controllati sull'originale once 9 e d 6; la parola abbreviata fra le due misure resta illeggibile."
+    },
+    {
+      "n": 15,
+      "text": "Ciera(?) / vatteta(?) / e di tutto loro termini si chonpera posta a ogi magio(?) e chonperasi",
+      "conf": 0.71,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+ cera(?)",
+            "Cuenca(?)"
+          ],
+          "chosen": "Ciera(?)",
+          "why": "L'iniziale circolare è C; seguono un breve tratto, e-r-a, senza spazio per la sequenza uenca."
+        },
+        {
+          "options": [
+            "vatteta(?)",
+            "vaueta(?)"
+          ],
+          "chosen": "vatteta(?)",
+          "why": "Dopo va si vedono due aste attraversate da un tratto comune, compatibili con tt."
+        },
+        {
+          "options": [
+            "pesa(?)",
+            "posta"
+          ],
+          "chosen": "posta",
+          "why": "Dopo p è visibile un occhiello o e quindi s-t-a; non pesa."
+        },
+        {
+          "options": [
+            "ogniaccio(?)",
+            "ogi magio(?)"
+          ],
+          "chosen": "ogi magio(?)",
+          "why": "Si leggono o-g-i e m-a-g-i-o; non le aste necessarie per ogniaccio. Conservata la grafia senza aggiungere n o g."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "a rova delbarazzino sono buone e migliori che q(ue)lle delbarazzino / ma non si",
+      "conf": 0.88,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "aroba del barazzino",
+            "a rova dalbarazzino"
+          ],
+          "chosen": "a rova delbarazzino",
+          "why": "La lettera ad occhiello alto è la v di rova; nel nome seguente si riconosce del-, come alla riga 13."
+        },
+        {
+          "options": [
+            "del barazzino",
+            "dalbarazzino"
+          ],
+          "chosen": "delbarazzino",
+          "why": "Il gruppo iniziale ripete del- della prima occorrenza sulla stessa riga."
+        },
+        {
+          "options": [
+            "",
+            "ma"
+          ],
+          "chosen": "ma",
+          "why": "Tre minimi di m seguiti da a precedono non."
+        },
+        {
+          "options": [
+            "ci",
+            ""
+          ],
+          "chosen": "",
+          "why": "Dopo non viene direttamente s ad asta lunga con i; non compare un gruppo ci."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "vuole dare danar(i) innanzi sanza buona fermanza // Araona chosuma(?)",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "dani(?) /",
+            "danar(i)"
+          ],
+          "chosen": "danar(i)",
+          "why": "La sequenza dopo dan comprende a e r finale abbreviata; il tratto obliquo seguente appartiene all'attacco di innanzi."
+        },
+        {
+          "options": [
+            "fidan(n)za(?)",
+            "fermanza"
+          ],
+          "chosen": "fermanza",
+          "why": "La f con traversa è seguita da e-r, minimi di m, a-n e z discendente."
+        },
+        {
+          "options": [
+            "+",
+            "A"
+          ],
+          "chosen": "A",
+          "why": "La forma incrociata coincide con la A di Alfabra; è l'iniziale del nome Araona."
+        },
+        {
+          "options": [
+            "chosinna(?)",
+            "chosomma(?)"
+          ],
+          "chosen": "chosuma(?)",
+          "why": "Dopo cho si vede una s lunga e un gruppo di minimi prima di a; non distinguo l'o richiesta da chosomma."
+        }
+      ],
+      "flag": "Araona è unito anche alla riga 27; nuova voce dopo le due barre."
+    },
+    {
+      "n": 18,
+      "text": "di venderle giudei(?) chattivi spezialmente donmassa(?) dallerto(?)",
+      "conf": 0.6,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "venderle chandevi(?) sottili",
+            "vendevele(?) andaci(?) chattivi"
+          ],
+          "chosen": "venderle giudei(?) chattivi",
+          "why": "La prima parola mostra v e d interna; la seconda ha attacco ad occhiello inferiore, d centrale e i finale; l'aggettivo ha ch, a e due t, non sottili."
+        },
+        {
+          "options": [
+            "damassa(?) dalberto(?)",
+            "da massa(?) dalloreto(?)"
+          ],
+          "chosen": "donmassa(?) dallerto(?)",
+          "why": "Il primo gruppo presenta don- prima di massa; nell'ultimo si vedono due aste alte consecutive, poi e-r-t-o. Le legature restano dubbie."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Choncha a fine lani e cholorite p(er) peso buone ed è la rova lb 35 2/3 ma",
+      "conf": 0.87,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "+",
+            ""
+          ],
+          "chosen": "",
+          "why": "Il segno circolare è la C iniziale, come alle righe 4 e 9."
+        },
+        {
+          "options": [
+            "lani",
+            "lane"
+          ],
+          "chosen": "lani",
+          "why": "L'ultima lettera è un tratto singolo discendente, uguale a lani della riga 5."
+        },
+        {
+          "options": [
+            "sé(?) buone",
+            "peso buono"
+          ],
+          "chosen": "peso buone",
+          "why": "Dopo il segno per sono distinguibili p-e-s-o; buone termina con e aperta. Le due proposte vanno combinate."
+        }
+      ],
+      "flag": "Confermati lb 35 e la frazione 2/3; conservata la concordanza come scritta."
+    },
+    {
+      "n": 20,
+      "text": "chonperasi posta a valenza a quella rova",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "roba",
+            "rova"
+          ],
+          "chosen": "rova",
+          "why": "La consonante ad occhiello alto coincide con v di va e valenza; rova ricorre per la stessa misura alla riga 19."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Mola(?) sono buone e fini lane un pocho di pelo chorte chiare di cholore",
+      "conf": 0.84,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Moia(?)",
+            "Mola(?)"
+          ],
+          "chosen": "Mola(?)",
+          "why": "Fra o e a c'è un'asta alta, più simile a l che alla breve i finale delle parole vicine."
+        },
+        {
+          "options": [
+            "chiare",
+            "grave(?)"
+          ],
+          "chosen": "chiare",
+          "why": "L'attacco ripete il ch di chorte; seguono i-a-r-e, senza la v alta di grave."
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "e lla rova è lb 38 1/2 ma chonperasi poste in valenza e quel peso",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "roba",
+            "rova"
+          ],
+          "chosen": "rova",
+          "why": "La v ad occhiello è la stessa di rova alla riga 20; non cambio grafia fra le occorrenze."
+        },
+        {
+          "options": [
+            "e",
+            "a"
+          ],
+          "chosen": "e",
+          "why": "La vocale prima di quel è aperta verso destra, come le altre e congiuntive."
+        }
+      ],
+      "flag": "Sono visibili due aste di l nell'articolo iniziale. Confermati lb 38 1/2."
+    },
+    {
+      "n": 23,
+      "text": "+ L choraggio(?) del termine di teruolo an(n)o molto pelo ma no(n) molte buone",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Le charagge(?)",
+            "+ L choraggio(?)"
+          ],
+          "chosen": "+ L choraggio(?)",
+          "why": "La croce è separata dalla L; la parola seguente ha o dopo ch e due g con occhiello inferiore, poi i-o."
+        },
+        {
+          "options": [
+            "no(n) molto",
+            "(so)no(?) molte"
+          ],
+          "chosen": "no(n) molte",
+          "why": "Dopo ma si legge no con titulus; non c'è segno per so. Molte termina con e aperta."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "+ Dritti",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "Dritti",
+            "Diritti"
+          ],
+          "chosen": "Dritti",
+          "why": "Dopo d viene direttamente la r bassa; non si distingue un'ulteriore i prima di r."
+        }
+      ],
+      "flag": "Titolo isolato e centrato."
+    },
+    {
+      "n": 25,
+      "text": "Nel termine di teruolo in tutto si pagha di pedaggio p(er) qint(ale) s 2",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "qint(ale)(?)",
+            "diritti(?)"
+          ],
+          "chosen": "qint(ale)",
+          "why": "L'iniziale ha occhiello e lunga discesa di q; seguono i-n-t e un tratto abbreviativo. Non è la d del titolo."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Nella serra delbarazzino di sonza(?) 50 / 1° roe(?) 2 p(er) r° e ffan(n)o grazia",
+      "conf": 0.68,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "siera del barazzino",
+            "serra dalbarazzino"
+          ],
+          "chosen": "serra delbarazzino",
+          "why": "Il gruppo serra ripete le due r basse della riga 13; il toponimo mostra del-, come alla riga 16."
+        },
+        {
+          "options": [
+            "sonza(?)",
+            "chancha(?)"
+          ],
+          "chosen": "sonza(?)",
+          "why": "L'iniziale è un'asta lunga ad occhiello, seguita da o-n e un segno discendente prima di a; non leggo ch iniziale."
+        },
+        {
+          "options": [
+            "s(?) ree(?)",
+            "1° roe(?)"
+          ],
+          "chosen": "1° roe(?)",
+          "why": "Il primo segno è un'asta singola con piccolo cerchio superiore; seguono r-o-e. Il valore della sigla resta non sciolto."
+        },
+        {
+          "options": [
+            "f(an)no",
+            "ff an(n)o"
+          ],
+          "chosen": "ffan(n)o",
+          "why": "Due aste di f con traversa comune precedono an-o con titulus; non separo ff come una sigla monetaria."
+        }
+      ],
+      "flag": "Conservati 50 e 2; 1° è una resa grafica, non un'identificazione dell'unità."
+    },
+    {
+      "n": 27,
+      "text": "In tutto Araona si pagha p(er) generale d 14 ghamochesi(?) p(er) r°",
+      "conf": 0.78,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Araona(?)",
+            "a Raona"
+          ],
+          "chosen": "Araona",
+          "why": "La a è legata alla grande r seguente; mantengo il nome unito, come nella nuova voce della riga 17."
+        },
+        {
+          "options": [
+            "gienerale(?)",
+            "generale"
+          ],
+          "chosen": "generale",
+          "why": "Dopo la g il gruppo basso non presenta una i distinta prima di e; segue la sequenza nerale."
+        },
+        {
+          "options": [
+            "4 giacchesi(?)",
+            "14 ghamochesi(?)"
+          ],
+          "chosen": "14 ghamochesi(?)",
+          "why": "Fra la sigla d e il 4 si vede una cifra 1 autonoma. Il nome monetario presenta più minimi e un gruppo ch; rimane dubbio."
+        }
+      ],
+      "flag": "Importo 14 ricontrollato accanto alla sigla d della riga 14; la lettura del nome monetario non è un'identificazione normalizzata."
+    },
+    {
+      "n": 28,
+      "text": "Nel rio di tortosa si pagha delda(?) di mingheranza(?) e daschona(?) d 16 p(er) sarcho(?)",
+      "conf": 0.62,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "della dimingheranza(?)",
+            "delda(?) di minghinanza(?)"
+          ],
+          "chosen": "delda(?) di mingheranza(?)",
+          "why": "La prima parola mostra d-e-l-d-a, con secondo occhiello di d; nel gruppo successivo si leggono minimi, gh e -eranza, non -inanza."
+        },
+        {
+          "options": [
+            "sonza(?)",
+            "chargho"
+          ],
+          "chosen": "sarcho(?)",
+          "why": "L'iniziale è una s lunga ad occhiello, seguita da a e un gruppo r/ch con discesa; la finale è o. Nessuna proposta coincide interamente."
+        }
+      ],
+      "flag": "Il ritaglio d1 taglia parte del secondo vocabolo: verificato sull'originale allargato. Confermato 16."
+    },
+    {
+      "n": 29,
+      "text": "+ In chastello d(i) termine di molina",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chastilla",
+            "chastello(?)"
+          ],
+          "chosen": "chastello",
+          "why": "Tra t e ll è leggibile e; la vocale finale è un occhiello o chiuso, senza uscita di a."
+        }
+      ],
+      "flag": "Titolo isolato."
+    },
+    {
+      "n": 30,
+      "text": "Molina / novecha(?) / orea / lustani(?) / pinchera(?) / chove[del: ...] tadado(?) / tutti sono nel termi",
+      "conf": 0.66,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "roreria(?)",
+            "novecha(?)"
+          ],
+          "chosen": "novecha(?)",
+          "why": "Si distinguono n iniziale, o, v bassa e il gruppo ch discendente prima di a."
+        },
+        {
+          "options": [
+            "castori(?)",
+            "lustani(?)"
+          ],
+          "chosen": "lustani(?)",
+          "why": "L'iniziale è alta e ricurva, seguita da u, s-t e minimi terminali; non vedo ca-."
+        },
+        {
+          "options": [
+            "pincheria(?)",
+            "pinchera(?)"
+          ],
+          "chosen": "pinchera(?)",
+          "why": "Dopo il ch discendente seguono e-r-a senza i intermedia distinguibile."
+        },
+        {
+          "options": [
+            "chan[del:",
+            "chove[del:"
+          ],
+          "chosen": "chove[del: ...]",
+          "why": "Prima della macchia restano ch-o e due piccoli tratti compatibili con ve; la parte cancellata non è recuperabile."
+        },
+        {
+          "options": [
+            "tadio(?)",
+            "tadado(?)"
+          ],
+          "chosen": "tadado(?)",
+          "why": "Dopo ta si vede una d a occhiello, un piccolo gruppo vocalico e una seconda forma alta; la lettura rimane dubbia."
+        }
+      ],
+      "flag": "Termi continua con ne alla riga 31. Il gruppo annerito non viene ricostruito."
+    },
+    {
+      "n": 31,
+      "text": "ne di molina e chastella e tutte an(n)o buone lane",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chastilla",
+            "chastella"
+          ],
+          "chosen": "chastella",
+          "why": "La vocale tra t e ll è e, come alla riga 29; qui la finale ha l'uscita di a."
+        },
+        {
+          "options": [
+            "buone lane",
+            "buona lana"
+          ],
+          "chosen": "buone lane",
+          "why": "Entrambe le finali mostrano il piccolo occhiello aperto di e, confrontabile con la riga 35."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "text": "+ Nella montagna di champo di rocha",
+      "conf": 0.87,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "di sopra",
+            "del champo"
+          ],
+          "chosen": "di champo",
+          "why": "Dopo d c'è un breve tratto, senza l alta; segue ch con occhiello e discesa, quindi minimi e p. La sequenza non è sopra."
+        }
+      ],
+      "flag": "Confronto con del chanpo alla riga 34 e del champo alla riga 37; conservata la preposizione visibile in questa occorrenza."
+    },
+    {
+      "n": 33,
+      "text": "Vise(?) / moreale(?) / moraba(?) / ettoi(?) / [del: ...] plenos / munchadella(?) / chulara(?) d[del: ...] nabaros /",
+      "conf": 0.6,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "Viste(?)",
+            "Voise(?)"
+          ],
+          "chosen": "Vise(?)",
+          "why": "Il primo occhiello appartiene al riccio di V, come nella riga 2; seguono i-s-e senza t."
+        },
+        {
+          "options": [
+            "monreale(?)",
+            "moreale(?)"
+          ],
+          "chosen": "moreale(?)",
+          "why": "Dopo mo si riconosce r; non è separabile una n prima di r. Il gruppo vocalico interno è stretto."
+        },
+        {
+          "options": [
+            "ocaoba(?)",
+            "moraba(?)"
+          ],
+          "chosen": "moraba(?)",
+          "why": "L'attacco presenta più minimi, non o-c; la lettera alta interna ha due occhielli, compatibile con b."
+        },
+        {
+          "options": [
+            "cetoi(?)",
+            "ottoi(?)"
+          ],
+          "chosen": "ettoi(?)",
+          "why": "L'iniziale è un piccolo occhiello aperto di e, seguito da due t con traversa comune e o-i."
+        },
+        {
+          "options": [
+            "",
+            "qui(?)] planas"
+          ],
+          "chosen": "[del: ...]",
+          "why": "Il gruppo prima di plenos è attraversato e annerito; non recupero con sicurezza qui."
+        },
+        {
+          "options": [
+            "plenos / merichadella(?)",
+            "munchadella(?)"
+          ],
+          "chosen": "plenos / munchadella(?)",
+          "why": "Plenos mostra e aperta e o prima della s finale; nel nome seguente ci sono minimi dopo mu e un ch discendente, senza eri."
+        },
+        {
+          "options": [
+            "de",
+            ""
+          ],
+          "chosen": "d[del: ...]",
+          "why": "Dopo chulara è visibile una d, poi un gruppo annerito distinto; non confermo una e leggibile."
+        },
+        {
+          "options": [
+            "navarros(?)",
+            "nabaros"
+          ],
+          "chosen": "nabaros",
+          "why": "Dopo na compare la forma alta a due occhielli di b; la finale è r-o-s, senza seconda r distinta."
+        }
+      ],
+      "flag": "Le divergenze automatiche d5–d6 attraversano una cancellatura e due voci: le decisioni sono riferite ai gruppi visibili, non ai confini dei token."
+    },
+    {
+      "n": 34,
+      "text": "ferere(?) / algunglo(?) / sono tutte nella montagna del chanpo di rocha / e sono tutte",
+      "conf": 0.76,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "ferrere(?)",
+            "fereruce(?)"
+          ],
+          "chosen": "ferere(?)",
+          "why": "Dopo f sono visibili due r separate da vocali; non distinguo doppia rr iniziale né il gruppo uc della seconda proposta."
+        },
+        {
+          "options": [
+            "algringlo(?)",
+            "algunglo(?)"
+          ],
+          "chosen": "algunglo(?)",
+          "why": "Dopo al-g seguono minimi bassi senza r autonoma; poi g ad occhiello inferiore, l e o."
+        },
+        {
+          "options": [
+            "di sopra",
+            "del chanpo"
+          ],
+          "chosen": "del chanpo",
+          "why": "La l dopo de è alta; il gruppo successivo ha ch discendente e p, come champo delle righe 35 e 37."
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "text": "buone lane / e migliore del champo delloschus(?) e del termine d(i) chuos(?)",
+      "conf": 0.8,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "buone lane",
+            "buona lana"
+          ],
+          "chosen": "buone lane",
+          "why": "Le due finali hanno l'occhiello aperto e l'uscita orizzontale di e."
+        },
+        {
+          "options": [
+            "della chos(?)",
+            "delloschus(?) ."
+          ],
+          "chosen": "delloschus(?)",
+          "why": "Dopo dell si distinguono o, s lunga e ch discendente, seguiti da minimi e s finale; non della chos."
+        },
+        {
+          "options": [
+            "chros(?)",
+            "chuos(?)"
+          ],
+          "chosen": "chuos(?)",
+          "why": "Dopo ch seguono un arco basso, o chiusa e s finale; non si distingue r."
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "text": "Choncha buona / ffinerola(?) / vallbrut(?) / lonchaffrona(?) / navaret / lansala(?) / chorpeglio(?) /",
+      "conf": 0.64,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "+ Foncha(?) buena",
+            "Choncha buona"
+          ],
+          "chosen": "Choncha buona",
+          "why": "La C circolare appartiene alla parola; la lettera seguente è h, non F. Buona contiene u-o e termina con a."
+        },
+        {
+          "options": [
+            "ffinerola(?)",
+            "funarola(?)"
+          ],
+          "chosen": "ffinerola(?)",
+          "why": "L'iniziale ha due aste di f con traversa comune; seguono minimi e -erola, non una sola f."
+        },
+        {
+          "options": [
+            "vallbrut(?)",
+            "vallconit(?)"
+          ],
+          "chosen": "vallbrut(?)",
+          "why": "Dopo vall si vede una lettera alta a due occhielli, seguita da r e minimi; ciò favorisce b rispetto a c."
+        },
+        {
+          "options": [
+            "longassona(?)",
+            "lonchaffrona(?)"
+          ],
+          "chosen": "lonchaffrona(?)",
+          "why": "Dopo lon è visibile il ch discendente; il tratto ripassato successivo presenta due aste lunghe prima di r-o-n-a."
+        },
+        {
+          "options": [
+            "novaret",
+            "navaret"
+          ],
+          "chosen": "navaret",
+          "why": "La prima vocale presenta l'uscita destra di a; le lettere seguenti sono v-a-r-e-t."
+        },
+        {
+          "options": [
+            "lonsala(?)",
+            "lansola(?)"
+          ],
+          "chosen": "lansala(?)",
+          "why": "Si vedono l, a, n, s lunga e a prima di l-a; né lonsala né lansola rendono entrambe le vocali."
+        },
+        {
+          "options": [
+            "chorpechio(?)",
+            "torpeglio(?)"
+          ],
+          "chosen": "chorpeglio(?)",
+          "why": "L'attacco è il ch a occhiello discendente; la seconda metà mostra p, e e una l alta nel gruppo finale. Entrambe le proposte sono parziali."
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "text": "mainara(?) / sono del champo di rocha lane buone e vantaggiose",
+      "conf": 0.83,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "morinoca(?)",
+            "mainara(?)"
+          ],
+          "chosen": "mainara(?)",
+          "why": "L'inizio presenta m-a-i con tratto sopra i; segue n-a-r-a, senza c."
+        },
+        {
+          "options": [
+            "lane buone",
+            "lana buona"
+          ],
+          "chosen": "lane buone",
+          "why": "Le finali ripetono e di buone lane alle righe 31 e 35."
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "text": "Moreal / choriggio(?) / odne(?) / puzzal / blaques / bello / ogniosneggio(?) / sono nel champo",
+      "conf": 0.72,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "charaggio(?)",
+            "torriggio(?)"
+          ],
+          "chosen": "choriggio(?)",
+          "why": "La prima forma è il ch discendente, seguita da o-r-i e due g con occhielli inferiori; non t iniziale né a dopo ch."
+        },
+        {
+          "options": [
+            "odne(?)",
+            "odone"
+          ],
+          "chosen": "odne(?)",
+          "why": "Dopo la d a doppio occhiello vengono direttamente n ed e; non vedo un'altra o separata."
+        },
+        {
+          "options": [
+            "blaqueas(?)",
+            "blaques(?)"
+          ],
+          "chosen": "blaques",
+          "why": "Fra q e s c'è una sola e, senza ulteriore a; la s ha forma chiusa a due occhielli."
+        },
+        {
+          "options": [
+            "ogniosnecoggio(?)",
+            "ogniosneggro(?)"
+          ],
+          "chosen": "ogniosneggio(?)",
+          "why": "Dopo ognio si riconoscono s lunga, n-e e due g inferiori, poi i-o; non un gruppo co aggiunto né r finale."
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "text": "di moreale e del champo d(i) chalhochat(?) e sono buone lani",
+      "conf": 0.81,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chalachai(?)",
+            "chalhochat(?)"
+          ],
+          "chosen": "chalhochat(?)",
+          "why": "La prima metà mostra ch-a-l e un gruppo alto interno; la finale è ch-a-t con traversa, non i."
+        },
+        {
+          "options": [
+            "lani",
+            "lane"
+          ],
+          "chosen": "lani",
+          "why": "Dopo lan rimane un solo tratto discendente, come alle righe 5 e 19; non un occhiello di e."
+        }
+      ],
+      "flag": "La lettera interna di moreale è ripassata; non isolo una cancellatura ulteriore."
+    }
+  ],
+  "hand_notes": "A iniziale con due tratti incrociati e grande curva inferiore (Alfabra, Araona); C iniziale circolare con breve tratto interno (Chamante, Chado, Choncha): nessuna croce autonoma in questi casi. V iniziale con riccio chiuso, da non contare automaticamente come o. v interna anche alta ad occhiello, simile a b, confrontabile in va, valenza e rova. Il gruppo ch presenta ansa alta e lunga discesa; g può avere un occhiello inferiore corto. i finale può scendere molto sotto il rigo, come in lani; e finale tende a piccolo occhiello aperto con uscita orizzontale. Nelle cifre d 6 e d 14 il riccio della sigla d non è una cifra 2. Titulus sopra minimi per nasale omessa; doppia f effettiva in ffan(n)o. Le macchie isolate non provano da sole una cancellatura separabile.",
+  "page_note": "Adjudicazione sul confronto anonimizzato R1/R2: viste tutte le 39 righe, tutti i 117 ritagli di disputa e l'overview; eseguiti ulteriori ingrandimenti da work/full/008.jpg. Consultato LEXICON.md; work/reference/HAND.md assente. I paralleli non sono stati usati per sostituire i nomi poco leggibili con forme moderne. Una decisione per ciascun blocco di divergenza della scheda, nell'ordine dei ritagli; in options l'ordine è sempre [R2, R1]. Conteggio sul contenuto della lettura, prescindendo da soli spazi e marcatori di dubbio: R1 58, R2 31, lettura propria/composita o non risolta 28; totale 117. Notazione uniforme: r° conserva il segno con cerchietto soprascritto senza scioglierlo né ripetere (?) per la sola espansione ignota; s, d, lb per le unità secondo il protocollo; p(er) per il segno di per; e per la congiunzione anche tironiana; + soltanto per croci autonome. Rova è mantenuto con v nelle occorrenze della misura; non alterno roba/rova per lo stesso allografo. Araona è unito nelle due occorrenze. I tituli sciolti sono indicati fra parentesi; le vocali finali distintamente scritte, inclusi lani, restano non normalizzate. [del: ...] indica soltanto un gruppo cancellato non recuperabile; ripassi non separabili sono descritti in flag. Le liste usano barre oblique; pe/chalischos alle righe 4–5 e termi/ne alle righe 30–31 restano divisi fra le righe. Le quantità principali sono state ricontrollate, incluse 35 2/3, 38 1/2, d 6 alla riga 14 e d 14 alla riga 27. I dubbi residui sono marcati (?) o [...]; in particolare non è risolta la parola abbreviata alla riga 14."
+}

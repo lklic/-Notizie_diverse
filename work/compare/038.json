@@ -1,0 +1,1370 @@
+{
+ "page": "038",
+ "stats": {
+  "readers": [
+   "astra",
+   "fable"
+  ],
+  "lines": 39,
+  "mean_agreement": 0.973,
+  "lines_identical": 7,
+  "n_diffs": 62
+ },
+ "lines": [
+  {
+   "n": 1,
+   "readings": {
+    "astra": "+ Chorso(?) di merchatantie In gienova e con(?) ch(e) pesi si vendono",
+    "fable": "+ chorso di merchatantie in gienova con che pesi si vendono"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The opening C is faint and the d immediately after the first word is blotted. The short group before pesi may read e ch(e).",
+    "fable": "Heading. Between the + and 'chorso' a very faint/erased glyph (a or C?), not transcribed. 'conche' written as one word; first letter plain c, then ch-ligature."
+   },
+   "htr": "ec horso amoxchatantre qrancla, Rourse qesi si uandeno",
+   "agreement": 0.983,
+   "diffs": [
+    {
+     "astra": "e",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L01_d1.jpg",
+     "astra": "e",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "readings": {
+    "astra": "+ A chantare di gienova che torna In firenze lb 138",
+    "fable": "+ A chantaro di gienova che torna in firenze lb 138"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "Short separate stroke between A and ch. The weight reads 138.",
+    "fable": "Sub-heading. Initial X-shaped A ('A chantaro'). Numeral 138 checked: 1, z-shaped 3, 8."
+   },
+   "htr": "⁊ Achentire Asicmoua chetorna an efucigy. bs138",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "chantare",
+     "fable": "chantaro"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L02_d1.jpg",
+     "astra": "chantare",
+     "fable": "chantaro"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "readings": {
+    "astra": "+ Chotone turchiesco(?) / chotone alessandrino / sciamo(?) turchiescho / sciamo(?) di malta /",
+    "fable": "1(?) chotone turchiesco / chotone alessandrino / sciamo(?) turchiescho / sciamo(?) di malta /"
+   },
+   "conf": {
+    "astra": 0.81,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Looped paragraph sign in the margin. The repeated noun may read stamo or siamo. The first adjective has a less distinct ending than the second.",
+    "fable": "Line opens with a small encircled marginal mark (1. or p.). 'sciamo' twice: long-s + c/t + a + m + o; alternative 'stamo/stame'. First 'turchiesco' seems to lack the second h, second has it."
+   },
+   "htr": "Q hotone turchirsto, chotone: alessandrino, sacimo tuichiescho, sciormo dimalta/",
+   "agreement": 0.987,
+   "diffs": [
+    {
+     "astra": "+",
+     "fable": "1(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L03_d1.jpg",
+     "astra": "+",
+     "fable": "1(?)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "readings": {
+    "astra": "filati di cipri / filati alessandrini / filati in gienova / Ghommo(?) dami(?) / mele",
+    "fable": "filati di cipri / filati alessandrini / filati in gienova / chomino e anici(?) / mele"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Dark correction at the beginning of cipri. The letter after Ghommo resembles both d and the R of Rame. Possibly Rami. The mele entry continues in 5.",
+    "fable": "Blot on 'di cipri'. After 'chomino' a looped sign crossed by a bar (et-sign 'e', or d'/R), then a + ca. 4 minims + long j: 'anici' likeliest, alt 'd'anici' / 'Ranni'. 'mele' continues in line 5."
+   },
+   "htr": "filah alt ipri, filati alessandrim, filciti ingienoua, Thomino decinin /, Mele",
+   "agreement": 0.922,
+   "diffs": [
+    {
+     "astra": "Ghommo(?) dami(?)",
+     "fable": "chomino e anici(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L04_d1.jpg",
+     "astra": "Ghommo(?) dami(?)",
+     "fable": "chomino e anici(?)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "readings": {
+    "astra": "di chatalogna / mele di provenza / Riso e pionbo / Rame / stagno in piastre /",
+    "fable": "di chatalogna / mele di provenza / Riso e pionbo / Rame / stagno in piastre /"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Continues mele from 4.",
+    "fable": "v of 'provenza' is the b-like looped v of this hand."
+   },
+   "htr": "achatalogina/ Mele diprouonia, ciso Epionbo, clame, stoignio In piastie,",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 6,
+   "readings": {
+    "astra": "tartaro cioe grom(m)a / Cienere gharbellata / Chuoia(?) spagnuole / chuoia barbaresche(?) /",
+    "fable": "tartaro cioe grom(m)a / Cienere gharbellata(?) / chuoia spagnuole / chuoia barberesche /"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "Bar over the m of groma. The two forms of chuoia have different initials. The end of the last adjective is crowded.",
+    "fable": "Titulus over 'groma'. 'gharbellata': gh + o/a + r(+e?) + b/v + ellata; alternatives 'ghorebellata', 'gharvellata' (cenere gravellata)."
+   },
+   "htr": "tartaro cot groma / ⁊ienore ghoribelata, ehuoia spagnuole,, chuoia borbenesie,",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "barbaresche(?)",
+     "fable": "barberesche"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L06_d1.jpg",
+     "astra": "barbaresche(?)",
+     "fable": "barberesche"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "readings": {
+    "astra": "alumi di sorta(?) / alumi di rocho / Lana di maiolicha / Lana di minoricha / lana",
+    "fable": "alumi di sorta / alumi di roccho(?) / Lana di maiolicha / Lana di minoricha / Lana"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.84
+   },
+   "notes": {
+    "astra": "First qualifier could be forta. Last lana continues in 8.",
+    "fable": "'roccho': R-o-c-ch-o, the c before ch is a small stroke (alt 'rocho', 'roncho'). 'Lana' continues in line 8."
+   },
+   "htr": "alumi asorta, alumi q̃ rocho, lomna danauolicha, lana demimouicha/, lana",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 8,
+   "readings": {
+    "astra": "darli / Lana morana(?) / Lana di chotisghualdo(?) / Lana di marna(?) / datteri di cha",
+    "fable": "d'arli / Lana moiana(?) / Lana di chotischualdo / Lana di marena(?) / datteri di cha"
+   },
+   "conf": {
+    "astra": 0.73,
+    "fable": 0.74
+   },
+   "notes": {
+    "astra": "Continues lana from 7. The names after the next three occurrences of Lana are difficult, especially the middle group tisghu. The last word continues in 9.",
+    "fable": "'moiana': m-o-i-a-n-a (alt 'maiana'). 'marena': m-a-r-e/c-n-a, alt 'marcha' / 'marema'. 'cha' continues 'talogna' in line 9."
+   },
+   "htr": "dauli, lana moicma, lana dichotiscghuailds, Rema dmaena, dortton dicha",
+   "agreement": 0.963,
+   "diffs": [
+    {
+     "astra": "morana(?)",
+     "fable": "moiana(?)"
+    },
+    {
+     "astra": "chotisghualdo(?)",
+     "fable": "chotischualdo"
+    },
+    {
+     "astra": "marna(?)",
+     "fable": "marena(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L08_d1.jpg",
+     "astra": "morana(?)",
+     "fable": "moiana(?)"
+    },
+    {
+     "file": "work/disputes/038/L08_d2.jpg",
+     "astra": "chotisghualdo(?)",
+     "fable": "chotischualdo"
+    },
+    {
+     "file": "work/disputes/038/L08_d3.jpg",
+     "astra": "marna(?)",
+     "fable": "marena(?)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "readings": {
+    "astra": "talogna / Regolitie(?) / pecie navale / sorra(?) di spagna / Ragia(?) di pino / sapone",
+    "fable": "talogna / Regolitie(?) / pecie navale / sorra(?) di spagna / Ragia di pino / sapone"
+   },
+   "conf": {
+    "astra": 0.82,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Completes cha at the end of 8. The letters after Re are compressed. The sapone entry continues in 10.",
+    "fable": "'Regolitie': R-e-g(o)-l-i-t-i/e-e, probably liquorice (regolizia); o not clearly separate from g. 'sorra': long-s + o + r + r/u + a, alt 'sevia', 'serva'. 'sapone' continues 'sodo' in line 10."
+   },
+   "htr": "talognia, cteslitre, pene nauale, souia aspagnia, ctosiar dipino, scipone",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 10,
+   "readings": {
+    "astra": "sodo / chappari / zolfo In chanoni / stagno in verghe / sevo di spagna / ferro / biancho(?) /",
+    "fable": "sodo / chapperi / zolfo in chanoni / stagno in verghe / sevo(?) di spagna / ferro / biaccha(?) /"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Continues sapone from 9. There is a slash between ferro and the last word, which could end in a.",
+    "fable": "'sevo'/'sebo': v and b are the same looped form here. 'biaccha': b-i-a + two short strokes + h-a (c+ch as in 'roccho'), alt 'biancha'."
+   },
+   "htr": "sode/ chapponi / rolfo q chemoni/ stagnio inucughe ssebo efpagnia, ferro / biorho",
+   "agreement": 0.966,
+   "diffs": [
+    {
+     "astra": "chappari",
+     "fable": "chapperi"
+    },
+    {
+     "astra": "biancho(?)",
+     "fable": "biaccha(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L10_d1.jpg",
+     "astra": "chappari",
+     "fable": "chapperi"
+    },
+    {
+     "file": "work/disputes/038/L10_d2.jpg",
+     "astra": "biancho(?)",
+     "fable": "biaccha(?)"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "readings": {
+    "astra": "Lana(?) [del: di ch(?)] di sa(n) matteo //",
+    "fable": "Lana [del: dicha] di san matteo //"
+   },
+   "conf": {
+    "astra": 0.84,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The last vowel of the first word looks almost like o. Horizontal stroke across the short group before di sa(n) matteo.",
+    "fable": "Short last line of the cantaro list; 'dicha' struck through with a horizontal stroke; 'di san' written 'dsan' run together. Ends with double slash."
+   },
+   "htr": "Cana drse desamatter /.",
+   "agreement": 0.963,
+   "diffs": [
+    {
+     "astra": "di ch(?)]",
+     "fable": "dicha]"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L11_d1.jpg",
+     "astra": "di ch(?)]",
+     "fable": "dicha]"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "readings": {
+    "astra": "+ A centinaro che torna In firenze lb 92",
+    "fable": "+ A centinaro che torna in firenze lb 92"
+   },
+   "conf": {
+    "astra": 0.98,
+    "fable": 0.92
+   },
+   "notes": {
+    "astra": "The 2 ends in a long horizontal flourish.",
+    "fable": "Sub-heading. Numeral 92: 9 followed by z-shaped 2 with long tail."
+   },
+   "htr": "⁊ Enantinaio chatorna In firenze lib ꝯr",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 13,
+   "readings": {
+    "astra": "Pepe / giengiovo belledi(?) / giengiovo cholonbino / giangiovo(?) michino / chanella fine /",
+    "fable": "Pepe / giengiovo belledi / giengiovo cholonbino / giengiovo michino / channella fine /"
+   },
+   "conf": {
+    "astra": 0.86,
+    "fable": 0.87
+   },
+   "notes": {
+    "astra": "The vowel after the first g differs in the third ginger entry. The final letters in belledi are joined.",
+    "fable": "Large initial P. 'giengiovo' three times (v b-like)."
+   },
+   "htr": "pepe / qianguobo belles/ giangido holonbino, giongidoo michino, chomella fine",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "giangiovo(?)",
+     "fable": "giengiovo"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L13_d1.jpg",
+     "astra": "giangiovo(?)",
+     "fable": "giengiovo"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "readings": {
+    "astra": "chanella mezzana / zucchero di malicha / zucchero duna chota e due chotte e tre(?)",
+    "fable": "channella mezzana / zucchero di malicha / zucchero d'una chotta e due chotte e d(i) tre"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The t in chota is thickened. The last phrase runs into 15.",
+    "fable": "Ink blot over end of first 'channella'. 'e due' written 'edue', 'e d tre' = 'edtre'. Continues 'chotte' in line 15."
+   },
+   "htr": "chanelle megona, iunhero amalicha, iunharo Aina hota dedie chote celtei",
+   "agreement": 0.979,
+   "diffs": [
+    {
+     "astra": "",
+     "fable": "d(i)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L14_d1.jpg",
+     "astra": "",
+     "fable": "d(i)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "readings": {
+    "astra": "chotte / zucchero ciciliano(?) dogni sorta / zuccheri domaschini / domaschini di",
+    "fable": "chotte / zucchero ciciliano(?) d'ogni sorta / zuccheri domaschini / domaschini di"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Continues the count of chotte from 14. Possibly ciliano. Last entry continues in 16.",
+    "fable": "'ciciliano': reads like 'anliano' (ci+ci as minims), alt 'chandiano'. Titulus over 'dogni'. Continues 'cipri' in line 16."
+   },
+   "htr": "chotte, rucchoro aalicmo dogni sorta, ⁊urchoni domaschin / domaschi a",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 16,
+   "readings": {
+    "astra": "cipri / domaschini affatati(?) / Ariento sulimato / Risalghallo / arsenicho / cinabro(?) /",
+    "fable": "cipri / domaschini affatati(?) / Ariento solimato(?) / Risalghallo / arsenicho / cinabro(?) /"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.77
+   },
+   "notes": {
+    "astra": "Completes domaschini di from 15. The first letters of the final item are compressed like the ci in cipri.",
+    "fable": "'affatati': a-ff-a-t-a-t-i as written, meaning unclear. 'solimato' second letter small, alt 'silimato'. 'cinabro': 4 minims + abro, could be read 'mabro'."
+   },
+   "htr": "aixii / demaschimi affeitat A Riinto silimato, deisalghallo, arsenicho, mabro,",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "sulimato",
+     "fable": "solimato(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L16_d1.jpg",
+     "astra": "sulimato",
+     "fable": "solimato(?)"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "readings": {
+    "astra": "Incienso(?) tolosino / incienso alessandrino / ghuado / Robbia di fiandra / chassia",
+    "fable": "Incienso(?) tolosino(?) / incenso alessandrino / ghuado / Robbia di fiandra / chassia"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.74
+   },
+   "notes": {
+    "astra": "Blot over the first c. The last item continues in 18.",
+    "fable": "Heavy ink blot over 3rd-4th letter of first word (In[c]ienso). 'tolosino' letters fairly clear (t-o-l-o/e-s-i-n-o) but word unexpected. 'chassia' continues 'fistola' in line 18."
+   },
+   "htr": "dyxianso tolosino, innonso alessandano/ shucido, ctobbia a ficindia, chassia",
+   "agreement": 0.993,
+   "diffs": [
+    {
+     "astra": "incienso",
+     "fable": "incenso"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L17_d1.jpg",
+     "astra": "incienso",
+     "fable": "incenso"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "readings": {
+    "astra": "fistola / polvere di cipri(?) / polvere di malicha / Ciera di Romania / Ciera",
+    "fable": "fistola / polvere di cip(r)i / polvere di malicha / Ciera di Romania / Ciera"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues chassia from 17. The qualifier after the first polvere may be cipi. The last Ciera continues in 19.",
+    "fable": "'cipi' with flourish under p (r abbreviated or omitted). 'Ciera' continues 'spagnuola' in line 19."
+   },
+   "htr": "fiscola, poluce anꝑi , poluoie amalicha, Ciera dctomcinia, Eiorra",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 19,
+   "readings": {
+    "astra": "spagnuola / mandorle di malicha / mandorle di chatalogna / mandorle(?) di provenza /",
+    "fable": "spagnuola / mandorle di malicha / mandorle di chatalogna / mandorle di p(ro)venza /"
+   },
+   "conf": {
+    "astra": 0.94,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "Continues Ciera from 18. The final vowel of the third mandorle looks like i.",
+    "fable": "Last word 'dip(ro)venza' with looped p."
+   },
+   "htr": "spagnuola, Mandola dimalicha, mandorle d cfatalognia, mandorle dꝑeuraia,",
+   "agreement": 1.0,
+   "diffs": []
+  },
+  {
+   "n": 20,
+   "readings": {
+    "astra": "denti davorio / mordiglio(?) di barzino(?) / Ariento vivo / pene(?) In foglia / grana",
+    "fable": "denti d'avorio / mondiglio di verzino / Ariento vivo / pane(?) in foglia / grana"
+   },
+   "conf": {
+    "astra": 0.77,
+    "fable": 0.72
+   },
+   "notes": {
+    "astra": "Difficult group between davorio and Ariento. The initial before ene is looped, possibly s. The grana entry continues in 21.",
+    "fable": "'pane(?)': initial is an unusual letter with hooked top and looped descender (same glyph as in line 26); then a + 2-3 minims + e: 'pane' or 'rame' ('rame in foglia' would suit the sense). 'mondiglio' final o/a uncertain. 'grana' not followed by a slash; may go with first word of line 21."
+   },
+   "htr": "donti domnonio / mondglio auorrino, All ianto uiuo, pana ty foslia, gana",
+   "agreement": 0.941,
+   "diffs": [
+    {
+     "astra": "mordiglio(?)",
+     "fable": "mondiglio"
+    },
+    {
+     "astra": "barzino(?)",
+     "fable": "verzino"
+    },
+    {
+     "astra": "pene(?)",
+     "fable": "pane(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L20_d1.jpg",
+     "astra": "mordiglio(?)",
+     "fable": "mondiglio"
+    },
+    {
+     "file": "work/disputes/038/L20_d2.jpg",
+     "astra": "barzino(?)",
+     "fable": "verzino"
+    },
+    {
+     "file": "work/disputes/038/L20_d3.jpg",
+     "astra": "pene(?)",
+     "fable": "pane(?)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "readings": {
+    "astra": "da[...]ni / vermine in grana / minio(?) / biancha(?) / draghanta / verderame / masticha /",
+    "fable": "dachini(?) / vernice(?) in grana / minio(?) / biaccha(?) / draghanta / verderame / masticha /"
+   },
+   "conf": {
+    "astra": 0.75,
+    "fable": 0.66
+   },
+   "notes": {
+    "astra": "Continues grana from 20. A loop with a long return obscures the middle of the first group. Possibly biangha or biancha after minio.",
+    "fable": "First word: D-a-ch-i-n/m-j ('Dachinj' / 'Dachimj'), possibly qualifying 'grana' of line 20; not understood. 'vernice': v-e-r + minims + e, alt 'vermine'. 'minio' has one minim too few ('mino'). 'biaccha' alt 'biancha'."
+   },
+   "htr": "dauini / uornine Iigioia mino/ biomcha, arcichonita, uerdcirane,/ Mastrha",
+   "agreement": 0.938,
+   "diffs": [
+    {
+     "astra": "da[...]ni",
+     "fable": "dachini(?)"
+    },
+    {
+     "astra": "vermine",
+     "fable": "vernice(?)"
+    },
+    {
+     "astra": "biancha(?)",
+     "fable": "biaccha(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L21_d1.jpg",
+     "astra": "da[...]ni",
+     "fable": "dachini(?)"
+    },
+    {
+     "file": "work/disputes/038/L21_d2.jpg",
+     "astra": "vermine",
+     "fable": "vernice(?)"
+    },
+    {
+     "file": "work/disputes/038/L21_d3.jpg",
+     "astra": "biancha(?)",
+     "fable": "biaccha(?)"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "readings": {
+    "astra": "orpimento / vetriuolo(?) / salnitro / sale armoniacho(?) / sandoli Rossi e bianchi / spigha",
+    "fable": "orpimento / vetrivolo(?) / salnitro / sale aremoniacho(?) / sandali Rossi e bianchi / spigha"
+   },
+   "conf": {
+    "astra": 0.89,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The letters after arm are close together. The spigha entry continues in 23.",
+    "fable": "'vetrivolo': between t and v only 1-2 small strokes (vetrvolo/vetervolo). 'aremoniacho' seems to have an e after r (alt 'armoniacho'). 'spigha' continues 'celticha' in line 23."
+   },
+   "htr": "orpimento/ uetauolo/ salnitro, sale cirmoniacho/ sandoli Rossi ebianchi , spigha",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "armoniacho(?)",
+     "fable": "aremoniacho(?)"
+    },
+    {
+     "astra": "sandoli",
+     "fable": "sandali"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L22_d1.jpg",
+     "astra": "armoniacho(?)",
+     "fable": "aremoniacho(?)"
+    },
+    {
+     "file": "work/disputes/038/L22_d2.jpg",
+     "astra": "sandoli",
+     "fable": "sandali"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "readings": {
+    "astra": "celticha / zettoaria / trementina / ghommarabicha(?) / e ghalla di Romania //",
+    "fable": "celticha / zettoaria / trementina / ghomerabicha(?) / e ghalla di Romania //"
+   },
+   "conf": {
+    "astra": 0.91,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "Continues spigha from 22. No obvious space within ghommarabicha.",
+    "fable": "'ghomerabicha': gh-o-m + e/minims + r-a-b-i-ch-a, alt 'ghommarabicha'. End of centinaro list, double slash."
+   },
+   "htr": "nelticha, xettoana, trementina, shomerabicha, e challo actomania/",
+   "agreement": 0.983,
+   "diffs": [
+    {
+     "astra": "ghommarabicha(?)",
+     "fable": "ghomerabicha(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L23_d1.jpg",
+     "astra": "ghommarabicha(?)",
+     "fable": "ghomerabicha(?)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "readings": {
+    "astra": "+ A libra di sopradetto centinaro",
+    "fable": "+ A libra d(e)l sopradetto centinaro"
+   },
+   "conf": {
+    "astra": 0.96,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The cross to the left of the heading is outside the box and visible above 25.",
+    "fable": "Sub-heading; the + stands just left of the box. 'dsopradetto' run together (d(e)l or d(i))."
+   },
+   "htr": "Plibra, asoproertto aantinaio",
+   "agreement": 0.954,
+   "diffs": [
+    {
+     "astra": "di",
+     "fable": "d(e)l"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L24_d1.jpg",
+     "astra": "di",
+     "fable": "d(e)l"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "readings": {
+    "astra": "Pepe lungho / gherofani / fusti d(e)ssi(?) gherofani / noce moschade(?) sane / mace / gha",
+    "fable": "Pepe lungho / gharofani / fusti d'essi gharofani / noce muschade sane / macie / gha"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.87
+   },
+   "notes": {
+    "astra": "Two long shafts after d, possibly dessi. The last syllable starts a word continued in 26.",
+    "fable": "Large initial P. 'muschade' (d with looped ascender, alt 'muschate'). 'macie' reads like 'mane'. 'gha' continues 'lingha' in line 26."
+   },
+   "htr": "Pepe luncho, charofans, fusti assi charofan, nona moschale sane,/ mane, cla",
+   "agreement": 0.95,
+   "diffs": [
+    {
+     "astra": "gherofani",
+     "fable": "gharofani"
+    },
+    {
+     "astra": "gherofani",
+     "fable": "gharofani"
+    },
+    {
+     "astra": "moschade(?)",
+     "fable": "muschade"
+    },
+    {
+     "astra": "mace",
+     "fable": "macie"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L25_d1.jpg",
+     "astra": "gherofani",
+     "fable": "gharofani"
+    },
+    {
+     "file": "work/disputes/038/L25_d2.jpg",
+     "astra": "gherofani",
+     "fable": "gharofani"
+    },
+    {
+     "file": "work/disputes/038/L25_d3.jpg",
+     "astra": "moschade(?)",
+     "fable": "muschade"
+    },
+    {
+     "file": "work/disputes/038/L25_d4.jpg",
+     "astra": "mace",
+     "fable": "macie"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "readings": {
+    "astra": "langha / chubebe / fiore di channella / borrace(?) pietra(?) / piatra(?) e pasta chanfora",
+    "fable": "lingha / chubebe / fiore di channella / borracie · pa[..]tra(?) / pietra e pasta(?) / chanfora"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Completes gha from 25. Ink loss in the word before the slash, possibly piatra. The next group appears to repeat piatra. The chanfora entry continues in 27.",
+    "fable": "After 'Borracie' a dot/dash, then a smudged word (possibly wiped/cancelled) beginning with the hook-and-looped-descender letter of line 20, + a + i(dotted) + ..tra/ta: 'pasta' or a false start of 'pietra'. Then 'pietra' + 'c/e' + same looped letter + 'asta' = 'e pasta'(?) (borrace pietra e pasta). 'borracie' reads like 'borrane'. 'chanfora' continues 'rifatta' in line 27."
+   },
+   "htr": "lingha, hubobe, fioie achomuella, bouiane. tra, piotra e poista, chofara",
+   "agreement": 0.942,
+   "diffs": [
+    {
+     "astra": "langha",
+     "fable": "lingha"
+    },
+    {
+     "astra": "borrace(?)",
+     "fable": "borracie · pa[..]tra(?) /"
+    },
+    {
+     "astra": "/ piatra(?)",
+     "fable": ""
+    },
+    {
+     "astra": "",
+     "fable": "/"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L26_d1.jpg",
+     "astra": "langha",
+     "fable": "lingha"
+    },
+    {
+     "file": "work/disputes/038/L26_d2.jpg",
+     "astra": "borrace(?)",
+     "fable": "borracie · pa[..]tra(?) /"
+    },
+    {
+     "file": "work/disputes/038/L26_d3.jpg",
+     "astra": "/ piatra(?)",
+     "fable": ""
+    },
+    {
+     "file": "work/disputes/038/L26_d4.jpg",
+     "astra": "",
+     "fable": "/"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "readings": {
+    "astra": "rifatta / charpo balsimo / silio(?) balsimo / sermontano(?) / chastoro grosso / cinamoio(?) /",
+    "fable": "rifatta / charpo balsimo / xilio(?) balsimo / sermontano / chastoro grosso / cinnamoio(?)"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "Completes chanfora from 26. The initial before ilio is a double loop. The final item has tightly joined strokes and a dotted i before the last o.",
+    "fable": "'xilio': first letter is an e/c-shape with a long bar to the left (x? s?), then -ilio; alt 'silio'. Last word: 4-5 minims + amo + i(dotted) + o: 'cinnamoio' / 'cinamomo'(?)."
+   },
+   "htr": "ufata, charpo balsimo, dilio balsimo, sermontano /, hastoro grosso , amamoio,",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "silio(?)",
+     "fable": "xilio(?)"
+    },
+    {
+     "astra": "/",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L27_d1.jpg",
+     "astra": "silio(?)",
+     "fable": "xilio(?)"
+    },
+    {
+     "file": "work/disputes/038/L27_d2.jpg",
+     "astra": "/",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "readings": {
+    "astra": "cholo(?) ritundo / delio(?) / dittamo / folio / ufabio(?) / fieno grecho / ghalbina(?) / opoponacho /",
+    "fable": "cholo(?) rutunda(?) / delio / dittamo / folio / uofarbio(?) / fieno grecho / ghalbina / opoponacho /"
+   },
+   "conf": {
+    "astra": 0.79,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The d in delio resembles a looped b. Possibly ufabro between folio and fieno. The two tall strokes in ghalbina overlap.",
+    "fable": "First two words read 'gholo/cholo rutunda' (rotonda), sense unclear; may continue from line 27. Blot on f of 'folio'. 'uofarbio': v-o-f-a-r-b-i/e-o (euforbio), alt 'vofarbero'."
+   },
+   "htr": "holo cutinda/ delio/ attrimo/ folio/ u fabuo/ cfiono erecho/ chalbina, oporonacho",
+   "agreement": 0.959,
+   "diffs": [
+    {
+     "astra": "ritundo",
+     "fable": "rutunda(?)"
+    },
+    {
+     "astra": "ufabio(?)",
+     "fable": "uofarbio(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L28_d1.jpg",
+     "astra": "ritundo",
+     "fable": "rutunda(?)"
+    },
+    {
+     "file": "work/disputes/038/L28_d2.jpg",
+     "astra": "ufabio(?)",
+     "fable": "uofarbio(?)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "readings": {
+    "astra": "Ghomedra(?) / giengiovo verde / ermio(?) / datteri / Alume di piuma(?) / allume schagniuolo(?) /",
+    "fable": "ghomedrea(?) / giengiovo verde / cimino(?) / datteri / Alume di piuma / allume schagnuolo(?) /"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.74
+   },
+   "notes": {
+    "astra": "The first item could divide as Ghome dera. The short item before datteri has a distinct dotted i. The two spellings of alume differ in the number of loops.",
+    "fable": "'ghomedrea': Gh-o-m-e-d-r-e-a (chamedrios?). 'cimino': c + minims with a dot over the penultimate, alt 'cermio'/'cerinio'. 'schagnuolo' alt 'schagliuolo'."
+   },
+   "htr": "shomedara, giengioo uorde cimio, doitten, Alume dipiuma, allume schassinolo",
+   "agreement": 0.95,
+   "diffs": [
+    {
+     "astra": "Ghomedra(?)",
+     "fable": "ghomedrea(?)"
+    },
+    {
+     "astra": "ermio(?)",
+     "fable": "cimino(?)"
+    },
+    {
+     "astra": "schagniuolo(?)",
+     "fable": "schagnuolo(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L29_d1.jpg",
+     "astra": "Ghomedra(?)",
+     "fable": "ghomedrea(?)"
+    },
+    {
+     "file": "work/disputes/038/L29_d2.jpg",
+     "astra": "ermio(?)",
+     "fable": "cimino(?)"
+    },
+    {
+     "file": "work/disputes/038/L29_d3.jpg",
+     "astra": "schagniuolo(?)",
+     "fable": "schagnuolo(?)"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "readings": {
+    "astra": "legno aloe fine / olivastro(?) / aloe paticho / aloe soccholtrino(?) / aloe chavallino /",
+    "fable": "Legnio aloe fine / ulivastro(?) / aloe paticho / aloe soccholtrino / aloe chavallino /"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "The letters between so and olt are compact. Possibly soncholtrino.",
+    "fable": "'ulivastro' written 'vlivaastro' with initial v. 'soccholtrino': c + ch."
+   },
+   "htr": "legnio aloe fine, uli uastro, aloa paticho, aloe soccholtano, aloe charalliro,",
+   "agreement": 0.979,
+   "diffs": [
+    {
+     "astra": "legno",
+     "fable": "Legnio"
+    },
+    {
+     "astra": "olivastro(?)",
+     "fable": "ulivastro(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L30_d1.jpg",
+     "astra": "legno",
+     "fable": "Legnio"
+    },
+    {
+     "file": "work/disputes/038/L30_d2.jpg",
+     "astra": "olivastro(?)",
+     "fable": "ulivastro(?)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "readings": {
+    "astra": "aloe chaldanno(?) / melaghetta / chardamomi / Amomi / mumia / mirra chiara / oppio",
+    "fable": "aloe chaldaino(?) / melaghetta / chardamomi / amomi / mumia / mirra chiara / oppio"
+   },
+   "conf": {
+    "astra": 0.88,
+    "fable": 0.8
+   },
+   "notes": {
+    "astra": "Possibly chaldaino after aloe. The last item continues in 32.",
+    "fable": "'chaldaino': ch-a-l-d-a + minims + o, alt 'chaldamo'. 'oppio' continues 'tebaicho' in line 32."
+   },
+   "htr": "aloe chaldomo, mzelaghetta, cheuredeonnii , Amani, Muima, murna hicria, oppio",
+   "agreement": 0.992,
+   "diffs": [
+    {
+     "astra": "chaldanno(?)",
+     "fable": "chaldaino(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L31_d1.jpg",
+     "astra": "chaldanno(?)",
+     "fable": "chaldaino(?)"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "readings": {
+    "astra": "tebaicho(?) / osso di chorna di ciervio(?) / mirabulani chebuli / Cietrini / Ribarbaro fine /",
+    "fable": "tebaicho / osso di chorena(?) di ciervio / mirabulani chebuli / cietrini(?) / Ribarbero fine /"
+   },
+   "conf": {
+    "astra": 0.87,
+    "fable": 0.78
+   },
+   "notes": {
+    "astra": "Continues oppio from 31. The i after a in tebaicho is indistinct. Possibly cervio.",
+    "fable": "'chorena': ch-o-r-e-n-a as written, alt 'chorna' / 'chore' (osso di cuore di cervo). 'ciervio' with b-like v. 'cietrini': C-i-e/c-t-r-i-n-j. Line ends with a dash/flourish."
+   },
+   "htr": "tebacho/ osso achorena dinerdio, Micibulani chebuli Cietrim, Ribaibao fine",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "chorna",
+     "fable": "chorena(?)"
+    },
+    {
+     "astra": "Ribarbaro",
+     "fable": "Ribarbero"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L32_d1.jpg",
+     "astra": "chorna",
+     "fable": "chorena(?)"
+    },
+    {
+     "file": "work/disputes/038/L32_d2.jpg",
+     "astra": "Ribarbaro",
+     "fable": "Ribarbero"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "readings": {
+    "astra": "sanghue di draghone / spighonardo / schamonea soriana / turchiesche(?) / sirapino(?) / storace cha",
+    "fable": "sanghue di draghone / spighonardo / schamonea soriana / turchiescha / sirapino / storacie cha"
+   },
+   "conf": {
+    "astra": 0.85,
+    "fable": 0.85
+   },
+   "notes": {
+    "astra": "The descender from Cietrini in 32 crosses the first letters of sirapino. The final word continues in 34.",
+    "fable": "'spighonardo' written as one word. 'storacie' reads like 'storane'. 'cha' continues 'lamita' in line 34."
+   },
+   "htr": "soinchue adrachone, spichouors, Ichamonea souoma, tuichies he, sirapino stoiane cha",
+   "agreement": 0.982,
+   "diffs": [
+    {
+     "astra": "turchiesche(?)",
+     "fable": "turchiescha"
+    },
+    {
+     "astra": "storace",
+     "fable": "storacie"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L33_d1.jpg",
+     "astra": "turchiesche(?)",
+     "fable": "turchiescha"
+    },
+    {
+     "file": "work/disputes/038/L33_d2.jpg",
+     "astra": "storace",
+     "fable": "storacie"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "readings": {
+    "astra": "lamite(?) / steaqui(?) marini / steaqui(?) dolci(?) / schinanti(?) / sandoli cetrini / sarchonelle(?) / sabistine(?) /",
+    "fable": "lamita / sticaqui(?) marini / sticaqui(?) arbi(?) / schuinanti / sandali cetrini(?) / serchonnella(?) / sabisine(?) /"
+   },
+   "conf": {
+    "astra": 0.68,
+    "fable": 0.6
+   },
+   "notes": {
+    "astra": "Completes cha from 33. The first vowel group in the second steaqui is overwritten. The two similar forms may read steachi. The last two names are difficult.",
+    "fable": "'sticaqui': st-i-c-a + q-like letter + ui/ij (sticados), twice; second one blotted at the start, followed by a short word 'arbj'/'abj' (arabi?). 'serchonnella': s-e-r-ch-o + 4 minims + ella (sarcocolla?). 'sabisine' s-a-b-i-s-i-n-e as written."
+   },
+   "htr": "ecumnita, stro qui mauini siraqui doli / schumiant, sandali aatum, ferrhounelle, sobisiine",
+   "agreement": 0.861,
+   "diffs": [
+    {
+     "astra": "lamite(?)",
+     "fable": "lamita"
+    },
+    {
+     "astra": "steaqui(?)",
+     "fable": "sticaqui(?)"
+    },
+    {
+     "astra": "steaqui(?) dolci(?)",
+     "fable": "sticaqui(?) arbi(?)"
+    },
+    {
+     "astra": "schinanti(?)",
+     "fable": "schuinanti"
+    },
+    {
+     "astra": "sandoli",
+     "fable": "sandali"
+    },
+    {
+     "astra": "sarchonelle(?)",
+     "fable": "serchonnella(?)"
+    },
+    {
+     "astra": "sabistine(?)",
+     "fable": "sabisine(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L34_d1.jpg",
+     "astra": "lamite(?)",
+     "fable": "lamita"
+    },
+    {
+     "file": "work/disputes/038/L34_d2.jpg",
+     "astra": "steaqui(?)",
+     "fable": "sticaqui(?)"
+    },
+    {
+     "file": "work/disputes/038/L34_d3.jpg",
+     "astra": "steaqui(?) dolci(?)",
+     "fable": "sticaqui(?) arbi(?)"
+    },
+    {
+     "file": "work/disputes/038/L34_d4.jpg",
+     "astra": "schinanti(?)",
+     "fable": "schuinanti"
+    },
+    {
+     "file": "work/disputes/038/L34_d5.jpg",
+     "astra": "sandoli",
+     "fable": "sandali"
+    },
+    {
+     "file": "work/disputes/038/L34_d6.jpg",
+     "astra": "sarchonelle(?)",
+     "fable": "serchonnella(?)"
+    },
+    {
+     "file": "work/disputes/038/L34_d7.jpg",
+     "astra": "sabistine(?)",
+     "fable": "sabisine(?)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "readings": {
+    "astra": "schorza di mandraghola / turbitti fini / tusia / tamarindi / chosto amaro / chosto dolcie(?) /",
+    "fable": "schorza di mandraghola / turbitti fini / tusia / tamarindi / chosto amaro / chosto dolcie"
+   },
+   "conf": {
+    "astra": 0.92,
+    "fable": 0.88
+   },
+   "notes": {
+    "astra": "The letters after l in the final word run together, possibly dolce.",
+    "fable": "'tusia' with long s (tuzia). 'dolcie' reads like 'dolne'."
+   },
+   "htr": "schoria dmandroshola, tuibuti chiii tusia/ tamciriiq / chosto amaro, chosto dolue",
+   "agreement": 1.0,
+   "diffs": [
+    {
+     "astra": "/",
+     "fable": ""
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L35_d1.jpg",
+     "astra": "/",
+     "fable": ""
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "readings": {
+    "astra": "spodio di chan(n)a / turchi(?) di tiro(?) / man(n)a granata / choralli da postore(?) / zafferano orta(?) /",
+    "fable": "spodio di cha(n)na / turceschi(?) di tiro / ma(n)na gromata(?) / choralli da pastorre(?) / zafferano orta /"
+   },
+   "conf": {
+    "astra": 0.78,
+    "fable": 0.7
+   },
+   "notes": {
+    "astra": "The group before di tiro looks like turehi or turchi. There are abbreviation strokes over chana and mana. The end of postore may be tone.",
+    "fable": "Tituli over 'chana' and 'mana'. 'turceschi': t-u-r-c-e-s-ch-j (trocisci di tiro?). 'gromata' alt 'granata'. Last word of the coral entry: d-a-p-a/o-st-o/e-rr-e ('dapastorre', paternostri?)."
+   },
+   "htr": "spodio achana/ turesii dtiro ooma gromata, choualli dcipostare raifforomo reta,",
+   "agreement": 0.942,
+   "diffs": [
+    {
+     "astra": "turchi(?)",
+     "fable": "turceschi(?)"
+    },
+    {
+     "astra": "granata",
+     "fable": "gromata(?)"
+    },
+    {
+     "astra": "postore(?)",
+     "fable": "pastorre(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L36_d1.jpg",
+     "astra": "turchi(?)",
+     "fable": "turceschi(?)"
+    },
+    {
+     "file": "work/disputes/038/L36_d2.jpg",
+     "astra": "granata",
+     "fable": "gromata(?)"
+    },
+    {
+     "file": "work/disputes/038/L36_d3.jpg",
+     "astra": "postore(?)",
+     "fable": "pastorre(?)"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "readings": {
+    "astra": "zafferano bellinceri(?) / zafferano merchadieri(?) / zafferano(?) chontado / zafferano toschano /",
+    "fable": "zafferano bellinari(?) / zafferano merchadieri / zafferano chontado / zafferano toschano /"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.82
+   },
+   "notes": {
+    "astra": "The first two qualifiers are uncertain, possibly bellincari and merchaderi. A heavy stroke sits above the second z and a blot covers the end of the third zafferano.",
+    "fable": "'bellinari': b-e-ll-i + minims + a-r-j (Balaguer?). Blot at end of third 'zafferano'."
+   },
+   "htr": "roffarano bellinnieri aeffarano meaghadior / Iifferrana hhontado/ iaffarano toschonno",
+   "agreement": 0.98,
+   "diffs": [
+    {
+     "astra": "bellinceri(?)",
+     "fable": "bellinari(?)"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L37_d1.jpg",
+     "astra": "bellinceri(?)",
+     "fable": "bellinari(?)"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "readings": {
+    "astra": "zafferano della marcha / seta di spagna / seta legi(?) / seta talani(?) / seta charallini(?) /",
+    "fable": "zafferano della marcha / seta di spagna / seta leggi / seta talani / seta chavallini /"
+   },
+   "conf": {
+    "astra": 0.8,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The final three silk names are closely joined. The last has two tall loops, possibly chavallini."
+   },
+   "htr": "pfferono dellamarha/ sola aspagnia sseta egi, dota talaini , deta charalini",
+   "agreement": 0.986,
+   "diffs": [
+    {
+     "astra": "charallini(?)",
+     "fable": "chavallini"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L38_d1.jpg",
+     "astra": "charallini(?)",
+     "fable": "chavallini"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "readings": {
+    "astra": "montoni di gienova / montoni di Ribiera(?) / chordovani di gienova / chordovani di Ribiera(?) //",
+    "fable": "montoni di gienova / montoni di Riviera / chordovani di gienova / chordovani di Riviera //"
+   },
+   "conf": {
+    "astra": 0.9,
+    "fable": 0.9
+   },
+   "notes": {
+    "astra": "The two names after di have different initial strokes. The first looks contracted, possibly Ribera. The second may read Riviera.",
+    "fable": "Last line of the page, ends with double slash. v's b-like (Ribiera/chordobani graphically)."
+   },
+   "htr": "Montony egendea Montoni h̃ ibura, chordouoni dsonoda, cchoiadomi q laoiera/.",
+   "agreement": 0.975,
+   "diffs": [
+    {
+     "astra": "Ribiera(?)",
+     "fable": "Riviera"
+    },
+    {
+     "astra": "Ribiera(?)",
+     "fable": "Riviera"
+    }
+   ],
+   "dispute_crops": [
+    {
+     "file": "work/disputes/038/L39_d1.jpg",
+     "astra": "Ribiera(?)",
+     "fable": "Riviera"
+    },
+    {
+     "file": "work/disputes/038/L39_d2.jpg",
+     "astra": "Ribiera(?)",
+     "fable": "Riviera"
+    }
+   ]
+  }
+ ]
+}

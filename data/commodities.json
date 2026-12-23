@@ -2,76 +2,268 @@
  {
   "name": "wool",
   "category": "wool",
-  "count": 15,
+  "count": 20,
   "pages": [
    "005",
-   "006",
    "007",
    "008",
    "009",
+   "011",
    "012",
    "013",
    "016",
-   "017",
-   "028",
-   "036",
+   "018",
+   "024",
+   "026",
+   "027",
+   "030",
    "038",
-   "042",
-   "044",
-   "050"
+   "046",
+   "047",
+   "053"
   ],
   "originals": [
    "Lana",
-   "l(an)a[?]",
+   "Lane",
    "lana",
-   "lana / dilana",
-   "lana / lane",
-   "lana / lany / lane"
+   "lana / lane / lani(?)",
+   "lane",
+   "lane / lana / lani"
+  ]
+ },
+ {
+  "name": "silver",
+  "category": "metal",
+  "count": 17,
+  "pages": [
+   "013",
+   "014",
+   "020",
+   "021",
+   "023",
+   "036",
+   "037",
+   "040",
+   "041",
+   "042",
+   "043",
+   "044",
+   "045",
+   "046",
+   "047",
+   "048",
+   "051"
+  ],
+  "originals": [
+   "Ariento",
+   "argento",
+   "argiento",
+   "argiento / ariento",
+   "ariento",
+   "ariento / lariento"
+  ]
+ },
+ {
+  "name": "spices",
+  "category": "spice",
+  "count": 16,
+  "pages": [
+   "005",
+   "014",
+   "015",
+   "021",
+   "022",
+   "037",
+   "042",
+   "043",
+   "044",
+   "045",
+   "046",
+   "048",
+   "049",
+   "051",
+   "052",
+   "053"
+  ],
+  "originals": [
+   "spezerie",
+   "speze|ria",
+   "speze|rie",
+   "spezie",
+   "spezie / spezierie",
+   "spezierie"
+  ]
+ },
+ {
+  "name": "woollen cloths",
+  "category": "cloth",
+  "count": 15,
+  "pages": [
+   "026",
+   "027",
+   "028",
+   "029",
+   "032",
+   "040",
+   "042",
+   "043",
+   "044",
+   "045",
+   "046",
+   "047",
+   "048",
+   "054",
+   "058"
+  ],
+  "originals": [
+   "Pan(n)i",
+   "pan(n)i",
+   "pan(n)i d(i) lana",
+   "pan(n)i di lana",
+   "pan(n)i lani / pan(n)i"
+  ]
+ },
+ {
+  "name": "saffron",
+  "category": "spice",
+  "count": 13,
+  "pages": [
+   "019",
+   "021",
+   "035",
+   "038",
+   "040",
+   "043",
+   "045",
+   "046",
+   "047",
+   "051",
+   "052",
+   "053",
+   "059"
+  ],
+  "originals": [
+   "Zafferano",
+   "zafferani",
+   "zafferano",
+   "zzafferano"
+  ]
+ },
+ {
+  "name": "pepper",
+  "category": "spice",
+  "count": 11,
+  "pages": [
+   "014",
+   "019",
+   "020",
+   "021",
+   "026",
+   "031",
+   "035",
+   "038",
+   "040",
+   "050",
+   "051"
+  ],
+  "originals": [
+   "Pepe",
+   "Pepe / pepe",
+   "pepe"
+  ]
+ },
+ {
+  "name": "almonds",
+  "category": "foodstuff",
+  "count": 11,
+  "pages": [
+   "015",
+   "019",
+   "021",
+   "024",
+   "026",
+   "038",
+   "045",
+   "047",
+   "051",
+   "052",
+   "053"
+  ],
+  "originals": [
+   "Amandorle",
+   "Mandorle",
+   "Mandorle(?)",
+   "mandorle"
   ]
  },
  {
   "name": "wax",
   "category": "other",
-  "count": 9,
+  "count": 11,
   "pages": [
-   "005",
    "015",
+   "019",
    "021",
    "022",
-   "029",
-   "034",
    "035",
    "038",
+   "048",
+   "049",
+   "051",
+   "052",
    "053"
   ],
   "originals": [
+   "Ciera",
+   "Ciera(?)",
    "cera",
-   "cerd(u)ra (Camslory)",
    "ciera"
   ]
  },
  {
-  "name": "cloths",
+  "name": "fustians",
   "category": "cloth",
+  "count": 10,
+  "pages": [
+   "021",
+   "032",
+   "035",
+   "037",
+   "043",
+   "044",
+   "045",
+   "047",
+   "048",
+   "053"
+  ],
+  "originals": [
+   "Fustani",
+   "ffustani",
+   "fustani"
+  ]
+ },
+ {
+  "name": "silk",
+  "category": "silk",
   "count": 9,
   "pages": [
    "011",
-   "012",
-   "025",
-   "027",
-   "028",
-   "032",
-   "037",
-   "048",
-   "050"
+   "016",
+   "019",
+   "024",
+   "035",
+   "038",
+   "046",
+   "049",
+   "053"
   ],
   "originals": [
-   "panni",
-   "panni / panne",
-   "panny",
-   "panny / panni",
-   "pany (panni)",
-   "pany / panni"
+   "Seta",
+   "Seta / sete",
+   "Sete",
+   "Sete / Seta",
+   "seta",
+   "sete"
   ]
  },
  {
@@ -79,643 +271,1194 @@
   "category": "foodstuff",
   "count": 9,
   "pages": [
+   "014",
    "018",
    "019",
-   "022",
    "031",
+   "037",
    "045",
-   "048",
    "049",
    "051",
    "052"
   ],
   "originals": [
-   "olio",
-   "oolro",
-   "oslio (olio)",
-   "oçho / oltio"
+   "Oglio",
+   "oglio",
+   "olio"
   ]
  },
  {
-  "name": "saffron",
-  "category": "spice",
+  "name": "unidentified",
+  "category": "other",
   "count": 9,
   "pages": [
    "019",
-   "021",
-   "035",
-   "038",
-   "040",
-   "045",
-   "046",
-   "047",
-   "054"
-  ],
-  "originals": [
-   "afferano",
-   "zaffarano",
-   "zafferano",
-   "zafrana / azafrana"
-  ]
- },
- {
-  "name": "silver",
-  "category": "metal",
-  "count": 8,
-  "pages": [
-   "005",
-   "010",
-   "034",
-   "037",
-   "041",
-   "044",
-   "045",
-   "059"
-  ],
-  "originals": [
-   "a(r)gent[i]",
-   "arie(n)to",
-   "ariento",
-   "ariento / arigento",
-   "arvento (ariento)",
-   "c[ar]g[i]nta (argento?)"
-  ]
- },
- {
-  "name": "silk",
-  "category": "silk",
-  "count": 8,
-  "pages": [
-   "017",
-   "019",
-   "035",
-   "038",
-   "040",
-   "045",
-   "049",
-   "053"
-  ],
-  "originals": [
-   "seda",
-   "seta",
-   "seta / sete",
-   "sete"
-  ]
- },
- {
-  "name": "alum",
-  "category": "other",
-  "count": 8,
-  "pages": [
-   "028",
+   "026",
+   "031",
    "032",
    "035",
-   "042",
-   "043",
-   "045",
-   "047",
-   "050"
+   "051"
   ],
   "originals": [
-   "allume",
-   "allume / acale[?]",
-   "aludi",
-   "alume",
-   "lume"
+   "Albentoni(?)",
+   "Giechoma(?)",
+   "Remude(?)",
+   "Zorlate(?)",
+   "chofollo(?)",
+   "linadia(?)"
   ]
  },
  {
-  "name": "spices",
-  "category": "spice",
+  "name": "lambskins",
+  "category": "hide-leather",
   "count": 8,
   "pages": [
-   "037",
-   "042",
-   "043",
-   "044",
-   "046",
-   "047",
-   "049",
-   "050"
-  ],
-  "originals": [
-   "sp<e>çye / spory",
-   "spagie / spegierie / sprigione",
-   "speza / spezia",
-   "spezerie",
-   "spezie / spazie",
-   "spezierie"
-  ]
- },
- {
-  "name": "tin",
-  "category": "metal",
-  "count": 7,
-  "pages": [
-   "015",
-   "019",
-   "021",
-   "031",
-   "038",
-   "051",
-   "052"
-  ],
-  "originals": [
-   "stagni",
-   "stagnio",
-   "stagno",
-   "sto[g]no"
-  ]
- },
- {
-  "name": "iron",
-  "category": "metal",
-  "count": 7,
-  "pages": [
-   "025",
-   "038",
+   "012",
+   "016",
+   "024",
+   "027",
+   "032",
    "045",
    "047",
+   "048"
+  ],
+  "originals": [
+   "Agnielline",
+   "Agnine",
+   "Pelle agnine",
+   "agnine",
+   "pelli ... agnine"
+  ]
+ },
+ {
+  "name": "gold",
+  "category": "metal",
+  "count": 8,
+  "pages": [
+   "013",
+   "020",
+   "040",
+   "041",
+   "045",
+   "046",
    "048",
-   "052",
    "053"
   ],
   "originals": [
-   "ferri / ferro",
-   "ferro"
+   "Oro",
+   "oro"
   ]
  },
  {
   "name": "dates",
   "category": "foodstuff",
-  "count": 6,
+  "count": 8,
   "pages": [
-   "005",
+   "017",
    "019",
+   "021",
+   "022",
    "032",
    "035",
    "038",
    "047"
   ],
   "originals": [
-   "dalle",
-   "datteri",
-   "dattery",
-   "dattory"
-  ]
- },
- {
-  "name": "salt",
-  "category": "other",
-  "count": 6,
-  "pages": [
-   "018",
-   "022",
-   "023",
-   "024",
-   "049",
-   "059"
-  ],
-  "originals": [
-   "chale / dichale (sale)",
-   "oyole",
-   "sale"
-  ]
- },
- {
-  "name": "pepper",
-  "category": "spice",
-  "count": 6,
-  "pages": [
-   "019",
-   "021",
-   "026",
-   "031",
-   "035",
-   "051"
-  ],
-  "originals": [
-   "il pepe",
-   "pape / pepe",
-   "paper (pepe)",
-   "pepe"
-  ]
- },
- {
-  "name": "ginger",
-  "category": "spice",
-  "count": 6,
-  "pages": [
-   "019",
-   "021",
-   "026",
-   "031",
-   "038",
-   "049"
-  ],
-  "originals": [
-   "gengiovo",
-   "gengiovo saunolo",
-   "ghonelyrona",
-   "gunghouy (gengiovi)",
-   "zinghoro / zingoro",
-   "zunghero"
-  ]
- },
- {
-  "name": "pearls",
-  "category": "other",
-  "count": 6,
-  "pages": [
-   "021",
-   "031",
-   "039",
-   "041",
-   "051",
-   "052"
-  ],
-  "originals": [
-   "perle",
-   "porli d(i) 300"
-  ]
- },
- {
-  "name": "copper",
-  "category": "metal",
-  "count": 6,
-  "pages": [
-   "022",
-   "026",
-   "031",
-   "032",
-   "051",
-   "052"
-  ],
-  "originals": [
-   "ame / rame",
-   "rame",
-   "rami"
-  ]
- },
- {
-  "name": "fustians",
-  "category": "cloth",
-  "count": 6,
-  "pages": [
-   "037",
-   "044",
-   "045",
-   "047",
-   "048",
-   "053"
-  ],
-  "originals": [
-   "fustani",
-   "fustanj",
-   "fustany"
-  ]
- },
- {
-  "name": "almonds",
-  "category": "foodstuff",
-  "count": 6,
-  "pages": [
-   "038",
-   "045",
-   "047",
-   "051",
-   "052",
-   "053"
-  ],
-  "originals": [
-   "amandoule",
-   "mandorle",
-   "mandrele",
-   "mandula"
-  ]
- },
- {
-  "name": "cloth",
-  "category": "cloth",
-  "count": 5,
-  "pages": [
-   "013",
-   "036",
-   "040",
-   "044",
-   "053"
-  ],
-  "originals": [
-   "padno",
-   "pani",
-   "panni",
-   "panno / palmo (cloth width)",
-   "pany"
-  ]
- },
- {
-  "name": "cotton",
-  "category": "other",
-  "count": 5,
-  "pages": [
-   "015",
-   "033",
-   "035",
-   "045"
-  ],
-  "originals": [
-   "abonbarga / bambagia",
-   "banbere / bambagia",
-   "bombasi",
-   "chotonj/cotone",
-   "cotone"
-  ]
- },
- {
-  "name": "cinnamon",
-  "category": "spice",
-  "count": 5,
-  "pages": [
-   "019",
-   "021",
-   "035",
-   "037",
-   "038"
-  ],
-  "originals": [
-   "chanella",
-   "channella",
-   "dachynamonta",
-   "nanomomo (canamomo)"
+   "Datteri",
+   "datteri"
   ]
  },
  {
   "name": "honey",
   "category": "foodstuff",
-  "count": 5,
+  "count": 8,
   "pages": [
    "019",
+   "032",
    "038",
+   "045",
    "047",
+   "049",
    "051",
    "052"
   ],
   "originals": [
-   "e mele",
+   "Mele / mele",
    "mele"
-  ]
- },
- {
-  "name": "lead",
-  "category": "metal",
-  "count": 5,
-  "pages": [
-   "019",
-   "032",
-   "038",
-   "043",
-   "047"
-  ],
-  "originals": [
-   "piombi / piombo",
-   "piombo",
-   "pionbo"
-  ]
- },
- {
-  "name": "rhubarb",
-  "category": "spice",
-  "count": 5,
-  "pages": [
-   "021",
-   "026",
-   "029",
-   "038",
-   "051"
-  ],
-  "originals": [
-   "rabarba",
-   "rabarbero",
-   "rabeba[?]",
-   "reobo[?]",
-   "uvbarbero (rubarbero)"
-  ]
- },
- {
-  "name": "sulphur",
-  "category": "metal",
-  "count": 5,
-  "pages": [
-   "022",
-   "026",
-   "028",
-   "032",
-   "052"
-  ],
-  "originals": [
-   "olfo / zolfo",
-   "zolfo",
-   "zolfo dischamoni"
-  ]
- },
- {
-  "name": "spun gold thread",
-  "category": "metal",
-  "count": 4,
-  "pages": [
-   "013",
-   "039",
-   "047",
-   "049"
-  ],
-  "originals": [
-   "oro carcento filato",
-   "oro filato"
-  ]
- },
- {
-  "name": "camphor",
-  "category": "spice",
-  "count": 4,
-  "pages": [
-   "019",
-   "035",
-   "038",
-   "051"
-  ],
-  "originals": [
-   "camfora",
-   "canfora",
-   "ghanfora"
-  ]
- },
- {
-  "name": "cloves",
-  "category": "spice",
-  "count": 4,
-  "pages": [
-   "019",
-   "026",
-   "035",
-   "051"
-  ],
-  "originals": [
-   "charofani",
-   "charofany",
-   "garofani"
-  ]
- },
- {
-  "name": "zedoary",
-  "category": "spice",
-  "count": 4,
-  "pages": [
-   "019",
-   "035",
-   "038",
-   "051"
-  ],
-  "originals": [
-   "zasalviga[?]",
-   "zettoaria",
-   "zettobarra",
-   "zettovaria"
-  ]
- },
- {
-  "name": "gum",
-  "category": "other",
-  "count": 4,
-  "pages": [
-   "022",
-   "026",
-   "029",
-   "035"
-  ],
-  "originals": [
-   "golla / gum[?]",
-   "goma/goms",
-   "gomma",
-   "gomm̄"
-  ]
- },
- {
-  "name": "cheese",
-  "category": "foodstuff",
-  "count": 4,
-  "pages": [
-   "032",
-   "043",
-   "061",
-   "063"
-  ],
-  "originals": [
-   "formaggio"
-  ]
- },
- {
-  "name": "wine",
-  "category": "foodstuff",
-  "count": 4,
-  "pages": [
-   "037",
-   "043",
-   "049",
-   "050"
-  ],
-  "originals": [
-   "vinj",
-   "vino",
-   "vono"
-  ]
- },
- {
-  "name": "sugar",
-  "category": "spice",
-  "count": 4,
-  "pages": [
-   "038",
-   "042",
-   "044",
-   "049"
-  ],
-  "originals": [
-   "zovronto",
-   "zucchero",
-   "zucharj"
-  ]
- },
- {
-  "name": "wheat",
-  "category": "foodstuff",
-  "count": 3,
-  "pages": [
-   "010",
-   "043",
-   "063"
-  ],
-  "originals": [
-   "formento",
-   "fro(me)nto"
-  ]
- },
- {
-  "name": "merchandise",
-  "category": "other",
-  "count": 3,
-  "pages": [
-   "013",
-   "059",
-   "060"
-  ],
-  "originals": [
-   "m(er)cantia / m(er)candita",
-   "mercatantia",
-   "merchatantia / merchant[i]a"
   ]
  },
  {
   "name": "rice",
   "category": "foodstuff",
-  "count": 3,
+  "count": 7,
   "pages": [
-   "018",
+   "012",
+   "015",
+   "024",
+   "031",
    "038",
-   "047"
+   "047",
+   "053"
   ],
   "originals": [
-   "risj",
-   "riso",
-   "riso[?]"
+   "Riso",
+   "risi",
+   "riso"
+  ]
+ },
+ {
+  "name": "salt",
+  "category": "foodstuff",
+  "count": 7,
+  "pages": [
+   "017",
+   "018",
+   "023",
+   "024",
+   "036",
+   "059",
+   "063"
+  ],
+  "originals": [
+   "Sale",
+   "sale"
+  ]
+ },
+ {
+  "name": "copper",
+  "category": "metal",
+  "count": 7,
+  "pages": [
+   "019",
+   "035",
+   "037",
+   "038",
+   "048",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Rame",
+   "rame",
+   "ra|me"
+  ]
+ },
+ {
+  "name": "lead",
+  "category": "metal",
+  "count": 7,
+  "pages": [
+   "019",
+   "021",
+   "032",
+   "038",
+   "043",
+   "047",
+   "048"
+  ],
+  "originals": [
+   "Pionbo",
+   "pio(n)bo",
+   "pionbo"
+  ]
+ },
+ {
+  "name": "paper",
+  "category": "other",
+  "count": 7,
+  "pages": [
+   "021",
+   "022",
+   "035",
+   "045",
+   "046",
+   "047",
+   "050"
+  ],
+  "originals": [
+   "Charte",
+   "Charte / Charti(?)",
+   "Charti",
+   "charte"
+  ]
+ },
+ {
+  "name": "woad",
+  "category": "dye",
+  "count": 7,
+  "pages": [
+   "030",
+   "038",
+   "045",
+   "047",
+   "048",
+   "049",
+   "050"
+  ],
+  "originals": [
+   "ghuadi",
+   "ghuado"
+  ]
+ },
+ {
+  "name": "cotton",
+  "category": "other",
+  "count": 7,
+  "pages": [
+   "035",
+   "038",
+   "044",
+   "048",
+   "050",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Chotone",
+   "Chotoni",
+   "chotone",
+   "chotoni"
+  ]
+ },
+ {
+  "name": "canvas",
+  "category": "cloth",
+  "count": 6,
+  "pages": [
+   "012",
+   "024",
+   "032",
+   "045",
+   "050",
+   "051"
+  ],
+  "originals": [
+   "chanovacci",
+   "chanovacci(?)",
+   "chanovaccio(?)"
+  ]
+ },
+ {
+  "name": "hides",
+  "category": "hide-leather",
+  "count": 6,
+  "pages": [
+   "012",
+   "015",
+   "018",
+   "038",
+   "048",
+   "050"
+  ],
+  "originals": [
+   "Chuoia",
+   "Chuoia / chuoia",
+   "Pellame",
+   "choiame",
+   "chuoia"
+  ]
+ },
+ {
+  "name": "grain",
+  "category": "foodstuff",
+  "count": 6,
+  "pages": [
+   "017",
+   "018",
+   "023",
+   "032",
+   "043",
+   "045"
+  ],
+  "originals": [
+   "Grani",
+   "biadi",
+   "biado",
+   "grano"
+  ]
+ },
+ {
+  "name": "hazelnuts",
+  "category": "foodstuff",
+  "count": 6,
+  "pages": [
+   "019",
+   "023",
+   "037",
+   "043",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Avellane",
+   "Nocielle",
+   "nocciuole(?)",
+   "nocelle",
+   "nocielle"
+  ]
+ },
+ {
+  "name": "cloves",
+  "category": "spice",
+  "count": 6,
+  "pages": [
+   "019",
+   "026",
+   "031",
+   "035",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Gharofani",
+   "Gherofani",
+   "gharofani",
+   "gherofani"
+  ]
+ },
+ {
+  "name": "mace",
+  "category": "spice",
+  "count": 6,
+  "pages": [
+   "019",
+   "026",
+   "031",
+   "035",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Mace",
+   "Macis / Mace",
+   "macie",
+   "macis"
+  ]
+ },
+ {
+  "name": "cinnamon",
+  "category": "spice",
+  "count": 6,
+  "pages": [
+   "019",
+   "021",
+   "035",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Channella / Chanella",
+   "chanella",
+   "chanella / channella",
+   "channella",
+   "cianamomo"
+  ]
+ },
+ {
+  "name": "kermes",
+  "category": "dye",
+  "count": 6,
+  "pages": [
+   "021",
+   "026",
+   "035",
+   "047",
+   "048",
+   "053"
+  ],
+  "originals": [
+   "Chermisi",
+   "Grana",
+   "grana / grane",
+   "grane"
+  ]
+ },
+ {
+  "name": "iron",
+  "category": "metal",
+  "count": 6,
+  "pages": [
+   "032",
+   "038",
+   "045",
+   "047",
+   "048",
+   "052"
+  ],
+  "originals": [
+   "ferro",
+   "fferro / fero"
+  ]
+ },
+ {
+  "name": "wine",
+  "category": "foodstuff",
+  "count": 6,
+  "pages": [
+   "035",
+   "037",
+   "041",
+   "043",
+   "049",
+   "050"
+  ],
+  "originals": [
+   "Vini",
+   "Vino",
+   "vino",
+   "vino / vini"
+  ]
+ },
+ {
+  "name": "tin",
+  "category": "metal",
+  "count": 5,
+  "pages": [
+   "015",
+   "019",
+   "021",
+   "038",
+   "050"
+  ],
+  "originals": [
+   "stagni",
+   "stagnio"
+  ]
+ },
+ {
+  "name": "olive oil",
+  "category": "foodstuff",
+  "count": 5,
+  "pages": [
+   "016",
+   "043",
+   "048",
+   "053",
+   "063"
+  ],
+  "originals": [
+   "Oglio / oglio / ogli",
+   "Olio",
+   "ogli",
+   "olio (dolio) / ogli"
+  ]
+ },
+ {
+  "name": "lac",
+  "category": "dye",
+  "count": 5,
+  "pages": [
+   "019",
+   "021",
+   "035",
+   "048",
+   "051"
+  ],
+  "originals": [
+   "Laccha",
+   "laccha"
+  ]
+ },
+ {
+  "name": "zedoary",
+  "category": "spice",
+  "count": 5,
+  "pages": [
+   "019",
+   "031",
+   "035",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Zettovaria(?)",
+   "zetto / varia",
+   "zettoaria",
+   "zettovaria"
   ]
  },
  {
   "name": "long pepper",
   "category": "spice",
-  "count": 3,
+  "count": 5,
   "pages": [
    "019",
    "026",
-   "031"
+   "031",
+   "038",
+   "051"
   ],
   "originals": [
-   "pepe lungho",
-   "pepe lungo"
+   "Pepe lungho",
+   "pepe lungho"
+  ]
+ },
+ {
+  "name": "sugar",
+  "category": "foodstuff",
+  "count": 5,
+  "pages": [
+   "019",
+   "020",
+   "038",
+   "044",
+   "052"
+  ],
+  "originals": [
+   "zuccheri",
+   "zucchero",
+   "zucchero / zuccheri"
+  ]
+ },
+ {
+  "name": "verdigris",
+  "category": "dye",
+  "count": 5,
+  "pages": [
+   "019",
+   "027",
+   "031",
+   "038",
+   "040"
+  ],
+  "originals": [
+   "Verdetto",
+   "verderame"
+  ]
+ },
+ {
+  "name": "linen cloths",
+  "category": "cloth",
+  "count": 5,
+  "pages": [
+   "021",
+   "032",
+   "045",
+   "050",
+   "052"
+  ],
+  "originals": [
+   "Pan(n)i lini",
+   "Tele",
+   "tele"
+  ]
+ },
+ {
+  "name": "canvases",
+  "category": "cloth",
+  "count": 5,
+  "pages": [
+   "021",
+   "037",
+   "047",
+   "048",
+   "052"
+  ],
+  "originals": [
+   "Chanovacci",
+   "chanevacci",
+   "chanovacci"
+  ]
+ },
+ {
+  "name": "tallow",
+  "category": "other",
+  "count": 5,
+  "pages": [
+   "021",
+   "038",
+   "043",
+   "048",
+   "050"
+  ],
+  "originals": [
+   "Sevi",
+   "sevo"
+  ]
+ },
+ {
+  "name": "pearls",
+  "category": "other",
+  "count": 5,
+  "pages": [
+   "021",
+   "035",
+   "041",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Perle",
+   "p(er)le / perle",
+   "perle"
+  ]
+ },
+ {
+  "name": "woolfells",
+  "category": "wool",
+  "count": 5,
+  "pages": [
+   "022",
+   "027",
+   "032",
+   "045",
+   "047"
+  ],
+  "originals": [
+   "Boldroni",
+   "boldroni"
+  ]
+ },
+ {
+  "name": "sulphur",
+  "category": "other",
+  "count": 5,
+  "pages": [
+   "022",
+   "028",
+   "032",
+   "038",
+   "052"
+  ],
+  "originals": [
+   "Zolfo",
+   "zolfo"
+  ]
+ },
+ {
+  "name": "linens",
+  "category": "cloth",
+  "count": 5,
+  "pages": [
+   "032",
+   "037",
+   "043",
+   "047",
+   "048"
+  ],
+  "originals": [
+   "tele"
+  ]
+ },
+ {
+  "name": "unidentified linen",
+  "category": "cloth",
+  "count": 5,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "Niseo(?)",
+   "Romiglio(?)",
+   "borrani(?)",
+   "brisanzone",
+   "falsigniancho(?)"
+  ]
+ },
+ {
+  "name": "saltpetre",
+  "category": "other",
+  "count": 5,
+  "pages": [
+   "038",
+   "047",
+   "048",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "sale nitro",
+   "salnitro"
+  ]
+ },
+ {
+  "name": "mercery, small wares",
+  "category": "other",
+  "count": 5,
+  "pages": [
+   "042",
+   "043",
+   "044",
+   "045",
+   "047"
+  ],
+  "originals": [
+   "mercie",
+   "mercie minute / mercie",
+   "mercie(?)",
+   "mercierie"
+  ]
+ },
+ {
+  "name": "fruit",
+  "category": "foodstuff",
+  "count": 5,
+  "pages": [
+   "043",
+   "050",
+   "051",
+   "052",
+   "053"
+  ],
+  "originals": [
+   "Frutte",
+   "frutte",
+   "frutte / frutta",
+   "frutto"
   ]
  },
  {
   "name": "indigo",
   "category": "dye",
-  "count": 3,
+  "count": 4,
   "pages": [
    "019",
    "021",
+   "033",
    "035"
   ],
   "originals": [
-   "Jndaco",
+   "Indacho / Indachi",
+   "Indacho / indacho",
    "indacho",
-   "mdorso (indaco?)"
+   "nindacho(?)"
+  ]
+ },
+ {
+  "name": "ginger",
+  "category": "spice",
+  "count": 4,
+  "pages": [
+   "019",
+   "021",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "giengiovi",
+   "giengiovo"
+  ]
+ },
+ {
+  "name": "frankincense",
+  "category": "spice",
+  "count": 4,
+  "pages": [
+   "019",
+   "021",
+   "035",
+   "038"
+  ],
+  "originals": [
+   "Incenso",
+   "Incienso / incienso",
+   "incenso",
+   "incienso"
+  ]
+ },
+ {
+  "name": "grains of paradise",
+  "category": "spice",
+  "count": 4,
+  "pages": [
+   "019",
+   "026",
+   "031",
+   "051"
+  ],
+  "originals": [
+   "Grana paradisa",
+   "grana paradisa",
+   "mele ghetta",
+   "meleghette(?)"
+  ]
+ },
+ {
+  "name": "cinnabar",
+  "category": "dye",
+  "count": 4,
+  "pages": [
+   "019",
+   "031",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "cinabro",
+   "cinabro(?)"
+  ]
+ },
+ {
+  "name": "sugars",
+  "category": "foodstuff",
+  "count": 4,
+  "pages": [
+   "021",
+   "025",
+   "042",
+   "053"
+  ],
+  "originals": [
+   "Zuccheri",
+   "zuccheri"
+  ]
+ },
+ {
+  "name": "pitch",
+  "category": "other",
+  "count": 4,
+  "pages": [
+   "021",
+   "027",
+   "038",
+   "047"
+  ],
+  "originals": [
+   "Pece(?)",
+   "pecie",
+   "peghola"
+  ]
+ },
+ {
+  "name": "cordovan leather",
+  "category": "hide-leather",
+  "count": 4,
+  "pages": [
+   "024",
+   "032",
+   "038",
+   "042"
+  ],
+  "originals": [
+   "chordovani"
+  ]
+ },
+ {
+  "name": "spikenard",
+  "category": "spice",
+  "count": 4,
+  "pages": [
+   "026",
+   "031",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Spighonardi",
+   "spighonardi",
+   "spighonardo",
+   "spigho|nardi"
+  ]
+ },
+ {
+  "name": "rock alum",
+  "category": "dye",
+  "count": 4,
+  "pages": [
+   "028",
+   "031",
+   "038",
+   "050"
+  ],
+  "originals": [
+   "Alume di roccha",
+   "allume di roccho(?)",
+   "alume di roccha",
+   "di roccho"
+  ]
+ },
+ {
+  "name": "cumin",
+  "category": "spice",
+  "count": 4,
+  "pages": [
+   "031",
+   "038",
+   "045",
+   "047"
+  ],
+  "originals": [
+   "Chomino",
+   "chomino"
+  ]
+ },
+ {
+  "name": "quicksilver",
+  "category": "metal",
+  "count": 4,
+  "pages": [
+   "031",
+   "048",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "ariento vivo"
+  ]
+ },
+ {
+  "name": "mastic",
+  "category": "spice",
+  "count": 4,
+  "pages": [
+   "031",
+   "038",
+   "051",
+   "053"
+  ],
+  "originals": [
+   "mastice",
+   "masticha",
+   "masticho",
+   "mastici"
+  ]
+ },
+ {
+  "name": "nutmegs",
+  "category": "spice",
+  "count": 4,
+  "pages": [
+   "031",
+   "035",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Noce mo(scade)(?)",
+   "nocie moschade",
+   "nocie muschade(?)"
+  ]
+ },
+ {
+  "name": "ox hides",
+  "category": "hide-leather",
+  "count": 4,
+  "pages": [
+   "032",
+   "042",
+   "048",
+   "053"
+  ],
+  "originals": [
+   "Chuoia di bue",
+   "choiame d(i) bue",
+   "chuoia di bue",
+   "dossi di bue"
+  ]
+ },
+ {
+  "name": "salted tunny",
+  "category": "foodstuff",
+  "count": 4,
+  "pages": [
+   "032",
+   "044",
+   "048",
+   "063"
+  ],
+  "originals": [
+   "Tonina",
+   "ton(n)ina",
+   "tonina / ton(n)ina",
+   "tonnine"
+  ]
+ },
+ {
+  "name": "powdered sugar",
+  "category": "foodstuff",
+  "count": 4,
+  "pages": [
+   "035",
+   "038",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Polvere di zucchero",
+   "polvere",
+   "polvere di zuccheri",
+   "polvere di zuchero"
+  ]
+ },
+ {
+  "name": "chestnuts",
+  "category": "foodstuff",
+  "count": 4,
+  "pages": [
+   "037",
+   "043",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "chastagnie"
+  ]
+ },
+ {
+  "name": "hemp",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "012",
+   "032",
+   "045"
+  ],
+  "originals": [
+   "chanape"
+  ]
+ },
+ {
+  "name": "spun gold, gold thread",
+  "category": "metal",
+  "count": 3,
+  "pages": [
+   "013",
+   "022",
+   "047"
+  ],
+  "originals": [
+   "Horo(?) filato(?)",
+   "oro filato",
+   "oro filato / Oro filato"
+  ]
+ },
+ {
+  "name": "jewels",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "014",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "gioie"
+  ]
+ },
+ {
+  "name": "woollen cloth",
+  "category": "cloth",
+  "count": 3,
+  "pages": [
+   "014",
+   "020",
+   "041"
+  ],
+  "originals": [
+   "pan(n)o"
+  ]
+ },
+ {
+  "name": "sandalwood",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "019",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "sandali",
+   "sandoli",
+   "sandoli / sandali"
+  ]
+ },
+ {
+  "name": "spun cotton",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "019",
+   "033",
+   "052"
+  ],
+  "originals": [
+   "chotone filato",
+   "chotoni filati"
+  ]
+ },
+ {
+  "name": "galingale",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "019",
+   "035",
+   "051"
+  ],
+  "originals": [
+   "Ghalingha",
+   "ghaligha",
+   "ghalingha"
+  ]
+ },
+ {
+  "name": "cubebs",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "019",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "chubeba",
+   "chubebe"
+  ]
+ },
+ {
+  "name": "cardamoms",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "019",
+   "031",
+   "038"
+  ],
+  "originals": [
+   "chardamomi"
+  ]
+ },
+ {
+  "name": "hard soap",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "019",
+   "032",
+   "038"
+  ],
+  "originals": [
+   "sapone sodo",
+   "saponi duri"
+  ]
+ },
+ {
+  "name": "realgar",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "019",
+   "031",
+   "038"
+  ],
+  "originals": [
+   "Risalghallo",
+   "risalghallo"
+  ]
+ },
+ {
+  "name": "rhubarb",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "021",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "Ribarbero",
+   "riobarbero"
   ]
  },
  {
@@ -728,207 +1471,379 @@
    "051"
   ],
   "originals": [
-   "scimonea",
-   "shamonaza",
-   "shamonoa[?]"
+   "schamonea"
   ]
  },
  {
-  "name": "grain",
+  "name": "pisan white lead",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "022",
+   "028",
+   "047"
+  ],
+  "originals": [
+   "Biaccha(?) pisana",
+   "biaccha pisana"
+  ]
+ },
+ {
+  "name": "wheat, grain",
   "category": "foodstuff",
   "count": 3,
   "pages": [
-   "024",
+   "023",
    "037",
    "047"
   ],
   "originals": [
-   "grano",
-   "grano / grome",
-   "gromo / grano"
+   "grano"
   ]
  },
  {
-  "name": "gold",
-  "category": "metal",
+  "name": "grain, wheat",
+  "category": "foodstuff",
   "count": 3,
   "pages": [
-   "025",
-   "041",
-   "045"
+   "024",
+   "044",
+   "048"
   ],
   "originals": [
-   "oro"
+   "grano"
   ]
  },
  {
-  "name": "white cloths",
-  "category": "cloth",
+  "name": "baghdad indigo",
+  "category": "dye",
   "count": 3,
   "pages": [
-   "028",
-   "029",
-   "039"
+   "026",
+   "031",
+   "051"
   ],
   "originals": [
-   "bianchi",
-   "panni biamghetti",
-   "panni bianchetti"
+   "Indacho bacchaddeo",
+   "indacho bacchaddeo"
   ]
  },
  {
   "name": "taffeta",
-  "category": "cloth",
+  "category": "silk",
   "count": 3,
   "pages": [
    "030",
-   "047",
-   "048"
+   "045",
+   "047"
   ],
   "originals": [
-   "taffetta",
-   "toffeta (taffetà)"
+   "Taffetta",
+   "taffetta"
   ]
  },
  {
-  "name": "verdigris",
+  "name": "tin in bars",
+  "category": "metal",
+  "count": 3,
+  "pages": [
+   "031",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "stagnio ... in verghe",
+   "stagnio in verghe"
+  ]
+ },
+ {
+  "name": "granular manna",
+  "category": "spice",
+  "count": 3,
+  "pages": [
+   "031",
+   "038",
+   "051"
+  ],
+  "originals": [
+   "man(n)a granata",
+   "manna granata"
+  ]
+ },
+ {
+  "name": "steel",
+  "category": "metal",
+  "count": 3,
+  "pages": [
+   "032",
+   "044",
+   "045"
+  ],
+  "originals": [
+   "acciai(?)",
+   "acciaio(?)"
+  ]
+ },
+ {
+  "name": "figs",
+  "category": "foodstuff",
+  "count": 3,
+  "pages": [
+   "032",
+   "047",
+   "053"
+  ],
+  "originals": [
+   "fichi"
+  ]
+ },
+ {
+  "name": "cheese",
+  "category": "foodstuff",
+  "count": 3,
+  "pages": [
+   "032",
+   "043",
+   "061"
+  ],
+  "originals": [
+   "formaggio"
+  ]
+ },
+ {
+  "name": "white lead",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "032",
+   "048",
+   "050"
+  ],
+  "originals": [
+   "biaccha"
+  ]
+ },
+ {
+  "name": "raisins",
+  "category": "foodstuff",
+  "count": 3,
+  "pages": [
+   "035",
+   "047",
+   "053"
+  ],
+  "originals": [
+   "Uve passe / Uva passa",
+   "panza",
+   "zibibbo"
+  ]
+ },
+ {
+  "name": "orpiment",
   "category": "dye",
   "count": 3,
   "pages": [
-   "031",
-   "038",
-   "040"
-  ],
-  "originals": [
-   "verdarame",
-   "verderame"
-  ]
- },
- {
-  "name": "mastic",
-  "category": "spice",
-  "count": 3,
-  "pages": [
-   "031",
-   "038",
-   "051"
-  ],
-  "originals": [
-   "mastice",
-   "mastici",
-   "mastico"
-  ]
- },
- {
-  "name": "nutmeg",
-  "category": "spice",
-  "count": 3,
-  "pages": [
-   "031",
    "035",
+   "038",
    "051"
   ],
   "originals": [
-   "noce (mosstarde)",
-   "noce mosc[ade]",
-   "noce moschada"
+   "Horpimento / Orpimento",
+   "orpimento"
   ]
  },
  {
-  "name": "gum arabic",
-  "category": "spice",
+  "name": "alum",
+  "category": "dye",
   "count": 3,
   "pages": [
+   "035",
    "038",
-   "039",
    "051"
   ],
   "originals": [
-   "ghomme d'ar[a]b(i)a[?]",
-   "gomma arabica",
-   "gomma gromata"
+   "Allume",
+   "allumi",
+   "alumi / Alume / allume"
   ]
  },
  {
-  "name": "woollen cloths",
-  "category": "cloth",
-  "count": 2,
+  "name": "wheat",
+  "category": "foodstuff",
+  "count": 3,
   "pages": [
-   "010",
-   "029"
+   "041",
+   "043",
+   "044"
   ],
   "originals": [
-   "drappi / panni",
-   "pany d[i] llana"
+   "formento"
   ]
  },
  {
   "name": "coarse wool",
   "category": "wool",
-  "count": 2,
+  "count": 3,
   "pages": [
-   "010",
-   "045"
+   "043",
+   "045",
+   "048"
   ],
   "originals": [
    "lana grossa",
-   "llano g[r]oso"
+   "lani grosse"
   ]
  },
  {
-  "name": "hides",
+  "name": "salted meat",
+  "category": "foodstuff",
+  "count": 3,
+  "pages": [
+   "043",
+   "044",
+   "061"
+  ],
+  "originals": [
+   "charne insalata",
+   "salata"
+  ]
+ },
+ {
+  "name": "armour",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "044",
+   "045",
+   "048"
+  ],
+  "originals": [
+   "armadura",
+   "armadure"
+  ]
+ },
+ {
+  "name": "goatskins",
   "category": "hide-leather",
+  "count": 3,
+  "pages": [
+   "045",
+   "047",
+   "048"
+  ],
+  "originals": [
+   "becchina(?)",
+   "becchine",
+   "becchine(?)"
+  ]
+ },
+ {
+  "name": "milanese mercery",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "048",
+   "051",
+   "052"
+  ],
+  "originals": [
+   "Mercie di melano / mercie di melano",
+   "mercie d(i) melano",
+   "mercie da melano"
+  ]
+ },
+ {
+  "name": "merchandise (goods in general)",
+  "category": "other",
+  "count": 3,
+  "pages": [
+   "058",
+   "059",
+   "060"
+  ],
+  "originals": [
+   "marchatantia",
+   "merchatantia"
+  ]
+ },
+ {
+  "name": "cloths of lier(?)",
+  "category": "cloth",
   "count": 2,
   "pages": [
-   "011",
+   "005",
+   "025"
+  ],
+  "originals": [
+   "Pan(n)i d(i) liera(?)",
+   "pan(n)i di lire(?)"
+  ]
+ },
+ {
+  "name": "brussels cloths",
+  "category": "cloth",
+  "count": 2,
+  "pages": [
+   "005",
+   "051"
+  ],
+  "originals": [
+   "pan(n)i borselle",
+   "pan(n)i di borsella"
+  ]
+ },
+ {
+  "name": "tow",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "012",
    "021"
   ],
   "originals": [
-   "chuoia",
-   "guoy (cuoi)"
+   "stoppa"
   ]
  },
  {
-  "name": "lambskins",
-  "category": "hide-leather",
+  "name": "wools",
+  "category": "wool",
   "count": 2,
   "pages": [
-   "016",
-   "047"
+   "012",
+   "048"
   ],
   "originals": [
-   "agnine",
-   "pelly dagniellotty"
+   "Lane",
+   "lane"
   ]
  },
  {
-  "name": "hides / leather",
-  "category": "hide-leather",
+  "name": "kermes (grain)",
+  "category": "dye",
+  "count": 2,
+  "pages": [
+   "012",
+   "030"
+  ],
+  "originals": [
+   "grana"
+  ]
+ },
+ {
+  "name": "kermes (grain dye)",
+  "category": "dye",
   "count": 2,
   "pages": [
    "017",
-   "023"
+   "024"
   ],
   "originals": [
-   "chuoia / chibr (cuoiame)",
-   "chuoia / dchuoia / ghuora"
+   "Grane(?)",
+   "grane"
   ]
  },
  {
-  "name": "incense",
-  "category": "spice",
-  "count": 2,
-  "pages": [
-   "019",
-   "035"
-  ],
-  "originals": [
-   "Jncenso",
-   "incenso"
-  ]
- },
- {
-  "name": "sandalwood",
+  "name": "raw cotton",
   "category": "other",
   "count": 2,
   "pages": [
@@ -936,75 +1851,76 @@
    "051"
   ],
   "originals": [
-   "sandali",
-   "sandoli"
+   "chotoni i(n) lana",
+   "chotoni sodi"
   ]
  },
  {
-  "name": "cardamom",
-  "category": "spice",
-  "count": 2,
-  "pages": [
-   "019",
-   "051"
-  ],
-  "originals": [
-   "chardamomi",
-   "chondamomy[?]"
-  ]
- },
- {
-  "name": "cassia fistula",
-  "category": "spice",
-  "count": 2,
-  "pages": [
-   "019",
-   "038"
-  ],
-  "originals": [
-   "chassafistola",
-   "chassia fistola"
-  ]
- },
- {
-  "name": "soap",
+  "name": "precious stones",
   "category": "other",
   "count": 2,
   "pages": [
-   "019",
-   "038"
+   "020",
+   "021"
   ],
   "originals": [
-   "sapone"
+   "pietre",
+   "pietre preziose"
   ]
  },
  {
-  "name": "swords",
-  "category": "metal",
-  "count": 2,
-  "pages": [
-   "019",
-   "032"
-  ],
-  "originals": [
-   "spade"
-  ]
- },
- {
-  "name": "grain/wheat",
-  "category": "foodstuff",
+  "name": "florentine woollen cloths",
+  "category": "cloth",
   "count": 2,
   "pages": [
    "021",
-   "044"
+   "053"
   ],
   "originals": [
-   "forumento / formento",
-   "grano"
+   "Pa(n)ni fiorentini",
+   "pan(n)i di firenze"
   ]
  },
  {
-  "name": "florentine cloths",
+  "name": "silks",
+  "category": "silk",
+  "count": 2,
+  "pages": [
+   "021",
+   "040"
+  ],
+  "originals": [
+   "Sete",
+   "sete"
+  ]
+ },
+ {
+  "name": "cassia",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "021",
+   "031"
+  ],
+  "originals": [
+   "chassia"
+  ]
+ },
+ {
+  "name": "small spices",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "021",
+   "035"
+  ],
+  "originals": [
+   "Spezie minute",
+   "spezierie minute"
+  ]
+ },
+ {
+  "name": "camlets",
   "category": "cloth",
   "count": 2,
   "pages": [
@@ -1012,47 +1928,137 @@
    "052"
   ],
   "originals": [
-   "p(ann)i fiorentini",
-   "panni di firenza"
+   "cianbellotti"
   ]
  },
  {
-  "name": "barley",
+  "name": "vitriol",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "022",
+   "038"
+  ],
+  "originals": [
+   "Vetriuolo",
+   "vetriuolo(?)"
+  ]
+ },
+ {
+  "name": "english wool",
+  "category": "wool",
+  "count": 2,
+  "pages": [
+   "024",
+   "042"
+  ],
+  "originals": [
+   "lana dinghilterra",
+   "lane dinghilterra"
+  ]
+ },
+ {
+  "name": "sheepskins",
+  "category": "hide-leather",
+  "count": 2,
+  "pages": [
+   "024",
+   "042"
+  ],
+  "originals": [
+   "montoni",
+   "montonine"
+  ]
+ },
+ {
+  "name": "linen cloth",
+  "category": "cloth",
+  "count": 2,
+  "pages": [
+   "024",
+   "037"
+  ],
+  "originals": [
+   "Tele",
+   "tela lina"
+  ]
+ },
+ {
+  "name": "cheeses",
   "category": "foodstuff",
   "count": 2,
   "pages": [
-   "023",
-   "029"
+   "025",
+   "044"
   ],
   "originals": [
-   "orzo / dellorzo",
-   "orzo[?]"
+   "Formaggi",
+   "formaggi"
   ]
  },
  {
-  "name": "turkish cotton",
-  "category": "cloth",
+  "name": "salted tuna",
+  "category": "foodstuff",
+  "count": 2,
+  "pages": [
+   "025",
+   "061"
+  ],
+  "originals": [
+   "Tonina",
+   "ttonina"
+  ]
+ },
+ {
+  "name": "mecca ginger",
+  "category": "spice",
   "count": 2,
   "pages": [
    "026",
    "031"
   ],
   "originals": [
-   "chotone turchesco",
-   "cotone turcheschi"
+   "Michini(?)",
+   "giengiovo(?) michino"
   ]
  },
  {
-  "name": "spikenard",
-  "category": "spice",
+  "name": "syrian cotton",
+  "category": "other",
   "count": 2,
   "pages": [
    "026",
-   "038"
+   "053"
   ],
   "originals": [
-   "spigo",
-   "spigonardi"
+   "Chotone asciame",
+   "chotoni sciami"
+  ]
+ },
+ {
+  "name": "turkish cotton",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "026",
+   "031"
+  ],
+  "originals": [
+   "Chotone turchiescho",
+   "chotone turchiescho"
+  ]
+ },
+ {
+  "name": "quilon brazilwood",
+  "category": "dye",
+  "count": 2,
+  "pages": [
+   "026",
+   "051"
+  ],
+  "originals": [
+   "Verzino cholonbino",
+   "verzino cholonbino"
   ]
  },
  {
@@ -1064,47 +2070,85 @@
    "031"
   ],
   "originals": [
-   "schamonea fine",
-   "schomonea fine"
+   "Schamonea fine",
+   "schamonea fine"
   ]
  },
  {
-  "name": "scarlet cloth",
-  "category": "cloth",
+  "name": "refined camphor",
+  "category": "spice",
   "count": 2,
   "pages": [
    "026",
-   "030"
-  ],
-  "originals": [
-   "scharlattino",
-   "sharlattino / sharlattino senza cremisi"
-  ]
- },
- {
-  "name": "grey cloths",
-  "category": "cloth",
-  "count": 2,
-  "pages": [
-   "028",
-   "029"
-  ],
-  "originals": [
-   "grigi / bigi",
-   "panni bigi"
-  ]
- },
- {
-  "name": "rock alum",
-  "category": "other",
-  "count": 2,
-  "pages": [
-   "028",
    "031"
   ],
   "originals": [
-   "alume di rocha",
-   "alume diroccha"
+   "Chanfera(?) rifatta",
+   "chanfera rifatta"
+  ]
+ },
+ {
+  "name": "refined saltpetre",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "026",
+   "031"
+  ],
+  "originals": [
+   "Sale nitro rifatto",
+   "salnitro rifatto"
+  ]
+ },
+ {
+  "name": "fine rhubarb",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "026",
+   "031"
+  ],
+  "originals": [
+   "Rebarbero(?) fine",
+   "ribarbero fine"
+  ]
+ },
+ {
+  "name": "madder",
+  "category": "dye",
+  "count": 2,
+  "pages": [
+   "028",
+   "038"
+  ],
+  "originals": [
+   "Robbia"
+  ]
+ },
+ {
+  "name": "satins",
+  "category": "silk",
+  "count": 2,
+  "pages": [
+   "030",
+   "032"
+  ],
+  "originals": [
+   "Zetani",
+   "zetani"
+  ]
+ },
+ {
+  "name": "belledi ginger",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "031",
+   "049"
+  ],
+  "originals": [
+   "belledi",
+   "giengiovi(?) belledi"
   ]
  },
  {
@@ -1116,12 +2160,12 @@
    "049"
   ],
   "originals": [
-   "chamella fine",
-   "ghanella fine"
+   "chanella fine",
+   "channella fine"
   ]
  },
  {
-  "name": "cloves / clove-stalks",
+  "name": "turpentine",
   "category": "spice",
   "count": 2,
   "pages": [
@@ -1129,12 +2173,36 @@
    "038"
   ],
   "originals": [
-   "garofani / fusti d(i) garofani",
-   "gharofani / fusti"
+   "trementina"
   ]
  },
  {
-  "name": "turbith",
+  "name": "arsenic",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "031",
+   "038"
+  ],
+  "originals": [
+   "arsenicho"
+  ]
+ },
+ {
+  "name": "sal ammoniac",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "031",
+   "038"
+  ],
+  "originals": [
+   "salarmoniacho",
+   "sale armoniacho"
+  ]
+ },
+ {
+  "name": "liquorice",
   "category": "spice",
   "count": 2,
   "pages": [
@@ -1142,11 +2210,12 @@
    "038"
   ],
   "originals": [
-   "turbiti"
+   "Reglitie(?)",
+   "regholizia"
   ]
  },
  {
-  "name": "cardamoms",
+  "name": "galangal",
   "category": "spice",
   "count": 2,
   "pages": [
@@ -1154,11 +2223,23 @@
    "038"
   ],
   "originals": [
-   "chardamomi"
+   "ghalingha"
   ]
  },
  {
-  "name": "cubebs",
+  "name": "gum ammoniac",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "031",
+   "051"
+  ],
+  "originals": [
+   "armoniacho"
+  ]
+ },
+ {
+  "name": "turpeth",
   "category": "spice",
   "count": 2,
   "pages": [
@@ -1166,8 +2247,20 @@
    "038"
   ],
   "originals": [
-   "ghubebe",
-   "gubebe"
+   "turbitti"
+  ]
+ },
+ {
+  "name": "dragon's blood",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "031",
+   "038"
+  ],
+  "originals": [
+   "sanghue di dragho",
+   "sanghue di draghone"
   ]
  },
  {
@@ -1179,72 +2272,110 @@
    "038"
   ],
   "originals": [
-   "tamarena",
-   "tamericon"
+   "tamarindi",
+   "tamerandi(?)"
   ]
  },
  {
-  "name": "tutty (zinc oxide)",
+  "name": "wormseed",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "031",
+   "035"
+  ],
+  "originals": [
+   "Semenzina",
+   "seme santo"
+  ]
+ },
+ {
+  "name": "tutty",
   "category": "other",
+  "count": 2,
+  "pages": [
+   "031",
+   "051"
+  ],
+  "originals": [
+   "tuzia"
+  ]
+ },
+ {
+  "name": "opopanax",
+  "category": "spice",
   "count": 2,
   "pages": [
    "031",
    "038"
   ],
   "originals": [
-   "tussia",
-   "tuzia"
+   "opoponacho",
+   "oppoponaticho(?)"
   ]
  },
  {
-  "name": "spun silver",
-  "category": "metal",
+  "name": "mandrake bark",
+  "category": "spice",
   "count": 2,
   "pages": [
    "031",
-   "047"
+   "038"
   ],
   "originals": [
-   "ariento filimato",
-   "avemto / argento filato"
+   "schorza di ma(n)draghola",
+   "schorza di mandraghola"
   ]
  },
  {
-  "name": "figs",
+  "name": "storax calamita",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "031",
+   "038"
+  ],
+  "originals": [
+   "storacie chalamita",
+   "storacie chalmitata"
+  ]
+ },
+ {
+  "name": "aloeswood",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "031",
+   "038"
+  ],
+  "originals": [
+   "Legnio aloe",
+   "legnio aloe"
+  ]
+ },
+ {
+  "name": "ermines",
+  "category": "hide-leather",
+  "count": 2,
+  "pages": [
+   "032",
+   "051"
+  ],
+  "originals": [
+   "ermellini"
+  ]
+ },
+ {
+  "name": "pulses",
   "category": "foodstuff",
   "count": 2,
   "pages": [
    "032",
-   "053"
+   "063"
   ],
   "originals": [
-   "fichi / fichi",
-   "fighi"
-  ]
- },
- {
-  "name": "flax/linen",
-  "category": "other",
-  "count": 2,
-  "pages": [
-   "032",
-   "045"
-  ],
-  "originals": [
-   "lino"
-  ]
- },
- {
-  "name": "raisins",
-  "category": "foodstuff",
-  "count": 2,
-  "pages": [
-   "035",
-   "053"
-  ],
-  "originals": [
-   "uve passe",
-   "zibibbo"
+   "civaie",
+   "leghumi"
   ]
  },
  {
@@ -1256,51 +2387,77 @@
    "038"
   ],
   "originals": [
-   "chappori",
-   "ghapparj"
+   "Chapperi",
+   "chapperi(?)"
   ]
  },
  {
-  "name": "english cloths",
-  "category": "cloth",
+  "name": "aloes",
+  "category": "spice",
   "count": 2,
   "pages": [
-   "037",
-   "039"
+   "035",
+   "038"
   ],
   "originals": [
-   "panni inghilesi",
-   "pany Ingelesi"
+   "Aloe",
+   "aloe"
   ]
  },
  {
-  "name": "linen cloth",
-  "category": "cloth",
+  "name": "camphor",
+  "category": "spice",
   "count": 2,
   "pages": [
-   "037",
-   "045"
+   "035",
+   "038"
   ],
   "originals": [
-   "tela",
-   "tele / tela lino"
+   "Chanfera(?)",
+   "chanfora"
   ]
  },
  {
-  "name": "bronze",
-  "category": "metal",
+  "name": "candy sugar",
+  "category": "foodstuff",
+  "count": 2,
+  "pages": [
+   "035",
+   "051"
+  ],
+  "originals": [
+   "Chand(i)(?)",
+   "zucheri chandi"
+  ]
+ },
+ {
+  "name": "borax",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "035",
+   "038"
+  ],
+  "originals": [
+   "Borragio(?)",
+   "borracie"
+  ]
+ },
+ {
+  "name": "pine resin",
+  "category": "other",
   "count": 2,
   "pages": [
    "038",
-   "048"
+   "047"
   ],
   "originals": [
-   "bronso",
-   "bronza"
+   "Ragia di pino",
+   "ragia di pino"
   ]
  },
  {
-  "name": "orpiment",
+  "name": "oak galls",
   "category": "dye",
   "count": 2,
   "pages": [
@@ -1308,110 +2465,82 @@
    "051"
   ],
   "originals": [
-   "orpimento"
+   "ghalla"
   ]
  },
  {
-  "name": "saltpetre",
-  "category": "other",
-  "count": 2,
-  "pages": [
-   "038",
-   "051"
-  ],
-  "originals": [
-   "salnitre",
-   "salnitro"
-  ]
- },
- {
-  "name": "cumin",
+  "name": "myrrh",
   "category": "spice",
   "count": 2,
   "pages": [
    "038",
-   "045"
-  ],
-  "originals": [
-   "chomino",
-   "cumino"
-  ]
- },
- {
-  "name": "sheepskins",
-  "category": "hide-leather",
-  "count": 2,
-  "pages": [
-   "038",
-   "047"
-  ],
-  "originals": [
-   "boldroni",
-   "montoni"
-  ]
- },
- {
-  "name": "hides/skins",
-  "category": "hide-leather",
-  "count": 2,
-  "pages": [
-   "042",
-   "043"
-  ],
-  "originals": [
-   "pellame",
-   "pellamj"
-  ]
- },
- {
-  "name": "hazelnuts",
-  "category": "foodstuff",
-  "count": 2,
-  "pages": [
-   "043",
-   "047"
-  ],
-  "originals": [
-   "nodola",
-   "novelle / nocelle"
-  ]
- },
- {
-  "name": "chestnuts",
-  "category": "foodstuff",
-  "count": 2,
-  "pages": [
-   "043",
    "051"
   ],
   "originals": [
-   "chastagne",
-   "chastagnia"
+   "mirra"
   ]
  },
  {
-  "name": "cottons",
-  "category": "other",
-  "count": 2,
-  "pages": [
-   "044",
-   "050"
-  ],
-  "originals": [
-   "chotoni",
-   "cotoni"
-  ]
- },
- {
-  "name": "linens",
+  "name": "coarse woollen cloths",
   "category": "cloth",
   "count": 2,
   "pages": [
-   "047",
-   "052"
+   "045",
+   "047"
   ],
   "originals": [
-   "tele"
+   "pan(n)i grossi"
+  ]
+ },
+ {
+  "name": "aniseed (doubtful)",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "047"
+  ],
+  "originals": [
+   "A(?) naci(?)",
+   "anici(?)"
+  ]
+ },
+ {
+  "name": "spices of every kind",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "047",
+   "050"
+  ],
+  "originals": [
+   "spezie dogni ragione",
+   "spezierie dogni ragione"
+  ]
+ },
+ {
+  "name": "coarse paper",
+  "category": "other",
+  "count": 2,
+  "pages": [
+   "048",
+   "053"
+  ],
+  "originals": [
+   "charte gosse(?)",
+   "charte(?) grosse(?)"
+  ]
+ },
+ {
+  "name": "coarse (bulk) spices",
+  "category": "spice",
+  "count": 2,
+  "pages": [
+   "049",
+   "050"
+  ],
+  "originals": [
+   "spezieria grossa",
+   "spezierie grosse"
   ]
  },
  {
@@ -1420,15 +2549,27 @@
   "count": 2,
   "pages": [
    "051",
-   "052"
+   "054"
   ],
   "originals": [
-   "drapi d'seta",
-   "drappora di seta"
+   "drappi",
+   "drappi di seta"
   ]
  },
  {
-  "name": "corals",
+  "name": "gold fringes",
+  "category": "cloth",
+  "count": 2,
+  "pages": [
+   "051",
+   "052"
+  ],
+  "originals": [
+   "fregi doro"
+  ]
+ },
+ {
+  "name": "coral",
   "category": "other",
   "count": 2,
   "pages": [
@@ -1436,342 +2577,255 @@
    "052"
   ],
   "originals": [
-   "chorali",
-   "choroili / corali"
+   "choralli"
   ]
  },
  {
-  "name": "maroba goods (unidentified)",
-  "category": "other",
-  "count": 1,
+  "name": "ship's biscuit",
+  "category": "foodstuff",
+  "count": 2,
   "pages": [
-   "005"
+   "061",
+   "063"
   ],
   "originals": [
-   "Maroba"
+   "bischotto"
   ]
  },
  {
-  "name": "coarse coral",
-  "category": "other",
-  "count": 1,
+  "name": "sardines",
+  "category": "foodstuff",
+  "count": 2,
   "pages": [
-   "005"
+   "061",
+   "063"
   ],
   "originals": [
-   "oreola grossa"
+   "sardelle"
   ]
  },
  {
-  "name": "yarn/skeins of milan (cloth goods)",
+  "name": "white milanese fustians",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "us(a)ni / cremgi (dmelano)"
+   "fustani bianchi di melano"
   ]
  },
  {
-  "name": "muslin(?) of como",
+  "name": "black fustians",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "moshelovi a como"
+   "fustani neri"
   ]
  },
  {
-  "name": "florentine cloth 'della pesa'",
+  "name": "cloths of malines",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "fioren(t)ini dholla pesa"
+   "pan(n)i di mellina"
   ]
  },
  {
-  "name": "alfadilla (drug/spice, unidentified)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "alfadilla"
-  ]
- },
- {
-  "name": "zedoary(?)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "esheonna / cetovaro[?]"
-  ]
- },
- {
-  "name": "camlet",
+  "name": "cloths of wervik(?) and courtrai",
   "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "amsherlot"
+   "pan(n)i di vervi(?) e choltrao"
   ]
  },
  {
-  "name": "galls (gallnuts)",
-  "category": "dye",
+  "name": "cloths of montivilliers(?) and rouen",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "galsy / galle"
+   "pan(n)i mostivolieri(?) e roano"
   ]
  },
  {
-  "name": "agroma (unidentified)",
-  "category": "spice",
+  "name": "florentine cloths",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "005"
   ],
   "originals": [
-   "agroma"
+   "pan(n)i fiorentini"
   ]
  },
  {
-  "name": "caghera (unidentified)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "caghera"
-  ]
- },
- {
-  "name": "harmeto (unidentified)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "h(a)rmeto"
-  ]
- },
- {
-  "name": "cerch (unidentified)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "cerch"
-  ]
- },
- {
-  "name": "godorolo (unidentified)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "godorsolo"
-  ]
- },
- {
-  "name": "cumin(?)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "005"
-  ],
-  "originals": [
-   "cromle (gangolo)"
-  ]
- },
- {
-  "name": "medium-grade wool",
+  "name": "wool (raw, by place of origin)",
   "category": "wool",
   "count": 1,
   "pages": [
    "006"
   ],
   "originals": [
-   "sommonali"
+   "lani / lane"
   ]
  },
  {
-  "name": "medium-staple wool",
+  "name": "very good wool (villar del cobo, albarracín/cuenca district)",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "006"
+  ],
+  "originals": [
+   "bonissime lane"
+  ]
+ },
+ {
+  "name": "wool in the fleece",
   "category": "wool",
   "count": 1,
   "pages": [
    "007"
   ],
   "originals": [
-   "lane d'pelo morsorte"
+   "lane di pelo"
   ]
  },
  {
-  "name": "first-prepared/combed wool",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "007"
-  ],
-  "originals": [
-   "lane chonzaprime"
-  ]
- },
- {
-  "name": "gum/grease wool (greasy fleece)",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "007"
-  ],
-  "originals": [
-   "ghommale / ghommali"
-  ]
- },
- {
-  "name": "teruel-grade wool",
+  "name": "short-stapled wool",
   "category": "wool",
   "count": 1,
   "pages": [
    "008"
   ],
   "originals": [
-   "terunolo (lana)"
+   "buone lani di pelo chorte / un pocho d(i) pelo chorte"
   ]
  },
  {
-  "name": "argiento (a wool/place)",
+  "name": "black wool (one fifth of the clip)",
   "category": "wool",
   "count": 1,
   "pages": [
    "008"
   ],
   "originals": [
-   "argiento"
+   "il 1/5 nera"
   ]
  },
  {
-  "name": "washed wool",
-  "category": "wool",
+  "name": "cadis cloths of perpignan",
+  "category": "cloth",
   "count": 1,
   "pages": [
-   "009"
+   "010"
   ],
   "originals": [
-   "lana alla seura"
+   "Panni chads(?) di p(er)pigniano"
   ]
  },
  {
-  "name": "rye",
+  "name": "languedoc cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "010"
+  ],
+  "originals": [
+   "Panni di linghuadocho"
+  ]
+ },
+ {
+  "name": "grain (wheat) of france",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "010"
   ],
   "originals": [
-   "S[ig]ale (segale)"
+   "grano"
   ]
  },
  {
-  "name": "camel-hair[?]",
-  "category": "wool",
+  "name": "sugar of palermo",
+  "category": "spice",
   "count": 1,
   "pages": [
-   "011"
+   "010"
   ],
   "originals": [
-   "chamilla[?]"
+   "Zucchero di palermo"
   ]
  },
  {
-  "name": "coarse linen cloth",
+  "name": "linen cloths (of avignon, sold by the corda)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "011"
   ],
   "originals": [
-   "tela orghorda (tela grossa)"
+   "tele"
   ]
  },
  {
-  "name": "white fustians",
+  "name": "white fustians of milan",
   "category": "cloth",
   "count": 1,
   "pages": [
    "011"
   ],
   "originals": [
-   "ustany bianchi (fustagni bianchi)"
+   "F / ustani bianchi di melano"
   ]
  },
  {
-  "name": "leather hides",
-  "category": "hide-leather",
+  "name": "woollen cloths of rouen and (?) montivilliers",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "011"
   ],
   "originals": [
-   "d'amory chuoia (cuoia di ...)"
+   "Pan(n)i di roano a(?) must[...]s"
   ]
  },
  {
-  "name": "wool[?]",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "011"
-  ],
-  "originals": [
-   "lalona[?] (lana?)"
-  ]
- },
- {
-  "name": "taffeta[?]",
+  "name": "silk goods, woven silks",
   "category": "silk",
   "count": 1,
   "pages": [
    "011"
   ],
   "originals": [
-   "affitta[?] (taffettà?)"
+   "lavori / Lavori di seta"
   ]
  },
  {
-  "name": "lambs'-wool goods",
-  "category": "wool",
+  "name": "taffetas of bologna",
+  "category": "silk",
   "count": 1,
   "pages": [
-   "012"
+   "011"
   ],
   "originals": [
-   "agnine"
+   "Taffetta di bolognia"
   ]
  },
  {
-  "name": "spun thread",
+  "name": "yarn",
   "category": "other",
   "count": 1,
   "pages": [
@@ -1782,344 +2836,498 @@
   ]
  },
  {
-  "name": "tow (coarse hemp/flax)",
+  "name": "white lead (ceruse)",
   "category": "other",
   "count": 1,
   "pages": [
    "012"
   ],
   "originals": [
-   "stoppa"
+   "Biaccha(?)"
   ]
  },
  {
-  "name": "silk (of almeria?)",
+  "name": "cadis cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "012"
+  ],
+  "originals": [
+   "Pan(n)i chadis"
+  ]
+ },
+ {
+  "name": "almería silk",
   "category": "silk",
   "count": 1,
   "pages": [
    "012"
   ],
   "originals": [
-   "seta[?] dalmuria[?]"
+   "Seta d almeria"
   ]
  },
  {
-  "name": "marolicha (mallorcan goods?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "012"
-  ],
-  "originals": [
-   "marolicha[?]"
-  ]
- },
- {
-  "name": "rough/coarse cloth",
+  "name": "canvas (doubtful reading)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "013"
   ],
   "originals": [
-   "arbasa"
+   "chanovaci(?)"
   ]
  },
  {
-  "name": "wax and candles (probable subject)",
-  "category": "other",
+  "name": "silk (sent from valencia)",
+  "category": "silk",
   "count": 1,
   "pages": [
-   "014"
+   "013"
   ],
   "originals": [
-   "cera / linde e mandrele[?]"
+   "Seta"
   ]
  },
  {
-  "name": "spices/wares",
-  "category": "spice",
+  "name": "lambswool (doubtful reading)",
+  "category": "wool",
   "count": 1,
   "pages": [
-   "014"
+   "013"
   ],
   "originals": [
-   "spezie"
+   "Agnielline(?)"
   ]
  },
  {
-  "name": "sealed wax (pope's/leaded wax?)",
-  "category": "other",
+  "name": "cloth, woollen cloths",
+  "category": "cloth",
   "count": 1,
   "pages": [
-   "014"
+   "013"
   ],
   "originals": [
-   "papa[?] piombante"
+   "padno / pan(n)i"
   ]
  },
  {
-  "name": "quicksilver / archavecha (uncertain)",
+  "name": "stamped silver",
   "category": "metal",
   "count": 1,
   "pages": [
-   "015"
+   "014"
   ],
   "originals": [
-   "arghoueza[?]"
+   "Lariento bollato"
   ]
  },
  {
-  "name": "goods (general)",
-  "category": "other",
+  "name": "unwashed san matteo wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "014"
+  ],
+  "originals": [
+   "Lana sucida di samatteo"
+  ]
+ },
+ {
+  "name": "copper in cakes",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "014"
+  ],
+  "originals": [
+   "Rame in pani"
+  ]
+ },
+ {
+  "name": "tawed skins (?)",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "014"
+  ],
+  "originals": [
+   "Allude(?)"
+  ]
+ },
+ {
+  "name": "saffron (sort perhaps of balaguer)",
+  "category": "spice",
   "count": 1,
   "pages": [
    "015"
   ],
   "originals": [
-   "robe"
+   "Zafferano biglingieri(?)"
   ]
  },
  {
-  "name": "lamb-wool",
+  "name": "woollen cloths of wervik or courtrai",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "015"
+  ],
+  "originals": [
+   "Pan(n)i vervi o choltrai"
+  ]
+ },
+ {
+  "name": "woollen cloths of malines",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "015"
+  ],
+  "originals": [
+   "Panni di mellina"
+  ]
+ },
+ {
+  "name": "wool (of majorca)",
   "category": "wool",
   "count": 1,
   "pages": [
    "016"
   ],
   "originals": [
-   "agnielli / agniellme / agnelline"
+   "Lane"
   ]
  },
  {
-  "name": "crimson royal rose silk",
+  "name": "lamb's wool / lambskins",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "agnielline"
+  ]
+ },
+ {
+  "name": "skins of lambs that died naturally",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "mortume(?)"
+  ]
+ },
+ {
+  "name": "skins of slaughtered milk lambs",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "Rontali(?)"
+  ]
+ },
+ {
+  "name": "raw skins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "pelli crude"
+  ]
+ },
+ {
+  "name": "skins of 4–6-month lambs with much wool",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "Pastrognie(?)"
+  ]
+ },
+ {
+  "name": "orchil (lichen dye)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "016"
+  ],
+  "originals": [
+   "oricello(?)"
+  ]
+ },
+ {
+  "name": "silks (coarse silk from barbary)",
   "category": "silk",
   "count": 1,
   "pages": [
    "017"
   ],
   "originals": [
-   "carmosino reale rosa"
+   "sete"
   ]
  },
  {
-  "name": "leather/hides",
+  "name": "hides (hairy, untanned)",
   "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "017"
+  ],
+  "originals": [
+   "chuoia"
+  ]
+ },
+ {
+  "name": "butter",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "017"
+  ],
+  "originals": [
+   "Burro(?)"
+  ]
+ },
+ {
+  "name": "wool (minorcan)",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "017"
+  ],
+  "originals": [
+   "Lana"
+  ]
+ },
+ {
+  "name": "pepper (doubtful)",
+  "category": "spice",
   "count": 1,
   "pages": [
    "018"
   ],
   "originals": [
-   "pellame"
+   "pepe(?)"
   ]
  },
  {
-  "name": "furs/skins of purple",
-  "category": "hide-leather",
+  "name": "unidentified (doubtful reading)",
+  "category": "other",
   "count": 1,
   "pages": [
    "018"
   ],
   "originals": [
-   "pene di sgonpora (porpora)"
+   "Pena(?)"
   ]
  },
  {
-  "name": "raw hides",
-  "category": "hide-leather",
+  "name": "raw cloths",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "018"
   ],
   "originals": [
-   "cuoia / ony cua[?]"
+   "Pan(n)i crudi(?)"
   ]
  },
  {
-  "name": "alum (or wool) for purple",
+  "name": "colours, dyestuffs",
   "category": "dye",
   "count": 1,
   "pages": [
    "018"
   ],
   "originals": [
-   "alana / alume[?] sugonpora"
+   "cholori"
   ]
  },
  {
-  "name": "balsam (or argomo)",
-  "category": "other",
+  "name": "wools (doubtful)",
+  "category": "wool",
   "count": 1,
   "pages": [
    "018"
   ],
   "originals": [
-   "arsamo[?]"
+   "lani(?)"
   ]
  },
  {
-  "name": "cotton (raw and spun/thread)",
-  "category": "cloth",
+  "name": "silver (doubtful)",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "018"
+  ],
+  "originals": [
+   "Lariento(?)"
+  ]
+ },
+ {
+  "name": "ivory",
+  "category": "other",
   "count": 1,
   "pages": [
    "019"
   ],
   "originals": [
-   "sotony soda / sotony filah"
+   "avolio"
   ]
  },
  {
-  "name": "rhubarb (medicinal)",
+  "name": "clove stems",
   "category": "spice",
   "count": 1,
   "pages": [
    "019"
   ],
   "originals": [
-   "sherbebe[?]"
+   "fusti dessi"
   ]
  },
  {
-  "name": "yarn / worsted",
-  "category": "wool",
+  "name": "cassia fistula",
+  "category": "spice",
   "count": 1,
   "pages": [
    "019"
   ],
   "originals": [
-   "stame"
+   "chassafistola"
   ]
  },
  {
-  "name": "pine-nuts / pignoni",
+  "name": "pine kernels",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "019"
   ],
   "originals": [
-   "pignoni"
+   "pignioni"
   ]
  },
  {
-  "name": "ointment",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "019"
-  ],
-  "originals": [
-   "ungonento"
-  ]
- },
- {
-  "name": "goods/merchandise",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "020"
-  ],
-  "originals": [
-   "robe"
-  ]
- },
- {
-  "name": "catalan cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "020"
-  ],
-  "originals": [
-   "ghatalognia (panni)"
-  ]
- },
- {
-  "name": "paper",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "020"
-  ],
-  "originals": [
-   "pape (paper, as packing)"
-  ]
- },
- {
-  "name": "wheat/fodder grain",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "bla[n]e (biada)"
-  ]
- },
- {
-  "name": "chario (iron-ware?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "chario"
-  ]
- },
- {
-  "name": "linens/cloths",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "telnashe / telaolnole"
-  ]
- },
- {
-  "name": "tow/oakum",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "stoppa"
-  ]
- },
- {
-  "name": "quicksilver/mercury",
+  "name": "swords",
   "category": "metal",
   "count": 1,
   "pages": [
-   "021"
+   "019"
   ],
   "originals": [
-   "aresento (argento vivo)"
+   "spade"
   ]
  },
  {
-  "name": "catalan cloths",
+  "name": "baselards (daggers)",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "019"
+  ],
+  "originals": [
+   "basalardi"
+  ]
+ },
+ {
+  "name": "catalan woollen cloth",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "020"
+  ],
+  "originals": [
+   "Pan(n)o uno di chatalogna"
+  ]
+ },
+ {
+  "name": "unidentified (cloth?) sold by the piece",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "020"
+  ],
+  "originals": [
+   "salmastro(?)"
+  ]
+ },
+ {
+  "name": "strong sweet wine",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "Vino grande e dolcie"
+  ]
+ },
+ {
+  "name": "tablecloths",
   "category": "cloth",
   "count": 1,
   "pages": [
    "021"
   ],
   "originals": [
-   "p(ann)i chatalameschi"
+   "tovaglie"
   ]
  },
  {
-  "name": "perpignan/brunetti cloths",
+  "name": "napkins",
   "category": "cloth",
   "count": 1,
   "pages": [
    "021"
   ],
   "originals": [
-   "ppanony brionelli"
+   "tovagluole"
+  ]
+ },
+ {
+  "name": "oars",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "Remi"
+  ]
+ },
+ {
+  "name": "catalan woollen cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "Pa(n)ni chatalaneschi"
+  ]
+ },
+ {
+  "name": "grey (perpignan?) cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "ppanani bigielli"
   ]
  },
  {
@@ -2130,656 +3338,788 @@
    "021"
   ],
   "originals": [
-   "sapone biancho"
+   "Sapone biancho"
   ]
  },
  {
-  "name": "garbo/coarse wool?",
-  "category": "wool",
+  "name": "buffalo, camel and ox hides",
+  "category": "hide-leather",
   "count": 1,
   "pages": [
    "021"
   ],
   "originals": [
-   "garghonazza"
+   "Chuoi di bufoli / di chamello / e di bue"
   ]
  },
  {
-  "name": "turchino (dark-blue dyed)",
+  "name": "cottons (provenance doubtful)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "Chotoni cieneschi"
+  ]
+ },
+ {
+  "name": "turkish cottons",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "Chotoni turchiessi"
+  ]
+ },
+ {
+  "name": "kermes grain",
   "category": "dye",
   "count": 1,
   "pages": [
    "021"
   ],
   "originals": [
-   "tuerghino"
+   "grane"
   ]
  },
  {
-  "name": "camel hide",
+  "name": "carpets",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "tappeti"
+  ]
+ },
+ {
+  "name": "alexandrian flax",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "lini alessandrini"
+  ]
+ },
+ {
+  "name": "small alum and rock alum",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "Allumi minuti e di roccha"
+  ]
+ },
+ {
+  "name": "ash, i.e. soda for glassmaking",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "cienere cioe soda da bichieri"
+  ]
+ },
+ {
+  "name": "slaves",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "schiave"
+  ]
+ },
+ {
+  "name": "syrian cottons",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "chotoni soriani"
+  ]
+ },
+ {
+  "name": "powder of cyprus (powdered sugar?)",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "polvere di cipi"
+  ]
+ },
+ {
+  "name": "belledi and mecca ginger",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "021"
+  ],
+  "originals": [
+   "giengiovi belledi e michini"
+  ]
+ },
+ {
+  "name": "leather, dressed and raw",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "021"
   ],
   "originals": [
-   "d(i)chamello"
+   "choiame choncio e crudo"
   ]
  },
  {
-  "name": "cotton (moneshi grade)",
+  "name": "ash",
   "category": "other",
   "count": 1,
   "pages": [
    "021"
   ],
   "originals": [
-   "chotony moneshj"
+   "cienere"
   ]
  },
  {
-  "name": "cotton (tuerspessi grade)",
-  "category": "other",
+  "name": "wool, unwashed and washed",
+  "category": "wool",
   "count": 1,
   "pages": [
    "021"
   ],
   "originals": [
-   "chotony tuerspessi"
+   "lana sucida e llavata"
   ]
  },
  {
-  "name": "grenguesi (galangal?)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "grenguesj"
-  ]
- },
- {
-  "name": "precious stones/gems",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "pietre"
-  ]
- },
- {
-  "name": "cassia",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "chassia"
-  ]
- },
- {
-  "name": "camlets/rombellotti",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "021"
-  ],
-  "originals": [
-   "rombellotti"
-  ]
- },
- {
-  "name": "hides of the warehouse",
+  "name": "lambskins(?)",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "022"
   ],
   "originals": [
-   "guoia di fondacho"
+   "Agnioni(?)"
   ]
  },
  {
-  "name": "lead/tin (uncertain)",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "ponte"
-  ]
- },
- {
-  "name": "florentine cloth, undyed",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "pani fiorentini onfolorati"
-  ]
- },
- {
-  "name": "fine cloth, undyed",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "pani belli onfolorati"
-  ]
- },
- {
-  "name": "spun wax",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "ciera filata"
-  ]
- },
- {
-  "name": "local saffron",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "affirono / zafferano nostrale"
-  ]
- },
- {
-  "name": "cumin (uncertain)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "chrome pisone"
-  ]
- },
- {
-  "name": "white ginger",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "chongiamini biancho"
-  ]
- },
- {
-  "name": "cinnamon of alexandria",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "chino alessandrino"
-  ]
- },
- {
-  "name": "cassia (uncertain)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "gasse pinasse"
-  ]
- },
- {
-  "name": "cinnamon, local, sifted",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "chroma nostrale sgarbellata"
-  ]
- },
- {
-  "name": "orpiment (uncertain)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "aterbolo"
-  ]
- },
- {
-  "name": "milanese fustians/raspings (uncertain)",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "ruspany melanesi"
-  ]
- },
- {
-  "name": "galbanum (uncertain)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "gabuzga"
-  ]
- },
- {
-  "name": "tin/copper (uncertain)",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "chonte"
-  ]
- },
- {
-  "name": "iron wire",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "022"
-  ],
-  "originals": [
-   "ilo di fero"
-  ]
- },
- {
-  "name": "otter pelts (uncertain)",
+  "name": "hides of the fondaco",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "022"
   ],
   "originals": [
-   "attory"
+   "Chuoia di fondacho"
   ]
  },
  {
-  "name": "zedoary (uncertain)",
+  "name": "hides of the court",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "chuoia della chorte"
+  ]
+ },
+ {
+  "name": "baskets",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Sporte"
+  ]
+ },
+ {
+  "name": "coloured florentine woollen cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Pan(n)i fiorentini acholorati"
+  ]
+ },
+ {
+  "name": "cloths of sex",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Pan(n)i di sex"
+  ]
+ },
+ {
+  "name": "domestic (tuscan) saffron",
   "category": "spice",
   "count": 1,
   "pages": [
    "022"
   ],
   "originals": [
-   "ctole"
+   "Zafferano nostrale"
   ]
  },
  {
-  "name": "grain (wheat)",
+  "name": "white boccaccini (fine cotton cloth)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Bochaccini bianchi"
+  ]
+ },
+ {
+  "name": "alexandrian (egyptian) flax",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Lino alessandrino"
+  ]
+ },
+ {
+  "name": "chests",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Chasse"
+  ]
+ },
+ {
+  "name": "wine tartar",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Grom(m)a di vino"
+  ]
+ },
+ {
+  "name": "milanese fustians",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Fustani melanesi"
+  ]
+ },
+ {
+  "name": "galls(?)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Ghaluzza"
+  ]
+ },
+ {
+  "name": "fine iron wire",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Filo di ferro sottile"
+  ]
+ },
+ {
+  "name": "used copper",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Rame usato"
+  ]
+ },
+ {
+  "name": "pig bristles",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "022"
+  ],
+  "originals": [
+   "Setole di porcho"
+  ]
+ },
+ {
+  "name": "barley",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "023"
   ],
   "originals": [
-   "grano / digrano"
+   "dellorzo"
   ]
  },
  {
-  "name": "taffeta silk",
+  "name": "bolognese or florentine taffeta",
   "category": "silk",
   "count": 1,
   "pages": [
    "023"
   ],
   "originals": [
-   "taffito (taffeta)"
+   "taffetta bolognese / o di firenze"
   ]
  },
  {
-  "name": "green (dyed cloth)",
-  "category": "cloth",
+  "name": "goods in general",
+  "category": "other",
   "count": 1,
   "pages": [
    "023"
   ],
   "originals": [
-   "verde"
+   "roba"
   ]
  },
  {
-  "name": "vermilion (dyed cloth)",
+  "name": "wool of majorca and minorca",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "024"
+  ],
+  "originals": [
+   "lani di maiolicha e di minoricha"
+  ]
+ },
+ {
+  "name": "guildford whites (undyed woollen cloth)",
   "category": "cloth",
   "count": 1,
   "pages": [
-   "023"
+   "024"
   ],
   "originals": [
-   "vermolj (vermiglio)"
+   "bianchetti di ghuilforte"
   ]
  },
  {
-  "name": "tawny/pale (dyed cloth)",
+  "name": "canvas wrappings",
   "category": "cloth",
   "count": 1,
   "pages": [
-   "023"
+   "024"
   ],
   "originals": [
-   "biado/biabo"
+   "chanavacc[..]e(?)"
   ]
  },
  {
-  "name": "black (dyed cloth)",
+  "name": "barbary and spanish wax",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "024"
+  ],
+  "originals": [
+   "Ciera barberescha e spagnuola"
+  ]
+ },
+ {
+  "name": "millet",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "024"
+  ],
+  "originals": [
+   "miglio"
+  ]
+ },
+ {
+  "name": "florentine woollen cloths of the second quality",
   "category": "cloth",
   "count": 1,
   "pages": [
-   "023"
+   "025"
   ],
   "originals": [
-   "nero"
+   "pan(n)i della sechonda ragione alla piana(?) d(i) firenze"
   ]
  },
  {
-  "name": "wool of valencia",
-  "category": "wool",
+  "name": "earthenware, crockery",
+  "category": "other",
   "count": 1,
   "pages": [
-   "024"
+   "025"
   ],
   "originals": [
-   "lana di Vall(e)nza"
+   "Vagellame"
   ]
  },
  {
-  "name": "pisan wool",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "024"
-  ],
-  "originals": [
-   "lana Pisa[na]"
-  ]
- },
- {
-  "name": "english wool",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "024"
-  ],
-  "originals": [
-   "lana Anghilterra"
-  ]
- },
- {
-  "name": "catalan wool",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "024"
-  ],
-  "originals": [
-   "lana di chatalogna"
-  ]
- },
- {
-  "name": "barbary wool",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "024"
-  ],
-  "originals": [
-   "lana Barbarescha"
-  ]
- },
- {
-  "name": "rams / sheepskins",
-  "category": "hide-leather",
-  "count": 1,
-  "pages": [
-   "024"
-  ],
-  "originals": [
-   "montony [?]"
-  ]
- },
- {
-  "name": "silver / refined (double) silver",
+  "name": "iron in flat bars",
   "category": "metal",
   "count": 1,
   "pages": [
    "025"
   ],
   "originals": [
-   "argento / argentaro / argento douhia"
+   "Ferro in ispiagguole(?)"
   ]
  },
  {
-  "name": "dark green (cloth)",
+  "name": "iron in ploughshares",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "ferro in bomerali(?)"
+  ]
+ },
+ {
+  "name": "coloured cloths of verni(?) (wervik?)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "025"
   ],
   "originals": [
-   "verde schuro"
+   "pan(n)i d(i) verni(?) cholorati"
   ]
  },
  {
-  "name": "dark purple (cloth)",
+  "name": "cloths of pamiers(?)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "025"
   ],
   "originals": [
-   "porpora[gg]io schuri"
+   "Pan(n)i d(i) palmias(?)"
   ]
  },
  {
-  "name": "dark vermilion (cloth)",
+  "name": "mixed cloths of la grassa",
   "category": "cloth",
   "count": 1,
   "pages": [
    "025"
   ],
   "originals": [
-   "vermigli schuri"
+   "Mischi della grassa"
   ]
  },
  {
-  "name": "black (cloth)",
+  "name": "mixed cloths of castelnuovo (castelnaudary?)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "025"
   ],
   "originals": [
-   "nero"
+   "pan(n)i mischi di chastello nuovo"
   ]
  },
  {
-  "name": "aleppo-grade (saffron/dye?)",
+  "name": "carcassonne cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Charchasciona(?)"
+  ]
+ },
+ {
+  "name": "palmelle cloths of montolieu(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Palmelle di monte ulivo"
+  ]
+ },
+ {
+  "name": "sky-blue cloths of la grassa(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Cilestri della grascia(?)"
+  ]
+ },
+ {
+  "name": "toulouse cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Tolosani"
+  ]
+ },
+ {
+  "name": "cloths of ypres(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Pan(n)i d(i) ipri(?)"
+  ]
+ },
+ {
+  "name": "cloths of monreale (montréal?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "pan(n)i di monreale"
+  ]
+ },
+ {
+  "name": "english narrow cloths (straits)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "pan(n)i inghilesi stretti"
+  ]
+ },
+ {
+  "name": "cloths of gignac(?) and san filice",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Pan(n)i d(i) gigniaccho(?) e sa(n) filice"
+  ]
+ },
+ {
+  "name": "london cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "pan(n)i di londra"
+  ]
+ },
+ {
+  "name": "grey cloths of aregnacho(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Bigi d'aregnacho(?)"
+  ]
+ },
+ {
+  "name": "green cloths of monreale (montréal?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Verdi di monreale"
+  ]
+ },
+ {
+  "name": "valencia cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Pan(n)i d(i) valenza"
+  ]
+ },
+ {
+  "name": "mixed cloths of la borda",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Mischi della borda"
+  ]
+ },
+ {
+  "name": "barcelona cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "pan(n)i barzalona"
+  ]
+ },
+ {
+  "name": "mixed cloths of montolieu(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Mischi di monte ulivo"
+  ]
+ },
+ {
+  "name": "majorcan cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "pan(n)i di maiolicha"
+  ]
+ },
+ {
+  "name": "grey cloths of clermont(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Pan(n)i bigi d(i) chiaramo(n)te"
+  ]
+ },
+ {
+  "name": "perpignan cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "pan(n)i p(er)pignani"
+  ]
+ },
+ {
+  "name": "grey cloths of béziers(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "pan(n)i bigi di bisers(?)"
+  ]
+ },
+ {
+  "name": "cloths of nfoio(?) and of la bastia(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "025"
+  ],
+  "originals": [
+   "Pan(n)i d(i) nfoio(?) / e della bastia(?)"
+  ]
+ },
+ {
+  "name": "beledi ginger",
   "category": "spice",
   "count": 1,
   "pages": [
-   "025"
+   "026"
   ],
   "originals": [
-   "alepri"
+   "Giengiovi belledi"
   ]
  },
  {
-  "name": "ferrotti (grade)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "025"
-  ],
-  "originals": [
-   "ferrotti"
-  ]
- },
- {
-  "name": "anaspoli (skeined?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "025"
-  ],
-  "originals": [
-   "anaspoli"
-  ]
- },
- {
-  "name": "carlini (coin)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "025"
-  ],
-  "originals": [
-   "charlini"
-  ]
- },
- {
-  "name": "boiled/refined sugar",
+  "name": "whole nuts (nutmegs?), candied(?)",
   "category": "spice",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "amidori bollati"
+   "Noci salde cho(n)fitte"
   ]
  },
  {
-  "name": "brazilwood (dye)",
-  "category": "dye",
+  "name": "broken nuts (nutmegs?)",
+  "category": "spice",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "verzini"
+   "Noci rotte"
   ]
  },
  {
-  "name": "cotton (asnamo)",
-  "category": "cloth",
+  "name": "thrice-boiled sugar",
+  "category": "foodstuff",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "cotone asnamo"
-  ]
- },
- {
-  "name": "candles",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "candelle"
-  ]
- },
- {
-  "name": "ivory (colombine)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "avorio rgolonbino"
-  ]
- },
- {
-  "name": "ivory (almuri)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "avorio almuri"
-  ]
- },
- {
-  "name": "clean refined alum",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "alume neto rifatto"
-  ]
- },
- {
-  "name": "alum (nitro), not refined",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "alume nitro non rifatto"
-  ]
- },
- {
-  "name": "borgo linens",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "tele aboregio"
-  ]
- },
- {
-  "name": "veils",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "veli passanti"
-  ]
- },
- {
-  "name": "baghdad indigo",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "indacho bonghaddo"
+   "Zucchero di 3 chotte"
   ]
  },
  {
@@ -2790,132 +4130,187 @@
    "026"
   ],
   "originals": [
-   "galinga fine"
+   "Ghalingha fine"
   ]
  },
  {
-  "name": "gum (gromata)",
+  "name": "manna in grains",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "026"
+  ],
+  "originals": [
+   "Manna granata"
+  ]
+ },
+ {
+  "name": "lambri brazilwood",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "026"
+  ],
+  "originals": [
+   "Verzino almeri(?)"
+  ]
+ },
+ {
+  "name": "sulphur in sticks",
   "category": "other",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "comma gromata"
+   "Zolfo in chanoni"
   ]
  },
  {
-  "name": "broken camphor",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "canfora disfatta"
-  ]
- },
- {
-  "name": "boveana (hepatic?)",
+  "name": "borax in lumps",
   "category": "other",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "boveana ipparte"
+   "Borracie in pietre"
   ]
  },
  {
-  "name": "greasy pine-resin",
+  "name": "unrefined saltpetre",
   "category": "other",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "pinea zgrasso"
+   "Sale nitro no(n) rifatto"
   ]
  },
  {
-  "name": "fine cilandino",
-  "category": "spice",
+  "name": "borax in lump and paste",
+  "category": "other",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "cilandino fine"
+   "Pietra e pasta"
   ]
  },
  {
-  "name": "grains of paradise (?)",
-  "category": "spice",
+  "name": "dressed rams' skins",
+  "category": "hide-leather",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "romo paradisa"
+   "Montoni chonci"
   ]
  },
  {
-  "name": "camphor of germa",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "026"
-  ],
-  "originals": [
-   "champora di germa"
-  ]
- },
- {
-  "name": "peacock-purple cloth, finest",
+  "name": "linens and canvases",
   "category": "cloth",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "pagonazo dolpremo"
+   "tele e chanovacci(?)"
   ]
  },
  {
-  "name": "turquoise cloth",
+  "name": "narrow linens of borgo",
   "category": "cloth",
   "count": 1,
   "pages": [
    "026"
   ],
   "originals": [
-   "borse di turchino"
+   "Tele di borgho strette"
   ]
  },
  {
-  "name": "palmella (silk/cloth grade)",
-  "category": "silk",
+  "name": "wide linens of borgo",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "026"
+  ],
+  "originals": [
+   "Tele di borgho larghe"
+  ]
+ },
+ {
+  "name": "cloth/linen of middling quality (unidentified)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "026"
+  ],
+  "originals": [
+   "Verdi(?) passante(?)"
+  ]
+ },
+ {
+  "name": "common-quality cloth/linen",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "026"
+  ],
+  "originals": [
+   "Chomunale"
+  ]
+ },
+ {
+  "name": "canvases of falsigni(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "026"
+  ],
+  "originals": [
+   "Falsigni(?) chanovacci(?)"
+  ]
+ },
+ {
+  "name": "canvases 'of the bridge'",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "026"
+  ],
+  "originals": [
+   "Chanovacci del ponte"
+  ]
+ },
+ {
+  "name": "palmelle (languedoc woollen cloth)",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "027"
   ],
   "originals": [
-   "palmella / almella"
+   "palmelle"
   ]
  },
  {
-  "name": "orsoglio (raw silk grade)",
-  "category": "silk",
+  "name": "pale blue cloths",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "027"
   ],
   "originals": [
-   "ony (orsoglio)"
+   "biavi"
   ]
  },
  {
-  "name": "mixed-colour cloth",
+  "name": "mixed (melange) cloths",
   "category": "cloth",
   "count": 1,
   "pages": [
@@ -2926,454 +4321,553 @@
   ]
  },
  {
-  "name": "azure cloth",
+  "name": "grey cloths",
   "category": "cloth",
   "count": 1,
   "pages": [
    "027"
   ],
   "originals": [
-   "azurry"
+   "Bigi"
   ]
  },
  {
-  "name": "blue cloth",
+  "name": "white cloths",
   "category": "cloth",
   "count": 1,
   "pages": [
    "027"
   ],
   "originals": [
-   "biavo"
+   "Bianchi"
   ]
  },
  {
-  "name": "grey cloth",
-  "category": "cloth",
+  "name": "unidentified (skins?)",
+  "category": "hide-leather",
   "count": 1,
   "pages": [
    "027"
   ],
   "originals": [
-   "biggi"
+   "Avoltoni(?)"
   ]
  },
  {
-  "name": "tunny (large), amalfi/amiens grade [?]",
+  "name": "fine abbey wools",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "Lane di badie fini"
+  ]
+ },
+ {
+  "name": "cotswold wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "Lana di chodisghualdo"
+  ]
+ },
+ {
+  "name": "medium-grade wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "Lana moiana"
+  ]
+ },
+ {
+  "name": "abbey wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "Lana di badia"
+  ]
+ },
+ {
+  "name": "collected wools",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "chogliette"
+  ]
+ },
+ {
+  "name": "whitish (undyed) cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "Pan(n)i bianchetti"
+  ]
+ },
+ {
+  "name": "woollens",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "pannine"
+  ]
+ },
+ {
+  "name": "wines",
   "category": "foodstuff",
   "count": 1,
   "pages": [
-   "027"
+   "028"
   ],
   "originals": [
-   "tonno grosso amigiano[?]"
+   "vini"
   ]
  },
  {
-  "name": "uncertain commodity",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "027"
-  ],
-  "originals": [
-   "x oltora[?]"
-  ]
- },
- {
-  "name": "abada wool",
-  "category": "wool",
+  "name": "small (fine) alum",
+  "category": "dye",
   "count": 1,
   "pages": [
    "028"
   ],
   "originals": [
-   "lana abada"
+   "Alume minuto"
   ]
  },
  {
-  "name": "ghohatte (coarse wool/collettes?)",
-  "category": "wool",
+  "name": "tin (in sheets, in bars, worked)",
+  "category": "metal",
   "count": 1,
   "pages": [
    "028"
   ],
   "originals": [
-   "ghohatte[?]"
+   "Stagnio"
   ]
  },
  {
-  "name": "coloured cloths",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "028"
-  ],
-  "originals": [
-   "panni cholorati"
-  ]
- },
- {
-  "name": "skins/hides",
+  "name": "english skins",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "028"
   ],
   "originals": [
-   "pelli"
+   "Pelli dinghilterra"
   ]
  },
  {
-  "name": "obba (cloth/skin grade?)",
+  "name": "slunk lambskins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "Avortoni(?)"
+  ]
+ },
+ {
+  "name": "flemish lambskins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "028"
+  ],
+  "originals": [
+   "Agnielline di fiandra"
+  ]
+ },
+ {
+  "name": "unidentified (wool or skins; 'lancaster wools'?)",
   "category": "other",
   "count": 1,
   "pages": [
    "028"
   ],
   "originals": [
-   "obba[?]"
+   "chastellane(?)"
   ]
  },
  {
-  "name": "tagnio (cloth grade?)",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "028"
-  ],
-  "originals": [
-   "tagnio[?]"
-  ]
- },
- {
-  "name": "scarlet cloths",
+  "name": "narrow cloths (english straits?)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "scharlattini"
+   "stretti"
   ]
  },
  {
-  "name": "blue cloths",
+  "name": "grey cloths used as wrappers",
   "category": "cloth",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "azzurri"
+   "berrettini"
   ]
  },
  {
-  "name": "turquoise cloths",
+  "name": "white cotswold cloths ('dozens')",
   "category": "cloth",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "turchini"
+   "Pan(n)i d(i) chotisghualdo(?) bianchi"
   ]
  },
  {
-  "name": "violet cloths",
+  "name": "long knitted caps",
   "category": "cloth",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "violati"
+   "Berrette lunghe ad agho"
   ]
  },
  {
-  "name": "purple cloths",
+  "name": "caps worn under the hood",
   "category": "cloth",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "paonazzi"
+   "Berrette sotto il chappuccio"
   ]
  },
  {
-  "name": "coarse green cloths",
+  "name": "priests' caps",
   "category": "cloth",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "verdi grossi"
+   "Berrette da preti"
   ]
  },
  {
-  "name": "pale-blue cloths",
-  "category": "cloth",
+  "name": "gloves",
+  "category": "hide-leather",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "[s]biadati"
+   "Ghuanti"
   ]
  },
  {
-  "name": "kermes (scarlet dye)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "029"
-  ],
-  "originals": [
-   "grana"
-  ]
- },
- {
-  "name": "caps / bonnets",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "029"
-  ],
-  "originals": [
-   "berette / barini"
-  ]
- },
- {
-  "name": "brass thread / wire",
+  "name": "pewter salt-cellars",
   "category": "metal",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "filo d'ottone"
+   "Saliere di stagnio"
   ]
  },
  {
-  "name": "brass cords",
+  "name": "brass barbers' basins",
   "category": "metal",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "corde d'ottone"
+   "Bacini da barbieri dottone"
   ]
  },
  {
-  "name": "iron thread / wire",
+  "name": "brass hand-basins",
   "category": "metal",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "filo d[i] ferro"
+   "Bacini da mano dottone"
   ]
  },
  {
-  "name": "black ambergris",
-  "category": "spice",
+  "name": "london basins",
+  "category": "metal",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "a(m)bra nery"
+   "Bacini di londra"
   ]
  },
  {
-  "name": "carob",
-  "category": "foodstuff",
+  "name": "ewers",
+  "category": "metal",
   "count": 1,
   "pages": [
    "029"
   ],
   "originals": [
-   "carobo[?]"
+   "Mescirobe"
   ]
  },
  {
-  "name": "english woolen cloth",
+  "name": "brass candlesticks",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Chandellieri d'ottone"
+  ]
+ },
+ {
+  "name": "brass pins",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Spilletti gialli"
+  ]
+ },
+ {
+  "name": "brass wire",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Filo dottone"
+  ]
+ },
+ {
+  "name": "brass strips",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Bande d'ottone"
+  ]
+ },
+ {
+  "name": "crossbow string",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Filo da balestro"
+  ]
+ },
+ {
+  "name": "crossbow windlasses",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Arghanelli(?) da tirare balestro"
+  ]
+ },
+ {
+  "name": "swan(?) quills",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Pen(n)e di cieciero(?)"
+  ]
+ },
+ {
+  "name": "spectacles of buffalo horn, with cases",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Ochiali"
+  ]
+ },
+ {
+  "name": "plate mirrors",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Spechi in piastre"
+  ]
+ },
+ {
+  "name": "tinned iron plates (tinplate)",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "piastre di ferro stagniato"
+  ]
+ },
+ {
+  "name": "lute strings",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Chorde da liuti"
+  ]
+ },
+ {
+  "name": "beaver hats",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Chapelli di bevero"
+  ]
+ },
+ {
+  "name": "leather purses",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "borse di chuoio"
+  ]
+ },
+ {
+  "name": "iron wire",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Filo di ferro"
+  ]
+ },
+ {
+  "name": "amber (black, yellow, white)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "029"
+  ],
+  "originals": [
+   "Anbre(?)"
+  ]
+ },
+ {
+  "name": "florentine cloths of english wool",
   "category": "cloth",
   "count": 1,
   "pages": [
    "030"
   ],
   "originals": [
-   "Panni d'lana d'Inghilterra"
+   "pan(n)i di lana dinghilterra"
   ]
  },
  {
-  "name": "coloured/dyed wools",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "tintilani d'lana"
-  ]
- },
- {
-  "name": "worsteds (stametti)",
+  "name": "tintilani cloths of san matteo wool",
   "category": "cloth",
   "count": 1,
   "pages": [
    "030"
   ],
   "originals": [
-   "Stametti"
+   "tintilani di lana di sa(n) matteo"
   ]
  },
  {
-  "name": "crimson (kermes dye/colour)",
+  "name": "stametti (worsted-warp cloths) of san matteo wool",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "030"
+  ],
+  "originals": [
+   "Stametti di sa(n) matteo"
+  ]
+ },
+ {
+  "name": "brazilwood",
   "category": "dye",
   "count": 1,
   "pages": [
    "030"
   ],
   "originals": [
-   "cremisi"
+   "verzino"
   ]
  },
  {
-  "name": "azure-dyed cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "azurro"
-  ]
- },
- {
-  "name": "sky-blue cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "cilestro"
-  ]
- },
- {
-  "name": "turquoise/blue cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "turchino"
-  ]
- },
- {
-  "name": "peacock-purple cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "paghonazzo"
-  ]
- },
- {
-  "name": "tawny cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "tane"
-  ]
- },
- {
-  "name": "saffron-coloured cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "sharofanato"
-  ]
- },
- {
-  "name": "ebradato (cloth grade)",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "ebradato"
-  ]
- },
- {
-  "name": "ghupo (cloth grade)",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "ghupo"
-  ]
- },
- {
-  "name": "biada (blue-grey)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "biada"
-  ]
- },
- {
-  "name": "zetani (heavy silk/satin)",
+  "name": "silk stuffs",
   "category": "silk",
   "count": 1,
   "pages": [
    "030"
   ],
   "originals": [
-   "zetanj"
+   "drapperie"
   ]
  },
  {
-  "name": "velvet / velveted silk",
+  "name": "velvet",
   "category": "silk",
   "count": 1,
   "pages": [
    "030"
   ],
   "originals": [
-   "avelutato"
-  ]
- },
- {
-  "name": "brocaded with gold",
-  "category": "silk",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "bronchato d'oro"
+   "Velutato / vellutato"
   ]
  },
  {
@@ -3384,110 +4878,121 @@
    "030"
   ],
   "originals": [
-   "damaschino"
+   "domaschino"
   ]
  },
  {
-  "name": "damask dyed in grain (scarlet)",
+  "name": "embroidered silks",
   "category": "silk",
   "count": 1,
   "pages": [
    "030"
   ],
   "originals": [
-   "damaschino d'grana"
+   "richamati"
   ]
  },
  {
-  "name": "taffeta dyed in grain (scarlet)",
+  "name": "imperiali (silk cloth)",
   "category": "silk",
   "count": 1,
   "pages": [
    "030"
   ],
   "originals": [
-   "taffetta d'grana"
+   "Inperiali"
   ]
  },
  {
-  "name": "tena cloth of rubomah",
-  "category": "cloth",
+  "name": "gold thread in brocade",
+  "category": "metal",
   "count": 1,
   "pages": [
    "030"
   ],
   "originals": [
-   "tena d'rubomah"
+   "oro (doro, q(u)antoro)"
   ]
  },
  {
-  "name": "zperrah (textile, uncertain)",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "zperrah"
-  ]
- },
- {
-  "name": "grain/kermes scarlet dye",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "030"
-  ],
-  "originals": [
-   "grana"
-  ]
- },
- {
-  "name": "starch",
-  "category": "other",
+  "name": "savuolo(?) ginger",
+  "category": "spice",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "amido"
+   "giengiovo(?) savuolo(?)"
   ]
  },
  {
-  "name": "matured lac",
+  "name": "coarse cinnamon",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "cha|nella grossa"
+  ]
+ },
+ {
+  "name": "ripe lac",
   "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "lacha mattura"
+   "laccha matura"
   ]
  },
  {
-  "name": "lac",
+  "name": "unripe lac",
   "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "lacha biruda"
+   "laccha acierba"
   ]
  },
  {
-  "name": "refined sugar of two/three boilings",
+  "name": "sicilian sugar of two boilings",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "zucchero amalicha d(i) due/tre cotte"
+   "zucchero di due chotte ciciliano"
   ]
  },
  {
-  "name": "columbine brazilwood (dye)",
+  "name": "málaga sugar of two boilings",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "zucchiro(?) di malicha di due chotte"
+  ]
+ },
+ {
+  "name": "málaga sugar of three boilings",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "zucchero di malicha di tre chotte"
+  ]
+ },
+ {
+  "name": "brazilwood of quilon",
   "category": "dye",
   "count": 1,
   "pages": [
@@ -3498,7 +5003,7 @@
   ]
  },
  {
-  "name": "brazilwood of almería",
+  "name": "brazilwood ameri (lamuri)",
   "category": "dye",
   "count": 1,
   "pages": [
@@ -3509,14 +5014,14 @@
   ]
  },
  {
-  "name": "tortosa incense/frankincense",
+  "name": "incense, toresino(?) grade",
   "category": "spice",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "Incenso tortosino"
+   "incienso toresino(?)"
   ]
  },
  {
@@ -3527,12 +5032,12 @@
    "031"
   ],
   "originals": [
-   "Incenso alessandrino"
+   "incienso alessandrino"
   ]
  },
  {
   "name": "red alum",
-  "category": "other",
+  "category": "dye",
   "count": 1,
   "pages": [
    "031"
@@ -3542,74 +5047,96 @@
   ]
  },
  {
-  "name": "alum (apurino)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "031"
-  ],
-  "originals": [
-   "alume apurino"
-  ]
- },
- {
-  "name": "gallnut of rome",
+  "name": "feather alum",
   "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "ghalla d(i) romana"
+   "alume di piuma"
   ]
  },
  {
-  "name": "gallnut of slavonia",
+  "name": "galls of romania",
   "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "ghalla d(i) schiavonia"
+   "ghalla di romania"
   ]
  },
  {
-  "name": "dobbia gum, coarse / common",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "031"
-  ],
-  "originals": [
-   "dobbia grossa / chomune"
-  ]
- },
- {
-  "name": "woad of 6/8/10 pani (grades)",
+  "name": "galls of slavonia",
   "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "ghuado che 6/8/10 pani"
+   "ghalla di schiavonia"
+  ]
+ },
+ {
+  "name": "madder, grappe grade",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "robbia groppa"
+  ]
+ },
+ {
+  "name": "common madder",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "robbia chomune"
+  ]
+ },
+ {
+  "name": "madder of enbata(?)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "robbia di enbata(?)"
+  ]
+ },
+ {
+  "name": "woad of 6, 8, 10 cloths",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "ghuado di 6 / 8 / 10 pan(n)i"
   ]
  },
  {
   "name": "barbary cotton",
-  "category": "cloth",
+  "category": "other",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "chotone barbaresco"
+   "chotone barbarescho"
   ]
  },
  {
-  "name": "alexandrine cotton",
-  "category": "cloth",
+  "name": "alexandrian cotton",
+  "category": "other",
   "count": 1,
   "pages": [
    "031"
@@ -3619,14 +5146,25 @@
   ]
  },
  {
-  "name": "cotton of malta",
-  "category": "cloth",
+  "name": "maltese cotton",
+  "category": "other",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "chotone d(i) malta"
+   "chotone di malta"
+  ]
+ },
+ {
+  "name": "sciamo(?) cotton",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "chotone sciamo(?)"
   ]
  },
  {
@@ -3637,122 +5175,452 @@
    "031"
   ],
   "originals": [
-   "cera barbaresca"
+   "ciera barbarescha"
   ]
  },
  {
-  "name": "arsenic(?)",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "031"
-  ],
-  "originals": [
-   "arse nigo"
-  ]
- },
- {
-  "name": "orpiment, coarse / green / adulterated",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "031"
-  ],
-  "originals": [
-   "oripimento grosso / verso / ag(i)unto"
-  ]
- },
- {
-  "name": "refined saltpetre",
+  "name": "local wax",
   "category": "other",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "salnitro rifatto"
+   "ciera della terra"
   ]
  },
  {
-  "name": "kermes grain (dye)",
+  "name": "copper of […]ndo",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "rame della [...]ndo"
+  ]
+ },
+ {
+  "name": "copper of romania",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "rame di romania"
+  ]
+ },
+ {
+  "name": "copper in sheets",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "rame in tavole"
+  ]
+ },
+ {
+  "name": "barbers' basins",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "bacini da barbieri"
+  ]
+ },
+ {
+  "name": "local almonds",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "mandorle della terra"
+  ]
+ },
+ {
+  "name": "anise",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "anici"
+  ]
+ },
+ {
+  "name": "indigo sacchaf(?)",
   "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "vermini di grana"
+   "indacho sacchaf(?)"
   ]
  },
  {
-  "name": "thread (enamel-cut / red / 'porto')",
+  "name": "indigo of the gulf",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "indacho di gholfo"
+  ]
+ },
+ {
+  "name": "tin in strips",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "stagnio in lame"
+  ]
+ },
+ {
+  "name": "coarse orpiment",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "orpimento grosso"
+  ]
+ },
+ {
+  "name": "fine orpiment",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "orpimento minuto"
+  ]
+ },
+ {
+  "name": "candy sugar of damascus",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "zuccheri chandi da domascho"
+  ]
+ },
+ {
+  "name": "celtic spikenard",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "spigha cielticha"
+  ]
+ },
+ {
+  "name": "varnish in grains (sandarac)",
   "category": "other",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "filo di smalto secto / filo rosso / filo ditto porto"
+   "vernicie in grana"
   ]
  },
  {
-  "name": "dragon's-blood",
+  "name": "twisted thread of spinal(?)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "filo di spinal(?) torto"
+  ]
+ },
+ {
+  "name": "thread called storto",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "filo detto storto"
+  ]
+ },
+ {
+  "name": "raw thread",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "filo crudo"
+  ]
+ },
+ {
+  "name": "pisan copperas",
   "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "sangue d(i) draco"
+   "Choperoso pisano"
   ]
  },
  {
-  "name": "aloes (varieties)",
-  "category": "spice",
+  "name": "pork lard",
+  "category": "foodstuff",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "aloe sanghuvy / aloe patriso"
+   "sugnia di porcho"
   ]
  },
  {
-  "name": "refined camphor",
-  "category": "spice",
+  "name": "armenian bole",
+  "category": "other",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "ghenfara rifatta"
+   "bolio armenicho"
   ]
  },
  {
-  "name": "sublimated silver (mercuric)",
+  "name": "ferretto (calcined copper)",
   "category": "metal",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "ariento solimato"
+   "fferretto"
   ]
  },
  {
-  "name": "red / white sandalwood",
+  "name": "copper basins",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "chonche di rame"
+  ]
+ },
+ {
+  "name": "tinned iron",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "fferro stagniato"
+  ]
+ },
+ {
+  "name": "clove stalks",
   "category": "spice",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "sandali rossi / bianchi"
+   "fusti di gharofani"
   ]
  },
  {
-  "name": "live sulphur / quicksilver(?)",
-  "category": "metal",
+  "name": "green ginger",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "Gengiovo verde(?)"
+  ]
+ },
+ {
+  "name": "borax in stone",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "borracie in pietra"
+  ]
+ },
+ {
+  "name": "borax in paste",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "borracie in pasta"
+  ]
+ },
+ {
+  "name": "aloes sechurri(?)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "aloe sechurri(?)"
+  ]
+ },
+ {
+  "name": "hepatic aloes",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "aloe paticho"
+  ]
+ },
+ {
+  "name": "domestic cubebs",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "chubebe dimestiche"
+  ]
+ },
+ {
+  "name": "wild cubebs",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "chubebe salvatiche"
+  ]
+ },
+ {
+  "name": "pearls for grinding",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "perle da pestare"
+  ]
+ },
+ {
+  "name": "sublimate",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "ariento so|limato"
+  ]
+ },
+ {
+  "name": "cantharides(?)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "chanterella(?)"
+  ]
+ },
+ {
+  "name": "mummy",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "mumia"
+  ]
+ },
+ {
+  "name": "red sandalwood",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "sandoli rossi"
+  ]
+ },
+ {
+  "name": "white sandalwood",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "sandoli bianchi"
+  ]
+ },
+ {
+  "name": "pistachios",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "ffestuchi"
+  ]
+ },
+ {
+  "name": "cowrie shells(?)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "porciellette(?)"
+  ]
+ },
+ {
+  "name": "native sulphur",
+  "category": "other",
   "count": 1,
   "pages": [
    "031"
@@ -3762,7 +5630,7 @@
   ]
  },
  {
-  "name": "rose-water",
+  "name": "rosewater",
   "category": "other",
   "count": 1,
   "pages": [
@@ -3773,69 +5641,102 @@
   ]
  },
  {
-  "name": "garden / merchant's saffron",
+  "name": "saffron of horta",
   "category": "spice",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "zafferano d'orta / mercadante"
+   "zafferano dorta"
   ]
  },
  {
-  "name": "mandrake bark",
+  "name": "saffron, ballaghieri grade",
   "category": "spice",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "schorza d'mandragola"
+   "ballaghieri"
   ]
  },
  {
-  "name": "storax calamita",
+  "name": "merchant-grade saffron",
   "category": "spice",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "storace chalmistrata"
+   "zafferano merchaderi(?)"
   ]
  },
  {
-  "name": "capers(?)",
-  "category": "foodstuff",
+  "name": "lapis lazuli",
+  "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "loppi cavavy"
+   "lapi lazari"
   ]
  },
  {
-  "name": "balsam oil(?)",
+  "name": "fine azure",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "azurro fine"
+  ]
+ },
+ {
+  "name": "carpobalsam",
   "category": "spice",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "oro balsimo"
+   "charpo balsimo"
   ]
  },
  {
-  "name": "aloeswood",
+  "name": "xylobalsam",
   "category": "spice",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "legno aloe"
+   "siro(?) balsimo"
+  ]
+ },
+ {
+  "name": "orris root",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "ghiaggiuolo"
+  ]
+ },
+ {
+  "name": "ivory combs",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "pettini davorio"
   ]
  },
  {
@@ -3846,51 +5747,172 @@
    "031"
   ],
   "originals": [
-   "taffetà a bologna"
+   "taffetta di bolognia"
   ]
  },
  {
-  "name": "silk of la torera / almería",
+  "name": "local silk",
   "category": "silk",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "seta della torera / d'almeria"
+   "seta della terra"
+  ]
+ },
+ {
+  "name": "silk of almería",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "seta dalmeria"
   ]
  },
  {
   "name": "pisan twisted thread",
-  "category": "silk",
+  "category": "other",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "filo torto pisamo"
+   "filo torto pisano"
   ]
  },
  {
-  "name": "spun cotton of barcelona, dyed",
-  "category": "cloth",
+  "name": "pearls, 300 to the saggio",
+  "category": "other",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "chotone filato d'barzalona tinto"
+   "perle di 300 a saggo"
   ]
  },
  {
-  "name": "spun gold of genoa / germany / bologna / lucca",
+  "name": "dyed cotton yarn of barcelona",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "chotone filato di barzalona tinto"
+  ]
+ },
+ {
+  "name": "dyed tuscan (cotton yarn)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "toschano tinto"
+  ]
+ },
+ {
+  "name": "sicilian cotton yarn",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "chotone filato ciciliano(?)"
+  ]
+ },
+ {
+  "name": "vermilion",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "vermiglione"
+  ]
+ },
+ {
+  "name": "genoese gold thread",
   "category": "metal",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "oro filato di genova / d'alemagna / d'bologna / di lucha"
+   "Oro filato di genova"
+  ]
+ },
+ {
+  "name": "venetian gold thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "oro filato di vinegia"
+  ]
+ },
+ {
+  "name": "sublimate(?) / silver(?)",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "ariento silimato"
+  ]
+ },
+ {
+  "name": "cologne gold thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "oro di cho|lognia"
+  ]
+ },
+ {
+  "name": "bruges gold thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "oro di bruggia"
+  ]
+ },
+ {
+  "name": "bologna gold thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "oro di bolognia"
+  ]
+ },
+ {
+  "name": "lucca gold thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "oro di luccha"
   ]
  },
  {
@@ -3905,139 +5927,392 @@
   ]
  },
  {
-  "name": "barbary kermes-grain / powder of the said grana",
+  "name": "cotton yarn for veils (fine, common, coarser)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "chotone filato de veli(?)"
+  ]
+ },
+ {
+  "name": "local kermes",
   "category": "dye",
   "count": 1,
   "pages": [
    "031"
   ],
   "originals": [
-   "grana barbaresca / polvere detta grana"
+   "Grana della terra"
   ]
  },
  {
-  "name": "iron / iron sheet",
+  "name": "kermes powder",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "polvere di detta grana"
+  ]
+ },
+ {
+  "name": "barbary kermes",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "grana barbarescha"
+  ]
+ },
+ {
+  "name": "majolica (lustreware) pottery",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "031"
+  ],
+  "originals": [
+   "opera di terra di maiolicha"
+  ]
+ },
+ {
+  "name": "sheet iron",
   "category": "metal",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "ferro / fero / foglie d’ferro"
+   "foglie di ferro"
   ]
  },
  {
-  "name": "red tartar (cream of tartar)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "032"
-  ],
-  "originals": [
-   "taritaro rosso"
-  ]
- },
- {
-  "name": "soft soap / hard soap",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "032"
-  ],
-  "originals": [
-   "sapone molle / saponi duri"
-  ]
- },
- {
-  "name": "sinopia (red ochre)",
+  "name": "coarse tartar (argol)",
   "category": "dye",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "sinopia"
+   "tartaro grosso"
   ]
  },
  {
-  "name": "tallow",
+  "name": "naval pitch",
   "category": "other",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "sebo"
+   "pecie(?) navale"
   ]
  },
  {
-  "name": "soda (alkali)",
+  "name": "raisins(?) palop",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "panze palop"
+  ]
+ },
+ {
+  "name": "soft soap",
   "category": "other",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "soda"
+   "sapone molle"
   ]
  },
  {
-  "name": "sheepskins (boldroni)",
-  "category": "hide-leather",
+  "name": "greasy wool",
+  "category": "wool",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "boldroni"
+   "lane sucide"
   ]
  },
  {
-  "name": "cordovan leathers",
-  "category": "hide-leather",
+  "name": "pulled wool, middling",
+  "category": "wool",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "chordovany / chorpelli"
+   "lane pelate mezzane"
   ]
  },
  {
-  "name": "parchment",
-  "category": "hide-leather",
+  "name": "armour iron",
+  "category": "metal",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "pergamene"
+   "fferro da chorazza"
   ]
  },
  {
-  "name": "fish-glue",
+  "name": "flax of the horta",
   "category": "other",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "cholla d’pesci"
+   "lino dellorta"
   ]
  },
  {
-  "name": "white/black fustians",
-  "category": "cloth",
+  "name": "sicilian flax",
+  "category": "other",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "fustani bianchi / fustani neri"
+   "lino di cicilia"
   ]
  },
  {
-  "name": "terzanelli (silk cloth)",
+  "name": "lambs' wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "lana dagnielli"
+  ]
+ },
+ {
+  "name": "long pulled wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "lana pelata lungha"
+  ]
+ },
+ {
+  "name": "fuller's earth",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "terra di purgho"
+  ]
+ },
+ {
+  "name": "safflower",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "asflore"
+  ]
+ },
+ {
+  "name": "lees alum (potash)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "allume di feccia"
+  ]
+ },
+ {
+  "name": "goat tallow",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "sevo di beccho"
+  ]
+ },
+ {
+  "name": "soap soda",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "soda da sapone"
+  ]
+ },
+ {
+  "name": "glassmakers' soda",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "soda da bicchieri"
+  ]
+ },
+ {
+  "name": "sinopia red earth",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "Sinopia"
+  ]
+ },
+ {
+  "name": "shorn sheepskins with half wool",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "Tosini di mezza lana"
+  ]
+ },
+ {
+  "name": "unborn lambskins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "Agnielli no(n) nati"
+  ]
+ },
+ {
+  "name": "kidskins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "chavretti"
+  ]
+ },
+ {
+  "name": "parchments",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "perghamene"
+  ]
+ },
+ {
+  "name": "tawed leather",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "allude"
+  ]
+ },
+ {
+  "name": "goatskins with hair",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "pelli di beccho chon pelo"
+  ]
+ },
+ {
+  "name": "hats",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "chapelli"
+  ]
+ },
+ {
+  "name": "gilded kidskins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "chavretti orpellati"
+  ]
+ },
+ {
+  "name": "isinglass",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "cholla di pesci"
+  ]
+ },
+ {
+  "name": "dagger blades",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "fferri di pugnali"
+  ]
+ },
+ {
+  "name": "gilded spurs",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "sproni dorati"
+  ]
+ },
+ {
+  "name": "terzanelli (light mixed silk)",
   "category": "silk",
   "count": 1,
   "pages": [
@@ -4048,36 +6323,36 @@
   ]
  },
  {
-  "name": "satins of spain",
-  "category": "silk",
-  "count": 1,
-  "pages": [
-   "032"
-  ],
-  "originals": [
-   "zetani d’spagna"
-  ]
- },
- {
-  "name": "damascene cottons",
+  "name": "damascene cotonine",
   "category": "cloth",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "chotonine domaschine"
+   "chotonine damaschine"
   ]
  },
  {
-  "name": "veils / fine vair (squirrel fur)",
-  "category": "other",
+  "name": "veils",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "vali / vaj fini"
+   "veli"
+  ]
+ },
+ {
+  "name": "martens",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "Martore"
   ]
  },
  {
@@ -4092,7 +6367,7 @@
   ]
  },
  {
-  "name": "martens",
+  "name": "beech martens",
   "category": "hide-leather",
   "count": 1,
   "pages": [
@@ -4103,7 +6378,95 @@
   ]
  },
  {
-  "name": "wild cats (fur)",
+  "name": "polecats(?)",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "pittoies(?)"
+  ]
+ },
+ {
+  "name": "otters",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "ludrie(?)"
+  ]
+ },
+ {
+  "name": "fine vair",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "vai fini"
+  ]
+ },
+ {
+  "name": "fur linings",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "panne"
+  ]
+ },
+ {
+  "name": "squirrels",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "scheruoli"
+  ]
+ },
+ {
+  "name": "rabbit skins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "chonigli"
+  ]
+ },
+ {
+  "name": "lettice fur",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "Latizi(?)"
+  ]
+ },
+ {
+  "name": "genets",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "Gennetti(?)"
+  ]
+ },
+ {
+  "name": "wildcats",
   "category": "hide-leather",
   "count": 1,
   "pages": [
@@ -4114,91 +6477,113 @@
   ]
  },
  {
-  "name": "rabbits (fur)",
-  "category": "hide-leather",
-  "count": 1,
-  "pages": [
-   "032"
-  ],
-  "originals": [
-   "chongli"
-  ]
- },
- {
-  "name": "linen cloths / linens",
+  "name": "bordati (striped cloth)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "panni lini / tele"
+   "bordati"
   ]
  },
  {
-  "name": "greens (dyed cloth/dye)",
-  "category": "dye",
+  "name": "konstanz linens",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "verde chomune / verde di loreosa"
+   "chostanze"
   ]
  },
  {
-  "name": "pens/quills",
+  "name": "vianese linen",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "vianese"
+  ]
+ },
+ {
+  "name": "verdu linen",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "verdu"
+  ]
+ },
+ {
+  "name": "ostrich feathers",
   "category": "other",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "penne d’stenzolo"
+   "Penne di struzzolo(?)"
   ]
  },
  {
-  "name": "crossbow-stocks",
+  "name": "crossbow staves",
   "category": "other",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "fusti d’balestro"
+   "fusti di balestro"
   ]
  },
  {
-  "name": "ox-hides",
-  "category": "hide-leather",
-  "count": 1,
-  "pages": [
-   "032"
-  ],
-  "originals": [
-   "chuoia d’buo"
-  ]
- },
- {
-  "name": "planks of venice",
+  "name": "crossbow stocks",
   "category": "other",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "tavole d’vinegia"
+   "tenieri di balestro"
   ]
  },
  {
-  "name": "fir-wood lance-staves",
+  "name": "galley oars",
   "category": "other",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "aste d’lanna d’abete"
+   "Remi di ghalea"
+  ]
+ },
+ {
+  "name": "planks",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "tavole"
+  ]
+ },
+ {
+  "name": "fir lance shafts",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "aste di lancia dabete"
   ]
  },
  {
@@ -4213,399 +6598,311 @@
   ]
  },
  {
-  "name": "yellow saffron[?]",
-  "category": "spice",
+  "name": "sword blades",
+  "category": "metal",
   "count": 1,
   "pages": [
    "032"
   ],
   "originals": [
-   "zalty crochrum"
+   "ffoglie di spade"
   ]
  },
  {
-  "name": "spun/drawn gold thread",
+  "name": "pisan chests",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "chasse pisanesche"
+  ]
+ },
+ {
+  "name": "baselards",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "Basolardi"
+  ]
+ },
+ {
+  "name": "long daggers",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "pugnali lunghi"
+  ]
+ },
+ {
+  "name": "card wire",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "032"
+  ],
+  "originals": [
+   "ffilo da chardi"
+  ]
+ },
+ {
+  "name": "spun gold (gold thread) of cologne",
   "category": "metal",
   "count": 1,
   "pages": [
    "033"
   ],
   "originals": [
-   "Oro filato"
+   "Oro filato di cholognia"
   ]
  },
  {
-  "name": "florins (gold coin)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "033"
-  ],
-  "originals": [
-   "fiorini"
-  ]
- },
- {
-  "name": "ducats (gold coin)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "033"
-  ],
-  "originals": [
-   "duchati"
-  ]
- },
- {
-  "name": "nobles (gold coin)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "033"
-  ],
-  "originals": [
-   "Nobili"
-  ]
- },
- {
-  "name": "reals (coin)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "033"
-  ],
-  "originals": [
-   "reali"
-  ]
- },
- {
-  "name": "doblas (gold coin)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "033"
-  ],
-  "originals": [
-   "dobre"
-  ]
- },
- {
-  "name": "picked/selected pepper",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "pepe aguinte"
-  ]
- },
- {
-  "name": "ginger of all sorts",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "gengiovo e tutte sorti"
-  ]
- },
- {
-  "name": "fine ginger",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "gengiovo fini"
-  ]
- },
- {
-  "name": "green ginger",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "gengiovo verde"
-  ]
- },
- {
-  "name": "mezzina ginger",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "gomenzina[?]"
-  ]
- },
- {
-  "name": "lacca/lac",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "lacha"
-  ]
- },
- {
-  "name": "brazilwood",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "verzino"
-  ]
- },
- {
-  "name": "benzoin",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "borsamini/borsano"
-  ]
- },
- {
-  "name": "aloe",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "aloe"
-  ]
- },
- {
-  "name": "galangal",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "ghalingha"
-  ]
- },
- {
-  "name": "ivory tusks (?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "denti barnoro[?]"
-  ]
- },
- {
-  "name": "pearl",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "035"
-  ],
-  "originals": [
-   "perla"
-  ]
- },
- {
-  "name": "copper (?)",
+  "name": "gold (thread) of bruges",
   "category": "metal",
   "count": 1,
   "pages": [
-   "035"
+   "033"
   ],
   "originals": [
-   "rame[?]"
+   "Oro di bruggia"
   ]
  },
  {
-  "name": "grain (by the staio)",
-  "category": "foodstuff",
+  "name": "cotton thread dyed in indigo",
+  "category": "other",
   "count": 1,
   "pages": [
-   "036"
+   "033"
   ],
   "originals": [
-   "biada/grano (staio)[?]"
+   "Filo di chotone tinto in nindacho(?)"
   ]
  },
  {
-  "name": "genovini (genoese coin)",
+  "name": "fine cotton thread for veils",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "033"
+  ],
+  "originals": [
+   "Filo di chotone da veli"
+  ]
+ },
+ {
+  "name": "silver (bullion, sold by fineness)",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "ariento"
+  ]
+ },
+ {
+  "name": "wrought silver, goldsmiths' plate",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Lavorasi p(er) orafi"
+  ]
+ },
+ {
+  "name": "florentine silver grossi (as bullion of known fineness)",
   "category": "coin",
   "count": 1,
   "pages": [
-   "036"
+   "034"
   ],
   "originals": [
-   "genovini[?]"
+   "Grossi d(i) firenze"
   ]
  },
  {
-  "name": "bronzetti (cloth grade)",
+  "name": "old silver grossi of pisa and siena",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Grossi d(i) pisa e d(i) siena vecchi"
+  ]
+ },
+ {
+  "name": "silver grossi of genoa",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Grossi d(i) gienova"
+  ]
+ },
+ {
+  "name": "papal silver grossi",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Grossi d(i) papa"
+  ]
+ },
+ {
+  "name": "silver gros of provence (old and new)",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Grossi di provenza"
+  ]
+ },
+ {
+  "name": "venetian grossi and soldini",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Grossi d(i) vinegia e soldini"
+  ]
+ },
+ {
+  "name": "bolognini of bologna, ferrara and the pope",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Bolognini"
+  ]
+ },
+ {
+  "name": "agontani of ancona and urbino",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Aghontani"
+  ]
+ },
+ {
+  "name": "silver reals of barcelona (croats) and castile",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Reali"
+  ]
+ },
+ {
+  "name": "silver carlini of naples (old and new) and of sicily",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "034"
+  ],
+  "originals": [
+   "Charlini"
+  ]
+ },
+ {
+  "name": "ginger (of all sorts)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Giengiovi / Giengiovo / Zengiovo(?) (di tutte sorti)"
+  ]
+ },
+ {
+  "name": "green (preserved) ginger",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Giengiovi(?) verdi / Giengio verde / Giengiovo verde"
+  ]
+ },
+ {
+  "name": "nuts, probably nutmegs",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Noci / Noce"
+  ]
+ },
+ {
+  "name": "brazil-wood",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Verzini / Verzino"
+  ]
+ },
+ {
+  "name": "resin (or borax)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Ragia(?)"
+  ]
+ },
+ {
+  "name": "bocasin cloth",
   "category": "cloth",
   "count": 1,
   "pages": [
-   "037"
+   "035"
   ],
   "originals": [
-   "bron<g>etti"
+   "Bocchaccini(?)"
   ]
  },
  {
-  "name": "gold thread",
-  "category": "metal",
+  "name": "ducats (coin returned)",
+  "category": "coin",
   "count": 1,
   "pages": [
-   "037"
+   "035"
   ],
   "originals": [
-   "oro filato"
-  ]
- },
- {
-  "name": "leather (taverano)",
-  "category": "hide-leather",
-  "count": 1,
-  "pages": [
-   "037"
-  ],
-  "originals": [
-   "furro deltaverano"
-  ]
- },
- {
-  "name": "thread",
-  "category": "silk",
-  "count": 1,
-  "pages": [
-   "037"
-  ],
-  "originals": [
-   "fila d(i) chomagye"
-  ]
- },
- {
-  "name": "cotton (turkish/alexandrian)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "gotone turchescho / alessanderno"
-  ]
- },
- {
-  "name": "threads/yarn",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "filati / sommo"
-  ]
- },
- {
-  "name": "black crude tartar",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "tartaro nero"
-  ]
- },
- {
-  "name": "sieved ash",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "cienere ghorbellata"
-  ]
- },
- {
-  "name": "azure (pigment)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "azurra"
-  ]
- },
- {
-  "name": "alum (bark/glass/plume/spanish)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "alumi di schorza / di vetro / dipiuma / spagnuolo"
-  ]
- },
- {
-  "name": "sulphur in tubes",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "zolfo in chamony"
-  ]
- },
- {
-  "name": "pepper / long pepper",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "pepe / pepe lungho"
-  ]
- },
- {
-  "name": "incense/frankincense",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "incenso"
-  ]
- },
- {
-  "name": "madder (dye)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "robbia"
+   "Duchati"
   ]
  },
  {
@@ -4613,14 +6910,355 @@
   "category": "other",
   "count": 1,
   "pages": [
-   "038"
+   "035"
   ],
   "originals": [
-   "denti d'avorio"
+   "Denti davorio"
   ]
  },
  {
-  "name": "kermes/grain dye",
+  "name": "bezants in cash",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "bisanti (contanti)"
+  ]
+ },
+ {
+  "name": "vair (squirrel fur)",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Vai(?)"
+  ]
+ },
+ {
+  "name": "marten skins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "035"
+  ],
+  "originals": [
+   "Martore"
+  ]
+ },
+ {
+  "name": "sacks (for salt)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "036"
+  ],
+  "originals": [
+   "saccha / saccho"
+  ]
+ },
+ {
+  "name": "seal-boxes",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "036"
+  ],
+  "originals": [
+   "salinbacche"
+  ]
+ },
+ {
+  "name": "twine",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "036"
+  ],
+  "originals": [
+   "spagho"
+  ]
+ },
+ {
+  "name": "woollen cloths of every kind",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "037"
+  ],
+  "originals": [
+   "pan(n)i dogni ragione"
+  ]
+ },
+ {
+  "name": "english cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "037"
+  ],
+  "originals": [
+   "pan(n)i inghilesi"
+  ]
+ },
+ {
+  "name": "bianchetti (white cloths) of vilvoorde",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "037"
+  ],
+  "originals": [
+   "bianchetti di vil(?) forte"
+  ]
+ },
+ {
+  "name": "lombard mercery",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "037"
+  ],
+  "originals": [
+   "mercie(?) lonbarde"
+  ]
+ },
+ {
+  "name": "silver and gold thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "037"
+  ],
+  "originals": [
+   "ariento e oro filato"
+  ]
+ },
+ {
+  "name": "zendadi (silk taffetas)",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "037"
+  ],
+  "originals": [
+   "zendadi"
+  ]
+ },
+ {
+  "name": "local iron",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "037"
+  ],
+  "originals": [
+   "ferro d(e)l terreno"
+  ]
+ },
+ {
+  "name": "hemp thread",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "037"
+  ],
+  "originals": [
+   "fila di chanape"
+  ]
+ },
+ {
+  "name": "unidentified commodity; possibly sciame (damascus-grade cotton) or stame (worsted)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "sciamo(?)"
+  ]
+ },
+ {
+  "name": "spun [cotton], cotton yarn",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "filati"
+  ]
+ },
+ {
+  "name": "anise(seed)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "anici(?)"
+  ]
+ },
+ {
+  "name": "tartar (wine lees crust)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "tartaro"
+  ]
+ },
+ {
+  "name": "argol, crude tartar",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "grom(m)a"
+  ]
+ },
+ {
+  "name": "ash (potash for glass, soap, dyeing)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "Cienere"
+  ]
+ },
+ {
+  "name": "feather (plume) alum",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "di piuma"
+  ]
+ },
+ {
+  "name": "scaly/flaky (pegolotti 'allume scagliuolo')",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "schaggiuolo(?)"
+  ]
+ },
+ {
+  "name": "salted tunny belly",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "sorra"
+  ]
+ },
+ {
+  "name": "white lead, ceruse",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "biaccha"
+  ]
+ },
+ {
+  "name": "cinnamon flowers (cassia buds)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "fiore di channella"
+  ]
+ },
+ {
+  "name": "sublimate (mercuric chloride)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "Ariento silimato"
+  ]
+ },
+ {
+  "name": "cassia fistula (purging cassia)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "chassia fistola"
+  ]
+ },
+ {
+  "name": "elephant tusks, ivory",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "denti davorio"
+  ]
+ },
+ {
+  "name": "brazilwood waste/shavings",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "mondiglio di verzino"
+  ]
+ },
+ {
+  "name": "quicksilver, mercury",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "Ariento vivo"
+  ]
+ },
+ {
+  "name": "unexplained ('in leaf'): perhaps a misreading for rame or a metal sheet",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "pane(?)"
+  ]
+ },
+ {
+  "name": "grain, kermes (red dye)",
   "category": "dye",
   "count": 1,
   "pages": [
@@ -4631,95 +7269,161 @@
   ]
  },
  {
-  "name": "varnish",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "vernice"
-  ]
- },
- {
-  "name": "vitriol",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "vetriuolo"
-  ]
- },
- {
-  "name": "sal ammoniac",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "sale armoniacho"
-  ]
- },
- {
-  "name": "red and white sandalwood",
+  "name": "unidentified, perhaps qualifying grana",
   "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "sandoli rossi e biancho"
+   "dachini(?)"
   ]
  },
  {
-  "name": "turpentine",
+  "name": "varnish (sandarac)",
   "category": "other",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "termentina"
+   "vernicie(?)"
   ]
  },
  {
-  "name": "nutmeg / mace",
+  "name": "minium, red lead",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "mino(?)"
+  ]
+ },
+ {
+  "name": "tragacanth",
   "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "noce muschade / mace"
+   "draghanta"
   ]
  },
  {
-  "name": "balsam (carpo-/xylobalsam)",
+  "name": "celtic nard",
   "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "balsimo"
+   "spigha celticha"
+  ]
+ },
+ {
+  "name": "gum arabic",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "ghomerabicha(?)"
+  ]
+ },
+ {
+  "name": "carpobalsam (balsam fruit)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "charpo balsimo"
+  ]
+ },
+ {
+  "name": "xylobalsam (balsam wood)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "Silio balsimo"
+  ]
+ },
+ {
+  "name": "sermountain, seseli (seed)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "sermontano"
   ]
  },
  {
   "name": "castoreum",
-  "category": "other",
+  "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "gastoreo"
+   "chastoro"
   ]
  },
  {
-  "name": "folium",
+  "name": "cinnamon(?) (unclear form)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "cinnamoio(?)"
+  ]
+ },
+ {
+  "name": "unidentified drug; perhaps round birthwort",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "cholo(?) ritunda(?)"
+  ]
+ },
+ {
+  "name": "bdellium(?)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "delio"
+  ]
+ },
+ {
+  "name": "dittany",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "dittamo"
+  ]
+ },
+ {
+  "name": "folium, malabathrum leaf",
   "category": "spice",
   "count": 1,
   "pages": [
@@ -4730,6 +7434,17 @@
   ]
  },
  {
+  "name": "euphorbium",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "ufabrio(?)"
+  ]
+ },
+ {
   "name": "fenugreek",
   "category": "spice",
   "count": 1,
@@ -4737,7 +7452,7 @@
    "038"
   ],
   "originals": [
-   "fieno greggo"
+   "fieno grecho"
   ]
  },
  {
@@ -4748,40 +7463,51 @@
    "038"
   ],
   "originals": [
-   "galbana"
+   "ghalbina"
   ]
  },
  {
-  "name": "opopanax",
+  "name": "unidentified gum; perhaps ivy gum",
   "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "opoponaco"
+   "Ghomedra(?)"
   ]
  },
  {
-  "name": "gum-dragon (tragacanth)",
+  "name": "unidentified; with datteri perhaps hermodactyl",
   "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "ghomedrea"
+   "ermio(?)"
   ]
  },
  {
-  "name": "aloe (lignum/hepatic/caballine)",
+  "name": "oleaster(?)",
   "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "aloe"
+   "ulivastro(?)"
+  ]
+ },
+ {
+  "name": "melegueta pepper, grains of paradise",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "melaghetta"
   ]
  },
  {
@@ -4792,297 +7518,528 @@
    "038"
   ],
   "originals": [
-   "amomi"
+   "Amomi"
   ]
  },
  {
-  "name": "chebulic myrobalans",
+  "name": "mummy (drug)",
   "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "mirabolani chebuli"
+   "mumia"
   ]
  },
  {
-  "name": "costus (bitter/sweet)",
+  "name": "theban opium",
   "category": "spice",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "ghosto amaro / dolce"
+   "oppio tebacho"
   ]
  },
  {
-  "name": "spodium",
+  "name": "stag's-horn bone",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "osso di chorna di ciervio"
+  ]
+ },
+ {
+  "name": "myrobalans",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "mirabulani"
+  ]
+ },
+ {
+  "name": "sagapenum",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "sirapino"
+  ]
+ },
+ {
+  "name": "unidentified; perhaps skinks (stinchi marini)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "steaqui(?)"
+  ]
+ },
+ {
+  "name": "squinant, camel grass",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "schuinanti"
+  ]
+ },
+ {
+  "name": "unidentified; perhaps sebesten plums",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "sabisine(?)"
+  ]
+ },
+ {
+  "name": "tutty (zinc oxide)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "tusia"
+  ]
+ },
+ {
+  "name": "costus",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "chosto"
+  ]
+ },
+ {
+  "name": "spodium of cane (tabasheer)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "038"
+  ],
+  "originals": [
+   "spodio di chan(n)a"
+  ]
+ },
+ {
+  "name": "turquoises (pegolotti 'turcisi di tiro')",
   "category": "other",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "spodio"
+   "turesi(?)"
   ]
  },
  {
-  "name": "mandragora",
-  "category": "spice",
+  "name": "corals",
+  "category": "other",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "amandragola"
+   "choralli"
   ]
  },
  {
-  "name": "cordovan (goat-leather)",
+  "name": "sheepskins (ram skins)",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "ghordovani"
+   "montoni"
   ]
  },
  {
-  "name": "hides / hair",
-  "category": "hide-leather",
+  "name": "legi silk (pegolotti 'leggi del golfo d'erminia', caspian silk)",
+  "category": "silk",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "chuoia / pelo"
+   "seta legi"
   ]
  },
  {
-  "name": "white wine",
-  "category": "foodstuff",
+  "name": "talani silk (a levantine silk)",
+  "category": "silk",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "vino biancho"
+   "seta talani"
   ]
  },
  {
-  "name": "cakes of soda",
-  "category": "other",
+  "name": "chavallini silk (unidentified grade)",
+  "category": "silk",
   "count": 1,
   "pages": [
    "038"
   ],
   "originals": [
-   "pane di socha"
+   "seta chavallini"
   ]
  },
  {
-  "name": "arsenic",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "038"
-  ],
-  "originals": [
-   "arsenicho"
-  ]
- },
- {
-  "name": "ultramarine azure",
+  "name": "ultramarine (lapis lazuli pigment)",
   "category": "dye",
   "count": 1,
   "pages": [
    "039"
   ],
   "originals": [
-   "azurro oltra marino"
+   "Azzurro oltra amarino"
   ]
  },
  {
-  "name": "german azure",
+  "name": "german azure (azurite)",
   "category": "dye",
   "count": 1,
   "pages": [
    "039"
   ],
   "originals": [
-   "azurro della magna"
+   "azzurro della magnia"
   ]
  },
  {
   "name": "ambergris",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "039"
+  ],
+  "originals": [
+   "anbra di balena"
+  ]
+ },
+ {
+  "name": "seed pearls for grinding",
   "category": "other",
   "count": 1,
   "pages": [
    "039"
   ],
   "originals": [
-   "ambra di balena"
+   "perle da pestare"
   ]
  },
  {
-  "name": "spun silver thread",
+  "name": "genoese spun gold thread",
   "category": "metal",
   "count": 1,
   "pages": [
    "039"
   ],
   "originals": [
-   "ariento filato"
+   "oro filato di gienova"
   ]
  },
  {
-  "name": "spices / goods",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "040"
-  ],
-  "originals": [
-   "spezierie / chose"
-  ]
- },
- {
-  "name": "silver and gold",
+  "name": "genoese spun silver thread",
   "category": "metal",
   "count": 1,
   "pages": [
+   "039"
+  ],
+  "originals": [
+   "ariento filato di gienova"
+  ]
+ },
+ {
+  "name": "musk in pods",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "039"
+  ],
+  "originals": [
+   "moscho in foli"
+  ]
+ },
+ {
+  "name": "musk without pods",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "039"
+  ],
+  "originals": [
+   "sanza in foli"
+  ]
+ },
+ {
+  "name": "english woollen cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "039"
+  ],
+  "originals": [
+   "Pan(n)i Inghilesi"
+  ]
+ },
+ {
+  "name": "white cloths of bilforte(?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "039"
+  ],
+  "originals": [
+   "pan(n)i bianchetti di bilforte(?)"
+  ]
+ },
+ {
+  "name": "all other cloth",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "039"
+  ],
+  "originals": [
+   "ognaltra panina"
+  ]
+ },
+ {
+  "name": "kermes (dyer's grain)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
    "040"
   ],
   "originals": [
-   "ariento e doro"
+   "grana da tigniere"
   ]
  },
  {
-  "name": "wheat/grain",
-  "category": "foodstuff",
+  "name": "levantine merchandise",
+  "category": "other",
   "count": 1,
   "pages": [
-   "041"
+   "040"
   ],
   "originals": [
-   "formento"
+   "merchatantie di levante"
   ]
  },
  {
-  "name": "saffron (of the marches)",
+  "name": "goods from the west",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "040"
+  ],
+  "originals": [
+   "chose di ponente"
+  ]
+ },
+ {
+  "name": "saffron of the marche",
   "category": "spice",
   "count": 1,
   "pages": [
    "041"
   ],
   "originals": [
-   "asferano marchegiano"
+   "Zafferano marchigiano"
   ]
  },
  {
-  "name": "leather",
-  "category": "hide-leather",
-  "count": 1,
-  "pages": [
-   "042"
-  ],
-  "originals": [
-   "ghuoia[?] / cuoio"
-  ]
- },
- {
-  "name": "cheese (formaggio)",
+  "name": "(olive) oil",
   "category": "foodstuff",
   "count": 1,
   "pages": [
-   "042"
+   "041"
   ],
   "originals": [
-   "formatteo[?]"
+   "Oglio"
   ]
  },
  {
-  "name": "coins/money",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "042"
-  ],
-  "originals": [
-   "monete"
-  ]
- },
- {
-  "name": "coarse wools",
+  "name": "san matteo wool",
   "category": "wool",
   "count": 1,
   "pages": [
-   "043"
+   "042"
   ],
   "originals": [
-   "lany grosse"
+   "lane di sa(n) matteo"
   ]
  },
  {
-  "name": "salted pig hides/leather",
+  "name": "catalan wool",
+  "category": "wool",
+  "count": 1,
+  "pages": [
+   "042"
+  ],
+  "originals": [
+   "lane di chatalognia"
+  ]
+ },
+ {
+  "name": "pelts, skins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "042"
+  ],
+  "originals": [
+   "pellame"
+  ]
+ },
+ {
+  "name": "spanish hides",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "042"
+  ],
+  "originals": [
+   "chuoia di spagnia"
+  ]
+ },
+ {
+  "name": "barbary hides",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "042"
+  ],
+  "originals": [
+   "chuoia barberesche"
+  ]
+ },
+ {
+  "name": "merchandise",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "042"
+  ],
+  "originals": [
+   "merchatantie"
+  ]
+ },
+ {
+  "name": "skins, hides",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "043"
   ],
   "originals": [
-   "chuoia diporcho salso"
+   "pellami"
   ]
  },
  {
-  "name": "sea-spices",
-  "category": "spice",
+  "name": "victuals, provisions",
+  "category": "foodstuff",
   "count": 1,
   "pages": [
    "043"
   ],
   "originals": [
-   "spezerie dimarine"
+   "grascia"
   ]
  },
  {
-  "name": "timber",
+  "name": "pork",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "043"
+  ],
+  "originals": [
+   "charne di porcho"
+  ]
+ },
+ {
+  "name": "horses",
   "category": "other",
   "count": 1,
   "pages": [
    "043"
   ],
   "originals": [
-   "legname"
+   "chavalli"
   ]
  },
  {
-  "name": "oats (avena)",
+  "name": "greco wine",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "043"
   ],
   "originals": [
-   "chouena"
+   "grecho"
   ]
  },
  {
-  "name": "fruit",
-  "category": "foodstuff",
+  "name": "hard soaps",
+  "category": "other",
   "count": 1,
   "pages": [
    "043"
   ],
   "originals": [
-   "frutto"
+   "saponi duri"
   ]
  },
  {
-  "name": "cereals/fodder grain",
+  "name": "milanese armour",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "043"
+  ],
+  "originals": [
+   "armadure di melano"
+  ]
+ },
+ {
+  "name": "provisions, foodstuffs",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "044"
+  ],
+  "originals": [
+   "grascia"
+  ]
+ },
+ {
+  "name": "grains",
   "category": "foodstuff",
   "count": 1,
   "pages": [
@@ -5093,113 +8050,91 @@
   ]
  },
  {
-  "name": "fine wool",
-  "category": "wool",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "trafine"
-  ]
- },
- {
-  "name": "cheeses",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "formaggj"
-  ]
- },
- {
-  "name": "tuna",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "tonnia / tonna"
-  ]
- },
- {
-  "name": "citron",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "citrea"
-  ]
- },
- {
-  "name": "kermes-grain (dye)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "grane"
-  ]
- },
- {
-  "name": "?armoy cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "armoy"
-  ]
- },
- {
-  "name": "oil and wine",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "oçevino"
-  ]
- },
- {
-  "name": "armour",
+  "name": "worked iron",
   "category": "metal",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "armadure"
-  ]
- },
- {
-  "name": "ducats",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "044"
-  ],
-  "originals": [
-   "duschati"
-  ]
- },
- {
-  "name": "sterlings (coin)",
-  "category": "coin",
   "count": 1,
   "pages": [
    "045"
   ],
   "originals": [
-   "sterlonj"
+   "ferri lavorati"
+  ]
+ },
+ {
+  "name": "flax",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "lino"
+  ]
+ },
+ {
+  "name": "cotton (rag) paper",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "Charte di bonbagia"
+  ]
+ },
+ {
+  "name": "kermes (scarlet dye)",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "grana"
+  ]
+ },
+ {
+  "name": "parchment",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "charti di pechora"
+  ]
+ },
+ {
+  "name": "spun silver thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "ariento filato"
+  ]
+ },
+ {
+  "name": "terzanelli (light silks)",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "ter|zanelli(?)"
+  ]
+ },
+ {
+  "name": "fine paper",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "045"
+  ],
+  "originals": [
+   "charti fini"
   ]
  },
  {
@@ -5210,304 +8145,216 @@
    "045"
   ],
   "originals": [
-   "mercivere"
+   "mercie"
   ]
  },
  {
-  "name": "armor",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "045"
-  ],
-  "originals": [
-   "armadure / carimadure"
-  ]
- },
- {
-  "name": "cloth/panni",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "045"
-  ],
-  "originals": [
-   "pony (panni)"
-  ]
- },
- {
-  "name": "spicery",
+  "name": "small (fine) spices",
   "category": "spice",
   "count": 1,
   "pages": [
-   "045"
+   "046"
   ],
   "originals": [
-   "spezerie / spezeria"
+   "spezie minute"
   ]
  },
  {
-  "name": "apples",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "045"
-  ],
-  "originals": [
-   "mela"
-  ]
- },
- {
-  "name": "lavender (?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "045"
-  ],
-  "originals": [
-   "chamondula / lavandula"
-  ]
- },
- {
-  "name": "bologna taffeta",
+  "name": "cloths of gold and silk",
   "category": "silk",
   "count": 1,
   "pages": [
-   "045"
+   "046"
   ],
   "originals": [
-   "toffetta d(i) bologna"
+   "Drappi doro e di seta"
   ]
  },
  {
-  "name": "cloth of gold / gold thread / refined gold",
+  "name": "spun gold (gold thread)",
   "category": "metal",
   "count": 1,
   "pages": [
    "046"
   ],
   "originals": [
-   "drappi d'oro / oro filato / oro arvento"
+   "Oro filato"
   ]
  },
  {
-  "name": "silver / silverware",
-  "category": "metal",
+  "name": "montivilliers cloths",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "046"
   ],
   "originals": [
-   "arvento / argentaria"
+   "mostivalieri"
   ]
  },
  {
-  "name": "ivory",
+  "name": "woollen coverlets",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "046"
+  ],
+  "originals": [
+   "celoni"
+  ]
+ },
+ {
+  "name": "cloths of 'villaggio' (country cloth?)",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "046"
+  ],
+  "originals": [
+   "pan(n)i di villaggio"
+  ]
+ },
+ {
+  "name": "spun silver, silver thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "047"
+  ],
+  "originals": [
+   "ariento filato"
+  ]
+ },
+ {
+  "name": "tawed white leather",
   "category": "hide-leather",
   "count": 1,
   "pages": [
-   "046"
+   "047"
   ],
   "originals": [
-   "avorio"
+   "alude"
   ]
  },
  {
-  "name": "alum (uncertain)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "046"
-  ],
-  "originals": [
-   "aloma / amonali[?]"
-  ]
- },
- {
-  "name": "silver coin/ware (barbary)",
-  "category": "metal",
+  "name": "hides and skins",
+  "category": "hide-leather",
   "count": 1,
   "pages": [
    "047"
   ],
   "originals": [
-   "argentinj / argentaria barbarescho"
+   "pellame"
   ]
  },
  {
-  "name": "twisted gold/silver thread",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "torzonelli / torzonelle"
-  ]
- },
- {
-  "name": "lume/tin (alum?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "lome"
-  ]
- },
- {
-  "name": "cotton / cotton-cloth",
+  "name": "fine florentine woollen cloths",
   "category": "cloth",
   "count": 1,
   "pages": [
    "047"
   ],
   "originals": [
-   "b(am)bagina / bambagini"
+   "pan(n)i di firenze fini"
   ]
  },
  {
-  "name": "cloths / coarse cloths / cloths of florence",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "panj / panj grossi / panj q firenza"
-  ]
- },
- {
-  "name": "white grosana cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "b(ia)nca g(r)osana"
-  ]
- },
- {
-  "name": "corals (worked and unworked)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "chorali (lavorati e non lavorati)"
-  ]
- },
- {
-  "name": "wheat (farro)",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "faro"
-  ]
- },
- {
-  "name": "glass",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "vetro"
-  ]
- },
- {
-  "name": "salt / whole salt",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "sale / sale i(n)teo"
-  ]
- },
- {
-  "name": "grain dye (kermes/grain)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "i(n) g(r)ana / bavinno i(n) g(r)ana"
-  ]
- },
- {
-  "name": "garbo (cloth/wool grade?)",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "047"
-  ],
-  "originals": [
-   "garbi"
-  ]
- },
- {
-  "name": "gold (and gold thread/grade)",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "aro(no) / oro / orome"
-  ]
- },
- {
-  "name": "tin (in plates, live, and spun/wire)",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "astiento / astiento bibo / astiento filato (estagno)"
-  ]
- },
- {
-  "name": "silver (and silverwares)",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "avento / argento / argentore"
-  ]
- },
- {
-  "name": "lead(?)",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "grondo (piombo?)"
-  ]
- },
- {
-  "name": "coarse wool / wool",
+  "name": "worsted yarn (doubtful)",
   "category": "wool",
   "count": 1,
   "pages": [
+   "047"
+  ],
+  "originals": [
+   "stame(?)"
+  ]
+ },
+ {
+  "name": "terzanelli (light silk fabrics)",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "047"
+  ],
+  "originals": [
+   "terzanelli"
+  ]
+ },
+ {
+  "name": "worked and unworked coral",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "047"
+  ],
+  "originals": [
+   "choralli lavorati e no(n) lavorati"
+  ]
+ },
+ {
+  "name": "ship's pitch",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "047"
+  ],
+  "originals": [
+   "pecie navale"
+  ]
+ },
+ {
+  "name": "sandarac in grains",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "047"
+  ],
+  "originals": [
+   "vernicie in grana"
+  ]
+ },
+ {
+  "name": "tallow (doubtful)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "047"
+  ],
+  "originals": [
+   "sevo(?)"
+  ]
+ },
+ {
+  "name": "silver in plates",
+  "category": "metal",
+  "count": 1,
+  "pages": [
    "048"
   ],
   "originals": [
-   "lana grossa / lome (lana)"
+   "ariento in piastre"
+  ]
+ },
+ {
+  "name": "oil (measured by the flemish tun)",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "048"
+  ],
+  "originals": [
+   "oglio d(i) fiandra"
+  ]
+ },
+ {
+  "name": "victuals",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "048"
+  ],
+  "originals": [
+   "vettuvaglia"
   ]
  },
  {
@@ -5518,414 +8365,568 @@
    "048"
   ],
   "originals": [
-   "seta sfine"
+   "seta fine"
   ]
  },
  {
-  "name": "zendado (light silk cloth)",
-  "category": "silk",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "zendati / yardaty[?]"
-  ]
- },
- {
-  "name": "coarse cloth",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "gheto goffe"
-  ]
- },
- {
-  "name": "grana (kermes dye-grain)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "grana"
-  ]
- },
- {
-  "name": "alum(?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "abolugma (allume?)"
-  ]
- },
- {
-  "name": "saltpetre(?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "048"
-  ],
-  "originals": [
-   "salinteo (salnitro?)"
-  ]
- },
- {
-  "name": "tunny(?)",
+  "name": "majorcan wine",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "048"
   ],
   "originals": [
-   "tomme[?] (tonnina?)"
+   "vino d(i) maiolicha"
   ]
  },
  {
-  "name": "wax(?)",
+  "name": "coarse goods",
   "category": "other",
   "count": 1,
   "pages": [
    "048"
   ],
   "originals": [
-   "abie (cera?)"
+   "robe grosse"
   ]
  },
  {
-  "name": "black hide(?)",
-  "category": "hide-leather",
+  "name": "spun silver",
+  "category": "metal",
   "count": 1,
   "pages": [
    "048"
   ],
   "originals": [
-   "nera (cuoio nero?)"
+   "ariento filato"
   ]
  },
  {
-  "name": "spicery / merchandise",
-  "category": "spice",
+  "name": "sendals",
+  "category": "silk",
   "count": 1,
   "pages": [
    "048"
   ],
   "originals": [
-   "sherpiria / sherpie / spzgavere"
+   "zendali(?)"
   ]
  },
  {
-  "name": "dobla (gold doubloon)",
-  "category": "coin",
+  "name": "genoese terzanelli (light silks)",
+  "category": "silk",
   "count": 1,
   "pages": [
    "048"
   ],
   "originals": [
-   "dobla"
+   "terzanelli d(i) gienova"
   ]
  },
  {
-  "name": "fine cloths",
+  "name": "tartar, argol",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "048"
+  ],
+  "originals": [
+   "tartaro cioe grom(m)a d(i) vino"
+  ]
+ },
+ {
+  "name": "bolognese taffeta",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "048"
+  ],
+  "originals": [
+   "taffetta d(i) bolognia"
+  ]
+ },
+ {
+  "name": "gold and silver bullion",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "oro e ariento sodo"
+  ]
+ },
+ {
+  "name": "gold and silver thread",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "oro e ariento filato"
+  ]
+ },
+ {
+  "name": "fine woollen cloths",
   "category": "cloth",
   "count": 1,
   "pages": [
    "049"
   ],
   "originals": [
-   "panni fini"
+   "pan(n)i fini"
   ]
  },
  {
-  "name": "provins wools",
+  "name": "bed-quilts",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "choltrai"
+  ]
+ },
+ {
+  "name": "coverlets",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "cieloni"
+  ]
+ },
+ {
+  "name": "serges",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "sargie"
+  ]
+ },
+ {
+  "name": "pewter wares",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "lavori di stagnio"
+  ]
+ },
+ {
+  "name": "fine linens of reims",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "tele sottili di renzo"
+  ]
+ },
+ {
+  "name": "cleaned quilon brazil-wood",
+  "category": "dye",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "verzino cholonbino mondo"
+  ]
+ },
+ {
+  "name": "small black lambskins(?)",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "agnine(?) nere(?) picchole"
+  ]
+ },
+ {
+  "name": "citrons in preserve",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "ciedri in chons(er)va"
+  ]
+ },
+ {
+  "name": "mats(?)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "stuoie(?)"
+  ]
+ },
+ {
+  "name": "herring",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "049"
+  ],
+  "originals": [
+   "Aringhe / aringhe"
+  ]
+ },
+ {
+  "name": "woollen cloths of several kinds; local cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "050"
+  ],
+  "originals": [
+   "pan(n)i di piu ragioni / panni del paese"
+  ]
+ },
+ {
+  "name": "coverlets, bed-covers",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "050"
+  ],
+  "originals": [
+   "celoni"
+  ]
+ },
+ {
+  "name": "wild furs",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "050"
+  ],
+  "originals": [
+   "piliccieria(?) salvaticha"
+  ]
+ },
+ {
+  "name": "squirrel back skins",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "050"
+  ],
+  "originals": [
+   "dossi"
+  ]
+ },
+ {
+  "name": "wool; fine wools",
   "category": "wool",
   "count": 1,
   "pages": [
-   "049"
+   "050"
   ],
   "originals": [
-   "lanoy dprovno"
+   "lana / lane / lani fini"
   ]
  },
  {
-  "name": "fine linens",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "049"
-  ],
-  "originals": [
-   "otele sottili"
-  ]
- },
- {
-  "name": "colombino brazilwood/vermilion",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "049"
-  ],
-  "originals": [
-   "vermyno ɉscolombino"
-  ]
- },
- {
-  "name": "gums",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "049"
-  ],
-  "originals": [
-   "dgmmi"
-  ]
- },
- {
-  "name": "roots",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "049"
-  ],
-  "originals": [
-   "radʒ"
-  ]
- },
- {
-  "name": "furs/leather",
+  "name": "furs",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "050"
   ],
   "originals": [
-   "pelaminre (pellami)"
+   "piliccierie(?)"
   ]
  },
  {
-  "name": "sterling (english silver)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "050"
-  ],
-  "originals": [
-   "sterlini"
-  ]
- },
- {
-  "name": "azimuto (dye/mordant?)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "050"
-  ],
-  "originals": [
-   "azimuto"
-  ]
- },
- {
-  "name": "brass",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "050"
-  ],
-  "originals": [
-   "ottone"
-  ]
- },
- {
-  "name": "tin (uncertain)",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "050"
-  ],
-  "originals": [
-   "stagno (sragon?)"
-  ]
- },
- {
-  "name": "linen cloths / camlets(?)",
+  "name": "cloths of 'sex' (unidentified; perhaps essex)",
   "category": "cloth",
   "count": 1,
   "pages": [
    "050"
   ],
   "originals": [
-   "tele / chamelaom"
+   "pan(n)i di sex(?)"
   ]
  },
  {
-  "name": "cotton / spun cotton / cotton-wool",
-  "category": "other",
+  "name": "latten, brass",
+  "category": "metal",
   "count": 1,
   "pages": [
-   "051"
+   "050"
   ],
   "originals": [
-   "chotoni / chotoni filati / chotoni llana"
+   "ottoni"
   ]
  },
  {
-  "name": "abundant spices",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "spçie assai"
-  ]
- },
- {
-  "name": "gold florins",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "fiorj d'oro"
-  ]
- },
- {
-  "name": "ginger of every kind / ginger / gum ginger / powdered ginger",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "gengiovi / gengevni dalparte / zinzeri choma / polvere d'zinzero"
-  ]
- },
- {
-  "name": "cinnamon / cinnamon flower",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "chanella / fiore d'chanella"
-  ]
- },
- {
-  "name": "toulouse incense",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "Jncenso tolosino"
-  ]
- },
- {
-  "name": "colombo brazilwood",
+  "name": "fine-grained alum",
   "category": "dye",
   "count": 1,
   "pages": [
-   "051"
+   "050"
   ],
   "originals": [
-   "verçino colonbino"
+   "allume minuto"
   ]
  },
  {
-  "name": "storax",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "storçino"
-  ]
- },
- {
-  "name": "alums of every kind",
+  "name": "fine wares",
   "category": "other",
   "count": 1,
   "pages": [
    "051"
   ],
   "originals": [
-   "alumi d'ogni ragione"
+   "chose sottili"
   ]
  },
  {
-  "name": "mace",
-  "category": "spice",
+  "name": "oil in casks",
+  "category": "foodstuff",
   "count": 1,
   "pages": [
    "051"
   ],
   "originals": [
-   "mace"
+   "Oglio di botte"
   ]
  },
  {
-  "name": "ginger conserve",
-  "category": "spice",
+  "name": "florentine woollens",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "051"
   ],
   "originals": [
-   "gengiobo Jn barqua"
+   "pan(n)i di firenze"
   ]
  },
  {
-  "name": "aloe hepatic",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "aloe partico"
-  ]
- },
- {
-  "name": "saffron (turkish / garden / new)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "goffevano turchescho / goffevano horta / goffevano novella"
-  ]
- },
- {
-  "name": "fine amber",
+  "name": "wax of romania",
   "category": "other",
   "count": 1,
   "pages": [
    "051"
   ],
   "originals": [
-   "ombra fine"
+   "ciera di romania"
   ]
  },
  {
-  "name": "quicksilver / mercury",
+  "name": "local sugars",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "zucheri del paese"
+  ]
+ },
+ {
+  "name": "frankincense (tolosino sort)",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "incienso tolosino"
+  ]
+ },
+ {
+  "name": "german copper",
   "category": "metal",
   "count": 1,
   "pages": [
    "051"
   ],
   "originals": [
-   "d'aviento (vivo)"
+   "rame dalamagna"
+  ]
+ },
+ {
+  "name": "turkish copper",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "rame turchiescho"
+  ]
+ },
+ {
+  "name": "zavorra wax?",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "zaorra"
+  ]
+ },
+ {
+  "name": "cotton yarn",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "chotoni filati"
+  ]
+ },
+ {
+  "name": "cinnamon flower",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "fiore di channella"
+  ]
+ },
+ {
+  "name": "preserved ginger",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "giengiovo chonfetto"
+  ]
+ },
+ {
+  "name": "ginger in syrup",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "giengiovo in naqua"
+  ]
+ },
+ {
+  "name": "hepatic aloe",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "aloe paticho"
+  ]
+ },
+ {
+  "name": "cardamom",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "chardamomi"
+  ]
+ },
+ {
+  "name": "coral for working",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "choralli da lavoro"
+  ]
+ },
+ {
+  "name": "turkish saffron",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "zafferano turchiescho"
+  ]
+ },
+ {
+  "name": "camoca (silk damask)",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "chamucha"
+  ]
+ },
+ {
+  "name": "fine ambergris",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "anbra fine"
+  ]
+ },
+ {
+  "name": "venetian silver",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "ariento viniziano"
+  ]
+ },
+ {
+  "name": "genoese silver",
+  "category": "metal",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "ariento di gienova"
+  ]
+ },
+ {
+  "name": "neapolitan gigliati",
+  "category": "coin",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "gigliati di napoli"
   ]
  },
  {
@@ -5936,51 +8937,18 @@
    "051"
   ],
   "originals": [
-   "mosscho"
+   "moscho"
   ]
  },
  {
-  "name": "refined silver",
-  "category": "metal",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "arsento sodo / arsento lordo"
-  ]
- },
- {
-  "name": "fine and coarse florentine cloths",
+  "name": "gold fringe",
   "category": "cloth",
   "count": 1,
   "pages": [
    "051"
   ],
   "originals": [
-   "pany d'firenze fini / bassi"
-  ]
- },
- {
-  "name": "brussels cloths",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "pany d'brusella"
-  ]
- },
- {
-  "name": "holland serge",
-  "category": "cloth",
-  "count": 1,
-  "pages": [
-   "051"
-  ],
-  "originals": [
-   "sara d'ulanda"
+   "fregio doro"
   ]
  },
  {
@@ -5991,33 +8959,88 @@
    "051"
   ],
   "originals": [
-   "tele todesche"
+   "tele tedesche"
   ]
  },
  {
-  "name": "camlets",
+  "name": "champagne linens",
   "category": "cloth",
   "count": 1,
   "pages": [
    "051"
   ],
   "originals": [
-   "chamolatí / chamelotti / camellini"
+   "tele di chapagnia"
   ]
  },
  {
-  "name": "hides / ox-hides",
+  "name": "vair",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "051"
   ],
   "originals": [
-   "sepelle / boy (orghomini)"
+   "vai"
   ]
  },
  {
-  "name": "bulk spices",
+  "name": "cypriot bocasins",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "bochacini di cipri"
+  ]
+ },
+ {
+  "name": "narbonne cloths",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "pan(n)i di nerbona"
+  ]
+ },
+ {
+  "name": "irish serges",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "saie dirlanda"
+  ]
+ },
+ {
+  "name": "lattizi furs",
+  "category": "hide-leather",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "lattizi"
+  ]
+ },
+ {
+  "name": "linens of reims?",
+  "category": "cloth",
+  "count": 1,
+  "pages": [
+   "051"
+  ],
+  "originals": [
+   "tele di renzo"
+  ]
+ },
+ {
+  "name": "coarse spices",
   "category": "spice",
   "count": 1,
   "pages": [
@@ -6039,432 +9062,245 @@
   ]
  },
  {
-  "name": "ginger(?)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "052"
-  ],
-  "originals": [
-   "pingi"
-  ]
- },
- {
-  "name": "ginger / ginger-powder",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "052"
-  ],
-  "originals": [
-   "zinghri / polnore di zinghri"
-  ]
- },
- {
-  "name": "figs / golden figs",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "052"
-  ],
-  "originals": [
-   "figi / fichi d'oro"
-  ]
- },
- {
-  "name": "cottons / spun cottons",
+  "name": "fine goods",
   "category": "other",
   "count": 1,
   "pages": [
    "052"
   ],
   "originals": [
-   "hotoni / hotoni filati"
+   "chose sottili"
   ]
  },
  {
-  "name": "lombard cloths",
+  "name": "silk draperies",
+  "category": "silk",
+  "count": 1,
+  "pages": [
+   "052"
+  ],
+  "originals": [
+   "drapperie di seta"
+  ]
+ },
+ {
+  "name": "woollen cloths of florence, lombardy, languedoc",
   "category": "cloth",
   "count": 1,
   "pages": [
    "052"
   ],
   "originals": [
-   "panni d'lonbordia"
+   "pan(n)i di firenze / di lonbardia / di linghuadocho"
   ]
  },
  {
-  "name": "almoghnardo (cloth?)",
+  "name": "florentine cloths, not fine",
   "category": "cloth",
   "count": 1,
   "pages": [
    "052"
   ],
   "originals": [
-   "almoghnardo"
+   "pan(n)i di firenze no(n) fini"
   ]
  },
  {
-  "name": "chestnut(s)",
-  "category": "foodstuff",
+  "name": "agaric",
+  "category": "spice",
   "count": 1,
   "pages": [
    "052"
   ],
   "originals": [
-   "chastagna"
+   "agharigho"
   ]
  },
  {
-  "name": "quicksilver",
-  "category": "metal",
+  "name": "glass-makers' ash",
+  "category": "other",
   "count": 1,
   "pages": [
    "052"
   ],
   "originals": [
-   "argueriço"
+   "cienere da vetri(?)"
   ]
  },
  {
-  "name": "sturgeon(?)",
-  "category": "foodstuff",
+  "name": "bocasins (fine cotton cloth)",
+  "category": "cloth",
   "count": 1,
   "pages": [
    "052"
   ],
   "originals": [
-   "sturia"
+   "bocchaccini(?)"
   ]
  },
  {
-  "name": "hides/leather",
+  "name": "spicery",
+  "category": "spice",
+  "count": 1,
+  "pages": [
+   "052"
+  ],
+  "originals": [
+   "spezieria"
+  ]
+ },
+ {
+  "name": "red-dyed cordovan leather",
   "category": "hide-leather",
   "count": 1,
   "pages": [
    "053"
   ],
   "originals": [
-   "chuoia"
+   "chordovani tinti rossi"
   ]
  },
  {
-  "name": "red-dyed cloths (garbled, qty/quality term)",
+  "name": "powder sugar",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "053"
+  ],
+  "originals": [
+   "polvere"
+  ]
+ },
+ {
+  "name": "kermes-dyed cloths",
   "category": "cloth",
   "count": 1,
   "pages": [
    "053"
   ],
   "originals": [
-   "gherbellony tinti rossi"
+   "pan(n)i di grana"
   ]
  },
  {
-  "name": "sugars",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "zucchery"
-  ]
- },
- {
-  "name": "powder (spice/dyestuff powder)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "poluere"
-  ]
- },
- {
-  "name": "sparrowhawks (?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "sparauiere"
-  ]
- },
- {
-  "name": "coarse paper",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "charta grossa"
-  ]
- },
- {
-  "name": "wines",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "vini"
-  ]
- },
- {
-  "name": "doubloons (gold coin)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "doppie"
-  ]
- },
- {
-  "name": "grana / kermes (crimson dye)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "grane / grane"
-  ]
- },
- {
-  "name": "saffron (gaffarani?)",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "gaffarani"
-  ]
- },
- {
-  "name": "spices / wares of every kind",
-  "category": "spice",
-  "count": 1,
-  "pages": [
-   "053"
-  ],
-  "originals": [
-   "spazierie / robe"
-  ]
- },
- {
-  "name": "gall-nut (dye/tanning)",
-  "category": "dye",
-  "count": 1,
-  "pages": [
-   "054"
-  ],
-  "originals": [
-   "galla"
-  ]
- },
- {
-  "name": "crimson taffeta",
+  "name": "satin zetani (heavy silk satin)",
   "category": "silk",
   "count": 1,
   "pages": [
    "054"
   ],
   "originals": [
-   "taffeta vermiglia"
+   "Zetani rasi"
   ]
  },
  {
-  "name": "black taffeta",
+  "name": "plain velvet",
   "category": "silk",
   "count": 1,
   "pages": [
    "054"
   ],
   "originals": [
-   "taffeta nery"
+   "Vellutato piano"
   ]
  },
  {
-  "name": "taffeta 'alla fondina'",
+  "name": "velvet zetani",
   "category": "silk",
   "count": 1,
   "pages": [
    "054"
   ],
   "originals": [
-   "taffeta ala fondiny"
+   "Zetani vellutato"
   ]
  },
  {
-  "name": "plain crimson velvet",
+  "name": "silk damask",
   "category": "silk",
   "count": 1,
   "pages": [
    "054"
   ],
   "originals": [
-   "vellutato piano vermiglio"
+   "Domaschino"
   ]
  },
  {
-  "name": "plain black velvet",
-  "category": "silk",
-  "count": 1,
-  "pages": [
-   "054"
-  ],
-  "originals": [
-   "vellutato piano nero"
-  ]
- },
- {
-  "name": "black velvet",
-  "category": "silk",
-  "count": 1,
-  "pages": [
-   "054"
-  ],
-  "originals": [
-   "vellutato nero"
-  ]
- },
- {
-  "name": "black damask",
-  "category": "silk",
-  "count": 1,
-  "pages": [
-   "054"
-  ],
-  "originals": [
-   "damaschino Nero"
-  ]
- },
- {
-  "name": "alexandrine (blue) damask",
-  "category": "silk",
-  "count": 1,
-  "pages": [
-   "054"
-  ],
-  "originals": [
-   "damaschino allesondrino"
-  ]
- },
- {
-  "name": "gold florins (coin)",
-  "category": "coin",
-  "count": 1,
-  "pages": [
-   "059"
-  ],
-  "originals": [
-   "fiorinj d'oro"
-  ]
- },
- {
-  "name": "ship's biscuit / hardtack",
+  "name": "fresh meat",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "061"
   ],
   "originals": [
-   "buschotto"
+   "charne frescha"
   ]
  },
  {
-  "name": "sardines",
+  "name": "pulses (dried legumes)",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "061"
   ],
   "originals": [
-   "sardelle"
+   "civaie"
   ]
  },
  {
-  "name": "meat / salad",
+  "name": "neat wine",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "061"
   ],
   "originals": [
-   "carne / insalata"
+   "vino pretto"
   ]
  },
  {
-  "name": "wax or lac[?]",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "061"
-  ],
-  "originals": [
-   "champana[?] (cera/lacca?)"
-  ]
- },
- {
-  "name": "square banners",
-  "category": "other",
+  "name": "fresh water",
+  "category": "foodstuff",
   "count": 1,
   "pages": [
    "062"
   ],
   "originals": [
-   "bandiere quadre"
+   "daqua"
   ]
  },
  {
-  "name": "pennon / small pennon",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "062"
-  ],
-  "originals": [
-   "pennone / pernino"
-  ]
- },
- {
-  "name": "sail",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "062"
-  ],
-  "originals": [
-   "bela / vela"
-  ]
- },
- {
-  "name": "gherone (triangular sail-piece)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "062"
-  ],
-  "originals": [
-   "ghardone / gherone"
-  ]
- },
- {
-  "name": "arms",
+  "name": "cuirasses",
   "category": "other",
   "count": 1,
   "pages": [
    "063"
   ],
   "originals": [
-   "armi"
+   "Chorazze"
+  ]
+ },
+ {
+  "name": "helmets(?)",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "063"
+  ],
+  "originals": [
+   "choppi(?)"
+  ]
+ },
+ {
+  "name": "gorgets",
+  "category": "other",
+  "count": 1,
+  "pages": [
+   "063"
+  ],
+  "originals": [
+   "chollari"
   ]
  },
  {
@@ -6475,51 +9311,73 @@
    "063"
   ],
   "originals": [
-   "balestre / balestra"
+   "Balestra"
   ]
  },
  {
-  "name": "the mast",
+  "name": "pavises",
   "category": "other",
   "count": 1,
   "pages": [
    "063"
   ],
   "originals": [
-   "l'albero"
+   "Palvesi"
   ]
  },
  {
-  "name": "painted boards/planks (pavises?)",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "063"
-  ],
-  "originals": [
-   "taole dipin[te]"
-  ]
- },
- {
-  "name": "red (wine?)",
+  "name": "wine (red and white)",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "063"
   ],
   "originals": [
-   "vermolio (vermiglio)"
+   "Vino"
   ]
  },
  {
-  "name": "white (wine?)",
+  "name": "garlic",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "063"
   ],
   "originals": [
-   "bre(n)cho (bianco?)"
+   "Agli"
+  ]
+ },
+ {
+  "name": "onions",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "063"
+  ],
+  "originals": [
+   "cipolle"
+  ]
+ },
+ {
+  "name": "sicilian cheese",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "063"
+  ],
+  "originals": [
+   "Formaggio ciciliano"
+  ]
+ },
+ {
+  "name": "sardinian cheese",
+  "category": "foodstuff",
+  "count": 1,
+  "pages": [
+   "063"
+  ],
+  "originals": [
+   "sardescho"
   ]
  },
  {
@@ -6534,36 +9392,14 @@
   ]
  },
  {
-  "name": "salad/greens",
+  "name": "salt meat",
   "category": "foodstuff",
   "count": 1,
   "pages": [
    "063"
   ],
   "originals": [
-   "insalata"
-  ]
- },
- {
-  "name": "load / salt[?]",
-  "category": "foodstuff",
-  "count": 1,
-  "pages": [
-   "063"
-  ],
-  "originals": [
-   "salma / salo (sale?)"
-  ]
- },
- {
-  "name": "slaves/oarsmen[?]",
-  "category": "other",
-  "count": 1,
-  "pages": [
-   "063"
-  ],
-  "originals": [
-   "schalave[r] (schiavi?)"
+   "Charne insalata"
   ]
  }
 ]

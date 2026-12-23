@@ -1,0 +1,927 @@
+{
+ "page": "018",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ Eviza chon barzalona",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "R2 marked Eviza(?); confirmed: E + tall looped v + short i + z, the same letters as in deviza ll.8-10"
+  },
+  {
+   "n": 2,
+   "text": "Sale vi vale il modino spacciato e posto in nave reale j° s 17 a o(ro)(?) · o meno al",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "spianato",
+      "spacciato(?)"
+     ],
+     "chosen": "spacciato",
+     "why": "p in this hand is a bare descender with no bowl (posto, peso), so the ink is s-p-a + three minim-shaped strokes + ato; c is a hooked minim (circha, picchola), so cci = three strokes; 'spianato' would need a further minim before the a-bowl; 'spacciato e posto in nave' is the set phrase, repeated in l.10"
+    },
+    {
+     "options": [
+      "",
+      "d(i)"
+     ],
+     "chosen": "",
+     "why": "the supposed d(i) is the loop and bar of the majuscule-form R of 'reale', the same letter as the R of 'Rove' l.16 and of ll.7, 33, 41"
+    },
+    {
+     "options": [
+      "jº",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "notation: j with raised o, printed j° as on leaves 014-017"
+    },
+    {
+     "options": [
+      "",
+      "."
+     ],
+     "chosen": "·",
+     "why": "a clear inked point stands on the line after the a o(ro) sign; printed as ·"
+    }
+   ],
+   "flag": "a o(ro)(?): a + small o/d with a looped flourish and 7-hook, the same sign in ll.13, 14; gold soldi fit the sum (fl 2 + fl 2 + s 8 + other costs = fl 4 s 10, ll.11-14) but 'a d(enari)' is not excluded"
+  },
+  {
+   "n": 3,
+   "text": "chuna volta ed e p(er) peso d(i) 3 botti e ffa quartini 12 d(i) barzalona lo quale e",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "ed"
+     ],
+     "chosen": "ed",
+     "why": "notation: written as one group 'ede'; divided ed e (conjunction + verb)"
+    },
+    {
+     "options": [
+      "de",
+      ""
+     ],
+     "chosen": "e",
+     "why": "notation: same letters, division ed e as above"
+    },
+    {
+     "options": [
+      "di",
+      "a"
+     ],
+     "chosen": "d(i)",
+     "why": "the looped 8-shaped d-ligature as before barzalona in ll.35, 38, not the plain a of 'a barzalona' ll.18, 37"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "maggiore il q(u)arto che quella del grano // e a gienova fa detto modino mi",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "alq(u)anto",
+      "l q(u)arto(?)"
+     ],
+     "chosen": "il q(u)arto",
+     "why": "own reading: before the crossed q stand the hooked i and tall l of 'il modino' (no a-bowl); after q-a the two-stroke r and t, not n + t; 'maggiore il quarto' = larger by a quarter, which the sums of l.9 confirm (12 salt quartini = 15 grain quartini = 48 staia)"
+    },
+    {
+     "options": [
+      "quello",
+      "quella"
+     ],
+     "chosen": "quella",
+     "why": "final a with its baseline tail; agrees with 'lo quale e maggiore ... che quella [misura] del grano'"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "ne 10 1/2 i(n) 11 e cento mine di gienova fan(n)o a ghaeta una vendita anchi(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "cento",
+      "tanto"
+     ],
+     "chosen": "cento",
+     "why": "first letter is the short hooked c, not the tall crossed t of 'tanto' l.22; second letter e with tongue; formula 'cento mine di ... fanno'"
+    },
+    {
+     "options": [
+      "di",
+      "da"
+     ],
+     "chosen": "di",
+     "why": "d + i; the single bowl that follows belongs to the g of gienova"
+    },
+    {
+     "options": [
+      "anchi(?)",
+      "onch(i)(?)"
+     ],
+     "chosen": "anchi(?)",
+     "why": "a/o-bowl + two or three minims + ch + long i; the i is written, not abbreviated; sense runs on into l.6 ('... chi | chonpera')"
+    }
+   ],
+   "flag": "'a ghaeta una vendita' is read letter by letter (g-h-a-e-t-a; v-e-n-d-i-t-a) but the sense is obscure: a place (Gaeta) or a measure may be meant; the last word may also be 'onde chi' compressed. mine has the swash M of 'modino' l.4"
+  },
+  {
+   "n": 6,
+   "text": "chonpera sia ben minuto che ssi misura meglio e a migliore chosto po",
+   "conf": 0.88,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chonpra",
+      "chonpera"
+     ],
+     "chosen": "chonpera",
+     "why": "a round e stands between the p-descender and the two-stroke r"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "sto in nave reali due il modino",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "",
+      "d(i)"
+     ],
+     "chosen": "",
+     "why": "as in l.2: the loop before -eali is part of the majuscule-form R, no d-ligature"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Il detto modino deviza d(i) sale torna in pisa alla misura d(i) firenze staia",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "di Viza",
+      "deviza"
+     ],
+     "chosen": "deviza",
+     "why": "written d + e (with tongue) + viza in one group, no i; elided form kept attached as on leaf 017"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "50 i(n) 52 d(i) sale d(i) lb 80 lo staio // e q(ue)sto modino d(i) sale deviza viene charicho",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "90",
+      "40"
+     ],
+     "chosen": "50",
+     "why": "own reading: the digit has an open c-shaped head, a bar and a tail = this scribe's 5 (as in 1/5 l.38 and in 's 75', '24 i(n) 25' on leaf 017 ll.10-12); his 4 is a closed-loop q-form (ll.24, 25, 31, 39) and his 9 has a closed round head. Sums: 12 salt quartini each a quarter larger than the grain quartino = 15 x 3 1/5 staia (l.38) = 48 staia; 10 1/2-11 Genoese mine at c. 4 9/16 staia = 48-50"
+    },
+    {
+     "options": [
+      "92",
+      "42"
+     ],
+     "chosen": "52",
+     "why": "same digit as in 50; second digit z-shaped 2"
+    },
+    {
+     "options": [
+      "di",
+      ""
+     ],
+     "chosen": "d(i)",
+     "why": "the d-ligature stands before the lb sign, as in 'd(i) lb 36' l.33 and 'd(i) lb x' l.30"
+    },
+    {
+     "options": [
+      "de Viza",
+      "deviza"
+     ],
+     "chosen": "deviza",
+     "why": "notation: same letters, kept attached as in l.8"
+    }
+   ],
+   "flag": "50 i(n) 52 goes against both readers (90/92, 40/42); the arithmetic of ll.3-5, 9 and 38 supports it"
+  },
+  {
+   "n": 10,
+   "text": "e spacciato deviza circha d(i) s xxx barzalo(nesi) che ssi ragionano picchola chosa meno",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "spianato di Viza circha(?)",
+      "spacciato(?) deviza verso(?)"
+     ],
+     "chosen": "spacciato deviza circha",
+     "why": "spacciato as in l.2 (same strokes); deviza as in ll.8-9; circha: c + i + r + ch + a, identical with 'in circha' l.30, no long s as 'verso' would need"
+    },
+    {
+     "options": [
+      "picchola(?)",
+      "pichola"
+     ],
+     "chosen": "picchola",
+     "why": "two hooks before the h (cch as in saccho, leaf 017)"
+    }
+   ],
+   "flag": "xxx: three joined loops, the last with the long tail of x; ragionano: no clear g-descender but gi + o + n + a + n + o fits the strokes"
+  },
+  {
+   "n": 11,
+   "text": "d(i) fl due d(i) firenze / e a d(i) nolo dieviza a porto pisano fl due d(i) firenze il",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "fl",
+      "f(iorini)"
+     ],
+     "chosen": "fl",
+     "why": "notation: two shafts are written (f + l), so fl, not an expansion"
+    },
+    {
+     "options": [
+      "d eviza",
+      "deviza"
+     ],
+     "chosen": "dieviza",
+     "why": "own reading: here a minim (i) stands between d and e, as in 'dieviza' on leaf 017; kept attached"
+    },
+    {
+     "options": [
+      "fl",
+      "f(iorini)"
+     ],
+     "chosen": "fl",
+     "why": "notation: as above"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "modino e talora piu o meno sechondo i temporali / e il nolo da porto pisano",
+   "conf": 0.9,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "il",
+      "d(i)"
+     ],
+     "chosen": "il",
+     "why": "hooked minim + tall l; no closed d-bowl"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "a pisa s 8 a o(ro)(?) chon altre spese che vi ochorre viene tra due ponti(?)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "parti(?)",
+      "ponti(?)"
+     ],
+     "chosen": "ponti(?)",
+     "why": "p + o + two minims (n) + t + long i; 'parti' would need the a-stem and the two-stroke r"
+    }
+   ],
+   "flag": "ponti: letters fairly clear, sense not ('tra due ponti' may name the stretch of the Arno at Pisa); a o(ro)(?) as in l.2"
+  },
+  {
+   "n": 14,
+   "text": "posto in pisa fl q(u)atro s x a o(ro)(?) il modino",
+   "conf": 0.82,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "fl",
+      "f(iorini)"
+     ],
+     "chosen": "fl",
+     "why": "notation: f + l written"
+    },
+    {
+     "options": [
+      "q(u)atro",
+      "quatro"
+     ],
+     "chosen": "q(u)atro",
+     "why": "crossed q followed directly by a; no u is written"
+    }
+   ],
+   "flag": "a o(ro)(?) as in ll.2, 13"
+  },
+  {
+   "n": 15,
+   "text": "+ Sibilia chon barzalona",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 16,
+   "text": "Rove x d(i) sibilia fan(n)o in barzalona pepe(?) e simile chose una charicha",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Robe",
+      "Rove"
+     ],
+     "chosen": "Rove",
+     "why": "the tall letter is the b-shaped v of this hand; the unit is the rova, spelled with plain u by the scribe himself in ll.31, 39, 41; v by value"
+    },
+    {
+     "options": [
+      "charricha",
+      "charicha"
+     ],
+     "chosen": "charicha",
+     "why": "one two-stroke r followed by a minim (i), not two r"
+    }
+   ],
+   "flag": "pepe(?): two descending loops read as p-e-p-e by both readers; kept with (?)"
+  },
+  {
+   "n": 17,
+   "text": "Grano si vende a chafisso che 12 faneche e jª fanecha fa 12 salemi",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "jª",
+      "j^a"
+     ],
+     "chosen": "jª",
+     "why": "notation: j with raised a, printed jª"
+    },
+    {
+     "options": [
+      "salemi",
+      "salami"
+     ],
+     "chosen": "salemi",
+     "why": "open c-shaped e with tongue before m, not the closed a-bowl; salemi|ni = celemines, 12 to the fanega"
+    }
+   ],
+   "flag": "no verb is written after 'che' (understand 'che e 12 faneche'); nothing is supplied"
+  },
+  {
+   "n": 18,
+   "text": "ni e q(ue)sto chafisso fa a barzalona quartini sette // e in firenze torna",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 19,
+   "text": "detto chafisso staia ventidue",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "check: 7 quartini x 3 1/5 staia (l.38) = 22.4; Pegolotti gives the cafisso of Seville as 22 staia of Florence"
+  },
+  {
+   "n": 20,
+   "text": "+ Sa(n) matteo chon barzalona",
+   "conf": 0.96,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 21,
+   "text": "Pellame dogni sorta a d(i) spesa insino charicho in nave s 1 d 8 dozzina e assene",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Pellame d ogni",
+      "Pe llane dogni"
+     ],
+     "chosen": "Pellame dogni",
+     "why": "one word, P-e-ll-a + three minims (m) + e; 'dogni' is the two-bowl d+o ligature and stays attached"
+    },
+    {
+     "options": [
+      "assene",
+      "assine(?)"
+     ],
+     "chosen": "assene",
+     "why": "after ss a hooked e with tongue, then n-e"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "d(i) tara j° p(er) c(ent)o e tanto le nere chome le bianche",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "jº",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "c(ent)o",
+      "c°"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation: c with raised o expanded c(ent)o as on leaves 014-017"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "Pena(?) si chonpera a sa(n) matteo a q(u)intare grosso il q(u)ale e chome il q(u)intare grosso d(i)",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Pece(?)",
+      "Pena(?)"
+     ],
+     "chosen": "Pena(?)",
+     "why": "P as in ll.21, 25, then e + two arch-joined minims (n) + a with baseline tail; 'Pece' would need a single c-hook and a final e"
+    },
+    {
+     "options": [
+      "sa(n) matteo",
+      "samatteo"
+     ],
+     "chosen": "sa(n) matteo",
+     "why": "a macron stands over sa, as in the heading l.20"
+    },
+    {
+     "options": [
+      "q(ui)ntare",
+      "q(u)intare"
+     ],
+     "chosen": "q(u)intare",
+     "why": "notation (both instances): crossed q = q(u), the i and n that follow are written"
+    }
+   ],
+   "flag": "Pena(?): the letters read so, but the commodity is not identified (sold by the quintare grosso, loaded at Peniscola with 4 per cent tare; pitch or a wool would suit)"
+  },
+  {
+   "n": 24,
+   "text": "valenza e a d(i) spesa fino charicho in nave a panischola s 2 d 8 ro(va) e assi d(i) tara 4 p(er) c(ent)o",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "c(ent)o(?)",
+      "c°(?)"
+     ],
+     "chosen": "ro(va)",
+     "why": "own reading against both ('l c(ent)o'): the sign after d 8 is a tall stem with foot, a horizontal stroke and a raised o, identical with the rove sign of l.39 and unlike the hooked c of p(er) c(ent)o at the end of the line; cost per rova as in l.41 's due barzalo(nesi) rova'"
+    },
+    {
+     "options": [
+      "c(ent)o",
+      "c°"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation"
+    }
+   ],
+   "flag": "ro(va) replaces the readers' common 'l c(ent)o'; panischola read without (?): p-a-n-i-s-ch-o-l-a, the same word in l.25"
+  },
+  {
+   "n": 25,
+   "text": "Pan(n)i crudi(?) a d(i) spesa insino charichi a panischola in nave s 4 p(er) pezza e il nolo s j°",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "jº",
+      "j°"
+     ],
+     "chosen": "j°",
+     "why": "notation"
+    }
+   ],
+   "flag": "unanimous 'e d(i) nolo' changed to 'e il nolo': the same hooked minim + tall l as 'e il nolo' in l.12, no d-bowl. crudi(?) kept doubtful as by both readers (d and final i are joined)"
+  },
+  {
+   "n": 26,
+   "text": "Insino a barzalona e d(i) trate e diritti d(i) barzalona al mettere e al trarre",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "al trarre(?)",
+      "altre avarie"
+     ],
+     "chosen": "al trarre",
+     "why": "after 'al' + t-r only one a is written, followed by rr-e; the formula 'al mettere e al trarre' (duties on import and export) is complete; there is not enough ink for 'altre avarie'"
+    },
+    {
+     "options": [
+      "trate(?)",
+      "tratte"
+     ],
+     "chosen": "trate",
+     "why": "a single t before the final e"
+    }
+   ],
+   "flag": "continuation of l.25 (the freight 'insino a barzalona'); the first letter is the enlarged J-shaped I"
+  },
+  {
+   "n": 27,
+   "text": "e apparecchiareli(?) d(i) cholori p(er) charta(?) chosta d(i) provigone",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "appa[...]chiarli",
+      "a pparenchiareli(?)"
+     ],
+     "chosen": "apparecchiareli(?)",
+     "why": "own reading from both: a-pp-a + r + a hooked stroke + two minim-shaped strokes + ch + iareli; the minim-shaped strokes before ch are c-hooks (c is a hooked minim in this hand), giving apparecchiare + li, 'to finish them (the cloths) in colours'; the e before -li is written"
+    },
+    {
+     "options": [
+      "provisione",
+      "provigone(?)"
+     ],
+     "chosen": "provigone",
+     "why": "g with descender followed directly by o-n-e; no long s, no i; the scribe's spelling is kept"
+    }
+   ],
+   "flag": "hardest line of the page: the first word could literally be 'apparenchiareli'; charta(?) (ch-a-r-t-a) may be 'chanta'; a small point follows provigone and no amount is given, so the entry looks unfinished"
+  },
+  {
+   "n": 28,
+   "text": "+ Valenza chon barzalona",
+   "conf": 0.97,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 29,
+   "text": "La charicha d(i) valenza e 12 rove e lla rova e lb 30 e quella charicha e maggio",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "robe e llaroba e",
+      "rove alla rova"
+     ],
+     "chosen": "rove e lla rova e",
+     "why": "structure as R2: an open c-hooked e stands before ll and another before lb ('e lla rova e lb 30'); the tall letter is the b-shaped v (rova, cf. the scribe's 'roue' ll.31, 39, 41), and article and noun are divided"
+    },
+    {
+     "options": [
+      "charricha",
+      "charicha"
+     ],
+     "chosen": "charicha",
+     "why": "one two-stroke r + i, both times, as in l.16"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "re che quella d(i) barzalona d(i) lb x in circha d(i) valenza",
+   "conf": 0.9,
+   "status": "agreed",
+   "decisions": []
+  },
+  {
+   "n": 31,
+   "text": "Lo q(u)intare grosso d(i) valenza e rove 4 e lla rova e lb 36",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "e llaroba e",
+      "alla rova"
+     ],
+     "chosen": "e lla rova e",
+     "why": "same construction as l.29, with e before lb; the first letter before ll is more closed here, so a (alla) is not excluded"
+    }
+   ],
+   "flag": "the rova is lb 30 in l.29 and lb 36 here (the rova of the quintare grosso); both figures are clear"
+  },
+  {
+   "n": 32,
+   "text": "La lana si chonpera e vende a detto q(uintare) grosso e dassi d(i) tara usata lb 1 1/2 p(er) rova",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "chonpra",
+      "chonpera"
+     ],
+     "chosen": "chonpera",
+     "why": "e written between p and r, as in ll.6, 23"
+    },
+    {
+     "options": [
+      "roba",
+      "rova"
+     ],
+     "chosen": "rova",
+     "why": "b-shaped v; v by value as in ll.16, 29"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "in tutto lb 37 1/2 rova / e l q(u)intare del nolo sintende q(uintare) grosso d(i) lb 36 rova",
+   "conf": 0.78,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Roba",
+      "la rova"
+     ],
+     "chosen": "rova",
+     "why": "the supposed 'la' is the left loop of the majuscule-form R (as in reale ll.2, 7); so no article (R2), with v by value (R1) and lower case inside the line"
+    },
+    {
+     "options": [
+      "e l",
+      "el"
+     ],
+     "chosen": "e l",
+     "why": "notation: conjunction and article divided, as on leaf 017"
+    },
+    {
+     "options": [
+      "s intende",
+      "sintende"
+     ],
+     "chosen": "sintende",
+     "why": "notation: elided form kept attached without apostrophe"
+    },
+    {
+     "options": [
+      "Roba",
+      "la rova"
+     ],
+     "chosen": "rova",
+     "why": "as the first instance"
+    }
+   ],
+   "flag": "unanimous 'd(i) nolo' changed to 'del nolo': d-ligature + e + tall l before nolo. Check: 36 + 1 1/2 tare = 37 1/2"
+  },
+  {
+   "n": 34,
+   "text": "La chan(n)a d(i) valenza",
+   "conf": 0.93,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "entry left unfinished by the scribe; nothing follows"
+  },
+  {
+   "n": 35,
+   "text": "Lo marcho d(i) valenza e maggiore che quello d(i) barzalona 2 p(er) c(ent)o",
+   "conf": 0.93,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "c(ent)o",
+      "c°"
+     ],
+     "chosen": "c(ent)o",
+     "why": "notation"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "Largiento(?) vi si vende a legha donce 11 1/2",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Lariento(?)",
+      "Largiento(?)"
+     ],
+     "chosen": "Largiento(?)",
+     "why": "the knot of ink between r and i has a closed bowl with a descender, most likely g; it could also be a cancelled letter, hence (?)"
+    },
+    {
+     "options": [
+      "d",
+      "d(i)"
+     ],
+     "chosen": "donce",
+     "why": "the two-bowl d+o ligature of dogni/dozzina (l.21): d + once with no i written; kept attached"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "E l chafisso d(i) valenza d(e) tornare a barzalona q(u)artini 2 1/2 // e in firenze d(e) tornare il q(u)arti",
+   "conf": 0.82,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "de",
+      "d(i)"
+     ],
+     "chosen": "d(e)",
+     "why": "only the bare d-ligature is written (no e), but the sense is de' = deve ('de tornare'); expanded d(e) so that both the ink and the word show"
+    },
+    {
+     "options": [
+      "de",
+      "d(i)"
+     ],
+     "chosen": "d(e)",
+     "why": "as above"
+    },
+    {
+     "options": [
+      "q(u)artinj",
+      "quartini"
+     ],
+     "chosen": "q(u)artini",
+     "why": "the q is crossed here and no u follows (unlike quartini in ll.3, 18, where u is written); long final i printed i"
+    }
+   ],
+   "flag": "both readers print 'El'; divided 'E l' (conjunction + article) by the page convention"
+  },
+  {
+   "n": 38,
+   "text": "no d(i) barzalona staia 3 1/5 / e l chafisso d(i) valenza d(e) tornare in firenze staia otto",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "de",
+      "d(i)"
+     ],
+     "chosen": "d(e)",
+     "why": "as in l.37"
+    }
+   ],
+   "flag": "check: 2 1/2 quartini x 3 1/5 = 8 staia; 'e l' divided as in l.37 (pale ink)"
+  },
+  {
+   "n": 39,
+   "text": "Oglio si vende a rove e lle ro(ve) 40 6/7 fan(n)o jª botte d(i) mina(?) / o vero rove 40 fa",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Oglio",
+      "Olio"
+     ],
+     "chosen": "Oglio",
+     "why": "a g with its tail stands between O and l"
+    },
+    {
+     "options": [
+      "e lle R(ove)",
+      "elli(?) l°(?)"
+     ],
+     "chosen": "e lle ro(ve)",
+     "why": "e + ll + e, then the unit sign: tall stem with foot, bar and raised o = ro(ve), the word just written out before it"
+    },
+    {
+     "options": [
+      "jª",
+      "j^a"
+     ],
+     "chosen": "jª",
+     "why": "notation"
+    },
+    {
+     "options": [
+      "fan(n)o",
+      "fanno"
+     ],
+     "chosen": "fan(n)o",
+     "why": "one n under a macron"
+    }
+   ],
+   "flag": "mina(?): m + three minims + a, possibly 'mena' (botte di mena); both readers doubt it"
+  },
+  {
+   "n": 40,
+   "text": "detta botte // Il peaggio(?) e g(e)n(er)ale diritto a valenza ed e francho i cittadini barzalonesi",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "piaggio(?)",
+      "peaggio(?)"
+     ],
+     "chosen": "peaggio(?)",
+     "why": "the letter after p is closed like e rather than a plain minim; peaggio = toll (Catalan peatge), which suits 'generale diritto'"
+    },
+    {
+     "options": [
+      "gra(n)de",
+      "g(e)n(er)ale(?)"
+     ],
+     "chosen": "g(e)n(er)ale",
+     "why": "g + two minims + a + tall l with a bar, under a macron; no uncial d-bowl, so not gra(n)de"
+    },
+    {
+     "options": [
+      "e de(?)",
+      "ch(e)"
+     ],
+     "chosen": "ed e",
+     "why": "hooked e + uncial d + e, written as one group as in l.3; no h; divided ed e ('and the citizens of Barcelona are free of it')"
+    }
+   ],
+   "flag": "francho is singular against 'i cittadini'; read as written"
+  },
+  {
+   "n": 41,
+   "text": "Anno d(i) spesa le lani(?) a valenza fino chariche(?) in nave s due barzalo(nesi) rova",
+   "conf": 0.72,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "lanj(?)",
+      "lane"
+     ],
+     "chosen": "lani(?)",
+     "why": "the word ends in a long stroke dropping below the line, the scribe's long final i, not his e with a tongue; 'le lane' is expected, so (?)"
+    },
+    {
+     "options": [
+      "chariche",
+      "charicho"
+     ],
+     "chosen": "chariche(?)",
+     "why": "the pale last letter has the tongue of e and is followed by a small point; agrees with 'le lane'; too faint to exclude o"
+    },
+    {
+     "options": [
+      "",
+      "la"
+     ],
+     "chosen": "",
+     "why": "the supposed 'la' is the left loop of the majuscule-form R of rova, as in l.33"
+    }
+   ],
+   "flag": "Anno: X-shaped majuscule A + nno ('hanno di spesa'), as on leaf 017 l.38"
+  }
+ ],
+ "hand_notes": "p: a bare descender with a small hook and no bowl of its own; the following vowel sits where the bowl would be (po, pa, pe), so 'spa' + minims is s-p-a, not s-p-i-a. c: a hooked minim; ci, cc, cci look like n, m (circha, picchola, spacciato, apparecchiare). e: c with a tongue; final e with the tongue drawn into a long dash; final a with a baseline tail. r: pointed two-stroke v-shape; r + i is easily taken for rr (charicha). Majuscule-form R inside the line: tall stem with a looped foot and bar (Rove l.16, reale ll.2, 7, rova ll.33, 41); its left loop was misread as d(i) or as 'la'. The rove sign: tall stem with foot + horizontal stroke + raised o (ll.24, 39), unlike c with raised o (c(ent)o), which begins with the low hooked c. d: uncial with the ascender curled back; the 8-shaped d-ligature stands for d(i) and, bare, also for de' (d(e) tornare); 'del' is ligature + e + l; a two-bowl ligature is d+o (dogni, dozzina, donce). il: hooked minim + tall l, to be kept apart from the d-ligature (ll.4, 12, 25). v/u: looped V at word start; inside words two minims or a tall b-shaped form whose ascender hooks to the left (6-like); it is not safely told from b, and the scribe himself writes roue with plain u in ll.31, 39, 41. Swash M with a long descending tail in modino (l.4) and mine (l.5). ch: hook + h with a long tail to the lower left. Long s below the line, without the cross-bar of f; fl = f + l with a short second shaft. Crossed q = q(u); bare crossed q with a raised stroke = q(uintare). Macron for the nasal (fan(n)o, Pan(n)i, chan(n)a, sa(n)); g(e)n(er)ale under a macron. The lb sign begins with a small hook that can look like a d; a real d(i) before lb is a separate 8-shaped ligature (ll.9, 30, 33). Numerals: 5 has an open c-shaped head, a bar and a tail (ll.9, 38); 4 is a closed loop with a descender and cross-tick, q-like (ll.24, 25, 31, 39); 9 has a closed round head; 2 is z-shaped; 1/2 is a stroke over a bar over a short stroke; x has a long lower return. Long final i descends below the line (botti, quartini, cittadini, lani). The sign read a o(ro)(?) is a + small o/d with a looped flourish and a 7-shaped hook (ll.2, 13, 14).",
+ "page_note": "Leaf 018, 41 lines, four sections under centred headings with +: I 'Eviza chon barzalona' (ll.1-14: the salt modino of Ibiza, its equivalents at Barcelona, Genoa, Pisa/Florence, cost and freight to Porto Pisano and Pisa); II 'Sibilia chon barzalona' (ll.15-19: rove to the charicha, the cafisso of grain); III 'Sa(n) matteo chon barzalona' (ll.20-27: hides, a commodity sold by the quintare grosso, cloths loaded at Peniscola); IV 'Valenza chon barzalona' (ll.28-41: charicha, rova, quintare grosso, wool tare, canna (unfinished), mark, silver, cafisso, oil, toll, wool costs). Continuation lines: 3, 4-7 (al|chuna, mi|ne, po|sto), 9-14, 18-19 (salemi|ni), 22, 24, 26-27, 30, 33, 38 (q(u)arti|no), 40. ONE notation is used for the notation-only disagreements, as close to the ink as possible and the same as on leaves 014-017: (1) j° / jª for j with raised o / a; (2) c with raised o = c(ent)o; the tall stem with foot, bar and raised o = ro(ve) / ro(va); (3) fl where f + l are written (never f(iorini)); lb, s, d for the money and weight signs; (4) the 8-shaped d-ligature is d(i) throughout (R1's form), 'di' only where the i is written (l.5); the bare ligature meaning de' is d(e) (ll.37-38); 'che' is printed in full because the e with its tongue is written after ch (R2's form, against ch(e)); (5) crossed q is q(u) and the letters that follow are given as written: q(u)intare, q(u)arto, q(u)atro, q(u)artini (l.37), but quartini, quella, quale where u is written; the bare crossed q with a raised stroke is q(uintare); q(ue)sto, i(n), p(er); (6) elided forms stay attached without apostrophe (deviza, dieviza, dogni, donce, sintende); conjunction and article or verb are divided (e l, e lla, e lle, ed e); (7) lower case inside the line, also for place names and for the majuscule-form R and the J-shaped i (reale, reali, rova, i cittadini); capitals only for the headings and the enlarged line-initial letters; (8) v/u by value: rova / rove everywhere, also for the tall b-shaped letter (the scribe's own spelling with plain u in ll.31, 39, 41 decides); long final i printed i (botti, quartini, diritti, cittadini), no accents; (9) the clear inked point of l.2 is printed · ; fainter points after tanto (l.22), after 4 (l.24), after provigone (l.27) and after chariche (l.41) are not printed; the thin stroke is / and the double stroke //; (10) the scribe's spellings are kept (provigone, chonpera, oglio, trate, q(u)atro, francho). Tally of the 64 listed disagreements: 16 are notation only (9 settled in R2's form, 7 in R1's); of the 48 readings 19 follow R2, 14 follow R1, 9 combine parts of both and 6 are my own. Eight further differences not listed on the sheet were settled in the decisions (charicha ll.16, 29 and q(u)intare l.23 with R1; picchola l.10, q(u)atro l.14, trate l.26, q(u)artini l.37, fan(n)o l.39 with R2), 72 decisions in all. Own readings against both readers: il q(u)arto (l.4), 50 i(n) 52 (l.9, two decisions), dieviza (l.11), ro(va) (l.24), apparecchiareli(?) (l.27); d(e) tornare (ll.37-38) is R2's word in a notation that shows R1's ligature. Unanimous readings changed: 'e d(i) nolo' > 'e il nolo' (l.25), 'd(i) nolo' > 'del nolo' (l.33), 'El' > 'E l' (l.37, division only); the readers' common 'l c(ent)o' of l.24 became ro(va). Checks used as evidence only: 12 salt quartini, each a quarter larger than the grain quartino, = 15 grain quartini x 3 1/5 staia (l.38) = 48 staia, against 50 i(n) 52 staia in l.9 and 10 1/2-11 Genoese mine (Pegolotti: mina of Genoa = 4 9/16 staia of Florence, so 48-50); costs fl 2 + freight fl 2 + s 8 + other charges = fl 4 s 10 (ll.11-14); cafisso of Seville 7 quartini x 3 1/5 = 22.4, written 22 staia (l.19; Pegolotti 22 staia); 36 + 1 1/2 = 37 1/2 (l.33); 2 1/2 x 3 1/5 = 8 (ll.37-38). Least secure: 'a ghaeta una vendita anchi(?)' (l.5, letters readable, sense obscure), the sign a o(ro)(?) (ll.2, 13, 14), ponti(?) (l.13), pepe(?) (l.16), Pena(?) (l.23), crudi(?) (l.25), the whole of l.27, Largiento(?) (l.36), mina(?) (l.39), peaggio(?) (l.40), lani(?) and chariche(?) (l.41). No work/reference/HAND.md was available; hand rules were taken from this page, the neighbouring leaves 014-017 and 019, and numeral comparanda on leaf 017. CONCORDANCE.md was not used."
+}

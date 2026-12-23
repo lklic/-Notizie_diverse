@@ -1,0 +1,842 @@
+{
+  "page": "042",
+  "adjudicator": "gpt-6.3-astra",
+  "lines": [
+    {
+      "n": 1,
+      "text": "+ Cho(n)sunto(?) di firenze chome vi si chanbia",
+      "conf": 0.79,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "e(?) cho(n)sueto(?)",
+            "E chosunto(?)"
+          ],
+          "chosen": "Cho(n)sunto(?)",
+          "why": "The flat oval with a short inward tick is the detached C of Charte and Chasse in the hand atlas. The next letter is h. An arch spans o as in secho(n)do on 10. After long s I count four low strokes before barred t and round o, favouring un. The value of the arch is less certain."
+        },
+        {
+          "options": [
+            "vi",
+            ""
+          ],
+          "chosen": "vi",
+          "why": "A tall two-loop v followed by a low i precedes the long s. The same vi si starts the phrase after firenze on 2."
+        },
+        {
+          "options": [
+            "chanbia",
+            "schambia"
+          ],
+          "chosen": "chanbia",
+          "why": "Long s and the first low stroke give si. Only the c tick precedes looped h. The bowl and three strokes before b give an."
+        }
+      ],
+      "flag": "Both readings separate an E after the cross. I take that sign as the initial of the heading. Compare the distinct open E with a horizontal tongue on 12."
+    },
+    {
+      "n": 2,
+      "text": "A firenze vi si ragiona ff di suggiello",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "vi",
+            ""
+          ],
+          "chosen": "vi",
+          "why": "The detached v has the sloping upper loop of vale on 8. A separate i connects it to the full long s of si, as on 1."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "Two descending shafts share one bar, with the smaller loop on the right. This is the florin sign repeated on 3."
+        }
+      ],
+      "flag": "The crossed initial is A as on 27 and 39. In suggiello two hanging g loops are followed by a short i, open e and two tall l loops."
+    },
+    {
+      "n": 3,
+      "text": "p(er) pisa vi si chanbia ff chontro ff / e simile si chanbia da pisa a firenze",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "vi",
+            ""
+          ],
+          "chosen": "vi",
+          "why": "Here the low approach and small bowl of v match vale on 19. A minim and then a full long s follow. The second si on this line lacks that initial group."
+        },
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "After si there is one tick into h and an a bowl with three legs up to b. The next sign has the two crossed shafts of 2."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "Both shafts descend from a shared bar. The sign follows the o of chontro directly, before the slash."
+        },
+        {
+          "options": [
+            "chanbia",
+            "schambia"
+          ],
+          "chosen": "chanbia",
+          "why": "In the return clause the s has its own i and a separate c tick leads to h. Three downstrokes intervene between the bowl and b."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "p(er) siena / luccha / e perugia ff chontro a ff / e simile da detti luoghi a firenze",
+      "conf": 0.93,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "parugia(?) ff",
+            "perugia f(iorini)"
+          ],
+          "chosen": "perugia ff",
+          "why": "After the p loop comes an open e with the small r hook, as in the middle of inperiali on 13. The following sign has the same two stems as on 3."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "The preceding a joins the bar of a tall loop and a smaller right loop with its own descending shaft."
+        }
+      ],
+      "flag": "In the additional spelling difference luccha / lucha, four low strokes follow the exit of l before h. I read u plus cc."
+    },
+    {
+      "n": 5,
+      "text": "p(er) roma si chanbia ff chontro a ff di chamera / e da roma a firenze pel simile",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "The single long s belongs to si. The little c runs into h, then a bowl and three legs lead into b. The florin sign has two stems."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "After a the bar links two descending loops, distinct from the following di of di chamera."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "p(er)",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Marginal crossed p opening line 7."
+    },
+    {
+      "n": 7,
+      "text": "napoli ghaeta e tutta puglia si chanbia ff 300 chontro tante oncie",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "One s, two short strokes for i and c, then h. The an group before b matches 5. Two crossed shafts stand before 300."
+        },
+        {
+          "options": [
+            "once",
+            "oncie"
+          ],
+          "chosen": "oncie",
+          "why": "Two pairs of minims between o and the tongued e give n and ci. Compare 28."
+        }
+      ],
+      "flag": "Begins after the p(er) in box 6. The 3 of 300 bends twice and descends, as in 32 on 13."
+    },
+    {
+      "n": 8,
+      "text": "di charlini che vale oncie 48 i(n) 50 sechondo i tenpi(?) e loncia vale",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "once",
+            "oncie"
+          ],
+          "chosen": "oncie",
+          "why": "Left of 48 the full line shows two pairs of low strokes after o, followed by e with a long upper tongue, as on 7."
+        },
+        {
+          "options": [
+            "lonca",
+            "l'oncia"
+          ],
+          "chosen": "loncia",
+          "why": "Between the looped l and final a there is an o followed by four downstrokes, as in oncie earlier on this line. The l is joined."
+        }
+      ],
+      "flag": "The first vale has tall v and the second low v. The ending of tenpi is heavily retraced. The barred 4 in 48 matches 40 on 25. At the upper limit, 50 times the 6 florins on 9 gives the 300 on 7."
+    },
+    {
+      "n": 9,
+      "text": "ff 6 cioe charlini 60 // e simile si chanbia da detti luoghi a firenze",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "The larger left loop and smaller right loop have separate feet below the crossbar before 6."
+        },
+        {
+          "options": [
+            "chanbia",
+            "schambia"
+          ],
+          "chosen": "chanbia",
+          "why": "Only one s rises before the i and c strokes. The h sweeps left and the a stem and two legs of n precede b."
+        }
+      ],
+      "flag": "The two joined low strokes after 6 give ci, followed by closed o and an e crossed by the descending i of charlini above. Both 6 and the 6 of 60 have the same high curved head."
+    },
+    {
+      "n": 10,
+      "text": "p(er) palermo e tutta cicilia si chanbia ff chontro a ff e sono meglio e peggio secho(n)do tenpi",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "The i of si stands apart from the tick of ch. The following bowl has three legs before b. Both stems of the currency sign cross the bar."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "The full line shows the second descending shaft to the right of the cropped edge, just before tironian e."
+        }
+      ],
+      "flag": "Four low strokes precede lia in cicilia. In secho(n)do an arch runs above o to the final do ligature with no room for a written n. The opening p(er) extends into 11."
+    },
+    {
+      "n": 11,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No independent text. The stroke is the left return of p(er) on 10."
+    },
+    {
+      "n": 12,
+      "text": "E simile si chanbia da detti luoghi a firenze",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia",
+            "schambia"
+          ],
+          "chosen": "chanbia",
+          "why": "The single s is followed by the i of si and one c tick into h. The next bowl and three legs give an before b, as on 9."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "p(er) melano si chanbia ff chontro lb(?) di s 32 dinperiali luno e chosi da melano a firenze",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "One tall s before the i and c ticks, then h and the three short legs after the a bowl. The florin sign before chontro has two shafts."
+        },
+        {
+          "options": [
+            "lb",
+            "[del: lb(?)]"
+          ],
+          "chosen": "lb(?)",
+          "why": "The arched crossing returns on the left as part of the sign. I see no separate cancelling stroke like the one on 27. The lower bowl suggests lb, but only one upper loop is distinct."
+        },
+        {
+          "options": [
+            "dimperiali",
+            "d'inperiali"
+          ],
+          "chosen": "dinperiali",
+          "why": "Three short strokes between the round d and the descending p give i and n. The d is joined directly to the group."
+        }
+      ],
+      "flag": "After the compact sign the di ligature joins the single tall soldi sign. In 32 the 3 has a low second bend and the 2 has a flat foot. The final bowl of luno closes without the baseline exit of a."
+    },
+    {
+      "n": 14,
+      "text": "p(er) vignione si chanbia ff chontro a ff di chamera // e simile da vignione a firenze",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "vignone",
+            "Vignione"
+          ],
+          "chosen": "vignione",
+          "why": "The tall looped v is followed by i, a hanging g, then three strokes before o, as on 30. These give ni."
+        },
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "The ch tick follows the i of si directly. The a stem and the two legs of n precede b. A shared crossbar joins two shafts."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "The smaller second loop descends on the right, matching the sign before di chamera on 5."
+        },
+        {
+          "options": [
+            "da vignone",
+            "d'avingnione"
+          ],
+          "chosen": "da vignione",
+          "why": "After the a bowl I count its stem and three strokes for low vi before g. An additional n would need two more. After g there are three strokes before o as in the first occurrence."
+        }
+      ],
+      "flag": "Box 15 contains the lower return of the initial p(er)."
+    },
+    {
+      "n": 15,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No independent text. The loop continues p(er) from 14."
+    },
+    {
+      "n": 16,
+      "text": "p(er) monpolieri si chanbia ff chontro a franchi // e simile si chanbia da mo(n)polieri a firenze",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "One long s precedes the i and c ticks. Three legs after the bowl give an. Two shafts share the bar before chontro."
+        },
+        {
+          "options": [
+            "chanbia",
+            "schambia"
+          ],
+          "chosen": "chanbia",
+          "why": "The small loop at the foot belongs to the single s of si. The h and three-legged an group repeat the first verb."
+        }
+      ],
+      "flag": "First monpolieri has a written n before p. The return name has a wavy bar above mo and the same long final i."
+    },
+    {
+      "n": 17,
+      "text": "barzalona si chanbia ff chontro a s di barzalonesi / e simile si chanbia p(er)",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "Here si begins with a barred round S. Its i and the c tick lead straight into h. Three legs precede b. The two-shaft ff contrasts with the single s after chontro a."
+        },
+        {
+          "options": [
+            "chanbia",
+            "schambia"
+          ],
+          "chosen": "chanbia",
+          "why": "The second round S has the same short i followed by c and looped h. The a stem and n occupy three strokes before b."
+        }
+      ],
+      "flag": "Box 18 supplies the opening p(er). The final p(er) on this line introduces valenza on 19."
+    },
+    {
+      "n": 18,
+      "text": "p(er)",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The marginal crossed p belongs before barzalona on 17."
+    },
+    {
+      "n": 19,
+      "text": "valenza che ogni ff vale s 15 i(n) 16 sechondo tenpi",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ff",
+            "f(iorino)"
+          ],
+          "chosen": "ff",
+          "why": "Even after singular ogni the sign has two shafts, one broad and one fine, meeting below the shared bar."
+        }
+      ],
+      "flag": "The first figure ends in an open flagged 5 and the second in a high curved 6. The intervening single stroke has a tilde."
+    },
+    {
+      "n": 20,
+      "text": "E p(er) valenza e barzalona simile si chanbia p(er) firenze tanti s chontro a ff",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia",
+            "schambia"
+          ],
+          "chosen": "chanbia",
+          "why": "Only one long s occurs between simile and the ticked h. The bowl and three strokes before b agree with 16."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "The second shaft has a triangular head and a fine descending foot. Compare the single soldi shaft after tanti."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "p(er) parigi si chanbia ff chontro a franchi sono meglio e peggio sechondo tenpi",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "After the long i of parigi comes a single s with i and the tick of ch. The an group has three legs after the bowl. Two separate feet hang from the florin bar."
+        }
+      ],
+      "flag": "The little upturn before i in parigi is the hook of r, repeated in the name on 22."
+    },
+    {
+      "n": 22,
+      "text": "E da parigi a firenze p(er) lo simile francho chontro a ff",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "francho",
+            "franchi"
+          ],
+          "chosen": "francho",
+          "why": "After the long return of h there is a small closed bowl level with the line. Compare the dropping, ticked i of franchi immediately above."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "After the separate a the two looped heads share a bar, with a fine descending right stroke."
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "p(er) bruggia si chanbia ff chontro a tanti grossi // e simile da bruggia",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorini)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "The long s of si is followed only by i and a c tick before h. The bowl and three legs give an. Two crossed shafts stand before chontro."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "a firenze tanti grossi chontra ff",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "The wide right loop has its own diagonal shaft descending below the same bar as the taller left loop."
+        }
+      ],
+      "flag": "Final a in chontra has a separate stem and low tail. Compare the plain closed o on 23."
+    },
+    {
+      "n": 25,
+      "text": "p(er) londra si chanbia ff j° chontro a tanti starlini vale da starlini 36 i(n) 40 se",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia ff",
+            "schambia f(iorino)"
+          ],
+          "chosen": "chanbia ff",
+          "why": "One long s, then i and short c into h. Three legs follow the a bowl. Both shafts of ff are visible before the separate j and raised ring."
+        },
+        {
+          "options": [
+            "sterlini",
+            "starlini"
+          ],
+          "chosen": "starlini",
+          "why": "In the first occurrence after tanti the st bar runs into a closed bowl followed by its own descending stem before the hooked r, as in charlini on 9."
+        },
+        {
+          "options": [
+            "sterlini",
+            "starlini"
+          ],
+          "chosen": "starlini",
+          "why": "After da the same small bowl and distinct stem precede the r hook and tall l. The long final i falls into line 26."
+        }
+      ],
+      "flag": "The range has a descending 3, high 6, barred i, looped 4 and 0. Final se continues on 26."
+    },
+    {
+      "n": 26,
+      "text": "chondo tenpi // e simile si chanbia da londra a firenze tanti starlini chontro ff",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chanbia",
+            "schambia"
+          ],
+          "chosen": "chanbia",
+          "why": "A single s and short i precede the one tick into h. The three legs between the bowl and b repeat 25."
+        },
+        {
+          "options": [
+            "sterlini",
+            "starlini"
+          ],
+          "chosen": "starlini",
+          "why": "Below the long final stroke from 25 the st ligature again leads into a small closed bowl, a separate stem and the fork of r before l."
+        },
+        {
+          "options": [
+            "ff",
+            "f(iorini)"
+          ],
+          "chosen": "ff",
+          "why": "The final sign has two distinct descending shafts and a single bar. There is no intervening a after chontro."
+        }
+      ],
+      "flag": "Initial chondo completes se on 25."
+    },
+    {
+      "n": 27,
+      "text": "A firenze si vende [del: la libra dellariento(?)] lariento a legha di popolino che",
+      "conf": 0.86,
+      "status": "uncertain",
+      "decisions": [],
+      "flag": "The heavy line cancels the group after vende. The l and b of libra match 28. The d loop, two tall l strokes and final to survive in the next word. Its middle is largely covered. The uncancelled lariento follows."
+    },
+    {
+      "n": 28,
+      "text": "ttiene oncie 11 d 12 p(er) libra",
+      "conf": 0.98,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "once",
+            "oncie"
+          ],
+          "chosen": "oncie",
+          "why": "Four downstrokes fall in two pairs between o and the open e with its long tongue, as on 7."
+        }
+      ],
+      "flag": "In ttiene / tiene there are two tall strokes under one crossbar before the short i. The doubled loop with the long lower return separates 11 and 12 as d."
+    },
+    {
+      "n": 29,
+      "text": "La libra di firenze torna in gienova oncie 12 d 21 // torna in napoli",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "gienova(?) once",
+            "genova oncie"
+          ],
+          "chosen": "gienova oncie",
+          "why": "The full line shows a short i between the loop of g and the open e, then n, o and tall v. In the unit, two pairs of strokes follow o before e."
+        }
+      ],
+      "flag": "Both 2s have a flat right foot. The amounts read 12 and 21 in that order. The Naples amount follows on 30."
+    },
+    {
+      "n": 30,
+      "text": "onc(ie) 11 d 18 // torna in bolognia on(cie) 11 d 3 // torna in vignione on(cie) 11 d",
+      "conf": 0.95,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "once",
+            "onci(?)"
+          ],
+          "chosen": "onc(ie)",
+          "why": "The initial o, n and c lead into a raised hook returning below the line, like the ounce suspension at 013:10 in the hand atlas. There is no final e tongue or separate plain i."
+        },
+        {
+          "options": [
+            "bologna on(ce)",
+            "bolognia on(cie)"
+          ],
+          "chosen": "bolognia on(cie)",
+          "why": "Three strokes follow the hanging g before a. The next group is o and two strokes under a bar, expanded from oncie on 29."
+        },
+        {
+          "options": [
+            "vignone on(ce)",
+            "vignione on(cie)"
+          ],
+          "chosen": "vignione on(cie)",
+          "why": "There are three short strokes between g and o as on 14. The same barred on precedes 11."
+        }
+      ],
+      "flag": "The first d precedes 18 with a two-loop 8. The 3 after the second d descends and extends under the slashes. The last d takes its figure from 31."
+    },
+    {
+      "n": 31,
+      "text": "6 // e torna in nalessandria degitto pesi 112 di miglioresi",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "alessandria",
+            "nalessandria"
+          ],
+          "chosen": "nalessandria",
+          "why": "The J-shaped in is complete as before bolognia on 30. A further two-legged n precedes the a bowl and tall l, as at in napoli on 29."
+        }
+      ],
+      "flag": "The 6 before the slashes completes 11 d 6 for vignione. Two short strokes and a flat-footed 2 give 112. In miglioresi the bowl after li has no extra a stem."
+    },
+    {
+      "n": 32,
+      "text": "Lavorasi a firenze a legha doncie 10 1/2 p(er) libra",
+      "conf": 0.97,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "donce",
+            "d'oncie"
+          ],
+          "chosen": "doncie",
+          "why": "Joined d and o are followed by two n legs, two more short strokes for ci and the final e tongue. Compare the full unit on 28."
+        }
+      ],
+      "flag": "After the detached capital L a bowl and three strokes give av before o. The fraction after 10 has a short numerator and a single tick below a curved bar, the usual half."
+    },
+    {
+      "n": 33,
+      "text": "Trasi di firenze pa(n)ni assai e alchune mercie no(n) da ffare chonto",
+      "conf": 0.94,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "merce(?)",
+            "mercie(?)"
+          ],
+          "chosen": "mercie",
+          "why": "The three strokes of m, open e and small forked r match the start of merchatantie on 40. Two short strokes for ci remain before the tongued e."
+        }
+      ],
+      "flag": "The long crossbar of T reaches the r of Trasi. A high arch runs from the a across the n and final descending i in pa(n)ni. The shorter returning stroke marks no(n)."
+    },
+    {
+      "n": 34,
+      "text": "Mettevisi lane assai dinghilterra di sa(n) matteo e dogni sorta / e montonine",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The loop and long lower return of the initial M recur at the start of montonine. Five short strokes follow the second o before the e tongue. The bar extending right from s belongs to sa(n)."
+    },
+    {
+      "n": 35,
+      "text": "chordovani e dossi di bue",
+      "conf": 0.95,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "The compact do in chordovani has a lower right bowl before the tall v. Compare do in dogni on 34 and the same joined form before the two long s strokes of dossi."
+    },
+    {
+      "n": 36,
+      "text": "E mettevisi delle spezierie dogni ragione",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "spezierie",
+            "speziarie(?)"
+          ],
+          "chosen": "spezierie",
+          "why": "The minim after the low loop of z leads into an e with a horizontal tongue running to the forked r. There is no separate a stem."
+        }
+      ],
+      "flag": "The open initial E starts left of the box and runs into the same M form as on 34. The last e of ragione extends into 37."
+    },
+    {
+      "n": 37,
+      "text": "",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "No independent text. The upturned tip continues the finishing stroke of ragione on 36."
+    },
+    {
+      "n": 38,
+      "text": "+ pisa",
+      "conf": 0.99,
+      "status": "agreed",
+      "decisions": [],
+      "flag": "Separate heading below a blank space."
+    },
+    {
+      "n": 39,
+      "text": "A pisa venghono lane assai di chatalognia pellame chuoia di spagnia chuo",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "chatalogna pellami(?)",
+            "chatalognia pellame"
+          ],
+          "chosen": "chatalognia pellame",
+          "why": "After g I count three legs before the a bowl. After the m of pellame the final sign has the two-part horizontal exit of e, like vale on 25. Final i in assai drops and is dotted."
+        },
+        {
+          "options": [
+            "spagna",
+            "spagnia"
+          ],
+          "chosen": "spagnia",
+          "why": "The hanging g is followed by three clear minims for ni and the separate a with a baseline tail, as in chatalognia."
+        }
+      ],
+      "flag": "The crossed A begins left of the box. Final chuo continues as ia on 40."
+    },
+    {
+      "n": 40,
+      "text": "ia barberesche(?) zuccheri e assai merchatantie che ssi distribuischono a fir(en)ze",
+      "conf": 0.9,
+      "status": "uncertain",
+      "decisions": [
+        {
+          "options": [
+            "berberesche(?)",
+            "barbaresche"
+          ],
+          "chosen": "barberesche(?)",
+          "why": "The first b is followed by a nearly closed cup and a separate stem before hooked r, like barzalona on 17. After the second b the vowel is an open e without that stem. The first cup is faint at the top."
+        }
+      ],
+      "flag": "Initial ia completes chuoia. Both readers give zucheri. I count four low strokes between z and h, two for u and two c ticks as in luccha on 4. The contraction over fir(en)ze is clear."
+    },
+    {
+      "n": 41,
+      "text": "il forte / in lonbardia / nella marcha e p(er) le circhustanze dattorno //",
+      "conf": 0.96,
+      "status": "adjudicated",
+      "decisions": [
+        {
+          "options": [
+            "vichinanze(?)",
+            "circhustanze"
+          ],
+          "chosen": "circhustanze",
+          "why": "A short forked r precedes the c tick and looped h. Two low strokes follow h, then a long descending s joined at its head to short t as in starlini. The low z loop is distinct."
+        }
+      ],
+      "flag": "A small ink point follows the closing double slash."
+    }
+  ],
+  "hand_notes": "The flat, internally ticked C can stand apart from h (1). The X-shaped A recurs before firenze (2, 27) and pisa (39). In vi si the tall looped v on 1–2 alternates with the low approach and small bowl on 3. The second si on 3 lacks both v and its i. On 17 a barred round S replaces long s in the same formula. In chanbia the a bowl is followed by three downstrokes up to b. In oncie four minims lie between o and the final e. Three minims after g give ni in vignione, bolognia, chatalognia and spagnia. The tight do ligature in chordovani and dossi has the same lower right bowl as in dogni. The two shafts of ff share a crossbar even after ogni and before j°. The 3 of 32 descends below the foot of the adjacent 2. The half on 32 has a short stroke on either side of the fraction bar.",
+  "page_note": "Florence exchange entries give way to silver, weights and goods at 27. The separate + pisa heading is box 38. I keep all 41 boxes in packet order, including the detached p(er) signs at 6 and 18 and empty stroke fragments at 11, 15 and 37. The breaks se | chondo, d | 6 and chuo | ia remain as written. I retain ff for the two-shaft florin sign in both singular and plural, s and d for the other monetary signs, and j° for the raised ring form. I use p(er) for the crossed p and i(n) for a barred minim in ranges. Full oncie supplies the expansions onc(ie) for the hooked suspension and on(cie) for barred on. I join elisions without editorial apostrophes, keep enlarged opening letters as capitals and use lower case for ordinary internal initials. The 60 decisions follow the dispute crops in order, with the whole opening word on 1 and the whole contested sign on 13. Options are ordered R1, R2. Additional spelling differences and shared readings needing comment are recorded in the line flags."
+}

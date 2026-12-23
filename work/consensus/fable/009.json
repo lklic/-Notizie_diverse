@@ -1,0 +1,1848 @@
+{
+ "page": "009",
+ "adjudicator": "fable-5.2",
+ "lines": [
+  {
+   "n": 1,
+   "text": "+ del chanpo d rocha",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "darocha(?)",
+      "droccha(?)"
+     ],
+     "chosen": "d rocha",
+     "why": "d + r (stem with hook, the 've'-looking r) + o + single c + ha; no a-bowl between d and r, and only one c before h; same group in L5, L10-11, L22, L57"
+    }
+   ],
+   "flag": "Heading. The place is Daroca (Campo de Daroca), but here the scribe writes 'd rocha' (di Rocha) without a; the a is written only in L18 'd darocha'."
+  },
+  {
+   "n": 2,
+   "text": "9",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Folio number in a flourish, not running text."
+  },
+  {
+   "n": 3,
+   "text": "Visedo / bonia(?) / augiermo(?) / chorvartoni(?) / chossa / vannoni(?) / los peomtes(?) / Choniza(?) / ar(?)",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Visiedo(?)",
+      "Visedo"
+     ],
+     "chosen": "Visedo",
+     "why": "only one letter (e) stands between long s and d; no extra minim for i"
+    },
+    {
+     "options": [
+      "bona",
+      "bonia"
+     ],
+     "chosen": "bonia(?)",
+     "why": "three minims between o and a (n + i); kept doubtful because the i has no accent stroke"
+    },
+    {
+     "options": [
+      "arguente(?)",
+      "augiermo(?)"
+     ],
+     "chosen": "augiermo(?)",
+     "why": "a + two minims + g with descender + i + e + r-hook + three minims + o; no t cross-stroke is visible, so not -ente/-ento (Argente would be expected)"
+    },
+    {
+     "options": [
+      "chorvarton(?)",
+      "chorvattonj(?)"
+     ],
+     "chosen": "chorvartoni(?)",
+     "why": "second group is a + r-hook + t (one t only), and after n a long descending stroke with tick = final i (given as i, not j)"
+    },
+    {
+     "options": [
+      "rommoni(?)",
+      "vannon"
+     ],
+     "chosen": "vannoni(?)",
+     "why": "wavy low initial v as in valda L9, a-bowl, four minims (nn), o, n and a descending dotted final i; probably Banon"
+    },
+    {
+     "options": [
+      "lespeontes(?)",
+      "lospeomtas(?)"
+     ],
+     "chosen": "los peomtes(?)",
+     "why": "l + closed o + round s, then p-e-o + three minims + t + e-form + s; article split off as in 'los cholmos'"
+    },
+    {
+     "options": [
+      "e choniza(?)",
+      "achoniza(?)"
+     ],
+     "chosen": "Choniza(?)",
+     "why": "the first glyph is the open C with an inner bar that the scribe sets before h (same in Chutanta L20, Chosos L46): neither a separate 'e' nor an a-bowl"
+    },
+    {
+     "options": [
+      "or(?)",
+      "are(?)"
+     ],
+     "chosen": "ar(?)",
+     "why": "a-bowl with stem + the two-stroke r; what looks like 'e' is the hook of r. May run on into L4"
+    }
+   ],
+   "flag": "First row of the 'chanpo d rocha' list; most names remain uncertain."
+  },
+  {
+   "n": 4,
+   "text": "chonna(?) / chortes / Josa / la matta / los cholmos / panchorudo(?) / nella serra del chanpo",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chonna(?)",
+      "choma"
+     ],
+     "chosen": "chonna(?)",
+     "why": "four minims between o and a (nn), not three"
+    },
+    {
+     "options": [
+      "chortes",
+      "chortas(?)"
+     ],
+     "chosen": "chortes",
+     "why": "penultimate letter is the small e-form, not an a-bowl; same word L27, L53"
+    },
+    {
+     "options": [
+      "la matta",
+      "Lamatta"
+     ],
+     "chosen": "la matta",
+     "why": "notation: looped l is the scribe's ordinary l; article separated"
+    },
+    {
+     "options": [
+      "los cholmos",
+      "Loscholmos"
+     ],
+     "chosen": "los cholmos",
+     "why": "notation: as above"
+    },
+    {
+     "options": [
+      "panchardo(?)",
+      "paranchorudo(?)"
+     ],
+     "chosen": "panchorudo(?)",
+     "why": "p + a + n (bowl with three legs = an, no separate r) + ch + o + r-hook + u + d + o; Pancrudo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "d rocha sono chomunali lane",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "darocha(?)",
+      "droccha(?)"
+     ],
+     "chosen": "d rocha",
+     "why": "as L1: d + two-stroke r + o + cha, no a and a single c"
+    }
+   ],
+   "flag": "Continues L4: 'nella serra del chanpo | d rocha'."
+  },
+  {
+   "n": 6,
+   "text": "Mischiatta(?) / delischos / morol / monfort / perafetta / munes / font ditos / alafonsi(?) /",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Muschata(?)",
+      "Mischiatta(?)"
+     ],
+     "chosen": "Mischiatta(?)",
+     "why": "one minim with accent after M, then s-ch-i-a and a doubled t (two crossed stems)"
+    },
+    {
+     "options": [
+      "alafonsi(?)",
+      "alafons"
+     ],
+     "chosen": "alafonsi(?)",
+     "why": "a descending final stroke follows the s"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "olafezi / pelop(?) / monisa(?) / penaroggia / oboni / o veni(?) / blesa / mart son(?) / les choras(?) di",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "olarfezi(?)",
+      "olafezi"
+     ],
+     "chosen": "olafezi",
+     "why": "no r-hook between a and f; z with angular top and looped descender"
+    },
+    {
+     "options": [
+      "monsa(?)",
+      "monisa"
+     ],
+     "chosen": "monisa(?)",
+     "why": "three minims between o and long s (n + i)"
+    },
+    {
+     "options": [
+      "ovenj(?)",
+      "o venj(?)"
+     ],
+     "chosen": "o veni(?)",
+     "why": "clear gap after o; final long i given as i"
+    },
+    {
+     "options": [
+      "blese(?)",
+      "blesa"
+     ],
+     "chosen": "blesa",
+     "why": "final letter is the full bowl with tail on the baseline (a); Blesa"
+    },
+    {
+     "options": [
+      "mart son(?)",
+      "maretson(?)"
+     ],
+     "chosen": "mart son(?)",
+     "why": "the 've'-looking group is the scribe's r, so m-a-r-t; a long joining stroke, then son"
+    },
+    {
+     "options": [
+      "las chuevas(?) di",
+      "leschorras(?) d"
+     ],
+     "chosen": "les choras(?) di",
+     "why": "l + e-form + s, then ch + o + r-hook + a + s: one r only, no u/v; final 'di' has its descending i-stroke"
+    }
+   ],
+   "flag": "Final 'di' continues with 'chastiglia' in L8."
+  },
+  {
+   "n": 8,
+   "text": "chastiglia / montalban d uno(?) e d altro / chastello di chabras / asinbrui(?) / la rombla /",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "duno e daltro",
+      "dino(?) edoaltro(?)"
+     ],
+     "chosen": "d uno(?) e d altro",
+     "why": "'e d altro' is clear (d + a + l + t + r + o, no o after d); in the first word the minims are ambiguous, hence (?)"
+    },
+    {
+     "options": [
+      "charbes(?)",
+      "chabras"
+     ],
+     "chosen": "chabras",
+     "why": "order is a - tall b - r-hook - a - s (Castel de Cabra)"
+    },
+    {
+     "options": [
+      "asinbruj(?)",
+      "alfanbra(?)"
+     ],
+     "chosen": "asinbrui(?)",
+     "why": "only one tall letter (long s) before the minims and no final a-bowl; ends in u + long i. Alfambra / Ababuj not supported by the ink"
+    },
+    {
+     "options": [
+      "carombla",
+      "Larombla(?)"
+     ],
+     "chosen": "la rombla",
+     "why": "initial is the looped l, not c (the scribe never writes bare ca-); article separated"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "porte(?) arubo(?) / meschit / valda choibos(?) / buengna(?) / del annolo(?) / orobios / Saluera(?) /",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "parte(?) arido(?)",
+      "porta arudo(?)"
+     ],
+     "chosen": "porte(?) arubo(?)",
+     "why": "first word p-o-r-t + e-form; in the second the tall letter has the b loop on the right, not the d bowl on the left: a-r-u-b-o (cf. Portalrubio)"
+    },
+    {
+     "options": [
+      "valda(?)",
+      "valta"
+     ],
+     "chosen": "valda",
+     "why": "looped d with bowl, no t cross-stroke"
+    },
+    {
+     "options": [
+      "buengna(?)",
+      "buengina(?)"
+     ],
+     "chosen": "buengna(?)",
+     "why": "g followed by two minims only (n) + a"
+    },
+    {
+     "options": [
+      "d[...]olo",
+      "d(e)l annolo(?)"
+     ],
+     "chosen": "del annolo(?)",
+     "why": "blotted d + l, then a-bowl, four minims and -olo are legible"
+    },
+    {
+     "options": [
+      "saluera(?) /",
+      "daluera(?)"
+     ],
+     "chosen": "Saluera(?) /",
+     "why": "the initial is the round capital S with horizontal entry stroke of 'Sono', not a d"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "tutti qu(e)sti luoghi sono in aghona(?) alla serra + E parte sono nel chanpo d",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "maghona(?)",
+      "inaghona"
+     ],
+     "chosen": "in aghona(?)",
+     "why": "three minims then a-gh-o-n-a; the first minim stands slightly apart = in + aghona (sic for Aragona)"
+    },
+    {
+     "options": [
+      "/",
+      "+"
+     ],
+     "chosen": "+",
+     "why": "a small cross, not a slash, stands before the capital E"
+    }
+   ],
+   "flag": "'aghona' sic, without ra. Final d continues with 'rocha' in L11."
+  },
+  {
+   "n": 11,
+   "text": "rocha e an(n)o buone lane",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "an(n)o",
+      "sono"
+     ],
+     "chosen": "an(n)o",
+     "why": "initial is an a-bowl, not long s, and a bar lies over 'ano'"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "ontes / sentet / chantalonbos(?) / latorna / tornos / valle Sa(n) marti / chorchomo(?) /",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ontes",
+      "Fontes"
+     ],
+     "chosen": "ontes",
+     "why": "structural: the large F is box 13, so it is not repeated here"
+    },
+    {
+     "options": [
+      "chantalonbos(?)",
+      "chomtalonbos(?)"
+     ],
+     "chosen": "chantalonbos(?)",
+     "why": "bowl with three legs = a + n in this hand (cf. chanpo)"
+    },
+    {
+     "options": [
+      "sa(n) marti",
+      "sa(n)marti"
+     ],
+     "chosen": "Sa(n) marti",
+     "why": "capital S glyph with bar over 'sa'; gap before marti"
+    },
+    {
+     "options": [
+      "charchomo(?)",
+      "chorchomo(?)"
+     ],
+     "chosen": "chorchomo(?)",
+     "why": "closed o-bowl followed by the two-stroke r, no a-stem"
+    }
+   ],
+   "flag": "Begins with the large F of box 13: F|ontes."
+  },
+  {
+   "n": 13,
+   "text": "F",
+   "conf": 0.95,
+   "status": "agreed",
+   "decisions": [],
+   "flag": "Large paragraph initial of L12 (Fontes)."
+  },
+  {
+   "n": 14,
+   "text": "villafrancha / lizo(?) / valle(?) / Juruella(?) / andria(?) / tormagno(?) / el poio / chamin real(?) /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ligro(?)",
+      "lizo(?)"
+     ],
+     "chosen": "lizo(?)",
+     "why": "angular top with looped descender is the scribe's z (olafezi L7, villadozi L39), not g + r"
+    },
+    {
+     "options": [
+      "vello",
+      "rolle(?)"
+     ],
+     "chosen": "valle(?)",
+     "why": "wavy low v + a-bowl + ll + e-form; neither -o ending nor initial r (Bello would be expected)"
+    },
+    {
+     "options": [
+      "juverella(?)",
+      "Juruella(?)"
+     ],
+     "chosen": "Juruella(?)",
+     "why": "J + u + r-hook + u + e + ll + a; the 've' group is one r"
+    },
+    {
+     "options": [
+      "ambria(?)",
+      "andria(?)"
+     ],
+     "chosen": "andria(?)",
+     "why": "the tall letter has the d bowl, not the b loop"
+    },
+    {
+     "options": [
+      "torregno(?)",
+      "tormagno(?)"
+     ],
+     "chosen": "tormagno(?)",
+     "why": "t-o-r + three minims (m) + a-bowl + gn + o"
+    },
+    {
+     "options": [
+      "el pou(?)",
+      "elpoio"
+     ],
+     "chosen": "el poio",
+     "why": "accent stroke marks an i between the two o's; article separated"
+    },
+    {
+     "options": [
+      "chamin real",
+      "chameral(?)"
+     ],
+     "chosen": "chamin real(?)",
+     "why": "an accent stroke marks an i in the minim run (m-i-n), then r-e-a-l"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "forans(?) / clara(?) / ghualba(?) / los chonteros(?) di val di sorto(?) / soni del porto / fomelas(?) /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "forens(?)",
+      "formos(?)"
+     ],
+     "chosen": "forans(?)",
+     "why": "f-o-r + a-bowl with stem + n + s: an a, not e, and only two minims"
+    },
+    {
+     "options": [
+      "clara",
+      "alara(?)"
+     ],
+     "chosen": "clara(?)",
+     "why": "open c + l, no closed a-bowl at the start; kept doubtful"
+    },
+    {
+     "options": [
+      "los chontes",
+      "Loschonteros(?)"
+     ],
+     "chosen": "los chonteros(?)",
+     "why": "after t come e + r-hook + o + s"
+    },
+    {
+     "options": [
+      "val di santo(?)",
+      "valdisorto(?)"
+     ],
+     "chosen": "val di sorto(?)",
+     "why": "long s + o + r-hook + t + o; no a-stem or n"
+    },
+    {
+     "options": [
+      "puerto",
+      "porto"
+     ],
+     "chosen": "porto",
+     "why": "p-o-r-t-o: the 've'-looking group is r, there is no u"
+    },
+    {
+     "options": [
+      "foruelas(?)",
+      "fomelas(?)"
+     ],
+     "chosen": "fomelas(?)",
+     "why": "three plain minims (m) after fo, no r-hook"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "tinpois(?) / sebala(?) / ghualebans(?) / fuset / chalpendes(?) / toralba de la gioras(?) / orros(?) /",
+   "conf": 0.4,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "tustos(?)",
+      "tinpoio(?)"
+     ],
+     "chosen": "tinpois(?)",
+     "why": "t + minims with accent (in) + p with descender + o + i + round final s"
+    },
+    {
+     "options": [
+      "sedala(?)",
+      "sichala(?)"
+     ],
+     "chosen": "sebala(?)",
+     "why": "long s + e, then a tall letter followed by a right-hand bowl (b), + ala"
+    },
+    {
+     "options": [
+      "ghualebins(?)",
+      "ghualebano(?)"
+     ],
+     "chosen": "ghualebans(?)",
+     "why": "a-bowl + n before a round final s"
+    },
+    {
+     "options": [
+      "chalpenes(?)",
+      "chalpendes(?)"
+     ],
+     "chosen": "chalpendes(?)",
+     "why": "a looped d stands between n and es"
+    },
+    {
+     "options": [
+      "torabba",
+      "toralba d(e)lagioras(?)"
+     ],
+     "chosen": "toralba",
+     "why": "the two tall letters differ: plain l then looped b"
+    },
+    {
+     "options": [
+      "de lagrueres(?)",
+      "orros(?)"
+     ],
+     "chosen": "de la gioras(?)",
+     "why": "no slash after toralba; d + e, la, g + i + o + r + a + s (the sheet misaligns this token: R2's reading is 'd(e)lagioras(?)')"
+    },
+    {
+     "options": [
+      "orrios(?) /",
+      ""
+     ],
+     "chosen": "orros(?) /",
+     "why": "o + two r-hooks + o + s, no i (R2 'orros(?) /')"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "font / palomar / churebes(?) / burbanghana(?) / [del: luccho(?)] benet(?) riba / maiches /",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "palomar",
+      "palomare"
+     ],
+     "chosen": "palomar",
+     "why": "the final hook is the r itself, no e follows"
+    },
+    {
+     "options": [
+      "chuebes(?)",
+      "churebes(?)"
+     ],
+     "chosen": "churebes(?)",
+     "why": "an r-hook stands between u and e"
+    },
+    {
+     "options": [
+      "burebanghana(?)",
+      "burbanghona(?)"
+     ],
+     "chosen": "burbanghana(?)",
+     "why": "b-u-r-b (one r, no e) and bowl with three legs = an before the final a"
+    },
+    {
+     "options": [
+      "l[...]ch[...]] bernet(?)",
+      "luccho] benet(?)"
+     ],
+     "chosen": "luccho(?)] benet(?)",
+     "why": "under the cancel stroke l-u-cc-h-o is recoverable (same word L20); next word b-e-n-e-t with no r-hook"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "+ Sono tutti luoghi dell alda d darocha e sono tutte bonissime lane",
+   "conf": 0.8,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "dellalda(?)",
+      "dell alda"
+     ],
+     "chosen": "dell alda",
+     "why": "notation: elided article split, doubled consonant kept with the first word"
+    },
+    {
+     "options": [
+      "bonissime lane",
+      "bonissima lana"
+     ],
+     "chosen": "bonissime lane",
+     "why": "both finals are the small e-form with tongue at mid-height, not the baseline-tailed a"
+    }
+   ],
+   "flag": "Both readers give 'di/d(i) darocha': the first d has no i-stroke, so bare 'd'; the a of 'darocha' is written here (unlike L1, L5, L22)."
+  },
+  {
+   "n": 19,
+   "text": "E(?)",
+   "conf": 0.4,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "+",
+      "[...]"
+     ],
+     "chosen": "E(?)",
+     "why": "X-like stroke set out in the margin at the height of L20: the scribe's large E initial, belonging to 'ulalia' (E|ulalia, Santa Eulalia/Olalla); not a cross of the + type used on this leaf"
+    }
+   ],
+   "flag": "Structural: initial of L20."
+  },
+  {
+   "n": 20,
+   "text": "ulalia / Chutanta / choladinos(?) / barchana(?) / luccho(?) / noros / ghodos / alueva(?) / fonte",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "olalia(?)",
+      "Vlalia(?)"
+     ],
+     "chosen": "ulalia",
+     "why": "two open minims (u), not a closed o; lower case, the initial being the E of box 19"
+    },
+    {
+     "options": [
+      "e chutanta(?)",
+      "achutanta(?)"
+     ],
+     "chosen": "Chutanta",
+     "why": "the first glyph is the special open C with inner bar before h (as Choniza L3, Chosos L46), neither e nor a; Cutanda"
+    },
+    {
+     "options": [
+      "choladnos(?)",
+      "choladinos(?)"
+     ],
+     "chosen": "choladinos(?)",
+     "why": "three minims after d (i + n)"
+    },
+    {
+     "options": [
+      "barchana(?)",
+      "baracchina(?)"
+     ],
+     "chosen": "barchana(?)",
+     "why": "no a between r and ch, single c, and a-bowl + n before the final a"
+    },
+    {
+     "options": [
+      "luncho",
+      "luccho(?)"
+     ],
+     "chosen": "luccho(?)",
+     "why": "cc and n are made alike; the strokes are separate and hooked like c (Luco); doubtful"
+    },
+    {
+     "options": [
+      "ochodos",
+      "ghodos"
+     ],
+     "chosen": "ghodos",
+     "why": "bowl with descender + h = gh (Godos), not o + ch"
+    },
+    {
+     "options": [
+      "aluema(?)",
+      "alueua(?)"
+     ],
+     "chosen": "alueva(?)",
+     "why": "two minims after e, not three; u/v by value"
+    }
+   ],
+   "flag": "'fonte' continues with 'fria' in L21."
+  },
+  {
+   "n": 21,
+   "text": "fria / locagha(?) / alcholado(?) / di pena stara(?) / sa(n) marti di valcho(n)nate(?) / Sono del chanpo",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "lecha(?)",
+      "Locagha(?)"
+     ],
+     "chosen": "locagha(?)",
+     "why": "l + o + c + a + g-bowl with h; more letters than 'lecha'"
+    },
+    {
+     "options": [
+      "alcholad(?)",
+      "alcholado(?)"
+     ],
+     "chosen": "alcholado(?)",
+     "why": "a small o follows the d"
+    },
+    {
+     "options": [
+      "di pena sarva(?)",
+      "dipenastara(?)"
+     ],
+     "chosen": "di pena stara(?)",
+     "why": "st ligature (long s with crossed t) before a-r-a; word division editorial"
+    },
+    {
+     "options": [
+      "sa(n) marti di valcho(n)ate(?)",
+      "samarti d(i) valcha(n)nate(?)"
+     ],
+     "chosen": "sa(n) marti di valcho(n)nate(?)",
+     "why": "bar over 'sa' (R1); in the last name ch + o-bowl with two legs and a tilde, then n-a-t-e: o as R1, second n as R2"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "d Rocha sono tutte buone lane e avene(?) delle vantaggiate(?)",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "anene(?)",
+      "avene(?)"
+     ],
+     "chosen": "avene(?)",
+     "why": "a + v/u + e + n + e (= avene, 've ne ha'); the second letter has two minims joined at the foot"
+    },
+    {
+     "options": [
+      "delle",
+      "della"
+     ],
+     "chosen": "delle",
+     "why": "final e-form"
+    },
+    {
+     "options": [
+      "vantaggiate(?)",
+      "vantagiate"
+     ],
+     "chosen": "vantaggiate(?)",
+     "why": "two looped descenders (gg)"
+    }
+   ],
+   "flag": "Both readers give 'di/d(i)': the d has no i-stroke and the next letter is the tall capital R (as Ribiera L23, Russa L50), so 'd Rocha'."
+  },
+  {
+   "n": 23,
+   "text": "Avunto(?) / ambel / fonte di sallo / o / de salues(?) / borgia / Sono luoghi d Ribiera",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Burito(?)",
+      "Avanto(?)"
+     ],
+     "chosen": "Avunto(?)",
+     "why": "large open A (no B bowls), wavy v, then four plain minims without an a-bowl + t + o"
+    },
+    {
+     "options": [
+      "de salues(?)",
+      "d(i) salinos(?)"
+     ],
+     "chosen": "de salues(?)",
+     "why": "d + e-form; s-a-l + two minims + e + s, no o"
+    }
+   ],
+   "flag": "'d Ribiera': bare d and capital R (both readers: di ribiera)."
+  },
+  {
+   "n": 24,
+   "text": "ioe(?) p(r)esso a rrio(?) e non sono si buone chome di serra",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ioe(?)",
+      "zoe(?)"
+     ],
+     "chosen": "ioe(?)",
+     "why": "small hooked stroke without the looped descender of the scribe's z; = cioe"
+    },
+    {
+     "options": [
+      "a rrio(?)",
+      "arrio(?)"
+     ],
+     "chosen": "a rrio(?)",
+     "why": "notation: preposition split, doubled r kept with the noun"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Cetaras(?) / monte negre / villabella / charamone(?) / novara(?) / ghuaschonsias(?) / fonbonia(?) /",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Cetareas(?)",
+      "Cetaras(?)"
+     ],
+     "chosen": "Cetaras(?)",
+     "why": "r-hook then a-bowl; the apparent extra e is the hook of r"
+    },
+    {
+     "options": [
+      "charamone(?)",
+      "charamona(?)"
+     ],
+     "chosen": "charamone(?)",
+     "why": "final e-form"
+    },
+    {
+     "options": [
+      "novara(?)",
+      "navarra(?)"
+     ],
+     "chosen": "novara(?)",
+     "why": "closed o after n and one r; blot in the middle"
+    },
+    {
+     "options": [
+      "ghuaschonsias(?)",
+      "ghuaschonoias(?)"
+     ],
+     "chosen": "ghuaschonsias(?)",
+     "why": "round s between n and i"
+    },
+    {
+     "options": [
+      "fonbona(?)",
+      "fonbonia(?)"
+     ],
+     "chosen": "fonbonia(?)",
+     "why": "a dotted minim stands between n and a"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "nel chanpo di chaligante(?) sono lani chomuni e no(n) molte buone",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chaligante(?)",
+      "chalataiute(?)"
+     ],
+     "chosen": "chaligante(?)",
+     "why": "ch-a-l-i + a letter with descender (g) + a-n-t-e; no t after l. Calatayud is expected by context but the ink does not give it"
+    }
+   ],
+   "flag": "Place meant is probably Calatayud; the written form is not that."
+  },
+  {
+   "n": 27,
+   "text": "Epula / oruzina(?) | ferara(?) / lomana(?) | vesa / anadon / chousa(?) / chortes /",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Epila",
+      "Epula"
+     ],
+     "chosen": "Epula",
+     "why": "two minims without accent between p and l"
+    },
+    {
+     "options": [
+      "oregna(?)",
+      "oruzina(?)"
+     ],
+     "chosen": "oruzina(?)",
+     "why": "o-r-u + z (angular top, looped descender) + i-n-a"
+    },
+    {
+     "options": [
+      "ferara(?)",
+      "ferrera(?)"
+     ],
+     "chosen": "ferara(?)",
+     "why": "one r, then a-bowl; blotted"
+    },
+    {
+     "options": [
+      "lomana(?)",
+      "lamana(?)"
+     ],
+     "chosen": "lomana(?)",
+     "why": "closed o after l; blotted"
+    },
+    {
+     "options": [
+      "chousa(?)",
+      "chorsa(?)"
+     ],
+     "chosen": "chousa(?)",
+     "why": "two minims (u), no r-hook, before long s"
+    }
+   ],
+   "flag": "Box covers the first row of the three-column block L27-48; columns separated here by |."
+  },
+  {
+   "n": 28,
+   "text": "El formani(?) / chorba",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Elforman(?)",
+      "Elformani(?)"
+     ],
+     "chosen": "El formani(?)",
+     "why": "a further descending stroke follows the n; article separated"
+    },
+    {
+     "options": [
+      "/",
+      ""
+     ],
+     "chosen": "",
+     "why": "no slash after chorba"
+    }
+   ],
+   "flag": "Left column."
+  },
+  {
+   "n": 29,
+   "text": "merchatal / chasteletes(?) /",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chasteletes",
+      "chastelates(?)"
+     ],
+     "chosen": "chasteletes(?)",
+     "why": "small e-form after l rather than a-bowl; kept doubtful"
+    }
+   ],
+   "flag": "Middle column."
+  },
+  {
+   "n": 30,
+   "text": "monba / mamola(?) / alaines(?) /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "marmola(?)",
+      "mamola(?)"
+     ],
+     "chosen": "mamola(?)",
+     "why": "no r-hook between a and the second m"
+    },
+    {
+     "options": [
+      "alimes(?)",
+      "alemes(?)"
+     ],
+     "chosen": "alaines(?)",
+     "why": "a-l-a + accented minim (i) + n + e + s: an a-bowl after l and two minims after the i"
+    }
+   ],
+   "flag": "Right column."
+  },
+  {
+   "n": 31,
+   "text": "Longras / chorarna(?)",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "charearina(?)",
+      "chorarna(?)"
+     ],
+     "chosen": "chorarna(?)",
+     "why": "ch + o + r + a + r + n + a: the 've' groups are r's, no i"
+    }
+   ],
+   "flag": "Left column."
+  },
+  {
+   "n": 32,
+   "text": "e Jdlar(?) / loghumes(?) /",
+   "conf": 0.3,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Jblor(?)",
+      "Jdlare(?)"
+     ],
+     "chosen": "Jdlar(?)",
+     "why": "J + looped d (bowl on the left) + l + a + r; the final 'e' is the hook of r"
+    },
+    {
+     "options": [
+      "lochumes(?)",
+      "Losghinoes(?)"
+     ],
+     "chosen": "loghumes(?)",
+     "why": "l + o + g-bowl with h + u + m + e + s; no long s after lo"
+    }
+   ],
+   "flag": "Middle column; very uncertain."
+  },
+  {
+   "n": 33,
+   "text": "monte forte / valdenes(?) / santa",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "val de nes(?)",
+      "valdenaos(?)"
+     ],
+     "chosen": "valdenes(?)",
+     "why": "ending n + e + s, no a/o; written as one name"
+    }
+   ],
+   "flag": "Right column; 'santa' continues in L36."
+  },
+  {
+   "n": 34,
+   "text": "Rodano(?) / panicha(?)",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Rodano",
+      "Rodomo(?)"
+     ],
+     "chosen": "Rodano(?)",
+     "why": "bowl with three legs = a + n, then o"
+    }
+   ],
+   "flag": "Left column."
+  },
+  {
+   "n": 35,
+   "text": "Santa asa(?) di no(n)cheres(?) /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "no(n)cheres(?)",
+      "nocheres(?)"
+     ],
+     "chosen": "no(n)cheres(?)",
+     "why": "a tilde stands over 'no' (both readers note it)"
+    }
+   ],
+   "flag": "Middle column."
+  },
+  {
+   "n": 36,
+   "text": "mens(?) / noghares(?) / lonlare(?) /",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "meris(?)",
+      "mens(?)"
+     ],
+     "chosen": "mens(?)",
+     "why": "m + e + two minims + s; no r-hook, no accent"
+    },
+    {
+     "options": [
+      "noghares",
+      "nocheras"
+     ],
+     "chosen": "noghares(?)",
+     "why": "g-bowl with h, then a-r-e-s"
+    },
+    {
+     "options": [
+      "lombrere(?)",
+      "lonlara(?)"
+     ],
+     "chosen": "lonlare(?)",
+     "why": "l-o-n-l-a-r as R2 (second tall letter is plain l) but the final is the e-form"
+    }
+   ],
+   "flag": "Right column; 'mens' follows 'santa' of L33."
+  },
+  {
+   "n": 37,
+   "text": "El munistero della serra",
+   "conf": 0.85,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "El munistero(?)",
+      "Elmunistero"
+     ],
+     "chosen": "El munistero",
+     "why": "notation: article separated; the reading is clear"
+    }
+   ],
+   "flag": "Left column."
+  },
+  {
+   "n": 38,
+   "text": "Loschos / mesquita /",
+   "conf": 0.75,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "Loschos(?)",
+      "Loschoes(?)"
+     ],
+     "chosen": "Loschos",
+     "why": "only one vowel (o) between ch and final s"
+    },
+    {
+     "options": [
+      "mesquita",
+      "mesquinta(?)"
+     ],
+     "chosen": "mesquita",
+     "why": "two minims (u) + accented i; no n"
+    }
+   ],
+   "flag": "Middle column."
+  },
+  {
+   "n": 39,
+   "text": "loisma / villadozi / villareale /",
+   "conf": 0.7,
+   "status": "adjudicated",
+   "decisions": [
+    {
+     "options": [
+      "lo isma(?)",
+      "Loisma"
+     ],
+     "chosen": "loisma",
+     "why": "written without gap; accent on i; unknown name kept joined, looped l = ordinary l"
+    },
+    {
+     "options": [
+      "villa delzi(?)",
+      "villadozi"
+     ],
+     "chosen": "villadozi",
+     "why": "d + o + z (looped descender) + i; no l"
+    }
+   ],
+   "flag": "Right column."
+  },
+  {
+   "n": 40,
+   "text": "Morella(?) / e Savol(?)",
+   "conf": 0.35,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "e davel(?)",
+      "edarol(?)"
+     ],
+     "chosen": "e Savol(?)",
+     "why": "after e the round capital S with horizontal entry stroke (as Sono, Santa), then a + v + o + l; very doubtful"
+    }
+   ],
+   "flag": "Left column."
+  },
+  {
+   "n": 41,
+   "text": "Pera fitta / el cholardo(?) /",
+   "conf": 0.6,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Pera fitta",
+      "parafitta"
+     ],
+     "chosen": "Pera fitta",
+     "why": "e-form after P; gap before fitta"
+    },
+    {
+     "options": [
+      "alchoberes(?)",
+      "elcholardo(?)"
+     ],
+     "chosen": "el cholardo(?)",
+     "why": "e + l, ch-o-l-a-r-d-o: plain l (no b loop) and looped d before final o"
+    }
+   ],
+   "flag": "Middle column."
+  },
+  {
+   "n": 42,
+   "text": "mainar(?) / toranilla(?) / finogiarins(?) /",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "marmur(?)",
+      "mainar(?)"
+     ],
+     "chosen": "mainar(?)",
+     "why": "m-a + accented i + n + a + r"
+    },
+    {
+     "options": [
+      "toramilla(?)",
+      "toranilla(?)"
+     ],
+     "chosen": "toranilla(?)",
+     "why": "n + accented i before ll: three minims in all"
+    },
+    {
+     "options": [
+      "fino guinins(?)",
+      "finogiarins(?)"
+     ],
+     "chosen": "finogiarins(?)",
+     "why": "g + i + a-bowl + r + i + n + s, written as one"
+    }
+   ],
+   "flag": "Right column."
+  },
+  {
+   "n": 43,
+   "text": "Vistabella / alandren(?)",
+   "conf": 0.65,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "alandien(?)",
+      "alandren(?)"
+     ],
+     "chosen": "alandren(?)",
+     "why": "r-hook after d, no accent for an i"
+    }
+   ],
+   "flag": "Left column."
+  },
+  {
+   "n": 44,
+   "text": "Larquirola(?) / el manar(?) /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "larquirola(?)",
+      "Larequirola(?)"
+     ],
+     "chosen": "Larquirola(?)",
+     "why": "the 've' group after a is the r alone, no extra e; enlarged initial L at the head of the cell"
+    },
+    {
+     "options": [
+      "almanar(?)",
+      "elmanmor(?)"
+     ],
+     "chosen": "el manar(?)",
+     "why": "initial is the e-form (R2), then m-a-n-a-r (R1)"
+    }
+   ],
+   "flag": "Middle column."
+  },
+  {
+   "n": 45,
+   "text": "ribaleggio(?) / Santo e Juis(?) de",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "ribaleggio(?)",
+      "ribalcoggio(?)"
+     ],
+     "chosen": "ribaleggio(?)",
+     "why": "l + e-form + two looped g + io; no c/o"
+    },
+    {
+     "options": [
+      "Jus(?)",
+      "Juro(?)"
+     ],
+     "chosen": "Juis(?)",
+     "why": "J + three minims + round s (perhaps San Just)"
+    },
+    {
+     "options": [
+      "di",
+      "d(e)"
+     ],
+     "chosen": "de",
+     "why": "d + e-form, continuing as 'de|lla serra' in L48"
+    }
+   ],
+   "flag": "Right column; continues in L48."
+  },
+  {
+   "n": 46,
+   "text": "Chosos(?) / de laodees(?)",
+   "conf": 0.4,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Chosos(?)",
+      "achosos(?)"
+     ],
+     "chosen": "Chosos(?)",
+     "why": "the special open C with inner bar before h, not an a"
+    },
+    {
+     "options": [
+      "de laodees(?)",
+      "d(e)laoderes(?)"
+     ],
+     "chosen": "de laodees(?)",
+     "why": "no r-hook between the two e-forms"
+    }
+   ],
+   "flag": "Left column."
+  },
+  {
+   "n": 47,
+   "text": "Chors(?) / mones / elbes(?) /",
+   "conf": 0.45,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Chos(?)",
+      "echoes(?)"
+     ],
+     "chosen": "Chors(?)",
+     "why": "C glyph + h + o + r-hook + s"
+    },
+    {
+     "options": [
+      "mones",
+      "monis(?)"
+     ],
+     "chosen": "mones",
+     "why": "e-form before final s"
+    },
+    {
+     "options": [
+      "albes(?)",
+      "elbes(?)"
+     ],
+     "chosen": "elbes(?)",
+     "why": "initial is the e-form, no a-bowl"
+    }
+   ],
+   "flag": "Middle column."
+  },
+  {
+   "n": 48,
+   "text": "lla serra fararola(?)",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "llasina(?) ferarola(?)",
+      "lla serra fararola(?)"
+     ],
+     "chosen": "lla serra fararola(?)",
+     "why": "same shape as 'della serra' in L37 (long s + e + two r); then f + a-bowl + r + a + r + o + l + a"
+    }
+   ],
+   "flag": "Right column; continues L45: 'Santo e Juis(?) de|lla serra'."
+  },
+  {
+   "n": 49,
+   "text": "+ Sono in chomarcha | + Sono moti(?) buoni luoghi e buone lane",
+   "conf": 0.8,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "in chomarcha",
+      "inchomarcha(?)"
+     ],
+     "chosen": "in chomarcha",
+     "why": "notation: preposition separated; the reading is clear"
+    },
+    {
+     "options": [
+      "moti(?)",
+      "molti"
+     ],
+     "chosen": "moti(?)",
+     "why": "m-o-t-i with no l written (= molti)"
+    }
+   ],
+   "flag": "Two closing notes in one box: the first under the left column, the second under the other two; separated here by |."
+  },
+  {
+   "n": 50,
+   "text": "Jn Russa(?) / modesos / chodes / valvasil / chorvas(?) / vues(?) / chermeles(?) / rovilos(?) / mazaret(?) /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Arussa(?)",
+      "Ruzza(?)"
+     ],
+     "chosen": "Russa(?)",
+     "why": "tall capital R as in Rocha L22 with no A before it (R2), followed by u + two long s (R1), not z (perhaps Ariza, 'in Ariza')"
+    },
+    {
+     "options": [
+      "charras(?)",
+      "chorvas(?)"
+     ],
+     "chosen": "chorvas(?)",
+     "why": "closed o + r-hook + v + a + s"
+    },
+    {
+     "options": [
+      "vues",
+      "vicos(?)"
+     ],
+     "chosen": "vues(?)",
+     "why": "v + u + e + s; no accent and no c"
+    },
+    {
+     "options": [
+      "chemeles(?)",
+      "chermeles(?)"
+     ],
+     "chosen": "chermeles(?)",
+     "why": "an r-hook stands between e and m"
+    },
+    {
+     "options": [
+      "rovilos",
+      "covilos(?)"
+     ],
+     "chosen": "rovilos(?)",
+     "why": "the scribe always writes cho for /ko/, so the bare initial is his r"
+    }
+   ],
+   "flag": "First row of the 'termine da medna' list (L50-55)."
+  },
+  {
+   "n": 51,
+   "text": "Siroles(?) / maranso(?) / Judes(?) / lamia / luson / anguita / larata / la riba / lortusola(?) /",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "Siruoles(?)",
+      "siroles(?)"
+     ],
+     "chosen": "Siroles(?)",
+     "why": "capital S with entry stroke (R1) but i-r-o-l-e-s without u (R2)"
+    },
+    {
+     "options": [
+      "maranso(?)",
+      "maramso(?)"
+     ],
+     "chosen": "maranso(?)",
+     "why": "two minims before long s"
+    },
+    {
+     "options": [
+      "Judes",
+      "Judres(?)"
+     ],
+     "chosen": "Judes(?)",
+     "why": "no r-hook between d and e"
+    },
+    {
+     "options": [
+      "la riba",
+      "lariba"
+     ],
+     "chosen": "la riba",
+     "why": "notation: article separated"
+    },
+    {
+     "options": [
+      "cortesola(?) /",
+      "lortusola(?)"
+     ],
+     "chosen": "lortusola(?) /",
+     "why": "initial is the looped l, then o-r-t-u-s-o-l-a; closing slash present"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "text": "blanch(?) / ort arnalt(?) / ribo ronda / siraghosa(?) / anchalio(?) / Yruea(?) / sproghuores(?) /",
+   "conf": 0.35,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "blanch(?)",
+      "blanns(?)"
+     ],
+     "chosen": "blanch(?)",
+     "why": "c + h with its descender after n"
+    },
+    {
+     "options": [
+      "ribo",
+      "urbo(?)"
+     ],
+     "chosen": "ribo",
+     "why": "initial r-form + accented i + b + o"
+    },
+    {
+     "options": [
+      "serachosa(?)",
+      "sirnaghosa(?)"
+     ],
+     "chosen": "siraghosa(?)",
+     "why": "s + i + r + a + g-bowl with h + o + s + a: i and gh as R2, no n"
+    },
+    {
+     "options": [
+      "anchalio(?)",
+      "archalio(?)"
+     ],
+     "chosen": "anchalio(?)",
+     "why": "two plain legs after the a-bowl, no r-hook"
+    },
+    {
+     "options": [
+      "Yruera(?)",
+      "Jzurea(?)"
+     ],
+     "chosen": "Yruea(?)",
+     "why": "Y-like initial + r + u + e + a; a second r is not visible (perhaps Iruecha)"
+    },
+    {
+     "options": [
+      "s[...]chuares",
+      "sprochnoras(?)"
+     ],
+     "chosen": "sproghuores(?)",
+     "why": "s + p + r + o + g-bowl with h + u + o + r + e + s; very doubtful (perhaps Esplegares)"
+    }
+   ],
+   "flag": "Hardest line of the leaf."
+  },
+  {
+   "n": 53,
+   "text": "chanales(?) / salsa chorba / chanpo rododo / utor / lomades(?) / chortes / los anchuo(?) /",
+   "conf": 0.55,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "chanales",
+      "chamalas(?)"
+     ],
+     "chosen": "chanales(?)",
+     "why": "bowl with three legs = an; e-form before s"
+    },
+    {
+     "options": [
+      "utor",
+      "utore(?)"
+     ],
+     "chosen": "utor",
+     "why": "the final hook is the r itself"
+    },
+    {
+     "options": [
+      "domados(?)",
+      "lomades(?)"
+     ],
+     "chosen": "lomades(?)",
+     "why": "looped l initial (no d bowl) and e-form before s"
+    },
+    {
+     "options": [
+      "chortes",
+      "chortas(?)"
+     ],
+     "chosen": "chortes",
+     "why": "e-form before s, as L4 and L27"
+    },
+    {
+     "options": [
+      "los anchos(?)",
+      "losanichno(?)"
+     ],
+     "chosen": "los anchuo(?)",
+     "why": "a-n-ch + two minims + o; no accented i, and no final s"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "text": "sotto dos / villareggio / salnaze(?) / padella / tortonda / fomara(?) rinolda(?) / Saucha(?) /",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "salmaze(?)",
+      "salnaze(?)"
+     ],
+     "chosen": "salnaze(?)",
+     "why": "two minims between l and a"
+    },
+    {
+     "options": [
+      "padilla",
+      "padella"
+     ],
+     "chosen": "padella",
+     "why": "small e-loop as in 'della', no accent"
+    },
+    {
+     "options": [
+      "fomaro(?)",
+      "fornara(?)"
+     ],
+     "chosen": "fomara(?)",
+     "why": "three plain minims (m) as R1, final a-bowl with baseline tail as R2"
+    },
+    {
+     "options": [
+      "mudea(?)",
+      "rinolda(?)"
+     ],
+     "chosen": "rinolda(?)",
+     "why": "initial r + accented i + n + o + l + d + a; pale"
+    },
+    {
+     "options": [
+      "Sancha(?)",
+      "somocha(?)"
+     ],
+     "chosen": "Saucha(?)",
+     "why": "capital S + a + two minims + ch + a as R1; n and u are identical in this hand, u preferred (Sauca) - 'Sancha' equally possible"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "text": "arbussuolo / aluilar(?) del ghatto(?) / medna(?) / anchutancho(?) / rambill(?) // Sono fine",
+   "conf": 0.5,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "almular(?)",
+      "aluilare(?)"
+     ],
+     "chosen": "aluilar(?)",
+     "why": "a-l-u-i-l-a-r as R2 (accent on the i) but the final hook is the r, no e"
+    },
+    {
+     "options": [
+      "ghatto(?)",
+      "chasto(?)"
+     ],
+     "chosen": "ghatto(?)",
+     "why": "g-bowl with h; two crossed t stems, no long s"
+    },
+    {
+     "options": [
+      "medina",
+      "medna(?)"
+     ],
+     "chosen": "medna(?)",
+     "why": "m-e-d + two minims + a, no i minim or accent; same form again in L56 (Medina, i.e. Medinaceli, is meant)"
+    },
+    {
+     "options": [
+      "achutamcho(?)",
+      "archutancho(?)"
+     ],
+     "chosen": "anchutancho(?)",
+     "why": "a-bowl + two legs (n, as in anchalio L52) + ch-u-t-a-n-ch-o"
+    },
+    {
+     "options": [
+      "rambill(?)",
+      "cambill"
+     ],
+     "chosen": "rambill(?)",
+     "why": "bare initial is r (the scribe writes cha- for /ka/)"
+    }
+   ],
+   "flag": "'Sono fine' continues in L56."
+  },
+  {
+   "n": 56,
+   "text": "lani e del termine da medna(?)",
+   "conf": 0.7,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "da medina",
+      "d(i) medna(?)"
+     ],
+     "chosen": "da medna(?)",
+     "why": "d + a-bowl (R1), then m-e-d + two minims + a without i (R2), exactly as in L55"
+    }
+   ],
+   "flag": "Continues L55: 'Sono fine | lani e del termine da medna'. A small dot follows the t of 'termine'."
+  },
+  {
+   "n": 57,
+   "text": "+ Sono tutti buoni luoghi e di(?) buona lani sono del chanpo della rocha e della serra /",
+   "conf": 0.75,
+   "status": "uncertain",
+   "decisions": [
+    {
+     "options": [
+      "buone",
+      "buona"
+     ],
+     "chosen": "buona",
+     "why": "final letter is the closed bowl with tail on the baseline (a), sic with 'lani'"
+    },
+    {
+     "options": [
+      "mancha(?)",
+      "roccha"
+     ],
+     "chosen": "rocha",
+     "why": "same two-stroke r + o + cha as in L1, L5, L11; single c (notation)"
+    }
+   ],
+   "flag": "Both readers give 'e di(?)': the group is a 2-shaped sign + e-loop + tall looped stroke and could also be 'e le'."
+  }
+ ],
+ "hand_notes": "r is a two-stroke form (stem + hook) that looks like 've'/'re' and is the source of most reader splits (porto read as puerto, mart as maret, palomar as palomare). Medial a = bowl + stem: bowl with two legs = on, with three = an, with four = ann/ani. Final e = small loop with a long tongue at mid-height; final a = closed bowl with a tail on the baseline. Final i = long descending stroke, usually with a tick or dot (given as i); final n also descends (montalban) but has no dot. An oblique accent stroke marks i inside minim runs (poio, chamin, loisma). Capital S = round bowl with a horizontal entry stroke (Sono, Santa, Sa(n), Saluera); capital R = tall thin stem + 2-shaped shoulder (Rocha L22, Ribiera L23, Russa L50, Rodano L34). A special open C with an inner bar is used before h at the start of names (Choniza L3, Chutanta L20, Chosos L46, Chors L47) and was read as 'e ch-'/'ach-' by the readers. z has an angular top and a looped descender (olafezi, lizo, oruzina, villadozi). gh = g-bowl joined to h (ghualba, ghodos, ghatto, aghona). b and v share a tall looped form; word-initial v is also a low wavy stroke (valda, vannoni, vesa, Vistabella). cc and n are made alike (luccho/luncho). Large E initial is X-like (L19, Epula L27). The scribe always writes cho/cha for /ko/, /ka/, so a bare c-like initial before a vowel is his r (rovilos, rambill) or a looped l (la rombla, lortusola). Tilde = n (sa(n), an(n)o, no(n), valcho(n)nate); 'di' has a descending i-stroke, a bare d stands before Rocha/Ribiera.",
+ "page_note": "List of wool-producing places of Aragon with quality remarks: 'chanpo d rocha' (Campo de Daroca, L3-5), places 'alla serra' towards Montalban (L6-11), the 'alda d darocha' (L12-18), more places of the chanpo (L19-22), the 'Ribiera' of Borja (L23-24), the 'chanpo di chaligante' (L25-26), a three-column block 'in chomarcha' (L27-49) and the 'termine da medna' (L50-57). ONE notation is used for the notation-only disputes: (1) word division is editorial, as on the earlier leaves: elided forms are split ('dell alda', 'd uno e d altro', 'd rocha', 'a rrio') and articles are separated where recognisable ('la matta', 'los cholmos', 'la riba', 'la rombla', 'el poio', 'El munistero', 'el cholardo', 'el manar'), while names of unknown form stay joined (larata, lortusola, loisma, latorna, valdenes, delischos); (2) 'del' and 'di' are written out where the letters are written, never d(e)l / d(i); a bare 'd' is kept where no i-stroke is written (L1, L5, L10, L18 'd darocha', L22 'd Rocha', L23 'd Ribiera'); (3) the long final i is given as i, not j (oboni, vannoni, soni, lani); (4) names are lower case unless a clearly capital or enlarged initial is written; the looped l is the ordinary l; (5) the place name is 'rocha' with a single c throughout; (6) u/v by value; (7) the large F of L12 'Fontes' is given only in box 13 and the E of 'Eulalia' only in box 19; (8) column dividers in L27 and the gap between the two notes in L49 are |; entries are separated by / as written; (9) buone/lane endings follow the final-letter form (e-form vs a-form); (10) only real tildes are expanded in brackets: sa(n), an(n)o, no(n), no(n)cheres, valcho(n)nate, qu(e)sti. Many place names remain doubtful and carry (?); expected modern names (Argente, Bello, Calatayud, Alfambra, Medina) were not imported where the ink does not give them. No work/reference/HAND.md was available; hand rules were taken from the earlier leaves and from this page."
+}
